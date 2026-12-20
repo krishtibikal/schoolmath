@@ -16,7 +16,7 @@ Each chapter pairs clear explanations with worked examples, figures, and practic
 
 ## Read Online
 
-**Web edition:** https://schoolmath-two.vercel.app — chapter index on the left, full-width chapter text on the right, with a shareable link for every chapter (for example `/grade-12-calculus/099-limits`). Also mirrored at https://krishtibikal.github.io/schoolmath/.
+**Web edition:** https://www.krishtibikal.com/schoolmath — chapter index on the left, full-width chapter text on the right, with a shareable link for every chapter (for example `/grade-12-calculus/099-limits`). Also mirrored at https://krishtibikal.github.io/schoolmath/.
 
 ---
 
