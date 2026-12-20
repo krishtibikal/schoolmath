@@ -121,6 +121,12 @@ async function render() {
   if (file === 'README.md') {
     tmp.querySelector('img[alt="SM logo"]')?.closest('p')?.remove();
     tmp.querySelector('h1')?.remove();
+    const ro = [...tmp.querySelectorAll('h2')].find(h => /read online/i.test(h.textContent));
+    if (ro) {
+      while (ro.nextElementSibling && ro.nextElementSibling.tagName !== 'HR') ro.nextElementSibling.remove();
+      ro.nextElementSibling?.remove();
+      ro.remove();
+    }
   }
   if (file !== 'README.md') {
     const i = chapters.findIndex(c => c.path === file);

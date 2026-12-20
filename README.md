@@ -14,6 +14,12 @@ Each chapter pairs clear explanations with worked examples, figures, and practic
 
 ---
 
+## Read Online
+
+**Web edition:** https://www.krishtibikal.com/schoolmath — chapter index on the left, full-width chapter text on the right, with a shareable link for every chapter (for example `/grade-12-calculus/099-limits`). Also mirrored at https://krishtibikal.github.io/schoolmath/.
+
+---
+
 ## How to Use This Book
 Chapters 1–108 are numbered in teaching order, grade by grade and level by level; chapters 109–124 are an optional college-level extension.
 
