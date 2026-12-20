@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+<rect width="640" height="240" fill="white"/>
+<polygon points="30.0,190.0 210.0,190.0 270.0,70.0 90.0,70.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="30.0,190.0 90.0,190.0 90.0,70.0" fill="#ffedd5" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="90.0" y1="70.0" x2="90.0" y2="190.0" stroke="#d1242f" stroke-width="1.5" stroke-dasharray="5,4"/>
+<polyline points="81.0,190.0 81.0,181.0 90.0,181.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="135.0" y="211.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">base b = 6</text>
+<text x="104.0" y="130.0" font-size="13" fill="#d1242f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">h = 4</text>
+<text x="150.0" y="49.0" font-size="14" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">parallelogram</text>
+<text x="300.0" y="120.0" font-size="28" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">→</text>
+<rect x="390.0" y="70.0" width="180.0" height="120.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5"/>
+<polygon points="510.0,190.0 570.0,190.0 570.0,70.0" fill="#ffedd5" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="390.0,70.0 390.0,190.0 510.0,190.0 510.0,70.0" fill="none" stroke="#1f6feb" stroke-width="0" stroke-linejoin="round"/>
+<text x="480.0" y="211.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">base b = 6</text>
+<text x="578.0" y="130.0" font-size="13" fill="#d1242f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">h = 4</text>
+<text x="480.0" y="49.0" font-size="14" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">rectangle: area b × h</text>
+</svg>

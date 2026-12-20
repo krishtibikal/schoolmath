@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230">
+<rect width="640" height="230" fill="white"/>
+<polygon points="40.0,190.0 210.0,190.0 130.0,60.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="125.0" y1="184.0" x2="125.0" y2="196.0" stroke="#d1242f" stroke-width="2"/>
+<line x1="91.4" y1="126.4" x2="81.5" y2="119.5" stroke="#d1242f" stroke-width="2"/>
+<line x1="88.5" y1="130.5" x2="78.6" y2="123.6" stroke="#d1242f" stroke-width="2"/>
+<path d="M 66.0 190.0 A 26.0 26.0 0 0 0 54.8 168.6" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="25.7" y="202.2" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">A</text>
+<text x="224.2" y="202.4" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">B</text>
+<text x="130.6" y="49.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">C</text>
+<polygon points="380.0,190.0 544.2,146.0 433.3,41.1" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="460.6" y1="162.2" x2="463.7" y2="173.8" stroke="#d1242f" stroke-width="2"/>
+<line x1="413.1" y1="115.2" x2="401.8" y2="111.2" stroke="#d1242f" stroke-width="2"/>
+<line x1="411.4" y1="119.9" x2="400.2" y2="115.9" stroke="#d1242f" stroke-width="2"/>
+<path d="M 405.1 183.3 A 26.0 26.0 0 0 0 388.8 165.5" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="368.0" y="205.6" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">P</text>
+<text x="559.8" y="154.5" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Q</text>
+<text x="429.7" y="30.5" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R</text>
+<text x="320.0" y="140.0" font-size="36" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">≅</text>
+<text x="320.0" y="222.0" font-size="14" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Two sides and the INCLUDED angle (between them): S, A, S</text>
+</svg>

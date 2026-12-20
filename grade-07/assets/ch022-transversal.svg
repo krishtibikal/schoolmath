@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300">
+<rect width="560" height="300" fill="white"/>
+<line x1="30.0" y1="90.0" x2="530.0" y2="90.0" stroke="#222222" stroke-width="2.5"/>
+<line x1="30.0" y1="210.0" x2="530.0" y2="210.0" stroke="#222222" stroke-width="2.5"/>
+<line x1="236.0" y1="30.0" x2="332.0" y2="270.0" stroke="#555555" stroke-width="2.5"/>
+<text x="545.0" y="94.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">l</text>
+<text x="545.0" y="214.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">m</text>
+<text x="40" y="80" font-size="12" fill="#1a7f37" font-family="Helvetica, Arial, sans-serif">l ∥ m</text>
+<text x="230.0" y="78.0" font-size="15" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">1</text>
+<text x="278.0" y="198.0" font-size="15" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">5</text>
+<text x="286.0" y="72.0" font-size="15" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">2</text>
+<text x="334.0" y="192.0" font-size="15" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">6</text>
+<text x="234.0" y="116.0" font-size="15" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">3</text>
+<text x="282.0" y="236.0" font-size="15" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">7</text>
+<text x="294.0" y="112.0" font-size="15" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">4</text>
+<text x="342.0" y="232.0" font-size="15" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">8</text>
+<text x="280.0" y="288.0" font-size="11" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Corresponding: 1&amp;5, 2&amp;6, 3&amp;7, 4&amp;8 · Alternate interior: 3&amp;6, 4&amp;5 · Co-interior: 3&amp;5, 4&amp;6 (sum 180°)</text>
+</svg>

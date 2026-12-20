@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330">
+<rect width="560" height="330" fill="white"/>
+<text x="280.0" y="22.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Two draws without replacement: 3 red, 2 blue</text>
+<line x1="40.0" y1="170.0" x2="190.0" y2="100.0" stroke="#555555" stroke-width="1.8"/>
+<text x="107.0" y="127.0" font-size="13" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">3/5</text>
+<circle cx="190.0" cy="100.0" r="16.0" fill="#fde2e4" stroke="#d1242f" stroke-width="2"/>
+<text x="190.0" y="105.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R</text>
+<line x1="40.0" y1="170.0" x2="190.0" y2="240.0" stroke="#555555" stroke-width="1.8"/>
+<text x="107.0" y="223.0" font-size="13" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">2/5</text>
+<circle cx="190.0" cy="240.0" r="16.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<text x="190.0" y="245.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">B</text>
+<line x1="190.0" y1="100.0" x2="400.0" y2="55.0" stroke="#555555" stroke-width="1.8"/>
+<text x="293.0" y="71.5" font-size="12" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">2/4</text>
+<circle cx="400.0" cy="55.0" r="16.0" fill="#fde2e4" stroke="#d1242f" stroke-width="2"/>
+<text x="400.0" y="60.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R</text>
+<text x="424.0" y="60.0" font-size="13" fill="#222222" text-anchor="start" font-family="Helvetica, Arial, sans-serif">RR: 6/20</text>
+<line x1="190.0" y1="100.0" x2="400.0" y2="135.0" stroke="#555555" stroke-width="1.8"/>
+<text x="293.0" y="133.5" font-size="12" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">2/4</text>
+<circle cx="400.0" cy="135.0" r="16.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<text x="400.0" y="140.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">B</text>
+<text x="424.0" y="140.0" font-size="13" fill="#222222" text-anchor="start" font-family="Helvetica, Arial, sans-serif">RB: 6/20</text>
+<line x1="190.0" y1="240.0" x2="400.0" y2="205.0" stroke="#555555" stroke-width="1.8"/>
+<text x="293.0" y="216.5" font-size="12" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">3/4</text>
+<circle cx="400.0" cy="205.0" r="16.0" fill="#fde2e4" stroke="#d1242f" stroke-width="2"/>
+<text x="400.0" y="210.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R</text>
+<text x="424.0" y="210.0" font-size="13" fill="#222222" text-anchor="start" font-family="Helvetica, Arial, sans-serif">BR: 6/20</text>
+<line x1="190.0" y1="240.0" x2="400.0" y2="285.0" stroke="#555555" stroke-width="1.8"/>
+<text x="293.0" y="278.5" font-size="12" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">1/4</text>
+<circle cx="400.0" cy="285.0" r="16.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<text x="400.0" y="290.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">B</text>
+<text x="424.0" y="290.0" font-size="13" fill="#222222" text-anchor="start" font-family="Helvetica, Arial, sans-serif">BB: 2/20</text>
+<text x="280.0" y="318.0" font-size="12" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Probabilities along a path multiply; the four outcomes total 20/20 = 1</text>
+</svg>

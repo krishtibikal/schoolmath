@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" width="640" height="140">
+<rect width="640" height="140" fill="white"/>
+<line x1="20.0" y1="70.0" x2="620.0" y2="70.0" stroke="#222" stroke-width="2"/>
+<line x1="60.0" y1="62.0" x2="60.0" y2="78.0" stroke="#222" stroke-width="2"/>
+<text x="60.0" y="96.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >-3</text>
+<line x1="150.0" y1="62.0" x2="150.0" y2="78.0" stroke="#222" stroke-width="2"/>
+<text x="150.0" y="96.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >-2</text>
+<line x1="240.0" y1="62.0" x2="240.0" y2="78.0" stroke="#222" stroke-width="2"/>
+<text x="240.0" y="96.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >-1</text>
+<line x1="330.0" y1="62.0" x2="330.0" y2="78.0" stroke="#222" stroke-width="2"/>
+<text x="330.0" y="96.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >0</text>
+<line x1="420.0" y1="62.0" x2="420.0" y2="78.0" stroke="#222" stroke-width="2"/>
+<text x="420.0" y="96.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >1</text>
+<line x1="510.0" y1="62.0" x2="510.0" y2="78.0" stroke="#222" stroke-width="2"/>
+<text x="510.0" y="96.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >2</text>
+<line x1="600.0" y1="62.0" x2="600.0" y2="78.0" stroke="#222" stroke-width="2"/>
+<text x="600.0" y="96.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >3</text>
+<circle cx="180.0" cy="70.0" r="6" fill="#c0392b"/>
+<text x="180.0" y="54.0" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >−5/3</text>
+<circle cx="285.0" cy="70.0" r="6" fill="#c0392b"/>
+<text x="285.0" y="54.0" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >−1/2</text>
+<circle cx="397.5" cy="70.0" r="6" fill="#c0392b"/>
+<text x="397.5" y="54.0" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >3/4</text>
+<circle cx="487.5" cy="70.0" r="6" fill="#c0392b"/>
+<text x="487.5" y="54.0" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >7/4</text>
+<text x="300.0" y="125.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >Each unit is cut into equal parts (thirds, halves, quarters) to place a fraction</text>
+</svg>

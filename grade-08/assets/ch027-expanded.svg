@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 170" width="600" height="170">
+<rect width="600" height="170" fill="white"/>
+<text x="300.0" y="28.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >47,561 = 4×10⁴ + 7×10³ + 5×10² + 6×10¹ + 1×10⁰</text>
+<rect x="50" y="55" width="90" height="50" rx="6" fill="#e8f0fe" stroke="#1a56b0" stroke-width="2"/>
+<text x="95.0" y="88.0" font-size="26" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >4</text>
+<text x="95.0" y="130.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >× 10⁴</text>
+<text x="95.0" y="152.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >= 40,000</text>
+<rect x="160" y="55" width="90" height="50" rx="6" fill="#e8f0fe" stroke="#1a56b0" stroke-width="2"/>
+<text x="205.0" y="88.0" font-size="26" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >7</text>
+<text x="205.0" y="130.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >× 10³</text>
+<text x="205.0" y="152.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >= 7,000</text>
+<rect x="270" y="55" width="90" height="50" rx="6" fill="#e8f0fe" stroke="#1a56b0" stroke-width="2"/>
+<text x="315.0" y="88.0" font-size="26" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >5</text>
+<text x="315.0" y="130.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >× 10²</text>
+<text x="315.0" y="152.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >= 500</text>
+<rect x="380" y="55" width="90" height="50" rx="6" fill="#e8f0fe" stroke="#1a56b0" stroke-width="2"/>
+<text x="425.0" y="88.0" font-size="26" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >6</text>
+<text x="425.0" y="130.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >× 10¹</text>
+<text x="425.0" y="152.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >= 60</text>
+<rect x="490" y="55" width="90" height="50" rx="6" fill="#e8f0fe" stroke="#1a56b0" stroke-width="2"/>
+<text x="535.0" y="88.0" font-size="26" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >1</text>
+<text x="535.0" y="130.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >× 10⁰</text>
+<text x="535.0" y="152.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >= 1</text>
+</svg>

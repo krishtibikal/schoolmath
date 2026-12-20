@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240">
+<rect width="480" height="240" fill="white"/>
+<polygon points="140.0,120.0 215.0,120.0 215.0,82.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="140.0,120.0 140.0,45.0 102.0,45.0" fill="#ffedd5" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="140.0,120.0 65.0,120.0 65.0,158.0" fill="#dcfce7" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="140.0,120.0 140.0,195.0 178.0,195.0" fill="#fde2e4" stroke="#d1242f" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="140.0" cy="120.0" r="4" fill="#222222"/>
+<text x="140.0" y="225.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">pinwheel</text>
+<text x="360.0" y="40.0" font-size="14" fill="#d1242f" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Order 4, NO lines</text>
+<text x="360.0" y="70.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Turn by 90°, 180°, 270°:</text>
+<text x="360.0" y="90.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">looks the same.</text>
+<text x="360.0" y="125.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">No mirror line works:</text>
+<text x="360.0" y="145.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">a reflection would swap</text>
+<text x="360.0" y="165.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">the blades' direction.</text>
+</svg>

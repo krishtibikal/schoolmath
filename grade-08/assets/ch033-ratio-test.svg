@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250">
+<rect width="580" height="250" fill="white"/>
+<rect x="10" y="20" width="170" height="130" fill="#fafbfd" stroke="#bbb"/>
+<line x1="30.0" y1="135.0" x2="170.0" y2="135.0" stroke="#555" stroke-width="1.5"/>
+<line x1="30.0" y1="135.0" x2="30.0" y2="35.0" stroke="#555" stroke-width="1.5"/>
+<line x1="40.0" y1="125.0" x2="160.0" y2="50.0" stroke="#1a56b0" stroke-width="2.5"/>
+<line x1="40.0" y1="45.0" x2="160.0" y2="125.0" stroke="#c0392b" stroke-width="2.5"/>
+<circle cx="100.0" cy="85.0" r="5" fill="#1e7e34"/>
+<text x="95.0" y="175.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >One solution</text>
+<text x="95.0" y="195.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >a₁/a₂ ≠ b₁/b₂</text>
+<text x="95.0" y="213.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >(consistent)</text>
+<text x="95.0" y="233.0" font-size="12" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >lines intersect</text>
+<rect x="205" y="20" width="170" height="130" fill="#fafbfd" stroke="#bbb"/>
+<line x1="225.0" y1="135.0" x2="365.0" y2="135.0" stroke="#555" stroke-width="1.5"/>
+<line x1="225.0" y1="135.0" x2="225.0" y2="35.0" stroke="#555" stroke-width="1.5"/>
+<line x1="235.0" y1="125.0" x2="355.0" y2="65.0" stroke="#1a56b0" stroke-width="2.5"/>
+<line x1="235.0" y1="95.0" x2="355.0" y2="35.0" stroke="#c0392b" stroke-width="2.5"/>
+<text x="290.0" y="175.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >No solution</text>
+<text x="290.0" y="195.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >a₁/a₂ = b₁/b₂ ≠ c₁/c₂</text>
+<text x="290.0" y="213.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >(inconsistent)</text>
+<text x="290.0" y="233.0" font-size="12" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >lines parallel</text>
+<rect x="400" y="20" width="170" height="130" fill="#fafbfd" stroke="#bbb"/>
+<line x1="420.0" y1="135.0" x2="560.0" y2="135.0" stroke="#555" stroke-width="1.5"/>
+<line x1="420.0" y1="135.0" x2="420.0" y2="35.0" stroke="#555" stroke-width="1.5"/>
+<line x1="430.0" y1="125.0" x2="550.0" y2="55.0" stroke="#1a56b0" stroke-width="4"/>
+<line x1="430.0" y1="125.0" x2="550.0" y2="55.0" stroke="#c0392b" stroke-width="1.5"/>
+<text x="485.0" y="175.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >Infinitely many</text>
+<text x="485.0" y="195.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >a₁/a₂ = b₁/b₂ = c₁/c₂</text>
+<text x="485.0" y="213.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >(consistent)</text>
+<text x="485.0" y="233.0" font-size="12" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >lines coincide</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230">
+<rect width="640" height="230" fill="white"/>
+<polygon points="40.0,190.0 210.0,190.0 130.0,60.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="125.0" y1="184.0" x2="125.0" y2="196.0" stroke="#d1242f" stroke-width="2"/>
+<path d="M 58.0 190.0 A 18.0 18.0 0 0 0 50.2 175.2" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="25.7" y="202.2" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">A</text>
+<path d="M 200.6 174.7 A 18.0 18.0 0 0 0 192.0 190.0" fill="none" stroke="#d1242f" stroke-width="2"/>
+<path d="M 197.9 170.4 A 23.0 23.0 0 0 0 187.0 190.0" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="224.2" y="202.4" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">B</text>
+<text x="130.6" y="49.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">C</text>
+<polygon points="540.0,190.0 370.0,190.0 450.0,60.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="455.0" y1="196.0" x2="455.0" y2="184.0" stroke="#d1242f" stroke-width="2"/>
+<path d="M 529.8 175.2 A 18.0 18.0 0 0 0 522.0 190.0" fill="none" stroke="#d1242f" stroke-width="2"/>
+<path d="M 526.9 171.1 A 23.0 23.0 0 0 0 517.0 190.0" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="554.3" y="202.2" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">P</text>
+<path d="M 388.0 190.0 A 18.0 18.0 0 0 0 379.4 174.7" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="355.8" y="202.4" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Q</text>
+<text x="449.4" y="49.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R</text>
+<text x="320.0" y="140.0" font-size="36" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">≅</text>
+<text x="320.0" y="222.0" font-size="14" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Two angles and the INCLUDED side: A, S, A (AAS also works)</text>
+</svg>

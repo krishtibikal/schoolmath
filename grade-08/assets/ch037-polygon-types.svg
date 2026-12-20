@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265" width="680" height="265">
+<rect width="680" height="265" fill="white"/>
+<polygon points="100.0,70.0 180.0,100.0 160.0,190.0 70.0,190.0 40.0,110.0" fill="#e8f0fe" stroke="#1a56b0" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="110.0" y="225.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >Convex pentagon</text>
+<text x="110.0" y="245.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >all interior angles &lt; 180°</text>
+<polygon points="300.0,70.0 390.0,190.0 330.0,150.0 270.0,190.0" fill="#fdecea" stroke="#c0392b" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="330.0" y="225.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >Concave quadrilateral</text>
+<text x="330.0" y="245.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >one angle &gt; 180° (reflex)</text>
+<circle cx="330.0" cy="150.0" r="4" fill="#c0392b"/>
+<polygon points="625.0,130.0 592.5,186.3 527.5,186.3 495.0,130.0 527.5,73.7 592.5,73.7" fill="#e6f4ea" stroke="#1e7e34" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="613.9" y1="161.1" x2="603.6" y2="155.1" stroke="#c0392b" stroke-width="2"/>
+<line x1="560.0" y1="192.3" x2="560.0" y2="180.3" stroke="#c0392b" stroke-width="2"/>
+<line x1="506.1" y1="161.1" x2="516.4" y2="155.1" stroke="#c0392b" stroke-width="2"/>
+<line x1="506.1" y1="98.9" x2="516.4" y2="104.9" stroke="#c0392b" stroke-width="2"/>
+<line x1="560.0" y1="67.7" x2="560.0" y2="79.7" stroke="#c0392b" stroke-width="2"/>
+<line x1="613.9" y1="98.9" x2="603.6" y2="104.9" stroke="#c0392b" stroke-width="2"/>
+<text x="560.0" y="225.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >Regular hexagon</text>
+<text x="560.0" y="245.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >equal sides, equal angles</text>
+</svg>

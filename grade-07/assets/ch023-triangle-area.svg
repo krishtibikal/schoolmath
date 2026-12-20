@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+<rect width="480" height="320" fill="white"/>
+<polygon points="40.0,190.0 250.0,190.0 320.0,50.0 110.0,50.0" fill="#f3f4f6" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4,3"/>
+<polygon points="250.0,190.0 320.0,50.0 110.0,50.0" fill="#ffedd5" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="40.0,190.0 250.0,190.0 110.0,50.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="110.0" y1="50.0" x2="110.0" y2="190.0" stroke="#d1242f" stroke-width="1.5" stroke-dasharray="5,4"/>
+<polyline points="101.0,190.0 101.0,181.0 110.0,181.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="145.0" y="214.5" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">base b</text>
+<text x="118.0" y="120.0" font-size="14" fill="#d1242f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">h</text>
+<text x="240.0" y="245.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Two copies of a triangle (one turned 180°)</text>
+<text x="240.0" y="267.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">make a parallelogram of area b × h,</text>
+<text x="240.0" y="289.0" font-size="14" fill="#d1242f" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">so triangle area = ½ × b × h</text>
+</svg>

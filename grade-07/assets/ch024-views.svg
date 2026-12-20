@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320">
+<rect width="820" height="320" fill="white"/>
+<polygon points="57.0,200.7 91.0,200.7 108.0,185.4 74.0,185.4" fill="#e0f2fe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="91.0,234.7 108.0,219.4 108.0,185.4 91.0,200.7" fill="#93c5fd" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="57.0,234.7 91.0,234.7 91.0,200.7 57.0,200.7" fill="#dbeafe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="40.0,216.0 74.0,216.0 91.0,200.7 57.0,200.7" fill="#e0f2fe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="74.0,250.0 91.0,234.7 91.0,200.7 74.0,216.0" fill="#93c5fd" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="40.0,250.0 74.0,250.0 74.0,216.0 40.0,216.0" fill="#dbeafe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="40.0,182.0 74.0,182.0 91.0,166.7 57.0,166.7" fill="#e0f2fe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="74.0,216.0 91.0,200.7 91.0,166.7 74.0,182.0" fill="#93c5fd" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="40.0,216.0 74.0,216.0 74.0,182.0 40.0,182.0" fill="#dbeafe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="74.0,216.0 108.0,216.0 125.0,200.7 91.0,200.7" fill="#e0f2fe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="108.0,250.0 125.0,234.7 125.0,200.7 108.0,216.0" fill="#93c5fd" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="74.0,250.0 108.0,250.0 108.0,216.0 74.0,216.0" fill="#dbeafe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="108.0,216.0 142.0,216.0 159.0,200.7 125.0,200.7" fill="#e0f2fe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="142.0,250.0 159.0,234.7 159.0,200.7 142.0,216.0" fill="#93c5fd" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="108.0,250.0 142.0,250.0 142.0,216.0 108.0,216.0" fill="#dbeafe" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="130.0" y="290.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">the solid: 5 cubes</text>
+<rect x="300.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="300.0" y="190.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="330.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="360.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="345.0" y="290.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">front view</text>
+<rect x="450.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="450.0" y="190.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="480.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="480.0" y="290.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">side view (from right)</text>
+<rect x="620.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="635.0" y="240.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">2</text>
+<rect x="650.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="665.0" y="240.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">1</text>
+<rect x="680.0" y="220.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="695.0" y="240.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">1</text>
+<rect x="620.0" y="190.0" width="30.0" height="30.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="635.0" y="210.0" font-size="13" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">1</text>
+<text x="665.0" y="290.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">top view (heights)</text>
+<text x="410.0" y="24.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Same solid, three views</text>
+</svg>

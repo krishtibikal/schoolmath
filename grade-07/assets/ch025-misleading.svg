@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 290" width="580" height="290">
+<rect width="580" height="290" fill="white"/>
+<line x1="50.0" y1="230.0" x2="250.0" y2="230.0" stroke="#222222" stroke-width="2"/>
+<line x1="50.0" y1="230.0" x2="50.0" y2="70.0" stroke="#222222" stroke-width="2"/>
+<line x1="45.0" y1="230.0" x2="50.0" y2="230.0" stroke="#222222" stroke-width="1.5"/>
+<text x="41.0" y="234.0" font-size="12" fill="#222222" text-anchor="end" font-family="Helvetica, Arial, sans-serif">0</text>
+<line x1="45.0" y1="150.0" x2="50.0" y2="150.0" stroke="#222222" stroke-width="1.5"/>
+<text x="41.0" y="154.0" font-size="12" fill="#222222" text-anchor="end" font-family="Helvetica, Arial, sans-serif">50</text>
+<line x1="45.0" y1="70.0" x2="50.0" y2="70.0" stroke="#222222" stroke-width="1.5"/>
+<text x="41.0" y="74.0" font-size="12" fill="#222222" text-anchor="end" font-family="Helvetica, Arial, sans-serif">100</text>
+<rect x="85.0" y="82.8" width="50.0" height="147.2" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<text x="110.0" y="77.8" font-size="12" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">92</text>
+<text x="110.0" y="248.0" font-size="12" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Brand A</text>
+<rect x="175.0" y="76.4" width="50.0" height="153.6" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="200.0" y="71.4" font-size="12" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">96</text>
+<text x="200.0" y="248.0" font-size="12" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Brand B</text>
+<text x="150.0" y="30.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Axis starts at 0</text>
+<line x1="330.0" y1="230.0" x2="530.0" y2="230.0" stroke="#222222" stroke-width="2"/>
+<line x1="330.0" y1="230.0" x2="330.0" y2="70.0" stroke="#222222" stroke-width="2"/>
+<line x1="325.0" y1="230.0" x2="330.0" y2="230.0" stroke="#222222" stroke-width="1.5"/>
+<text x="321.0" y="234.0" font-size="12" fill="#222222" text-anchor="end" font-family="Helvetica, Arial, sans-serif">90</text>
+<line x1="325.0" y1="150.0" x2="330.0" y2="150.0" stroke="#222222" stroke-width="1.5"/>
+<text x="321.0" y="154.0" font-size="12" fill="#222222" text-anchor="end" font-family="Helvetica, Arial, sans-serif">95</text>
+<line x1="325.0" y1="70.0" x2="330.0" y2="70.0" stroke="#222222" stroke-width="1.5"/>
+<text x="321.0" y="74.0" font-size="12" fill="#222222" text-anchor="end" font-family="Helvetica, Arial, sans-serif">100</text>
+<rect x="365.0" y="198.0" width="50.0" height="32.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<text x="390.0" y="193.0" font-size="12" fill="#1f6feb" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">92</text>
+<text x="390.0" y="248.0" font-size="12" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Brand A</text>
+<rect x="455.0" y="134.0" width="50.0" height="96.0" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="480.0" y="129.0" font-size="12" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">96</text>
+<text x="480.0" y="248.0" font-size="12" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Brand B</text>
+<text x="430.0" y="30.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Axis starts at 90</text>
+<text x="290.0" y="275.0" font-size="12" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Same data (92 vs 96), very different impression</text>
+</svg>

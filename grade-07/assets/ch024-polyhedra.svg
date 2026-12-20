@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300">
+<rect width="760" height="300" fill="white"/>
+<line x1="20.0" y1="200.0" x2="95.0" y2="200.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="95.0" y1="200.0" x2="95.0" y2="125.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="95.0" y1="125.0" x2="20.0" y2="125.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="20.0" y1="125.0" x2="20.0" y2="200.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="20.0" y1="125.0" x2="57.5" y2="98.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="57.5" y1="98.8" x2="132.5" y2="98.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="132.5" y1="98.8" x2="95.0" y2="125.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="95.0" y1="200.0" x2="132.5" y2="173.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="132.5" y1="173.8" x2="132.5" y2="98.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="20.0" y1="200.0" x2="57.5" y2="173.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="57.5" y1="173.8" x2="132.5" y2="173.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="57.5" y1="173.8" x2="57.5" y2="98.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="20.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="95.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="95.0" cy="125.0" r="3.5" fill="#d1242f"/>
+<circle cx="20.0" cy="125.0" r="3.5" fill="#d1242f"/>
+<circle cx="57.5" cy="173.8" r="3.5" fill="#d1242f"/>
+<circle cx="132.5" cy="173.8" r="3.5" fill="#d1242f"/>
+<circle cx="132.5" cy="98.8" r="3.5" fill="#d1242f"/>
+<circle cx="57.5" cy="98.8" r="3.5" fill="#d1242f"/>
+<text x="60.0" y="245.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">cube</text>
+<text x="60.0" y="265.0" font-size="13" fill="#d1242f" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">V=8  E=12  F=6</text>
+<line x1="215.0" y1="200.0" x2="290.0" y2="200.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="290.0" y1="200.0" x2="252.5" y2="125.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="252.5" y1="125.0" x2="215.0" y2="200.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="290.0" y1="200.0" x2="327.5" y2="173.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="252.5" y1="125.0" x2="290.0" y2="98.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="327.5" y1="173.8" x2="290.0" y2="98.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="215.0" y1="200.0" x2="252.5" y2="173.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="252.5" y1="173.8" x2="327.5" y2="173.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="252.5" y1="173.8" x2="290.0" y2="98.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="215.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="290.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="252.5" cy="125.0" r="3.5" fill="#d1242f"/>
+<circle cx="252.5" cy="173.8" r="3.5" fill="#d1242f"/>
+<circle cx="327.5" cy="173.8" r="3.5" fill="#d1242f"/>
+<circle cx="290.0" cy="98.8" r="3.5" fill="#d1242f"/>
+<text x="255.0" y="245.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">triangular prism</text>
+<text x="255.0" y="265.0" font-size="13" fill="#d1242f" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">V=6  E=9  F=5</text>
+<line x1="410.0" y1="200.0" x2="485.0" y2="200.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="485.0" y1="200.0" x2="522.5" y2="173.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="410.0" y1="200.0" x2="466.2" y2="111.9" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="485.0" y1="200.0" x2="466.2" y2="111.9" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="522.5" y1="173.8" x2="466.2" y2="111.9" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="410.0" y1="200.0" x2="447.5" y2="173.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="447.5" y1="173.8" x2="522.5" y2="173.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="447.5" y1="173.8" x2="466.2" y2="111.9" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="410.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="485.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="522.5" cy="173.8" r="3.5" fill="#d1242f"/>
+<circle cx="447.5" cy="173.8" r="3.5" fill="#d1242f"/>
+<circle cx="466.2" cy="111.9" r="3.5" fill="#d1242f"/>
+<text x="450.0" y="245.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">square pyramid</text>
+<text x="450.0" y="265.0" font-size="13" fill="#d1242f" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">V=5  E=8  F=5</text>
+<line x1="605.0" y1="200.0" x2="680.0" y2="200.0" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="605.0" y1="200.0" x2="646.2" y2="117.1" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="680.0" y1="200.0" x2="646.2" y2="117.1" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="680.0" y1="200.0" x2="657.5" y2="173.8" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="657.5" y1="173.8" x2="646.2" y2="117.1" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="605.0" y1="200.0" x2="657.5" y2="173.8" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="605.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="680.0" cy="200.0" r="3.5" fill="#d1242f"/>
+<circle cx="657.5" cy="173.8" r="3.5" fill="#d1242f"/>
+<circle cx="646.2" cy="117.1" r="3.5" fill="#d1242f"/>
+<text x="645.0" y="245.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">tetrahedron</text>
+<text x="645.0" y="265.0" font-size="13" fill="#d1242f" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">V=4  E=6  F=4</text>
+<text x="380.0" y="24.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Polyhedra: vertices (red dots), edges, faces; hidden edges dashed</text>
+</svg>

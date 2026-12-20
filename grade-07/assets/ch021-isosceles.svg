@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260">
+<rect width="440" height="260" fill="white"/>
+<polygon points="220.0,40.0 80.0,210.0 220.0,210.0" fill="#dbeafe" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="220.0,40.0 220.0,210.0 360.0,210.0" fill="#fde2e4" stroke="#d1242f" stroke-width="2" stroke-linejoin="round"/>
+<line x1="220.0" y1="40.0" x2="80.0" y2="210.0" stroke="#222222" stroke-width="2.5"/>
+<line x1="220.0" y1="40.0" x2="360.0" y2="210.0" stroke="#222222" stroke-width="2.5"/>
+<line x1="80.0" y1="210.0" x2="360.0" y2="210.0" stroke="#222222" stroke-width="2.5"/>
+<line x1="220.0" y1="40.0" x2="220.0" y2="210.0" stroke="#1a7f37" stroke-width="2.5" stroke-dasharray="6,4"/>
+<line x1="156.2" y1="126.9" x2="147.0" y2="119.3" stroke="#d1242f" stroke-width="2"/>
+<line x1="153.0" y1="130.7" x2="143.8" y2="123.1" stroke="#d1242f" stroke-width="2"/>
+<line x1="293.0" y1="119.3" x2="283.8" y2="126.9" stroke="#d1242f" stroke-width="2"/>
+<line x1="296.2" y1="123.1" x2="287.0" y2="130.7" stroke="#d1242f" stroke-width="2"/>
+<line x1="150.0" y1="204.0" x2="150.0" y2="216.0" stroke="#d1242f" stroke-width="2"/>
+<line x1="290.0" y1="204.0" x2="290.0" y2="216.0" stroke="#d1242f" stroke-width="2"/>
+<polyline points="220.0,199.0 209.0,199.0 209.0,210.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polyline points="220.0,199.0 231.0,199.0 231.0,210.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="220.0" y="30.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">A</text>
+<text x="66.0" y="226.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">B</text>
+<text x="374.0" y="226.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">C</text>
+<text x="220.0" y="232.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">D</text>
+<text x="220.0" y="252.0" font-size="12" fill="#555555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">AB = AC, D midpoint of BC, AD common  ⇒  △ABD ≅ △ACD (SSS)  ⇒  ∠B = ∠C</text>
+</svg>

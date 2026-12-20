@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280">
+<rect width="360" height="280" fill="white"/>
+<polygon points="70.0,230.0 270.0,230.0 172.8,107.4" fill="#dbeafe" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="70.0" y1="230.0" x2="198.6" y2="76.8" stroke="#555555" stroke-width="1" stroke-dasharray="5,4"/>
+<path d="M 104.0 230.0 A 34.0 34.0 0 0 0 91.9 204.0" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="56.0" y="246.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">A</text>
+<text x="284.0" y="246.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">B</text>
+<text x="172.8" y="97.4" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">C</text>
+<text x="170.0" y="252.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">5 cm</text>
+<text x="100.0" y="150.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">4 cm</text>
+<text x="118.0" y="218.0" font-size="13" fill="#d1242f" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">50°</text>
+<text x="180.0" y="28.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">SAS: AB = 5, ∠A = 50°, AC = 4</text>
+</svg>

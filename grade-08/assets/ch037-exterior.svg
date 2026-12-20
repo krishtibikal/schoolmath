@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+<rect width="320" height="300" fill="white"/>
+<polygon points="120.0,40.0 240.0,80.0 260.0,190.0 150.0,240.0 50.0,160.0" fill="#f4f8ff" stroke="#1a56b0" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="120.0" y1="40.0" x2="142.7" y2="1.1" stroke="#c0392b" stroke-width="2"/>
+<text x="148.1" y="34.4" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >e1</text>
+<circle cx="120.0" cy="40.0" r="3.5" fill="#1a56b0"/>
+<line x1="240.0" y1="80.0" x2="282.7" y2="94.2" stroke="#c0392b" stroke-width="2"/>
+<text x="259.7" y="107.7" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >e2</text>
+<circle cx="240.0" cy="80.0" r="3.5" fill="#1a56b0"/>
+<line x1="260.0" y1="190.0" x2="268.0" y2="234.3" stroke="#c0392b" stroke-width="2"/>
+<text x="246.1" y="221.6" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >e3</text>
+<circle cx="260.0" cy="190.0" r="3.5" fill="#1a56b0"/>
+<line x1="150.0" y1="240.0" x2="109.0" y2="258.6" stroke="#c0392b" stroke-width="2"/>
+<text x="120.2" y="241.3" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >e4</text>
+<circle cx="150.0" cy="240.0" r="3.5" fill="#1a56b0"/>
+<line x1="50.0" y1="160.0" x2="14.9" y2="131.9" stroke="#c0392b" stroke-width="2"/>
+<text x="44.5" y="135.5" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >e5</text>
+<circle cx="50.0" cy="160.0" r="3.5" fill="#1a56b0"/>
+<text x="164.0" y="147.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >interior</text>
+<text x="160.0" y="285.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >e₁ + e₂ + e₃ + e₄ + e₅ = 360°</text>
+</svg>

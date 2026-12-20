@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" width="540" height="300">
+<rect width="540" height="300" fill="white"/>
+<line x1="30.0" y1="250.0" x2="510.0" y2="250.0" stroke="#222222" stroke-width="2.5"/>
+<line x1="30.0" y1="104.5" x2="510.0" y2="104.5" stroke="#1a7f37" stroke-width="2.5"/>
+<line x1="141.1" y1="284.5" x2="327.5" y2="62.3" stroke="#555555" stroke-width="2"/>
+<path d="M 218.0 250.0 A 48.0 48.0 0 0 0 200.9 213.2" fill="none" stroke="#d1242f" stroke-width="2"/>
+<path d="M 340.1 104.5 A 48.0 48.0 0 0 0 323.0 67.7" fill="none" stroke="#d1242f" stroke-width="2"/>
+<path d="M 224.0 250.0 A 54.0 54.0 0 0 0 204.7 208.6" fill="none" stroke="#d1242f" stroke-width="1.2"/>
+<path d="M 346.1 104.5 A 54.0 54.0 0 0 0 326.8 63.1" fill="none" stroke="#d1242f" stroke-width="1.2"/>
+<circle cx="170.0" cy="250.0" r="3.5" fill="#222222"/>
+<circle cx="292.1" cy="104.5" r="3.5" fill="#222222"/>
+<text x="184.0" y="270.0" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Q</text>
+<text x="276.1" y="94.5" font-size="15" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">P</text>
+<text x="500.0" y="270.0" font-size="16" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">l</text>
+<text x="500.0" y="96.5" font-size="16" fill="#1a7f37" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">m</text>
+<text x="232.0" y="238.0" font-size="12" fill="#d1242f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">marked ∠ at Q</text>
+<text x="354.1" y="124.5" font-size="12" fill="#d1242f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">copied ∠ at P (equal)</text>
+<text x="270.0" y="25.0" font-size="16" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Equal corresponding angles  ⇒  m ∥ l</text>
+</svg>

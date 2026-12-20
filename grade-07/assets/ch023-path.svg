@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" width="560" height="290">
+<rect width="560" height="290" fill="white"/>
+<rect x="40.0" y="30.0" width="280.0" height="196.0" fill="#d6c7a1" stroke="#c2410c" stroke-width="2"/>
+<rect x="68.0" y="58.0" width="224.0" height="140.0" fill="#dcfce7" stroke="#1a7f37" stroke-width="2"/>
+<text x="180.0" y="133.0" font-size="15" fill="#1a7f37" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">lawn 16 m × 10 m</text>
+<text x="180.0" y="49.0" font-size="12" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">path 2 m wide</text>
+<text x="180.0" y="244.0" font-size="13" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">outer rectangle 20 m × 14 m</text>
+<text x="420.0" y="90.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Path area = outer − inner</text>
+<text x="420.0" y="112.0" font-size="14" fill="#222222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">= 20 × 14 − 16 × 10</text>
+<text x="420.0" y="134.0" font-size="14" fill="#c2410c" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold">= 280 − 160 = 120 m²</text>
+</svg>

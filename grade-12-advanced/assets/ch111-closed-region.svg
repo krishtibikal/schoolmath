@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="780" height="420">
+<title>Closed region extrema procedure</title>
+<rect width="780" height="420" fill="white"/>
+<line x1="60.0" y1="362.0" x2="440.0" y2="362.0" stroke="#555" stroke-width="1.2" opacity="1"/>
+<line x1="98.0" y1="400.0" x2="98.0" y2="20.0" stroke="#555" stroke-width="1.2" opacity="1"/>
+<text x="450.0" y="367.0" font-size="14" fill="#222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-style="italic">x</text>
+<text x="101.0" y="14.0" font-size="14" fill="#222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-style="italic">y</text>
+<line x1="174.0" y1="359.0" x2="174.0" y2="365.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="174.0" y="378.0" font-size="11" fill="#555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">1</text>
+<line x1="250.0" y1="359.0" x2="250.0" y2="365.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="250.0" y="378.0" font-size="11" fill="#555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">2</text>
+<line x1="326.0" y1="359.0" x2="326.0" y2="365.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="326.0" y="378.0" font-size="11" fill="#555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">3</text>
+<line x1="402.0" y1="359.0" x2="402.0" y2="365.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="402.0" y="378.0" font-size="11" fill="#555" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">4</text>
+<line x1="95.0" y1="286.0" x2="101.0" y2="286.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="90.0" y="290.0" font-size="11" fill="#555" text-anchor="end" font-family="Helvetica, Arial, sans-serif">1</text>
+<line x1="95.0" y1="210.0" x2="101.0" y2="210.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="90.0" y="214.0" font-size="11" fill="#555" text-anchor="end" font-family="Helvetica, Arial, sans-serif">2</text>
+<line x1="95.0" y1="134.0" x2="101.0" y2="134.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="90.0" y="138.0" font-size="11" fill="#555" text-anchor="end" font-family="Helvetica, Arial, sans-serif">3</text>
+<line x1="95.0" y1="58.0" x2="101.0" y2="58.0" stroke="#555" stroke-width="1" opacity="1"/>
+<text x="90.0" y="62.0" font-size="11" fill="#555" text-anchor="end" font-family="Helvetica, Arial, sans-serif">4</text>
+<polygon points="98.0,362.0 402.0,362.0 98.0,58.0" fill="#cde" stroke="#1f5fbf" stroke-width="2.4" opacity="0.7"/>
+<circle cx="98.0" cy="362.0" r="4.5" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<circle cx="402.0" cy="362.0" r="4.5" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<circle cx="98.0" cy="58.0" r="4.5" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<circle cx="212.0" cy="286.0" r="4.5" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
+<text x="106.0" y="352.0" font-size="11" fill="#222" text-anchor="middle" font-family="Helvetica, Arial, sans-serif"></text>
+<text x="222.0" y="278.0" font-size="12" fill="#c0392b" text-anchor="start" font-family="Helvetica, Arial, sans-serif">critical pt</text>
+<text x="407.0" y="352.0" font-size="12" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">(4,0)</text>
+<text x="108.0" y="62.0" font-size="12" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">(0,4)</text>
+<text x="540.0" y="120.0" font-size="13" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Absolute extrema on a</text>
+<text x="540.0" y="140.0" font-size="13" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">closed region:</text>
+<text x="540.0" y="170.0" font-size="12" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1. interior critical pts</text>
+<text x="540.0" y="190.0" font-size="12" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2. critical pts on each edge</text>
+<text x="540.0" y="210.0" font-size="12" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3. the corners</text>
+<text x="540.0" y="230.0" font-size="12" fill="#333" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4. compare all values</text>
+</svg>

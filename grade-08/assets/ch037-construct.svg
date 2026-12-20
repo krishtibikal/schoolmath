@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 365" width="360" height="365">
+<rect width="360" height="365" fill="white"/>
+<polygon points="40.0,190.0 151.4,48.6 320.0,190.0 205.7,302.0" fill="#f4f8ff" stroke="#1a56b0" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="40.0" y1="190.0" x2="320.0" y2="190.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M 137.4 34.6 Q 151.4 26.6 167.4 36.6" fill="none" stroke="#999" stroke-width="1.2"/>
+<path d="M 189.7 316.0 Q 205.7 324.0 221.7 314.0" fill="none" stroke="#999" stroke-width="1.2"/>
+<circle cx="40.0" cy="190.0" r="3.5" fill="#1a56b0"/>
+<text x="26.0" y="194.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >A</text>
+<circle cx="151.4" cy="48.6" r="3.5" fill="#1a56b0"/>
+<text x="151.4" y="22.6" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >B</text>
+<circle cx="320.0" cy="190.0" r="3.5" fill="#1a56b0"/>
+<text x="334.0" y="194.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >C</text>
+<circle cx="205.7" cy="302.0" r="3.5" fill="#1a56b0"/>
+<text x="205.7" y="330.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >D</text>
+<text x="75.7" y="115.3" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >4.5</text>
+<text x="257.7" y="115.3" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >5.5</text>
+<text x="180.0" y="183.0" font-size="12" text-anchor="middle" fill="#c0392b" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >AC = 7</text>
+<text x="104.9" y="256.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >5</text>
+<text x="280.9" y="258.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Helvetica, Arial, sans-serif" >4</text>
+<text x="180.0" y="352.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" font-family="Helvetica, Arial, sans-serif" >AB = 4.5, BC = 5.5, CD = 4, DA = 5, AC = 7 (cm)</text>
+</svg>
