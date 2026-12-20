@@ -84,7 +84,7 @@ const toFile = () => {
 };
 
 async function buildNav() {
-  const md = await (await fetch(ROOT + 'README.md')).text();
+  const md = await (await fetch(ROOT + 'index.md')).text();
   let html = `<a class="home" data-spa href="${ROOT}">Home · Index</a>`;
   for (const line of md.split('\n')) {
     const h = line.match(/^###\s+(Part .+)/);
@@ -101,7 +101,7 @@ async function buildNav() {
 async function render() {
   const file = toFile();
   const dir = file.includes('/') ? file.replace(/[^/]*$/, '') : '';
-  const res = await fetch(ROOT + file);
+  const res = await fetch(ROOT + (file === 'README.md' ? 'index.md' : file));
   if (!res.ok) { content.innerHTML = '<h1>Page not found</h1><p><a data-spa href="' + ROOT + '">Back to the index</a></p>'; return; }
   const tmp = document.createElement('div');
   tmp.innerHTML = marked.parse(await res.text());
