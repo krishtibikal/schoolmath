@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mathematics, Grades 6–12 — Krishti Bikal</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Mathematics, Grades 6–12">
+<meta property="og:description" content="A complete course from foundations to advanced mathematics, with 124 chapters, figures, worked examples and answer keys.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <style>
   :root { --bg:#0f1516; --panel:#141b1c; --copper:#b77959; --gold:#d59b69; --cream:#f7eae9; --muted:#a9b0b0; }
@@ -56,8 +59,8 @@
 <body>
 <header>
   <button id="menu" aria-label="Toggle chapter list">☰</button>
-  <img src="logo.svg" alt="SM logo">
-  <a class="brand" href="#/">Mathematics, Grades 6–12</a>
+  <img src="/logo.svg" alt="SM logo">
+  <a class="brand" data-spa href="/">Mathematics, Grades 6–12</a>
   <span class="sp"></span>
   <input id="q" type="search" placeholder="Filter chapters…" aria-label="Filter chapters">
 </header>
@@ -68,72 +71,91 @@
 <script>
 const nav = document.getElementById('nav');
 const content = document.getElementById('content');
+const ROOT = location.hostname.endsWith('github.io') ? '/schoolmath/' : '/';
 let chapters = [];
+document.querySelector('header img').src = ROOT + 'logo.svg';
+document.querySelector('a.brand').href = ROOT;
+document.querySelector('link[rel=icon]').href = ROOT + 'logo.svg';
 
-function resolve(base, rel) { return new URL(rel, new URL(base, location.href)).pathname.replace(location.pathname.replace(/[^/]*$/, ''), ''); }
+const toUrl = file => ROOT + (file === 'README.md' ? '' : file.replace(/\.md$/, ''));
+const toFile = () => {
+  const p = decodeURIComponent(location.pathname).slice(ROOT.length).replace(/\/$/, '').replace(/^index\.html$/, '');
+  return p ? p + '.md' : 'README.md';
+};
 
 async function buildNav() {
-  const md = await (await fetch('README.md')).text();
-  let html = '<a class="home" href="#/">Home · Index</a>';
-  let part = '';
+  const md = await (await fetch(ROOT + 'README.md')).text();
+  let html = `<a class="home" data-spa href="${ROOT}">Home · Index</a>`;
   for (const line of md.split('\n')) {
     const h = line.match(/^###\s+(Part .+)/);
     if (h) { html += `<h4>${h[1]}</h4>`; continue; }
     const l = line.match(/^\|\s*(\d+)\s*\|\s*\[([^\]]+)\]\(([^)]+\.md)\)/);
     if (l) {
       chapters.push({ n: +l[1], title: l[2], path: l[3] });
-      html += `<a data-path="${l[3]}" href="#/${l[3]}">${l[1]}. ${l[2]}</a>`;
+      html += `<a data-spa data-path="${l[3]}" href="${toUrl(l[3])}">${l[1]}. ${l[2]}</a>`;
     }
   }
   nav.innerHTML = html;
 }
 
 async function render() {
-  const path = decodeURIComponent(location.hash.replace(/^#\//, '')) || 'README.md';
-  const file = path.endsWith('.md') ? path : 'README.md';
+  const file = toFile();
   const dir = file.includes('/') ? file.replace(/[^/]*$/, '') : '';
-  const res = await fetch(file);
-  if (!res.ok) { content.textContent = 'Not found: ' + file; return; }
-  let md = await res.text();
-  let html = marked.parse(md);
+  const res = await fetch(ROOT + file);
+  if (!res.ok) { content.innerHTML = '<h1>Page not found</h1><p><a data-spa href="' + ROOT + '">Back to the index</a></p>'; return; }
   const tmp = document.createElement('div');
-  tmp.innerHTML = html;
+  tmp.innerHTML = marked.parse(await res.text());
   tmp.querySelectorAll('img').forEach(i => {
-    const s = i.getAttribute('src');
-    if (s && !/^(https?:|data:|\/)/.test(s)) i.src = dir + s;
+    const src = i.getAttribute('src');
+    if (src && !/^(https?:|data:|\/)/.test(src)) i.src = ROOT + dir + src;
   });
   tmp.querySelectorAll('a').forEach(a => {
     const href = a.getAttribute('href');
     if (href && /\.md(#.*)?$/.test(href) && !/^https?:/.test(href)) {
-      const p = new URL(href, new URL(dir || './', location.href)).pathname;
-      const root = new URL('./', location.href).pathname;
-      a.setAttribute('href', '#/' + p.replace(root, ''));
+      const p = new URL(href, 'http://x/' + dir).pathname.slice(1);
+      a.setAttribute('href', toUrl(p));
+      a.dataset.spa = '';
     }
   });
+  const logo = tmp.querySelector('img[alt="SM logo"]');
+  if (logo) logo.src = ROOT + 'logo.svg';
   if (file !== 'README.md') {
     const i = chapters.findIndex(c => c.path === file);
     const prev = chapters[i - 1], next = chapters[i + 1];
     const pg = document.createElement('div');
     pg.className = 'pager';
-    pg.innerHTML = (prev ? `<a href="#/${prev.path}">← ${prev.n}. ${prev.title}</a>` : '<span></span>') +
-                   (next ? `<a class="next" href="#/${next.path}">${next.n}. ${next.title} →</a>` : '');
+    pg.innerHTML = (prev ? `<a data-spa href="${toUrl(prev.path)}">← ${prev.n}. ${prev.title}</a>` : '<span></span>') +
+                   (next ? `<a data-spa class="next" href="${toUrl(next.path)}">${next.n}. ${next.title} →</a>` : '');
     tmp.appendChild(pg);
   }
   content.replaceChildren(...tmp.childNodes);
   nav.querySelectorAll('a').forEach(a => a.classList.toggle('active', a.dataset.path === file));
-  const act = nav.querySelector('a.active');
-  if (act) act.scrollIntoView({ block: 'nearest' });
+  nav.querySelector('a.active')?.scrollIntoView({ block: 'nearest' });
   window.scrollTo(0, 0);
   nav.classList.remove('open');
-  document.title = (tmp.querySelector('h1')?.textContent || 'Mathematics') + ' — Krishti Bikal';
+  const title = (content.querySelector('h1')?.textContent || 'Mathematics, Grades 6–12') + ' — Krishti Bikal';
+  document.title = title;
+  document.querySelector('meta[property="og:title"]').content = title;
 }
 
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-spa]');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  e.preventDefault();
+  history.pushState(null, '', a.getAttribute('href'));
+  render();
+});
 document.getElementById('menu').onclick = () => nav.classList.toggle('open');
 document.getElementById('q').oninput = e => {
   const t = e.target.value.toLowerCase();
   nav.querySelectorAll('a[data-path]').forEach(a => a.style.display = a.textContent.toLowerCase().includes(t) ? '' : 'none');
 };
-window.addEventListener('hashchange', render);
+window.addEventListener('popstate', render);
+
+// Legacy #/path links
+if (location.hash.startsWith('#/')) {
+  history.replaceState(null, '', toUrl(decodeURIComponent(location.hash.slice(2))));
+}
 buildNav().then(render);
 </script>
 </body>

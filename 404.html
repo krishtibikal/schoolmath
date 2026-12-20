@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics, Grades 6–12 — Krishti Bikal</title>
+<meta property="og:title" content="Mathematics, Grades 6–12">
+<meta property="og:description" content="A complete course from foundations to advanced mathematics, with 124 chapters, figures, worked examples and answer keys.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<style>
+  :root { --bg:#0f1516; --panel:#141b1c; --copper:#b77959; --gold:#d59b69; --cream:#f7eae9; --muted:#a9b0b0; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--bg); color:var(--cream); font:17px/1.7 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  header { position:sticky; top:0; z-index:20; height:64px; display:flex; align-items:center; gap:14px; padding:0 20px;
+           background:var(--bg); box-shadow:0 10px 30px rgba(0,0,0,.35); }
+  header img { width:38px; height:38px; }
+  header a.brand { font:600 22px Georgia,"Times New Roman",serif; letter-spacing:.06em; color:var(--cream); text-decoration:none; }
+  header .sp { flex:1; }
+  header input { background:var(--panel); border:1px solid rgba(183,121,89,.55); color:var(--cream); border-radius:999px; padding:8px 16px; width:240px; font-size:14px; }
+  #menu { display:none; background:none; border:1px solid rgba(183,121,89,.55); color:var(--cream); border-radius:999px; width:40px; height:40px; font-size:18px; cursor:pointer; }
+  .layout { display:flex; max-width:1400px; margin:0 auto; }
+  nav { width:320px; flex:none; position:sticky; top:64px; height:calc(100vh - 64px); overflow:auto; padding:20px 16px 40px; border-right:1px solid rgba(183,121,89,.25); }
+  nav h4 { font:600 13px Georgia,serif; letter-spacing:.08em; text-transform:uppercase; color:var(--copper); margin:22px 0 6px; }
+  nav a { display:block; padding:4px 10px; border-radius:8px; color:var(--muted); text-decoration:none; font-size:14px; line-height:1.4; }
+  nav a:hover { color:var(--gold); background:var(--panel); }
+  nav a.active { color:var(--bg); background:var(--gold); font-weight:600; }
+  nav a.home { color:var(--cream); font-weight:600; }
+  main { flex:1; min-width:0; padding:36px 48px 80px; max-width:900px; }
+  main h1,main h2,main h3,main h4 { font-family:Georgia,"Times New Roman",serif; color:var(--cream); line-height:1.25; }
+  main h1 { font-size:2.1rem; border-bottom:2px solid var(--copper); padding-bottom:.3em; }
+  main h2 { font-size:1.5rem; margin-top:2.2em; color:var(--gold); }
+  main h3 { font-size:1.2rem; margin-top:1.6em; }
+  main a { color:var(--gold); }
+  main img { max-width:100%; height:auto; background:#fff; border-radius:10px; padding:10px; display:block; margin:1em auto; }
+  main img[alt="SM logo"] { background:none; padding:0; }
+  main table { border-collapse:collapse; margin:1em 0; display:block; overflow-x:auto; }
+  main th,main td { border:1px solid rgba(183,121,89,.35); padding:6px 12px; }
+  main th { background:var(--panel); color:var(--gold); }
+  main code { background:var(--panel); padding:2px 6px; border-radius:6px; font-size:.9em; }
+  main pre { background:var(--panel); padding:14px; border-radius:10px; overflow:auto; }
+  main blockquote { margin:1em 0; padding:.2em 1em; border-left:4px solid var(--copper); background:var(--panel); border-radius:0 8px 8px 0; }
+  main hr { border:0; border-top:1px solid rgba(183,121,89,.3); margin:2em 0; }
+  .pager { display:flex; justify-content:space-between; gap:12px; margin-top:3em; }
+  .pager a { flex:1; padding:12px 16px; border:1px solid rgba(183,121,89,.55); border-radius:12px; text-decoration:none; color:var(--gold); }
+  .pager a:hover { background:var(--panel); }
+  .pager a.next { text-align:right; }
+  @media (max-width: 900px) {
+    #menu { display:block; }
+    header input { width:130px; }
+    nav { position:fixed; left:0; top:64px; z-index:15; background:var(--bg); transform:translateX(-100%); transition:transform .2s; }
+    nav.open { transform:none; }
+    main { padding:24px 18px 60px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <button id="menu" aria-label="Toggle chapter list">☰</button>
+  <img src="/logo.svg" alt="SM logo">
+  <a class="brand" data-spa href="/">Mathematics, Grades 6–12</a>
+  <span class="sp"></span>
+  <input id="q" type="search" placeholder="Filter chapters…" aria-label="Filter chapters">
+</header>
+<div class="layout">
+  <nav id="nav"></nav>
+  <main id="content">Loading…</main>
+</div>
+<script>
+const nav = document.getElementById('nav');
+const content = document.getElementById('content');
+const ROOT = location.hostname.endsWith('github.io') ? '/schoolmath/' : '/';
+let chapters = [];
+document.querySelector('header img').src = ROOT + 'logo.svg';
+document.querySelector('a.brand').href = ROOT;
+document.querySelector('link[rel=icon]').href = ROOT + 'logo.svg';
+
+const toUrl = file => ROOT + (file === 'README.md' ? '' : file.replace(/\.md$/, ''));
+const toFile = () => {
+  const p = decodeURIComponent(location.pathname).slice(ROOT.length).replace(/\/$/, '').replace(/^index\.html$/, '');
+  return p ? p + '.md' : 'README.md';
+};
+
+async function buildNav() {
+  const md = await (await fetch(ROOT + 'README.md')).text();
+  let html = `<a class="home" data-spa href="${ROOT}">Home · Index</a>`;
+  for (const line of md.split('\n')) {
+    const h = line.match(/^###\s+(Part .+)/);
+    if (h) { html += `<h4>${h[1]}</h4>`; continue; }
+    const l = line.match(/^\|\s*(\d+)\s*\|\s*\[([^\]]+)\]\(([^)]+\.md)\)/);
+    if (l) {
+      chapters.push({ n: +l[1], title: l[2], path: l[3] });
+      html += `<a data-spa data-path="${l[3]}" href="${toUrl(l[3])}">${l[1]}. ${l[2]}</a>`;
+    }
+  }
+  nav.innerHTML = html;
+}
+
+async function render() {
+  const file = toFile();
+  const dir = file.includes('/') ? file.replace(/[^/]*$/, '') : '';
+  const res = await fetch(ROOT + file);
+  if (!res.ok) { content.innerHTML = '<h1>Page not found</h1><p><a data-spa href="' + ROOT + '">Back to the index</a></p>'; return; }
+  const tmp = document.createElement('div');
+  tmp.innerHTML = marked.parse(await res.text());
+  tmp.querySelectorAll('img').forEach(i => {
+    const src = i.getAttribute('src');
+    if (src && !/^(https?:|data:|\/)/.test(src)) i.src = ROOT + dir + src;
+  });
+  tmp.querySelectorAll('a').forEach(a => {
+    const href = a.getAttribute('href');
+    if (href && /\.md(#.*)?$/.test(href) && !/^https?:/.test(href)) {
+      const p = new URL(href, 'http://x/' + dir).pathname.slice(1);
+      a.setAttribute('href', toUrl(p));
+      a.dataset.spa = '';
+    }
+  });
+  const logo = tmp.querySelector('img[alt="SM logo"]');
+  if (logo) logo.src = ROOT + 'logo.svg';
+  if (file !== 'README.md') {
+    const i = chapters.findIndex(c => c.path === file);
+    const prev = chapters[i - 1], next = chapters[i + 1];
+    const pg = document.createElement('div');
+    pg.className = 'pager';
+    pg.innerHTML = (prev ? `<a data-spa href="${toUrl(prev.path)}">← ${prev.n}. ${prev.title}</a>` : '<span></span>') +
+                   (next ? `<a data-spa class="next" href="${toUrl(next.path)}">${next.n}. ${next.title} →</a>` : '');
+    tmp.appendChild(pg);
+  }
+  content.replaceChildren(...tmp.childNodes);
+  nav.querySelectorAll('a').forEach(a => a.classList.toggle('active', a.dataset.path === file));
+  nav.querySelector('a.active')?.scrollIntoView({ block: 'nearest' });
+  window.scrollTo(0, 0);
+  nav.classList.remove('open');
+  const title = (content.querySelector('h1')?.textContent || 'Mathematics, Grades 6–12') + ' — Krishti Bikal';
+  document.title = title;
+  document.querySelector('meta[property="og:title"]').content = title;
+}
+
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-spa]');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  e.preventDefault();
+  history.pushState(null, '', a.getAttribute('href'));
+  render();
+});
+document.getElementById('menu').onclick = () => nav.classList.toggle('open');
+document.getElementById('q').oninput = e => {
+  const t = e.target.value.toLowerCase();
+  nav.querySelectorAll('a[data-path]').forEach(a => a.style.display = a.textContent.toLowerCase().includes(t) ? '' : 'none');
+};
+window.addEventListener('popstate', render);
+
+// Legacy #/path links
+if (location.hash.startsWith('#/')) {
+  history.replaceState(null, '', toUrl(decodeURIComponent(location.hash.slice(2))));
+}
+buildNav().then(render);
+</script>
+</body>
+</html>
