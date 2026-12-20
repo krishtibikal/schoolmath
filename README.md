@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" alt="SM logo" width="120"></p>
+
 # Mathematics, Grades 6–12
 ### A Complete Course from Foundations to Advanced Mathematics
 
