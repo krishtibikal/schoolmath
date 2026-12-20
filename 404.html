@@ -71,7 +71,7 @@
 <script>
 const nav = document.getElementById('nav');
 const content = document.getElementById('content');
-const ROOT = location.hostname.endsWith('github.io') ? '/schoolmath/' : '/';
+const ROOT = location.pathname.startsWith('/schoolmath') ? '/schoolmath/' : '/';
 let chapters = [];
 document.querySelector('header img').src = ROOT + 'logo.svg';
 document.querySelector('a.brand').href = ROOT;
