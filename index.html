@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mathematics, Grades 6–12 — Krishti Bikal</title>
-<meta property="og:title" content="Mathematics, Grades 6–12">
+<title>School Math | Grade 6-12</title>
+<meta property="og:title" content="School Math | Grade 6-12">
 <meta property="og:description" content="A complete course from foundations to advanced mathematics, with 124 chapters, figures, worked examples and answer keys.">
 <meta property="og:type" content="website">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
@@ -21,14 +21,14 @@
   header .sp { flex:1; }
   header input { background:var(--panel); border:1px solid rgba(183,121,89,.55); color:var(--cream); border-radius:999px; padding:8px 16px; width:240px; font-size:14px; }
   #menu { display:none; background:none; border:1px solid rgba(183,121,89,.55); color:var(--cream); border-radius:999px; width:40px; height:40px; font-size:18px; cursor:pointer; }
-  .layout { display:flex; max-width:1400px; margin:0 auto; }
+  .layout { display:flex; width:100%; }
   nav { width:320px; flex:none; position:sticky; top:64px; height:calc(100vh - 64px); overflow:auto; padding:20px 16px 40px; border-right:1px solid rgba(183,121,89,.25); }
   nav h4 { font:600 13px Georgia,serif; letter-spacing:.08em; text-transform:uppercase; color:var(--copper); margin:22px 0 6px; }
   nav a { display:block; padding:4px 10px; border-radius:8px; color:var(--muted); text-decoration:none; font-size:14px; line-height:1.4; }
   nav a:hover { color:var(--gold); background:var(--panel); }
   nav a.active { color:var(--bg); background:var(--gold); font-weight:600; }
   nav a.home { color:var(--cream); font-weight:600; }
-  main { flex:1; min-width:0; padding:36px 48px 80px; max-width:900px; }
+  main { flex:1; min-width:0; padding:36px 56px 80px; }
   main h1,main h2,main h3,main h4 { font-family:Georgia,"Times New Roman",serif; color:var(--cream); line-height:1.25; }
   main h1 { font-size:2.1rem; border-bottom:2px solid var(--copper); padding-bottom:.3em; }
   main h2 { font-size:1.5rem; margin-top:2.2em; color:var(--gold); }
@@ -60,7 +60,7 @@
 <header>
   <button id="menu" aria-label="Toggle chapter list">☰</button>
   <img src="/logo.svg" alt="SM logo">
-  <a class="brand" data-spa href="/">Mathematics, Grades 6–12</a>
+  <a class="brand" data-spa href="/">School Math | Grade 6-12</a>
   <span class="sp"></span>
   <input id="q" type="search" placeholder="Filter chapters…" aria-label="Filter chapters">
 </header>
@@ -117,8 +117,10 @@ async function render() {
       a.dataset.spa = '';
     }
   });
-  const logo = tmp.querySelector('img[alt="SM logo"]');
-  if (logo) logo.src = ROOT + 'logo.svg';
+  if (file === 'README.md') {
+    tmp.querySelector('img[alt="SM logo"]')?.closest('p')?.remove();
+    tmp.querySelector('h1')?.remove();
+  }
   if (file !== 'README.md') {
     const i = chapters.findIndex(c => c.path === file);
     const prev = chapters[i - 1], next = chapters[i + 1];
@@ -133,7 +135,7 @@ async function render() {
   nav.querySelector('a.active')?.scrollIntoView({ block: 'nearest' });
   window.scrollTo(0, 0);
   nav.classList.remove('open');
-  const title = (content.querySelector('h1')?.textContent || 'Mathematics, Grades 6–12') + ' — Krishti Bikal';
+  const title = (file === 'README.md' ? 'School Math | Grade 6-12' : (content.querySelector('h1')?.textContent || 'School Math') + ' | School Math');
   document.title = title;
   document.querySelector('meta[property="og:title"]').content = title;
 }
