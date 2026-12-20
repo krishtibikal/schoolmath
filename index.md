@@ -213,11 +213,6 @@ Each chapter's tag line names its grade and topic. Common alternative terms are 
 
 ---
 
-## Status
-- ✅ 124 chapters drafted (1–108 core, 109–124 advanced extension), each with SVG figures, worked examples and a full answer key.
-- Figures are in each part's `assets/` folder, named `chNNN-*.svg` after the chapter number.
-- Draft quality: answers were machine-checked where computational, hand-checked otherwise; figures were render-checked only as thumbnails.
-
 ## Mathematical Practices (used throughout)
 1. Make sense of problems and persevere.
 2. Reason abstractly and quantitatively.
