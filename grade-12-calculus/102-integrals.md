@@ -59,7 +59,10 @@ If u = g(x), then ∫ f(g(x)) g′(x) dx = ∫ f(u) du. Choose u as an "inside" 
 
 **Definite substitution.** Change the limits with the variable and you never return to x.
 
-**Example 102.8.** ∫₀¹ x(x² + 1)³ dx: u = x² + 1, x = 0 → u = 1, x = 1 → u = 2. So ½∫₁² u³ du = ½ · (16 − 1)/4 = **15/8**.
+**Example 102.8.** ∫₀¹ x(x² + 1)³ dx:
+
+- Substitute u = x² + 1: x = 0 → u = 1 and x = 1 → u = 2.
+- Integrate: ½∫₁² u³ du = ½ · (16 − 1)/4 = **15/8**.
 
 ## 102.3 Special Integrals
 Memorise these (they come from the inverse-trig and log derivatives):
@@ -116,7 +119,12 @@ For a rational function P/Q with deg P < deg Q (divide first if not), factor Q a
 
 ![Partial fraction decomposition](assets/ch102-partial.svg)
 
-**Example 102.20.** ∫ (3x + 5)/((x − 1)(x + 3)) dx. Write A/(x − 1) + B/(x + 3); then 3x + 5 = A(x + 3) + B(x − 1). x = 1 ⇒ A = 2; x = −3 ⇒ B = 1. Result: 2 ln\|x − 1\| + ln\|x + 3\| + C.
+**Example 102.20.** ∫ (3x + 5)/((x − 1)(x + 3)) dx.
+
+- Partial fractions: write (3x + 5)/((x − 1)(x + 3)) = A/(x − 1) + B/(x + 3), so 3x + 5 = A(x + 3) + B(x − 1).
+- Set x = 1: A = 2.
+- Set x = −3: B = 1.
+- Result: 2 ln\|x − 1\| + ln\|x + 3\| + C.
 
 **Example 102.21 (irreducible quadratic).** 1/(x(x² + 1)) = 1/x − x/(x² + 1), so ∫ = ln\|x\| − ½ ln(x² + 1) + C.
 
@@ -170,7 +178,11 @@ Useful sums: Σi = n(n + 1)/2, Σi² = n(n + 1)(2n + 1)/6, Σi³ = [n(n + 1)/2]�
 
 **Example 102.27.** d/dx ∫₀^{x²} cos t dt = 2x cos(x²).
 
-**Example 102.28.** ∫₀^{π/2} cos x dx = sin(π/2) − sin 0 = 1; ∫₁² x⁻² dx = [−1/x]₁² = 1/2; ∫₀^{π/4} sec²x dx = tan(π/4) = 1.
+**Example 102.28.** Evaluate ∫₀^{π/2} cos x dx, ∫₁² x⁻² dx and ∫₀^{π/4} sec²x dx.
+
+- ∫₀^{π/2} cos x dx = sin(π/2) − sin 0 = 1.
+- ∫₁² x⁻² dx = [−1/x]₁² = 1/2.
+- ∫₀^{π/4} sec²x dx = tan(π/4) = 1.
 
 **Example 102.29 (by parts, definite).** ∫₀^π x sin x dx = [−x cos x]₀^π + ∫₀^π cos x dx = π + 0 = **π**.
 
@@ -189,9 +201,16 @@ Useful sums: Σi = n(n + 1)/2, Σi² = n(n + 1)(2n + 1)/6, Σi³ = [n(n + 1)/2]�
 
 **Example 102.30 (odd).** ∫₋π/2^π/2 sin⁷x dx = **0**, and ∫₋₂² (x⁵ + 3) dx = 0 + 3·4 = **12**.
 
-**Example 102.31 (King).** I = ∫₀^(π/2) sin x/(sin x + cos x) dx. By property 4, I = ∫₀^(π/2) cos x/(cos x + sin x) dx. Adding, 2I = ∫₀^(π/2) 1 dx = π/2, so **I = π/4**.
+**Example 102.31 (King).** I = ∫₀^(π/2) sin x/(sin x + cos x) dx.
 
-**Example 102.32 (King, with x factor).** J = ∫₀^π x sin x/(1 + cos²x) dx. Replacing x by π − x: J = ∫₀^π (π − x) sin x/(1 + cos²x) dx. Add: 2J = π∫₀^π sin x/(1 + cos²x) dx = π[−arctan(cos x)]₀^π = π(π/4 + π/4) = π²/2. So **J = π²/4**.
+- Apply property 4: I = ∫₀^(π/2) cos x/(cos x + sin x) dx.
+- Add: 2I = ∫₀^(π/2) 1 dx = π/2, so **I = π/4**.
+
+**Example 102.32 (King, with x factor).** J = ∫₀^π x sin x/(1 + cos²x) dx.
+
+- Replace x by π − x: J = ∫₀^π (π − x) sin x/(1 + cos²x) dx.
+- Add the two forms: 2J = π∫₀^π sin x/(1 + cos²x) dx = π[−arctan(cos x)]₀^π = π(π/4 + π/4) = π²/2.
+- So **J = π²/4**.
 
 **Example 102.33.** I = ∫₀^(π/2) ln sin x dx = ∫₀^(π/2) ln cos x dx, so 2I = ∫₀^(π/2) ln(sin x cos x) dx = ∫₀^(π/2) ln(sin 2x) dx − (π/2) ln 2. Substituting t = 2x, ∫₀^(π/2) ln sin 2x dx = ½∫₀^π ln sin t dt = I. So 2I = I − (π/2) ln 2 and **I = −(π/2) ln 2**.
 
@@ -202,7 +221,12 @@ Useful sums: Σi = n(n + 1)/2, Σi² = n(n + 1)(2n + 1)/6, Σi³ = [n(n + 1)/2]�
 
 **Average value:** f_avg = (1/(b − a)) ∫ₐᵇ f(x) dx.
 
-**Example 102.35.** v(t) = t² − 4t + 3 on [0, 4]. Antiderivative F = t³/3 − 2t² + 3t. F(0) = 0, F(1) = 4/3, F(3) = 0, F(4) = 4/3. Displacement = F(4) − F(0) = **4/3**. Since v changes sign at t = 1 and t = 3, distance = 4/3 + 4/3 + 4/3 = **4**.
+**Example 102.35.** v(t) = t² − 4t + 3 on [0, 4].
+
+- Antiderivative F = t³/3 − 2t² + 3t.
+- F(0) = 0, F(1) = 4/3, F(3) = 0, F(4) = 4/3.
+- Displacement = F(4) − F(0) = **4/3**.
+- Since v changes sign at t = 1 and t = 3, distance = 4/3 + 4/3 + 4/3 = **4**.
 
 **Example 102.36.** Average value of x² on [0, 3] = (1/3)(9) = **3**.
 

@@ -32,7 +32,10 @@ Every area formula grows out of the rectangle, A = bh.
 
 **Example 65.1.** Trapezoid with bases 8 and 14 and height 5: A = ½(8 + 14)(5) = **55**.
 
-**Example 65.2.** Regular hexagon, side 6. The center joins to the vertices to make 6 equilateral triangles of side 6, so the apothem = 3√3 ≈ 5.196 and P = 36. A = ½(3√3)(36) = 54√3 ≈ **93.53**.
+**Example 65.2.** Regular hexagon, side 6.
+
+- The center joins to the vertices to make 6 equilateral triangles of side 6, so the apothem = 3√3 ≈ 5.196 and P = 36.
+- A = ½(3√3)(36) = 54√3 ≈ **93.53**.
 
 **Example 65.3 (composite).** A 10 × 6 rectangle with a semicircle of diameter 6 attached to one 6-side: A = 60 + ½π(3²) = 60 + 4.5π ≈ **74.14**.
 
@@ -53,9 +56,15 @@ For a cylinder B = πr², so **V = πr²h**.
 
 **Example 65.4 (rectangular prism, 5 × 3 × 4).** V = 5·3·4 = **60**. SA = 2(5·3) + 2(5·4) + 2(3·4) = 30 + 40 + 24 = **94**.
 
-**Example 65.5 (cylinder, r = 3, h = 10).** V = π(9)(10) = 90π ≈ **282.74**. The lateral surface unrolls into a rectangle 2πr by h. SA = 2πr² + 2πrh = 18π + 60π = 78π ≈ **245.04**.
+**Example 65.5 (cylinder, r = 3, h = 10).** V = π(9)(10) = 90π ≈ **282.74**.
 
-**Example 65.6 (triangular prism).** The base is a 3-4-5 right triangle and the prism is 10 long. V = (½·3·4)(10) = 60. SA = 2(6) + (3 + 4 + 5)(10) = 12 + 120 = **132** (lateral area = perimeter of base × length).
+- The lateral surface unrolls into a rectangle 2πr by h.
+- SA = 2πr² + 2πrh = 18π + 60π = 78π ≈ **245.04**.
+
+**Example 65.6 (triangular prism).** The base is a 3-4-5 right triangle and the prism is 10 long.
+
+- V = (½·3·4)(10) = 60.
+- SA = 2(6) + (3 + 4 + 5)(10) = 12 + 120 = **132** (lateral area = perimeter of base × length).
 
 ---
 
@@ -69,9 +78,16 @@ For a cylinder B = πr², so **V = πr²h**.
 
 **Slant height.** For a right cone, the slant height ℓ satisfies ℓ² = r² + h². Lateral area = πrℓ. For a regular pyramid, the lateral area is ½ · (perimeter of base) · (slant height).
 
-**Example 65.7 (square pyramid, base 6, height 4).** V = ⅓(36)(4) = **48**. Slant height = √(3² + 4²) = 5. Lateral area = ½(24)(5) = 60. SA = 36 + 60 = **96**.
+**Example 65.7 (square pyramid, base 6, height 4).** V = ⅓(36)(4) = **48**.
 
-**Example 65.8 (cone, r = 3, h = 4).** ℓ = 5. V = ⅓π(9)(4) = 12π ≈ **37.70**. SA = πr² + πrℓ = 9π + 15π = 24π ≈ **75.40**.
+- Slant height = √(3² + 4²) = 5.
+- Lateral area = ½(24)(5) = 60.
+- SA = 36 + 60 = **96**.
+
+**Example 65.8 (cone, r = 3, h = 4).** ℓ = 5.
+
+- V = ⅓π(9)(4) = 12π ≈ **37.70**.
+- SA = πr² + πrℓ = 9π + 15π = 24π ≈ **75.40**.
 
 ---
 
@@ -103,7 +119,10 @@ A cut parallel to the base of a cone or pyramid gives a **similar copy** of the 
 
 ![Solids of revolution](assets/ch065-revolution.svg)
 
-**Example 65.12.** A right triangle with legs 3 and 4 spins about the leg of length 4. The result is a cone with r = 3, h = 4 and V = 12π. A 2 × 5 rectangle spun about a side of length 5 gives a cylinder with r = 2, h = 5, V = 20π.
+**Example 65.12.** A right triangle with legs 3 and 4 spins about the leg of length 4.
+
+- The result is a cone with r = 3, h = 4 and V = 12π.
+- A 2 × 5 rectangle spun about a side of length 5 gives a cylinder with r = 2, h = 5, V = 20π.
 
 ---
 
@@ -113,7 +132,10 @@ Real objects are approximated by simple solids. Good modeling states the assumpt
 
 **Density** = mass ÷ volume (or people ÷ area for population density). So mass = density × volume.
 
-**Example 65.13.** A copper cylinder has r = 2 cm and h = 10 cm. V = π(4)(10) = 40π ≈ 125.66 cm³. With density 8.96 g/cm³, mass ≈ 125.66 × 8.96 ≈ **1,126 g**.
+**Example 65.13.** A copper cylinder has r = 2 cm and h = 10 cm.
+
+- V = π(4)(10) = 40π ≈ 125.66 cm³.
+- With density 8.96 g/cm³, mass ≈ 125.66 × 8.96 ≈ **1,126 g**.
 
 **Example 65.14 (tank).** A cylindrical water tank has r = 1.5 m and height 2 m. V = π(2.25)(2) = 4.5π ≈ 14.14 m³ ≈ **14,137 L**.
 
@@ -161,9 +183,15 @@ The strategy is the same for every shaded-region problem: **find the area of the
 **Example 65.20 (square with corner quarter-circles).** A square of side 14 has a quarter circle of radius 7 centred at each corner. Find the area of the part of the square not covered.
 The four quarters make one full circle of radius 7. Shaded = 196 − 49π ≈ **42.06**.
 
-**Example 65.21 (circle and inscribed square).** A square is inscribed in a circle of radius 10. The diagonal of the square is the diameter 20, so its area = ½d² = 200. The area of the four segments = 100π − 200 ≈ **114.16**.
+**Example 65.21 (circle and inscribed square).** A square is inscribed in a circle of radius 10.
 
-**Example 65.22 (running track).** A track is a rectangle 80 m × 40 m with a semicircle on each 40 m end. Perimeter = 2(80) + 2π(20) = 160 + 40π ≈ **285.66 m**. Area = 80 × 40 + π(20²) = 3200 + 400π ≈ **4456.64 m²**.
+- The diagonal of the square is the diameter 20, so its area = ½d² = 200.
+- The area of the four segments = 100π − 200 ≈ **114.16**.
+
+**Example 65.22 (running track).** A track is a rectangle 80 m × 40 m with a semicircle on each 40 m end.
+
+- Perimeter = 2(80) + 2π(20) = 160 + 40π ≈ **285.66 m**.
+- Area = 80 × 40 + π(20²) = 3200 + 400π ≈ **4456.64 m²**.
 
 **Example 65.23 (three coins).** Three circles of radius 7 touch one another. Find the area of the gap between them.
 The centres form an equilateral triangle of side 14: area = (√3/4)(196) = 49√3 ≈ 84.87. Each corner contains a 60° sector of radius 7, and three of them have area 3 × (1/6)(49π) = 24.5π ≈ 76.97. Gap = 49√3 − 24.5π ≈ **7.90**.
@@ -210,7 +238,10 @@ Cut the cone along a slant line and flatten it. You get a sector of radius ℓ (
 
 **Spheres and hemispheres.** A hemisphere has curved surface 2πr² (half of the sphere's 4πr²) and, if solid, a flat circular face πr², so its TSA is 3πr². Archimedes discovered that a sphere's surface area equals the curved surface of the cylinder that just contains it: 2πr × 2r = 4πr². He also found that the sphere's volume is ⅔ of that cylinder's volume (πr² · 2r = 2πr³; ⅔ of it is (4/3)πr³).
 
-**Example 65.30.** A hemispherical bowl has inner radius 10.5 cm. Its capacity is (2/3)π(10.5)³ = 771.75π ≈ **2424.5 cm³ ≈ 2.42 L**. A solid hemisphere of radius 14 has TSA 3π(196) = 588π ≈ **1847.26** and volume (2/3)π(14³) = 5488π/3 ≈ **5747.02**.
+**Example 65.30.** A hemispherical bowl has inner radius 10.5 cm.
+
+- Its capacity is (2/3)π(10.5)³ = 771.75π ≈ **2424.5 cm³ ≈ 2.42 L**.
+- A solid hemisphere of radius 14 has TSA 3π(196) = 588π ≈ **1847.26** and volume (2/3)π(14³) = 5488π/3 ≈ **5747.02**.
 
 ---
 
@@ -224,12 +255,18 @@ When solids are joined, **volumes add**, but **surface areas do not**: the area 
 ℓ = √(12² + 3.5²) = √156.25 = 12.5. Exposed surface = cone CSA + hemisphere CSA = π(3.5)(12.5) + 2π(3.5²) = 43.75π + 24.5π = 68.25π ≈ **214.41 cm²** (the cone's base and the hemisphere's flat face are glued and hidden).
 V = ⅓π(3.5²)(12) + (2/3)π(3.5³) = 49π + 28.583π ≈ 77.58π ≈ **243.74 cm³**.
 
-**Example 65.32 (capsule).** A medicine capsule is a cylinder of length 9 mm with a hemisphere of radius 2.5 mm at each end. Its surface is 2π(2.5)(9) + 4π(2.5²) = 45π + 25π = 70π ≈ **219.91 mm²** and its volume = π(6.25)(9) + (4/3)π(15.625) ≈ **242.16 mm³**. (The two hemispheres together make one sphere.)
+**Example 65.32 (capsule).** A medicine capsule is a cylinder of length 9 mm with a hemisphere of radius 2.5 mm at each end.
+
+- Its surface is 2π(2.5)(9) + 4π(2.5²) = 45π + 25π = 70π ≈ **219.91 mm²** and its volume = π(6.25)(9) + (4/3)π(15.625) ≈ **242.16 mm³**.
+- (The two hemispheres together make one sphere.)
 
 **Example 65.33 (gulab jamun problem).** A sweet is shaped like a cylinder with hemispherical ends. Its total length is 6 cm and its diameter is 3 cm. 50 sweets are soaked in syrup, and each absorbs 25% of its volume. How much syrup is absorbed?
 r = 1.5 and the cylindrical part has length 6 − 2(1.5) = 3. Volume of one = π(2.25)(3) + (4/3)π(3.375) = 6.75π + 4.5π = 11.25π ≈ 35.34 cm³. For 50 sweets: 1767.15 cm³; 25% of this is **≈ 441.79 cm³** of syrup.
 
-**Example 65.34 (a solid with hollows).** A cylinder of radius 7 and length 20 has a hemispherical hollow of radius 7 scooped out of each end. Volume = π(49)(20) − 2 · (2/3)π(343) = 980π − 457.33π = 522.67π ≈ **1642.01**. Surface area = cylinder CSA + 2 hollow hemispheres = 2π(7)(20) + 2(2π·49) = 280π + 196π = 476π ≈ **1495.40**.
+**Example 65.34 (a solid with hollows).** A cylinder of radius 7 and length 20 has a hemispherical hollow of radius 7 scooped out of each end.
+
+- Volume = π(49)(20) − 2 · (2/3)π(343) = 980π − 457.33π = 522.67π ≈ **1642.01**.
+- Surface area = cylinder CSA + 2 hollow hemispheres = 2π(7)(20) + 2(2π·49) = 280π + 196π = 476π ≈ **1495.40**.
 
 ---
 
@@ -245,7 +282,10 @@ Melting or recasting does not change the volume (ignoring waste). So *set volume
 **Example 65.36 (cylinder to cone).** A cylindrical bucket of radius 18 cm and height 32 cm, full of sand, is emptied to form a conical heap of height 24 cm. Find the radius and slant height of the heap.
 π(18²)(32) = ⅓πR²(24) ⇒ 324 × 32 = 8R² ⇒ R² = 1296 ⇒ **R = 36 cm**. ℓ = √(36² + 24²) = √1872 = 12√13 ≈ **43.27 cm**.
 
-**Example 65.37 (many small spheres).** How many solid spheres of radius 1 cm can be made from a solid sphere of radius 6 cm? (6³)/(1³) = **216**. In general the number is (R/r)³ for spheres.
+**Example 65.37 (many small spheres).** How many solid spheres of radius 1 cm can be made from a solid sphere of radius 6 cm?
+
+- (6³)/(1³) = **216**.
+- In general the number is (R/r)³ for spheres.
 
 **Example 65.38 (flowing water).** A river 4 m deep and 30 m wide flows at 3 km/h. How much water enters the sea per minute?
 3 km/h = 3000/60 = 50 m/min. Per minute, the water forms a cuboid 4 × 30 × 50 = **6000 m³**. (Pipe-and-tank problems are the same: volume per second = (cross-section area) × (speed).)
@@ -269,7 +309,10 @@ V = ⅓πR²(h₁ + h) − ⅓πr²h₁ = ⅓π · h(R³ − r³)/(R − r) = **
 **Example 65.39 (bucket).** A bucket is a frustum with radii 20 cm (top) and 8 cm (bottom) and height 16 cm. Find ℓ, the capacity, and the metal sheet needed (open top).
 ℓ = √(16² + 12²) = **20 cm**. V = (π · 16/3)(400 + 160 + 64) = (16π/3)(624) = 3328π ≈ **10,455.22 cm³ ≈ 10.46 L**. Sheet = πℓ(R + r) + πr² = π(20)(28) + π(64) = 624π ≈ **1960.35 cm²**.
 
-**Example 65.40.** A frustum has radii 12 and 5 and height 24. ℓ = √(24² + 7²) = 25. V = (24π/3)(144 + 60 + 25) = 8π(229) = 1832π ≈ **5755.40**. CSA = π(25)(17) = 425π ≈ **1335.18**.
+**Example 65.40.** A frustum has radii 12 and 5 and height 24. ℓ = √(24² + 7²) = 25.
+
+- V = (24π/3)(144 + 60 + 25) = 8π(229) = 1832π ≈ **5755.40**.
+- CSA = π(25)(17) = 425π ≈ **1335.18**.
 
 **Example 65.41.** A cone of height 12 and radius 6 has its top removed by a plane 8 units above the base (compare Practice 20). The removed cone has height 4 and radius 2, so the frustum's volume = ⅓π(6² + 6·2 + 2²)(8) = (8π/3)(52) = 416π/3 ≈ **435.63**, agreeing with the subtraction method.
 

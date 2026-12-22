@@ -41,7 +41,11 @@ A polynomial graph is smooth and unbroken. A degree-n polynomial has at most n z
 ## 72.2 Zeros, Factors and Multiplicity
 A **zero** of P is an input r with P(r) = 0; it is an x-intercept of the graph. If P(x) = a(x − r₁)(x − r₂)…, the graph is easy to sketch.
 
-**Example 72.3.** Sketch f(x) = (x + 2)(x − 1)(x − 3). Zeros −2, 1, 3. The y-intercept is f(0) = 2·(−1)·(−3) = 6. Degree 3, leading coefficient +1: down at far left, up at far right.
+**Example 72.3.** Sketch f(x) = (x + 2)(x − 1)(x − 3).
+
+- Zeros −2, 1, 3.
+- The y-intercept is f(0) = 2·(−1)·(−3) = 6.
+- Degree 3, leading coefficient +1: down at far left, up at far right.
 
 ![Cubic with three zeros](assets/ch072-cubic-zeros.svg)
 
@@ -55,7 +59,11 @@ A **zero** of P is an input r with P(r) = 0; it is an x-intercept of the graph. 
 
 ![Quartic with a double zero](assets/ch072-quartic-zeros.svg)
 
-**Example 72.6 — Building a polynomial.** Find the cubic with zeros −1, 2, 4 passing through (0, 16). f(x) = a(x + 1)(x − 2)(x − 4). At 0: a·1·(−2)(−4) = 8a = 16, so a = 2. **f(x) = 2x³ − 10x² + 4x + 16.**
+**Example 72.6 — Building a polynomial.** Find the cubic with zeros −1, 2, 4 passing through (0, 16).
+
+- f(x) = a(x + 1)(x − 2)(x − 4).
+- At 0: a·1·(−2)(−4) = 8a = 16, so a = 2.
+- **f(x) = 2x³ − 10x² + 4x + 16.**
 
 **Example 72.7 — Factoring patterns.** x⁴ − 5x² + 4 is quadratic in x²: (x² − 1)(x² − 4) = **(x − 1)(x + 1)(x − 2)(x + 2)**. Also x³ − 27 = (x − 3)(x² + 3x + 9) (difference of cubes) and 8x³ + 1 = (2x + 1)(4x² − 2x + 1) (sum of cubes). Factoring by grouping: x³ − 2x² − 9x + 18 = x²(x − 2) − 9(x − 2) = (x − 2)(x − 3)(x + 3).
 
@@ -66,7 +74,12 @@ A **zero** of P is an input r with P(r) = 0; it is an x-intercept of the graph. 
 
 **P(x) = D(x)·Q(x) + R(x)**, where R = 0 or deg R < deg D.
 
-**Example 72.8 — Long division.** Divide 6x³ − x² − 5x + 4 by 2x + 1. Divide the leading terms: 6x³ ÷ 2x = 3x²; subtract 3x²(2x + 1) = 6x³ + 3x² to get −4x² − 5x + 4. Next −4x² ÷ 2x = −2x; subtract −2x(2x + 1) = −4x² − 2x to get −3x + 4. Next −3x ÷ 2x = −3/2; subtract −3/2(2x + 1) = −3x − 3/2 to get 11/2. So 6x³ − x² − 5x + 4 = (2x + 1)(3x² − 2x − 3/2) + 11/2.
+**Example 72.8 — Long division.** Divide 6x³ − x² − 5x + 4 by 2x + 1.
+
+- Divide the leading terms: 6x³ ÷ 2x = 3x²; subtract 3x²(2x + 1) = 6x³ + 3x² to get −4x² − 5x + 4.
+- Next −4x² ÷ 2x = −2x; subtract −2x(2x + 1) = −4x² − 2x to get −3x + 4.
+- Next −3x ÷ 2x = −3/2; subtract −3/2(2x + 1) = −3x − 3/2 to get 11/2.
+- So 6x³ − x² − 5x + 4 = (2x + 1)(3x² − 2x − 3/2) + 11/2.
 
 **Remainder Theorem.** When P(x) is divided by (x − a), the remainder is **P(a)**.
 *Proof.* By the division algorithm P(x) = (x − a)Q(x) + R with R a constant (degree < 1). Put x = a: P(a) = 0·Q(a) + R = R. ∎
@@ -83,20 +96,31 @@ A shortcut for dividing by (x − a): write coefficients, bring down the first, 
 
 **Example 72.9.** (x³ − 2x² − 5x + 6) ÷ (x − 3): bottom row 1, 1, −2, **0**. Quotient x² + x − 2, remainder 0. So x³ − 2x² − 5x + 6 = (x − 3)(x − 1)(x + 2).
 
-**Example 72.10 — Nonzero remainder.** (2x³ − 5x² + 3x − 7) ÷ (x − 2): 2 → −5 + 4 = −1 → 3 − 2 = 1 → −7 + 2 = −5. Quotient **2x² − x + 1**, remainder **−5**. Check: P(2) = 16 − 20 + 6 − 7 = −5 ✓.
+**Example 72.10 — Nonzero remainder.** (2x³ − 5x² + 3x − 7) ÷ (x − 2): 2 → −5 + 4 = −1 → 3 − 2 = 1 → −7 + 2 = −5.
+
+- Quotient **2x² − x + 1**, remainder **−5**.
+- Check: P(2) = 16 − 20 + 6 − 7 = −5 ✓.
 
 **Example 72.11 — Finding a missing coefficient.** For (x − 2) to be a factor of x³ + kx² − x − 10 we need 8 + 4k − 2 − 10 = 0, so **k = 1**.
 
 **Example 72.12 — Divisibility of xⁿ + 1.** For odd n, P(x) = xⁿ + 1 has P(−1) = (−1)ⁿ + 1 = 0, so (x + 1) divides xⁿ + 1; for x¹⁰¹ + 1 the remainder on division by x + 1 is 0.
 
-**Example 72.13 — Remainder on a quadratic divisor.** P leaves remainder 3 on division by (x − 1) and 5 on division by (x − 2). The remainder on division by (x − 1)(x − 2) has degree ≤ 1, say ax + b. Then P(1) = a + b = 3 and P(2) = 2a + b = 5, so a = 2, b = 1: remainder **2x + 1**.
+**Example 72.13 — Remainder on a quadratic divisor.** P leaves remainder 3 on division by (x − 1) and 5 on division by (x − 2).
+
+- The remainder on division by (x − 1)(x − 2) has degree ≤ 1, say ax + b.
+- Then P(1) = a + b = 3 and P(2) = 2a + b = 5, so a = 2, b = 1: remainder **2x + 1**.
 
 ### Rational Root Theorem
 If P has integer coefficients, every rational zero p/q (lowest terms) has **p dividing a₀** and **q dividing aₙ**.
 
 *Why it works:* Put x = p/q in aₙxⁿ + … + a₀ = 0 and multiply by qⁿ: aₙpⁿ + … + a₀qⁿ = 0. Every term except aₙpⁿ has a factor q, so q divides aₙpⁿ; as p, q share no factor, q | aₙ. Similarly p | a₀.
 
-**Example 72.14.** P(x) = 2x³ − 3x² − 8x + 12. Candidates ±{1, 2, 3, 4, 6, 12} and ±{½, 3/2}. Test x = 2: 16 − 12 − 16 + 12 = 0 ✓. Divide: 2x² + x − 6 = (2x − 3)(x + 2). Zeros **2, 3/2, −2**.
+**Example 72.14.** P(x) = 2x³ − 3x² − 8x + 12.
+
+- Candidates ±{1, 2, 3, 4, 6, 12} and ±{½, 3/2}.
+- Test x = 2: 16 − 12 − 16 + 12 = 0 ✓.
+- Divide: 2x² + x − 6 = (2x − 3)(x + 2).
+- Zeros **2, 3/2, −2**.
 
 ### Zeros and coefficients
 If P(x) = x² + bx + c has zeros α, β then P(x) = (x − α)(x − β) = x² − (α + β)x + αβ, so α + β = −b and αβ = c. For a cubic ax³ + bx² + cx + d with zeros α, β, γ:

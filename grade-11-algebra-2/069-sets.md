@@ -210,7 +210,10 @@ Useful by-products: n(A − B) = n(A) − n(A ∩ B) and n(A′) = n(U) − n(A)
 - Neither: 100 − 85 = **15**.
 - Cricket only: 60 − 20 = **40**; football only: 45 − 20 = **25**.
 
-**Example 69.12.** In a class of 35 everyone likes cricket or football; 24 like cricket and 16 like football. Both: 24 + 16 − 35 = **5**. Cricket only 19, football only 11 (19 + 5 + 11 = 35 ✓).
+**Example 69.12.** In a class of 35 everyone likes cricket or football; 24 like cricket and 16 like football.
+
+- Both: 24 + 16 − 35 = **5**.
+- Cricket only 19, football only 11 (19 + 5 + 11 = 35 ✓).
 
 **Example 69.13 — Three sets.** In a group of 60 students, 30 study Math (M), 25 Physics (P), 20 Chemistry (C); 10 study M and P, 8 study P and C, 7 study M and C, and 4 study all three.
 - Union: 30 + 25 + 20 − 10 − 8 − 7 + 4 = **54**, so **6** study none.
@@ -218,7 +221,10 @@ Useful by-products: n(A − B) = n(A) − n(A ∩ B) and n(A′) = n(U) − n(A)
 - Exactly two subjects: (10 − 4) + (8 − 4) + (7 − 4) = 6 + 4 + 3 = **13**.
 - Check: 17 + 11 + 9 + 13 + 4 = 54 ✓.
 
-**Example 69.14 — Bounds.** In a group of 100 people, 72 speak English and 43 speak Hindi. Then n(both) = 72 + 43 − n(union) ≥ 72 + 43 − 100 = **15**, because n(union) ≤ 100; and n(both) ≤ **43** because it cannot exceed the smaller set. So the number who speak both lies between 15 and 43.
+**Example 69.14 — Bounds.** In a group of 100 people, 72 speak English and 43 speak Hindi.
+
+- Then n(both) = 72 + 43 − n(union) ≥ 72 + 43 − 100 = **15**, because n(union) ≤ 100; and n(both) ≤ **43** because it cannot exceed the smaller set.
+- So the number who speak both lies between 15 and 43.
 
 **Example 69.15 — Symmetric difference.** n(A Δ B) = n(A − B) + n(B − A) = [n(A) − n(A ∩ B)] + [n(B) − n(A ∩ B)] = n(A) + n(B) − 2n(A ∩ B). For A = {1, 2, 3, 4}, B = {3, 4, 5}: 4 + 3 − 2(2) = 3, and A Δ B = {1, 2, 5} ✓.
 

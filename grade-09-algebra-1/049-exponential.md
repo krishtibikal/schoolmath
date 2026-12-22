@@ -143,7 +143,11 @@ A function f(x) = a·bˣ with a ≠ 0, b > 0, b ≠ 1 is **exponential**. Here *
 If an amount grows 5% per year, 1.05ᵗ = (1.05^(1/12))^(12t) ≈ (1.00407)^(12t). So it grows about **0.407% per month**. (This is *not* 5%/12.)
 
 ### Writing an exponential from two points
-**Example 49.21.** Through (0, 4) and (2, 36): a = 4 from (0, 4). Then 4b² = 36 → b² = 9 → b = 3. **y = 4·3ˣ**. Check (1, 12): 4·3 = 12 ✓.
+**Example 49.21.** Through (0, 4) and (2, 36): a = 4 from (0, 4).
+
+- Then 4b² = 36 → b² = 9 → b = 3
+- **y = 4·3ˣ**
+- Check (1, 12): 4·3 = 12 ✓
 
 ### Solving simple exponential equations
 Write both sides with the same base: 2ˣ⁺¹ = 32 = 2⁵ → x + 1 = 5 → **x = 4**.
@@ -158,7 +162,12 @@ Write both sides with the same base: 2ˣ⁺¹ = 32 = 2⁵ → x + 1 = 5 → **x 
 
 **Decimal expansions.** A rational number has a *terminating* decimal (3/8 = 0.375) or a *non-terminating recurring* one (1/7 = 0.142857 142857…, period 6). An irrational number has a non-terminating, non-recurring expansion (√2 = 1.41421356…, π = 3.14159…).
 
-**Example 49.15 (recurring decimal as p/q).** Write 0.1666… = 0.16̄ as a fraction. Let x = 0.1666…. Then 10x = 1.666… and 100x = 16.666…. Subtract: 90x = 15, so **x = 1/6**. For 0.353535…: 100x − x = 35 → **35/99**.
+**Example 49.15 (recurring decimal as p/q).** Write 0.1666… = 0.16̄ as a fraction.
+
+- Let x = 0.1666…
+- Then 10x = 1.666… and 100x = 16.666…
+- Subtract: 90x = 15, so **x = 1/6**
+- For 0.353535…: 100x − x = 35 → **35/99**
 
 **Example 49.16 (three rationals between 3/5 and 4/5).** 3/5 = 0.60 and 4/5 = 0.80, so 0.61, 0.62, 0.63 work (or 0.65, 0.7, 0.75).
 
@@ -173,9 +182,17 @@ Write both sides with the same base: 2ˣ⁺¹ = 32 = 2⁵ → x + 1 = 5 → **x 
 **Laws of exponents for real numbers.** For a > 0 and rational p, q:
 aᵖ·aᵠ = aᵖ⁺ᵠ, (aᵖ)ᵠ = aᵖᵠ, aᵖ/aᵠ = aᵖ⁻ᵠ, aᵖbᵖ = (ab)ᵖ.
 
-**Example 49.17.** (a) 32^(−1/5) = 1/32^(1/5) = **1/2**. (b) 64^(−2/3) = 1/(64^(1/3))² = **1/16**. (c) (81/16)^(3/4) = (3/2)³ = **27/8**. (d) 2^(2/3)·2^(1/3) = 2¹ = **2**.
+**Example 49.17.** (a) 32^(−1/5) = 1/32^(1/5) = **1/2**.
 
-**Example 49.18 (conjugates).** 1/(2 + √3) = (2 − √3)/(4 − 3) = **2 − √3**. If x = 2 + √3 then 1/x = 2 − √3, so x + 1/x = **4** and x² + 1/x² = 4² − 2 = **14**.
+- (b) 64^(−2/3) = 1/(64^(1/3))² = **1/16**
+- (c) (81/16)^(3/4) = (3/2)³ = **27/8**
+- (d) 2^(2/3)·2^(1/3) = 2¹ = **2**
+
+**Example 49.18 (conjugates).** 1/(2 + √3) = (2 − √3)/(4 − 3) = **2 − √3**.
+
+- Take x = 2 + √3: then 1/x = 2 − √3
+- Sum: x + 1/x = **4**
+- Square sum: x² + 1/x² = 4² − 2 = **14**
 
 ---
 

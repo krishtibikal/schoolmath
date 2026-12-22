@@ -123,7 +123,10 @@ Because logs are exponents, exponent rules become log rules.
 
 **Example 74.15.** log₃(x + 2) = 4 → x + 2 = 81 → **x = 79**.
 
-**Example 74.16.** log₂ x + log₂(x − 2) = 3 → log₂[x(x − 2)] = 3 → x² − 2x = 8 → (x − 4)(x + 2) = 0. x = −2 makes log₂(−2) undefined (extraneous). **x = 4.**
+**Example 74.16.** log₂ x + log₂(x − 2) = 3 → log₂[x(x − 2)] = 3 → x² − 2x = 8 → (x − 4)(x + 2) = 0.
+
+- x = −2 makes log₂(−2) undefined (extraneous).
+- **x = 4.**
 
 ### Inequalities
 For b > 1, bˣ and log_b x are increasing, so the inequality direction is kept; for 0 < b < 1 the direction **reverses**.
@@ -133,9 +136,15 @@ For b > 1, bˣ and log_b x are increasing, so the inequality direction is kept; 
 ### Applications
 **Example 74.17 — Doubling time.** 1.07ᵗ = 2 → t = ln 2/ln 1.07 ≈ **10.2 years**.
 
-**Example 74.18 — Half-life.** 120 g with half-life 8 days: A = 120(½)^(t/8). After 20 days: 120(½)^2.5 ≈ **21.2 g**. To reach 15 g: (½)^(t/8) = 1/8 → t/8 = 3 → **24 days**.
+**Example 74.18 — Half-life.** 120 g with half-life 8 days: A = 120(½)^(t/8).
 
-**Example 74.19 — pH.** pH = −log[H⁺]. If [H⁺] = 3.2 × 10⁻⁴, pH = −log(3.2 × 10⁻⁴) ≈ **3.49**. Conversely pH 8.2 gives [H⁺] = 10⁻⁸·² ≈ 6.31 × 10⁻⁹.
+- After 20 days: 120(½)^2.5 ≈ **21.2 g**.
+- To reach 15 g: (½)^(t/8) = 1/8 → t/8 = 3 → **24 days**.
+
+**Example 74.19 — pH.** pH = −log[H⁺].
+
+- If [H⁺] = 3.2 × 10⁻⁴, pH = −log(3.2 × 10⁻⁴) ≈ **3.49**.
+- Conversely pH 8.2 gives [H⁺] = 10⁻⁸·² ≈ 6.31 × 10⁻⁹.
 
 **Example 74.20 — Earthquakes.** Magnitude M = log(I/I₀). Each increase of 1 in M multiplies intensity by 10, so magnitude 7 is 10² = **100 times** magnitude 5.
 

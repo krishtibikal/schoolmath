@@ -60,7 +60,13 @@ A point is described by an **ordered pair** (x, y). The order matters: (5, 3) an
 
 **Example 31.4 (finding a fourth vertex).** A(−2, 1), B(3, 1) and C(3, 5) are three vertices of a rectangle ABCD. AB is horizontal and BC is vertical, so D must lie directly above A and level with C: **D(−2, 5)**.
 
-**Example 31.5 (parallelogram).** Three vertices of a parallelogram ABCD are A(−2, −1), B(4, −1), C(6, 3). In a parallelogram, AD is the same displacement as BC, which is (+2, +4). So D = A + (2, 4) = **(0, 3)**. Check: AB = 6 = DC? D to C is (6 − 0, 3 − 3) = (6, 0), length 6 ✓. Area = base 6 × height 4 = **24**.
+**Example 31.5 (parallelogram).** Three vertices of a parallelogram ABCD are A(−2, −1), B(4, −1), C(6, 3).
+
+- In a parallelogram, AD is the same displacement as BC, which is (+2, +4).
+- Add the displacement: D = A + (2, 4) = **(0, 3)**.
+- Check: AB = 6 = DC?
+- D to C is (6 − 0, 3 − 3) = (6, 0), length 6 ✓.
+- Area = base 6 × height 4 = **24**.
 
 **Example 31.6 (reflections).** Reflecting a point in the **x-axis** changes the sign of y: (3, −2) → (3, 2). Reflecting in the **y-axis** changes the sign of x: (3, −2) → (−3, −2).
 
@@ -76,7 +82,10 @@ A **bar graph** compares quantities in separate categories using bars of equal w
 2. Check the **scale**: what does one grid line stand for?
 3. Read each bar's height against the vertical axis.
 
-**Example 31.7.** From the graph: the most popular sport is cricket (45 students); the least popular is hockey (15). Cricket exceeds chess by 45 − 35 = 10 students. The total is 45 + 30 + 15 + 20 + 35 = 145 students, and cricket is 45/145 ≈ **31%** of them.
+**Example 31.7.** From the graph: the most popular sport is cricket (45 students); the least popular is hockey (15).
+
+- Cricket exceeds chess by 45 − 35 = 10 students.
+- The total is 45 + 30 + 15 + 20 + 35 = 145 students, and cricket is 45/145 ≈ **31%** of them.
 
 **Drawing a bar graph.** (a) Decide the scale: the longest bar should fit, and the scale must be easy to read (1 square = 5 or 10 units, etc.). (b) Mark equally spaced bars of equal width. (c) Label the axes and give a title. (d) Write each value above its bar if helpful.
 
@@ -99,7 +108,10 @@ A **line graph** shows how a quantity **changes over time** (or another ordered 
 
 A steep segment means fast change; a flat segment means no change; a segment sloping down means a decrease.
 
-**Example 31.9 (plant growth).** A plant is 5, 7, 10, 12, 15 cm tall at weeks 0, 1, 2, 3, 4. Growth per week: 2, 3, 2, 3 cm. Overall 10 cm in 4 weeks, so the average growth is **2.5 cm per week**. The graph is *nearly* straight but not exactly, so growth is not perfectly steady.
+**Example 31.9 (plant growth).** A plant is 5, 7, 10, 12, 15 cm tall at weeks 0, 1, 2, 3, 4. Growth per week: 2, 3, 2, 3 cm.
+
+- Overall 10 cm in 4 weeks, so the average growth is **2.5 cm per week**.
+- The graph is *nearly* straight but not exactly, so growth is not perfectly steady.
 
 ---
 
@@ -129,9 +141,17 @@ The points lie on a **straight line** through the origin, so the graph is **line
 
 The graph is a straight line through the origin. After 2.5 years, I = 120 × 2.5 = **₹300** (read off the line).
 
-**Example 31.12 (price per kg).** Apples cost ₹80 a kg, so cost C = 80w. For 2.5 kg: C = ₹200. How much can ₹440 buy? w = 440/80 = **5.5 kg**.
+**Example 31.12 (price per kg).** Apples cost ₹80 a kg, so cost C = 80w.
 
-**Example 31.13 (Celsius to Fahrenheit).** F = 1.8C + 32. Points: (0, 32) and (100, 212). The line does not go through the origin because of the "+32". For 37 °C: F = 1.8 × 37 + 32 = **98.6 °F**. Interesting: −40 °C = −40 °F, since 1.8(−40) + 32 = −72 + 32 = −40.
+- For 2.5 kg: C = ₹200.
+- How much can ₹440 buy? w = 440/80 = **5.5 kg**.
+
+**Example 31.13 (Celsius to Fahrenheit).** F = 1.8C + 32.
+
+- Points: (0, 32) and (100, 212).
+- The line does not go through the origin because of the "+32".
+- For 37 °C: F = 1.8 × 37 + 32 = **98.6 °F**.
+- Interesting: −40 °C = −40 °F, since 1.8(−40) + 32 = −72 + 32 = −40.
 
 **Does a point lie on the line?** The point (a, b) is on the line y = 2x + 1 exactly when b = 2a + 1. For example (3, 7) is on it (7 = 7); (3, 8) is not.
 
@@ -165,7 +185,10 @@ Total distance travelled = 120 + 120 = **240 km**; the displacement at the end i
 
 A's distance: d = 15t. B's distance: d = 20(t − 1). They are equal when 15t = 20t − 20, so t = 4 hours and d = 60 km. On the graph the lines cross at (4, 60): that crossing point is exactly "same place, same time". B's line is steeper because B is faster.
 
-**Example 31.16 (shop trip).** A man walks 2 km to the market in 30 minutes (4 km/h), shops for 20 minutes, then returns at the same speed, taking 30 minutes. The graph has points (0, 0), (30, 2), (50, 2), (80, 0) in (minutes, km). He is home 80 minutes after leaving.
+**Example 31.16 (shop trip).** A man walks 2 km to the market in 30 minutes (4 km/h), shops for 20 minutes, then returns at the same speed, taking 30 minutes.
+
+- The graph has points (0, 0), (30, 2), (50, 2), (80, 0) in (minutes, km).
+- He is home 80 minutes after leaving.
 
 **Example 31.17 (from story to graph).** "Meena walks steadily to school, waits for a friend, then runs the rest." The graph has a gently sloping rising segment, then a horizontal segment, then a steeper rising segment.
 

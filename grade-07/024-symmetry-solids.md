@@ -97,7 +97,10 @@ A square has order 4 (turns of 90°, 180°, 270° and 360°). A figure with no t
 
 **Example 24.4 — Rotating coordinates.** A 90° turn counterclockwise about the origin sends (x, y) to (−y, x); a 180° turn sends (x, y) to (−x, −y). So A(4, 1) → (−1, 4) after 90° and (−4, −1) after 180°.
 
-**Example 24.5 — Rangoli and logos.** A design with 6 identical petals around a centre has rotational order 6 (60° turns). If each petal is itself symmetric, the design also has 6 lines of symmetry. A recycling symbol has order 3 but no lines of symmetry.
+**Example 24.5 — Rangoli and logos.** A design with 6 identical petals around a centre has rotational order 6 (60° turns).
+
+- Symmetric petals: if each petal is itself symmetric, the design also has 6 lines of symmetry
+- A recycling symbol has order 3 but no lines of symmetry
 
 ---
 
@@ -154,7 +157,10 @@ Look at the last column of the first table: it is always 2. This is **Euler's fo
 
 **Example 24.7.** A polyhedron has 12 vertices and 8 faces. E = V + F − 2 = 12 + 8 − 2 = **18** (a hexagonal prism).
 
-**Example 24.8 — Impossible solid.** Can a polyhedron have 7 faces, 10 edges and 6 vertices? V − E + F = 6 − 10 + 7 = 3 ≠ 2. **No.**
+**Example 24.8 — Impossible solid.** Can a polyhedron have 7 faces, 10 edges and 6 vertices?
+
+- V − E + F = 6 − 10 + 7 = 3 ≠ 2
+- **No.**
 
 **Example 24.9 — Proof for prisms and pyramids.**
 - Prism: V − E + F = 2n − 3n + (n + 2) = 2 ✓.
@@ -164,7 +170,11 @@ Look at the last column of the first table: it is always 2. This is **Euler's fo
 
 **Example 24.10 — A solid with only triangular faces and 10 faces.** The faces have 3 × 10 = 30 sides in all, so 2E = 30 and E = 15. Then V = 2 − F + E = 2 − 10 + 15 = **7**.
 
-**Example 24.11 — The soccer ball.** A soccer-ball shape has 12 pentagons and 20 hexagons. F = 32. Sides: 12 × 5 + 20 × 6 = 180, so E = 90. Then V = 2 − 32 + 90 = **60** (each vertex has 3 faces: 180 ÷ 3 = 60 ✓).
+**Example 24.11 — The soccer ball.** A soccer-ball shape has 12 pentagons and 20 hexagons.
+
+- F = 32
+- Sides: 12 × 5 + 20 × 6 = 180, so E = 90
+- Apply Euler: V = 2 − 32 + 90 = **60** (each vertex has 3 faces: 180 ÷ 3 = 60 ✓)
 
 Euler's idea also works for **networks** drawn on a plane (count the outside region as a face): a triangle has V = 3, E = 3, F = 2 (inside and outside): 3 − 3 + 2 = 2 ✓. Add a diagonal to a square: V = 4, E = 5, F = 3: 4 − 5 + 3 = 2 ✓.
 
@@ -190,9 +200,17 @@ A **net** is a flat pattern that folds up into a solid with no gaps or overlaps.
 
 **Example 24.12.** Cube of side 5 cm: SA = 6 × 25 = **150 cm²**. Cuboid 6 × 4 × 3: SA = 2(6·4 + 6·3 + 4·3) = 2(24 + 18 + 12) = **108**.
 
-**Example 24.13 — Cylinder.** Radius 7 cm, height 10 cm, π = 22/7. Curved surface = rectangle 2πr × h = 2 · (22/7) · 7 · 10 = 440 cm². Two circles: 2 · (22/7) · 49 = 308 cm². Total = **748 cm²** (formula: 2πr(r + h)).
+**Example 24.13 — Cylinder.** Radius 7 cm, height 10 cm, π = 22/7.
 
-**Example 24.14 — Cone.** Radius 3, height 4, so slant height l = √(9 + 16) = 5. Curved area = πrl = **15π ≈ 47.1 cm²**; base = 9π; total = **24π ≈ 75.4 cm²**.
+- Curved surface = rectangle 2πr × h = 2 · (22/7) · 7 · 10 = 440 cm²
+- Two circles: 2 · (22/7) · 49 = 308 cm²
+- Total = **748 cm²** (formula: 2πr(r + h))
+
+**Example 24.14 — Cone.** Radius 3, height 4, so slant height l = √(9 + 16) = 5.
+
+- Curved area = πrl = **15π ≈ 47.1 cm²**
+- Base = 9π
+- Total = **24π ≈ 75.4 cm²**
 
 ---
 
@@ -209,7 +227,12 @@ The stack above has a front row of heights 2, 1, 1 and a back row of heights 1, 
 
 **Example 24.15 — Counting cubes.** Add the numbers in the top view: 2 + 1 + 1 + 1 = **5** cubes. Volume = 5 unit cubes.
 
-**Example 24.16 — Hidden cubes.** From the front a stack looks like columns of 2 and 1. If the top view is an L of three squares, the columns could hide extra cubes. With cells (left-front, right-front, left-back): the left column can be 2 high in *both* front and back cells; the right cell can be at most 1. The **maximum** is 2 + 2 + 1 = **5** cubes. The **minimum** is 1 + 1 + 2 = **4** (at least one cell of the left column must reach height 2, and every cell shown in the top view has at least 1 cube).
+**Example 24.16 — Hidden cubes.** From the front a stack looks like columns of 2 and 1.
+
+- Top view: an L of three squares, so the columns could hide extra cubes
+- With cells (left-front, right-front, left-back): the left column can be 2 high in *both* front and back cells; the right cell can be at most 1
+- The **maximum** is 2 + 2 + 1 = **5** cubes
+- The **minimum** is 1 + 1 + 2 = **4** (at least one cell of the left column must reach height 2, and every cell shown in the top view has at least 1 cube)
 
 **Why views matter:** architects draw plan (top), elevation (front and side) views of buildings, and engineers use them for machine parts.
 
@@ -229,11 +252,20 @@ A **cross-section** is the flat shape you get when a solid is cut by a plane (li
 - Cone cut across: a **circle**; cut vertically through the apex: a **triangle**.
 - Sphere: every cross-section is a **circle**.
 
-**Example 24.17.** A cylinder of radius 7 cm and height 10 cm is cut vertically through its axis. The cross-section is a rectangle 14 cm × 10 cm, with area **140 cm²**. A horizontal cut gives a circle of area 154 cm² (π = 22/7).
+**Example 24.17.** A cylinder of radius 7 cm and height 10 cm is cut vertically through its axis.
+
+- The cross-section is a rectangle 14 cm × 10 cm, with area **140 cm²**
+- A horizontal cut gives a circle of area 154 cm² (π = 22/7)
 
 **Example 24.18 — Cutting off a corner of a cube.** Slice a cube through three vertices adjacent to one corner: the cut face is an **equilateral triangle** (all three sides are face diagonals), and the cube is divided into a tetrahedron and a larger solid.
 
-**Example 24.19 — The painted cube.** A 3 × 3 × 3 cube made from 27 unit cubes is painted on the outside. Corner cubes (3 faces painted): **8**. Edge cubes (2 faces): 12 edges × 1 = **12**. Face centres (1 face): 6 faces × 1 = **6**. Centre (0 faces): **1**. Check: 8 + 12 + 6 + 1 = 27 ✓.
+**Example 24.19 — The painted cube.** A 3 × 3 × 3 cube made from 27 unit cubes is painted on the outside.
+
+- Corner cubes (3 faces painted): **8**
+- Edge cubes (2 faces): 12 edges × 1 = **12**
+- Face centres (1 face): 6 faces × 1 = **6**
+- Centre (0 faces): **1**
+- Check: 8 + 12 + 6 + 1 = 27 ✓
 
 ---
 

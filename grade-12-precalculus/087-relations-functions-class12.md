@@ -36,7 +36,7 @@ A relation R on A is
 - Reflexive: all three loops are present ✓.
 - Symmetric: (1, 2) and (2, 1) both present ✓.
 - Transitive: the only chains are 1→2→1 (need (1,1) ✓), 2→1→2 (need (2,2) ✓), 1→1→2, 1→2→2 and so on; all required pairs are present ✓.
-So R is an equivalence relation.
+- Conclusion: R is an equivalence relation.
 
 **Example 87.2.** On ℝ, define aRb iff a ≤ b. Reflexive (a ≤ a) ✓; transitive (a ≤ b ≤ c ⇒ a ≤ c) ✓; **not** symmetric (1 ≤ 2 but 2 ≰ 1).
 
@@ -44,13 +44,24 @@ So R is an equivalence relation.
 
 **Example 87.4.** On ℝ, define aRb iff a < b. Not reflexive (a < a is false); not symmetric; transitive ✓.
 
-**Example 87.5.** On the set of all lines in a plane: L₁ R L₂ iff L₁ ⟂ L₂. Not reflexive (a line is not perpendicular to itself); symmetric ✓; not transitive (if L₁ ⟂ L₂ and L₂ ⟂ L₃ then L₁ ∥ L₃, not perpendicular). Whereas L₁ R L₂ iff L₁ ∥ L₂ (with a line parallel to itself) is reflexive, symmetric and transitive.
+**Example 87.5.** On the set of all lines in a plane: L₁ R L₂ iff L₁ ⟂ L₂.
 
-**Example 87.6.** On A = {1, 2, 3}, R = {(1, 2), (2, 1)} is symmetric but not reflexive (no loops) and not transitive ((1, 2), (2, 1) force (1, 1)). Adding the missing loops on 1, 2 and 3 gives Example 87.1.
+- Not reflexive (a line is not perpendicular to itself).
+- Symmetric ✓.
+- Not transitive (if L₁ ⟂ L₂ and L₂ ⟂ L₃ then L₁ ∥ L₃, not perpendicular).
+- By contrast, L₁ R L₂ iff L₁ ∥ L₂ (with a line parallel to itself) is reflexive, symmetric and transitive.
 
-**Example 87.7 (empty and universal).** On A = {1, 2, 3}: R = ∅ is symmetric and transitive **vacuously** but not reflexive. R = A × A is reflexive, symmetric and transitive: the universal relation is an equivalence relation.
+**Example 87.6.** On A = {1, 2, 3}, R = {(1, 2), (2, 1)} is symmetric but not reflexive (no loops) and not transitive ((1, 2), (2, 1) force (1, 1)).
 
-**Example 87.8 (counting).** For |A| = n, a reflexive relation must contain the n pairs (a, a) and may or may not contain the other n² − n pairs, so there are 2^(n² − n) reflexive relations; for n = 3 that is 2⁶ = 64. A symmetric relation is determined by choosing, for each of the n(n + 1)/2 unordered pairs (including loops), whether to include it, so there are 2^(n(n+1)/2) symmetric relations (64 for n = 3).
+- Adding the missing loops on 1, 2 and 3 gives Example 87.1.
+
+**Example 87.7 (empty and universal).** On A = {1, 2, 3}: R = ∅ is symmetric and transitive **vacuously** but not reflexive.
+
+- R = A × A is reflexive, symmetric and transitive: the universal relation is an equivalence relation.
+
+**Example 87.8 (counting).** For |A| = n, a reflexive relation must contain the n pairs (a, a) and may or may not contain the other n² − n pairs, so there are 2^(n² − n) reflexive relations; for n = 3 that is 2⁶ = 64.
+
+- A symmetric relation is determined by choosing, for each of the n(n + 1)/2 unordered pairs (including loops), whether to include it, so there are 2^(n(n+1)/2) symmetric relations (64 for n = 3).
 
 ---
 
@@ -63,7 +74,7 @@ A relation that is reflexive, symmetric **and** transitive is an **equivalence r
 - Reflexive: a − a = 0 is divisible by 3.
 - Symmetric: if 3 | (a − b) then 3 | (b − a) = −(a − b).
 - Transitive: if 3 | (a − b) and 3 | (b − c) then 3 | [(a − b) + (b − c)] = a − c.
-So R is an equivalence relation.
+- Conclusion: R is an equivalence relation.
 
 **Equivalence class.** For a ∈ A the class of a is [a] = {x ∈ A : xRa}. In Example 87.9:
 [0] = {…, −6, −3, 0, 3, 6, …}, [1] = {…, −5, −2, 1, 4, 7, …}, [2] = {…, −4, −1, 2, 5, 8, …}.
@@ -74,23 +85,34 @@ So R is an equivalence relation.
 
 *Proof sketch.* a ∈ [a] by reflexivity, so classes are non-empty and cover A. Suppose [a] ∩ [b] ≠ ∅, say c is in both: cRa and cRb. By symmetry aRc, and transitivity gives aRb. Then for any x with xRa we get xRb, so [a] ⊆ [b], and by symmetry [b] ⊆ [a]. So two classes are either equal or disjoint. ∎
 
-**Example 87.10 (digraph).** On {1, 2, 3, 4} let aRb iff a and b have the same parity. The digraph has loops everywhere, arrows both ways between 1 and 3 and between 2 and 4, and no arrows between odd and even. Classes: {1, 3} and {2, 4}.
+**Example 87.10 (digraph).** On {1, 2, 3, 4} let aRb iff a and b have the same parity.
+
+- The digraph has loops everywhere, arrows both ways between 1 and 3 and between 2 and 4, and no arrows between odd and even.
+- Classes: {1, 3} and {2, 4}.
 
 ![Digraph of "same parity"](assets/ch087-digraph.svg)
 
-**Example 87.11.** On ℝ define aRb iff |a| = |b|. Equivalence relation; [3] = {3, −3}, [0] = {0}. Every class except [0] has two elements.
+**Example 87.11.** On ℝ define aRb iff |a| = |b|.
+
+- Equivalence relation; [3] = {3, −3}, [0] = {0}.
+- Every class except [0] has two elements.
 
 **Example 87.12 (ordered pairs).** On A = ℕ × ℕ define (a, b) R (c, d) iff ad = bc. 
 - Reflexive: ab = ba ✓.
 - Symmetric: ad = bc ⇒ cb = da ✓.
 - Transitive: suppose (a, b)R(c, d) and (c, d)R(e, f), i.e. ad = bc and cf = de. Multiply: ad · cf = bc · de, so af = be (cancel cd, which is nonzero). Hence (a, b)R(e, f) ✓.
+
 Each class is a "fraction": the class of (1, 2) is {(1, 2), (2, 4), (3, 6), …} — the rational number ½. Equivalence relations are how the rationals are built from the integers.
 
-**Example 87.13 (not an equivalence relation).** On ℤ let aRb iff a − b is a prime: this fails reflexivity (a − a = 0 is not prime). On ℝ let aRb iff |a − b| ≤ 1: reflexive and symmetric, but not transitive (0 R 1 and 1 R 2 but |0 − 2| = 2 > 1).
+**Example 87.13 (not an equivalence relation).** On ℤ let aRb iff a − b is a prime: this fails reflexivity (a − a = 0 is not prime).
+
+- On ℝ let aRb iff |a − b| ≤ 1: reflexive and symmetric, but not transitive (0 R 1 and 1 R 2 but |0 − 2| = 2 > 1).
 
 **Example 87.14 (smallest equivalence containing a pair).** On {1, 2, 3} the smallest equivalence relation containing (1, 2) is {(1,1), (2,2), (3,3), (1,2), (2,1)}.
 
-**Example 87.15 (counting).** The number of equivalence relations on a set equals the number of its partitions (the Bell numbers 1, 2, 5, 15, 52, …): 5 on a 3-element set, 15 on a 4-element set. For {1, 2, 3} the five partitions are {1}{2}{3}; {1,2}{3}; {1,3}{2}; {2,3}{1}; {1,2,3}.
+**Example 87.15 (counting).** The number of equivalence relations on a set equals the number of its partitions (the Bell numbers 1, 2, 5, 15, 52, …): 5 on a 3-element set, 15 on a 4-element set.
+
+- For {1, 2, 3} the five partitions are {1}{2}{3}, {1,2}{3}, {1,3}{2}, {2,3}{1} and {1,2,3}.
 
 ---
 
@@ -109,11 +131,23 @@ Whether a function is one-one or onto depends on its **domain and codomain**, no
 - One-one: assume f(x₁) = f(x₂) and derive x₁ = x₂. To disprove, give x₁ ≠ x₂ with the same image.
 - Onto: take arbitrary y in the codomain, solve y = f(x) for x, and check that x lies in the domain. To disprove, exhibit a y with no preimage.
 
-**Example 87.16.** f: ℝ → ℝ, f(x) = 3x + 5. One-one: 3x₁ + 5 = 3x₂ + 5 ⇒ x₁ = x₂. Onto: given y, x = (y − 5)/3 ∈ ℝ satisfies f(x) = y. **Bijective.**
+**Example 87.16.** f: ℝ → ℝ, f(x) = 3x + 5.
 
-**Example 87.17.** f: ℝ → ℝ, f(x) = x². Not one-one (f(2) = f(−2) = 4). Not onto (−1 has no preimage). But f: ℝ → [0, ∞) is onto and f: [0, ∞) → ℝ is one-one; f: [0, ∞) → [0, ∞) is bijective.
+- One-one: 3x₁ + 5 = 3x₂ + 5 ⇒ x₁ = x₂.
+- Onto: given y, x = (y − 5)/3 ∈ ℝ satisfies f(x) = y. **Bijective.**
 
-**Example 87.18.** f: ℕ → ℕ, f(n) = 2n. One-one ✓ (2n₁ = 2n₂). Not onto (1 has no preimage). f: ℤ → ℤ, f(x) = x³ is one-one but not onto (2 is not a cube of an integer). f: ℝ → ℝ, f(x) = x³ is bijective.
+**Example 87.17.** f: ℝ → ℝ, f(x) = x².
+
+- Not one-one (f(2) = f(−2) = 4).
+- Not onto (−1 has no preimage).
+- Restrictions: f: ℝ → [0, ∞) is onto and f: [0, ∞) → ℝ is one-one; f: [0, ∞) → [0, ∞) is bijective.
+
+**Example 87.18.** f: ℕ → ℕ, f(n) = 2n.
+
+- One-one ✓ (2n₁ = 2n₂).
+- Not onto (1 has no preimage).
+- f: ℤ → ℤ, f(x) = x³ is one-one but not onto (2 is not a cube of an integer).
+- f: ℝ → ℝ, f(x) = x³ is bijective.
 
 **Example 87.19.** f: ℝ → ℝ, f(x) = |x|: neither (f(1) = f(−1); −1 is not attained). f: ℝ → [−1, 1], f(x) = sin x: onto, not one-one (sin 0 = sin π).
 
@@ -121,7 +155,9 @@ Whether a function is one-one or onto depends on its **domain and codomain**, no
 One-one: (2x₁ + 1)(x₂ − 3) = (2x₂ + 1)(x₁ − 3) ⇒ 2x₁x₂ − 6x₁ + x₂ − 3 = 2x₁x₂ − 6x₂ + x₁ − 3 ⇒ −7x₁ = −7x₂ ⇒ x₁ = x₂.
 Onto: y(x − 3) = 2x + 1 ⇒ x(y − 2) = 3y + 1 ⇒ x = (3y + 1)/(y − 2), defined since y ≠ 2, and x ≠ 3 (otherwise 3y − 6 = 3y + 1, impossible). Bijective, with inverse f⁻¹(y) = (3y + 1)/(y − 2).
 
-**Example 87.21 (piecewise).** f: ℝ → ℝ with f(x) = x + 1 for x ≥ 0 and f(x) = x − 1 for x < 0. The values are ≥ 1 for x ≥ 0 and < −1 for x < 0, so f is one-one, but not onto: no x has f(x) = 0.
+**Example 87.21 (piecewise).** f: ℝ → ℝ with f(x) = x + 1 for x ≥ 0 and f(x) = x − 1 for x < 0.
+
+- The values are ≥ 1 for x ≥ 0 and < −1 for x < 0, so f is one-one, but not onto: no x has f(x) = 0.
 
 ### Counting functions between finite sets
 If |A| = m and |B| = n:
@@ -131,7 +167,9 @@ If |A| = m and |B| = n:
 - onto functions: Σₖ (−1)ᵏ C(n, k)(n − k)ᵐ (inclusion–exclusion).
 A one-one function between finite sets of equal size is automatically onto, and vice versa (this fails for infinite sets: n ↦ 2n on ℕ).
 
-**Example 87.22.** A = {1, 2, 3}, B = {a, b}: 2³ = 8 functions; none is one-one (pigeonhole); onto functions: 8 − 2 = 6. From B to A, 3² = 9 functions, 3 × 2 = 6 one-one, none onto.
+**Example 87.22.** A = {1, 2, 3}, B = {a, b}: 2³ = 8 functions; none is one-one (pigeonhole); onto functions: 8 − 2 = 6.
+
+- From B to A, 3² = 9 functions, 3 × 2 = 6 one-one, none onto.
 
 **Example 87.23.** For A = {1, 2, 3} and B = {1, 2, 3, 4}: functions 4³ = 64, one-one 4·3·2 = 24, onto 0.
 
@@ -142,7 +180,11 @@ For f: A → B and g: B → C the **composition** g∘f: A → C is (g∘f)(x) =
 
 ![Composition g∘f](assets/ch087-compose.svg)
 
-**Example 87.24.** f(x) = 2x + 3, g(x) = x² on ℝ. (g∘f)(x) = (2x + 3)², (f∘g)(x) = 2x² + 3. At x = 2: g∘f = 49, f∘g = 11. Composition is **not commutative**; in fact f∘g may not even be defined.
+**Example 87.24.** f(x) = 2x + 3, g(x) = x² on ℝ.
+
+- (g∘f)(x) = (2x + 3)², (f∘g)(x) = 2x² + 3.
+- At x = 2: g∘f = 49, f∘g = 11.
+- Composition is **not commutative**; in fact f∘g may not even be defined.
 
 **Theorem 1 (associativity).** h∘(g∘f) = (h∘g)∘f. *Proof.* Both send x to h(g(f(x))). ∎
 
@@ -174,14 +216,19 @@ f: A → B is **invertible** if there exists g: B → A with g∘f = I_A and f�
 
 **Example 87.28.** f: [0, ∞) → [4, ∞), f(x) = x² + 4. One-one and onto, with f⁻¹(y) = √(y − 4).
 
-**Example 87.29 (a function that is its own inverse).** f(x) = (4x + 3)/(6x − 4), x ≠ 2/3. Compute f(f(x)) = [4(4x + 3)/(6x − 4) + 3] / [6(4x + 3)/(6x − 4) − 4] = (16x + 12 + 18x − 12)/(24x + 18 − 24x + 16) = 34x/34 = x. So f∘f = I and f⁻¹ = f.
+**Example 87.29 (a function that is its own inverse).** f(x) = (4x + 3)/(6x − 4), x ≠ 2/3.
+
+- Compute f(f(x)) = [4(4x + 3)/(6x − 4) + 3] / [6(4x + 3)/(6x − 4) − 4] = (16x + 12 + 18x − 12)/(24x + 18 − 24x + 16) = 34x/34 = x. So f∘f = I and f⁻¹ = f.
 
 **Example 87.30 (restricting a domain to get an inverse).** f(x) = x² on ℝ is not invertible; the restriction to [0, ∞) is, with inverse √x. The restriction to (−∞, 0] has inverse −√x.
 
 **Theorem 4.** If f: A → B and g: B → C are bijections then g∘f is a bijection and **(g∘f)⁻¹ = f⁻¹∘g⁻¹** (socks-and-shoes: undo the last step first).
 *Proof.* (f⁻¹∘g⁻¹)∘(g∘f) = f⁻¹∘(g⁻¹∘g)∘f = f⁻¹∘f = I_A and similarly on the other side. ∎
 
-**Example 87.31.** f(x) = 2x + 3 and g(x) = x³ on ℝ. (g∘f)(x) = (2x + 3)³, so (g∘f)⁻¹(y) = (∛y − 3)/2. And f⁻¹(g⁻¹(y)) = (∛y − 3)/2 ✓.
+**Example 87.31.** f(x) = 2x + 3 and g(x) = x³ on ℝ.
+
+- (g∘f)(x) = (2x + 3)³, so (g∘f)⁻¹(y) = (∛y − 3)/2.
+- Compare: f⁻¹(g⁻¹(y)) = (∛y − 3)/2 ✓.
 
 ---
 
@@ -196,11 +243,23 @@ Let * be a binary operation on A. It is
 
 **Theorem.** The identity, if it exists, is unique: if e and e′ are identities, e = e * e′ = e′. In an associative operation the inverse of an element is unique.
 
-**Example 87.32.** On ℤ, a * b = a − b. Not commutative (3 − 5 ≠ 5 − 3), not associative ((8 − 3) − 2 = 3 but 8 − (3 − 2) = 7). There is a right identity 0 (a − 0 = a) but 0 − a ≠ a, so no two-sided identity.
+**Example 87.32.** On ℤ, a * b = a − b. Not commutative (3 − 5 ≠ 5 − 3), not associative ((8 − 3) − 2 = 3 but 8 − (3 − 2) = 7).
 
-**Example 87.33.** On ℝ, a * b = a + b + ab. Commutative ✓. Associative: (a * b) * c = a + b + ab + c + (a + b + ab)c = a + b + c + ab + ac + bc + abc, and a * (b * c) gives the same ✓. Identity: a * e = a + e + ae = a ⇒ e(1 + a) = 0 ⇒ e = 0. Inverse of a ≠ −1: a * b = 0 ⇒ b = −a/(1 + a). (Check a = 2, b = −2/3: 2 − 2/3 − 4/3 = 0 ✓.) Indeed 1 + a * b = (1 + a)(1 + b), which explains everything.
+- There is a right identity 0 (a − 0 = a) but 0 − a ≠ a, so no two-sided identity.
 
-**Example 87.34.** On ℝ⁺ (positive reals), a * b = ab/4. Commutative and associative ((ab/4)c/4 = abc/16 = a(bc/4)/4). Identity e: ae/4 = a ⇒ e = 4. Inverse of a: ab/4 = 4 ⇒ b = 16/a; the inverse of 2 is 8 (2·8/4 = 4 ✓).
+**Example 87.33.** On ℝ, a * b = a + b + ab.
+
+- Commutative ✓.
+- Associative: (a * b) * c = a + b + ab + c + (a + b + ab)c = a + b + c + ab + ac + bc + abc, and a * (b * c) gives the same ✓.
+- Identity: a * e = a + e + ae = a ⇒ e(1 + a) = 0 ⇒ e = 0.
+- Inverse of a ≠ −1: a * b = 0 ⇒ b = −a/(1 + a).
+- Check with a = 2, b = −2/3: 2 − 2/3 − 4/3 = 0 ✓. Indeed 1 + a * b = (1 + a)(1 + b), which explains everything.
+
+**Example 87.34.** On ℝ⁺ (positive reals), a * b = ab/4.
+
+- Commutative and associative ((ab/4)c/4 = abc/16 = a(bc/4)/4).
+- Identity e: ae/4 = a ⇒ e = 4.
+- Inverse of a: ab/4 = 4 ⇒ b = 16/a, so the inverse of 2 is 8 (2·8/4 = 4 ✓).
 
 **Example 87.35 (operation tables).** On ℤ₄ = {0, 1, 2, 3} define a ⊕ b as the remainder of a + b upon division by 4.
 
@@ -213,9 +272,14 @@ Let * be a binary operation on A. It is
 
 The table is symmetric about the main diagonal (commutative). The identity is 0 (its row and column repeat the headings). Every element has an inverse: 0 ↔ 0, 1 ↔ 3, 2 ↔ 2. In multiplication mod n, a has an inverse exactly when gcd(a, n) = 1: the invertible elements of ℤ₆ are {1, 5} and of ℤ₁₂ are {1, 5, 7, 11}; mod 7 every nonzero element is invertible (3 · 5 = 15 ≡ 1).
 
-**Example 87.36 (counting).** A set with n elements has n^(n²) binary operations (fill each cell of the n × n table with one of n values) and n^(n(n+1)/2) commutative ones (fill only the cells on or above the diagonal). For n = 2: 16 operations, 8 commutative. For n = 3: 19683 and 729.
+**Example 87.36 (counting).** A set with n elements has n^(n²) binary operations (fill each cell of the n × n table with one of n values) and n^(n(n+1)/2) commutative ones (fill only the cells on or above the diagonal).
 
-**Example 87.37 (min as an operation).** On ℕ, a * b = min(a, b). Commutative, associative, no identity in ℕ (there is no largest element), idempotent (a * a = a).
+- For n = 2: 16 operations, 8 commutative.
+- For n = 3: 19683 and 729.
+
+**Example 87.37 (min as an operation).** On ℕ, a * b = min(a, b).
+
+- Commutative, associative, no identity in ℕ (there is no largest element), idempotent (a * a = a).
 
 ---
 

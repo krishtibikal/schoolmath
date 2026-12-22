@@ -140,7 +140,11 @@ SA = 36 + 4 × (½ × 6 × 4) = 36 + 48 = **84 square units**.
 Painted area = top 4 × 3 = 12, plus front and back 2 × (4 × 2) = 16, plus two sides 2 × (3 × 2) = 12. Total = 12 + 16 + 12 = 40 m².
 Paint needed = 40 ÷ 6 ≈ 6.67 L → buy **7 liters** (round up, since you cannot buy part of what you need).
 
-**Example 11.13 (volume vs. area).** A garden bed is 3 m by 2 m and is filled with soil 0.25 m deep. Volume = 3 × 2 × 0.25 = **1.5 m³** of soil. The top surface to be covered with mulch has area 3 × 2 = **6 m²**. Different questions need different measures.
+**Example 11.13 (volume vs. area).** A garden bed is 3 m by 2 m and is filled with soil 0.25 m deep.
+
+- Volume = 3 × 2 × 0.25 = **1.5 m³** of soil
+- The top surface to be covered with mulch has area 3 × 2 = **6 m²**
+- Different questions need different measures.
 
 ---
 
@@ -183,7 +187,11 @@ Count full squares, and combine partial squares into halves.
 
 **Example 11.17.** A right triangle with legs 6 cm and 4 cm is half of a 6 × 4 rectangle, so its area is ½ × 24 = **12 cm²**. Counting squares gives the same answer (counting a half for each partly covered square).
 
-**Example 11.18 (path).** A garden is 20 m by 15 m (area 300 m²). A 2 m wide path runs *around the outside*. The outer rectangle is (20 + 4) by (15 + 4) = 24 m by 19 m = 456 m². Area of path = 456 − 300 = **156 m²**. (Walk-around paths add the width twice to each dimension.)
+**Example 11.18 (path).** A garden is 20 m by 15 m (area 300 m²). A 2 m wide path runs *around the outside*.
+
+- The outer rectangle is (20 + 4) by (15 + 4) = 24 m by 19 m = 456 m²
+- Area of path = 456 − 300 = **156 m²**
+- (Walk-around paths add the width twice to each dimension.)
 
 ### Units and conversions
 Length units step by 10, 100, 1000. Area units step by the *square* of those factors.
@@ -214,7 +222,10 @@ A **cuboid** has 6 rectangular faces (3 pairs of equal faces); a **cube** is a c
 
 **Example 11.21.** A cube has edge 6 cm: V = 216 cm³ and SA = 6 × 36 = 216 cm². The numbers match by coincidence (the units differ: cm³ versus cm²).
 
-**Example 11.22.** A tank is 2 m long, 1.5 m wide and 1 m deep. Its capacity is 2 × 1.5 × 1 = 3 m³ = **3000 litres**. Filled to a depth of 0.8 m it holds 2 × 1.5 × 0.8 = 2.4 m³ = **2400 litres**.
+**Example 11.22.** A tank is 2 m long, 1.5 m wide and 1 m deep.
+
+- Its capacity is 2 × 1.5 × 1 = 3 m³ = **3000 litres**
+- Filled to a depth of 0.8 m it holds 2 × 1.5 × 0.8 = 2.4 m³ = **2400 litres**.
 
 **Example 11.23 (open box).** A box with no lid is 10 cm by 8 cm by 5 cm. Surface area = base + four walls = 80 + 2(10 + 8)(5) = 80 + 180 = **260 cm²**.
 

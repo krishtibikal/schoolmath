@@ -74,7 +74,11 @@ For r = (x, y, z): l = x/|r|, m = y/|r|, n = z/|r|, so **r̂ = (l, m, n)** and t
 Any numbers a, b, c proportional to l, m, n are **direction ratios**, and l = a/√(a² + b² + c²), etc. (up to a common sign). Reversing the direction changes the signs of all three.
 
 **Example 94.4.** Find the direction cosines of the line through (1,2,3) and (3,−1,9).
-*Solution.* Direction ratios (2, −3, 6); magnitude √(4 + 9 + 36) = 7. Direction cosines **(2/7, −3/7, 6/7)**; check 4/49 + 9/49 + 36/49 = 1 ✓.
+*Solution.*
+
+- Direction ratios: (2, −3, 6), with magnitude √(4 + 9 + 36) = 7.
+- Direction cosines: **(2/7, −3/7, 6/7)**.
+- Check: 4/49 + 9/49 + 36/49 = 1 ✓.
 
 **Example 94.5.** A vector makes equal angles with the three axes. Find those angles.
 *Solution.* l = m = n and 3l² = 1, so l = ±1/√3 and α = arccos(1/√3) ≈ **54.74°** (or 125.26° for the opposite direction).
@@ -118,7 +122,9 @@ In coordinates, for A(x₁,y₁,z₁), B(x₂,y₂,z₂): internal division give
 **Example 94.9.** Show that A(1,2,3), B(3,4,5), C(5,6,7) are collinear, and find the ratio in which B divides AC.
 *Solution.* AB = (2,2,2) and BC = (2,2,2), so AB = BC: collinear, and B is the midpoint (ratio 1 : 1).
 
-**Example 94.10 (centroid).** The centroid G of the triangle with position vectors a, b, c is (a + b + c)/3, because the median from A meets BC at its midpoint M = (b + c)/2, and G divides AM in 2 : 1: (1·a + 2·M)/3 = (a + b + c)/3 ✓.
+**Example 94.10 (centroid).** The centroid G of the triangle with position vectors a, b, c is (a + b + c)/3, because the median from A meets BC at its midpoint M = (b + c)/2, and G divides AM in 2 : 1.
+
+- Section formula: (1·a + 2·M)/3 = (a + b + c)/3 ✓. = (a + b + c)/3 ✓.
 
 ---
 
@@ -146,15 +152,27 @@ The **scalar projection** of a on b is **(a · b)/|b|** = |a| cos θ, and the **
 A constant force F moves a body through displacement d: **W = F · d**.
 
 **Example 94.11.** a = (1, 2, 3), b = (3, −1, 2). Find a · b, the angle between them, and the projection of a on b.
-*Solution.* a · b = 3 − 2 + 6 = 7. |a| = |b| = √14. cos θ = 7/14 = 1/2, so **θ = 60°**. Scalar projection = 7/√14 = **√14/2**. Vector projection = (7/14)b = **(3/2, −1/2, 1)**.
+*Solution.*
+
+- a · b = 3 − 2 + 6 = 7.
+- |a| = |b| = √14.
+- cos θ = 7/14 = 1/2, so **θ = 60°**.
+- Scalar projection = 7/√14 = **√14/2**.
+- Vector projection = (7/14)b = **(3/2, −1/2, 1)**.
 
 **Example 94.12.** Find λ so that a = 2i + λj + k and b = i − 2j + 3k are perpendicular.
 *Solution.* 2 − 2λ + 3 = 0, so **λ = 5/2**.
 
 **Example 94.13.** |a| = 3, |b| = 4 and the angle between them is 60°. Find a · b, |a + b| and |a − b|.
-*Solution.* a · b = 3·4·½ = 6. |a + b|² = 9 + 16 + 2·6 = 37, so |a + b| = **√37**. |a − b|² = 9 + 16 − 12 = 13, so |a − b| = **√13**.
+*Solution.*
 
-**Example 94.14 (work).** Force F = 2i + 3j − k moves a body from A to B with displacement d = 3i − 2j + 4k. Then W = 6 − 6 − 4 = **−4** units: the force does negative work (it opposes the motion on balance).
+- a · b = 3·4·½ = 6.
+- |a + b|² = 9 + 16 + 2·6 = 37, so |a + b| = **√37**.
+- |a − b|² = 9 + 16 − 12 = 13, so |a − b| = **√13**.
+
+**Example 94.14 (work).** Force F = 2i + 3j − k moves a body from A to B with displacement d = 3i − 2j + 4k.
+
+- Then W = 6 − 6 − 4 = **−4** units: the force does negative work (it opposes the motion on balance).
 
 **Example 94.15.** Show that if |a| = |b| then a + b and a − b are perpendicular.
 *Proof.* (a + b) · (a − b) = |a|² − |b|² = 0. ∎ (Geometrically: the diagonals of a rhombus are perpendicular.)
@@ -186,11 +204,23 @@ where n̂ is the unit vector perpendicular to both a and b, directed by the **ri
 The cross product exists only in three dimensions (in this form).
 
 **Example 94.16.** For a = (1,2,3), b = (3,−1,2) find a × b, the area of the parallelogram and a unit vector perpendicular to both.
-*Solution.* a × b = (2·2 − 3·(−1), −(1·2 − 3·3), 1·(−1) − 2·3) = **(7, 7, −7)**. |a × b| = 7√3, the area. Unit vector **±(1, 1, −1)/√3**. Check Lagrange: 147 + 49 = 196 = 14·14 ✓.
+*Solution.*
 
-**Example 94.17 (area of a triangle).** A(1,1,2), B(2,3,5), C(1,5,5). Then AB = (1,2,3), AC = (0,4,3); AB × AC = (2·3 − 3·4, −(1·3 − 0), 1·4 − 0) = (−6, −3, 4). |AB × AC| = √61. Area = **√61/2** square units.
+- a × b = (2·2 − 3·(−1), −(1·2 − 3·3), 1·(−1) − 2·3) = **(7, 7, −7)**.
+- |a × b| = 7√3, the area.
+- Unit vector **±(1, 1, −1)/√3**.
+- Check Lagrange: 147 + 49 = 196 = 14·14 ✓.
 
-**Example 94.18.** The diagonals of a parallelogram are d₁ = 3i + j − 2k and d₂ = i − 3j + 4k. With sides a, b: d₁ = a + b, d₂ = b − a (or similar), so a × b = ½(d₁ × d₂). Here d₁ × d₂ = (−2, −14, −10), so the area = ½|d₁ × d₂| = ½·√300 = **5√3**.
+**Example 94.17 (area of a triangle).** A(1,1,2), B(2,3,5), C(1,5,5).
+
+- Then AB = (1,2,3), AC = (0,4,3); AB × AC = (2·3 − 3·4, −(1·3 − 0), 1·4 − 0) = (−6, −3, 4).
+- |AB × AC| = √61.
+- Area = **√61/2** square units.
+
+**Example 94.18.** The diagonals of a parallelogram are d₁ = 3i + j − 2k and d₂ = i − 3j + 4k.
+
+- With sides a, b: d₁ = a + b, d₂ = b − a (or similar), so a × b = ½(d₁ × d₂).
+- Here d₁ × d₂ = (−2, −14, −10), so the area = ½|d₁ × d₂| = ½·√300 = **5√3**.
 
 **Example 94.19.** Find |a × b| if |a| = 2, |b| = 3 and a · b = 4. Using Lagrange: |a × b|² = 36 − 16 = 20, so |a × b| = **2√5**.
 

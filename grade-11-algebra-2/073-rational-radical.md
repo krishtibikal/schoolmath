@@ -77,7 +77,10 @@ Multiply both sides by the LCD to clear fractions, solve, then **check** every a
 
 **Example 73.7.** 2/x + 1/3 = 1. Multiply by 3x: 6 + x = 3x → x = **3**. Check: 2/3 + 1/3 = 1 ✓.
 
-**Example 73.8 — No solution.** x/(x − 3) = 3/(x − 3) + 2. Multiply by (x − 3): x = 3 + 2(x − 3) → x = 3. But x = 3 makes a denominator 0, so it is **extraneous**: **no solution**.
+**Example 73.8 — No solution.** x/(x − 3) = 3/(x − 3) + 2.
+
+- Multiply by (x − 3): x = 3 + 2(x − 3) → x = 3.
+- But x = 3 makes a denominator 0, so it is **extraneous**: **no solution**.
 
 **Example 73.9.** x/(x + 2) + 3/(x − 1) = 5/((x + 2)(x − 1)). Multiply by the LCD: x(x − 1) + 3(x + 2) = 5 → x² + 2x + 1 = 0 → **x = −1** (valid).
 
@@ -135,11 +138,19 @@ The function y = √(x − h) + k is y = √x shifted: domain x ≥ h, range y �
 
 **Example 73.14.** √(2x + 1) = 5 → 2x + 1 = 25 → **x = 12** ✓.
 
-**Example 73.15 — Extraneous.** √(x + 6) = x. Squaring: x + 6 = x² → x² − x − 6 = 0 → x = 3 or −2. Check x = 3: √9 = 3 ✓. x = −2: √4 = 2 ≠ −2 ✗. Only **x = 3**.
+**Example 73.15 — Extraneous.** √(x + 6) = x.
+
+- Squaring: x + 6 = x² → x² − x − 6 = 0 → x = 3 or −2.
+- Check x = 3: √9 = 3 ✓.
+- x = −2: √4 = 2 ≠ −2 ✗.
+- Only **x = 3**.
 
 ![Extraneous solution](assets/ch073-extraneous.svg)
 
-**Example 73.16 — Two radicals.** √(x + 5) + √x = 5. Isolate: √(x + 5) = 5 − √x → x + 5 = 25 − 10√x + x → 10√x = 20 → √x = 2 → x = **4**. Check: 3 + 2 = 5 ✓.
+**Example 73.16 — Two radicals.** √(x + 5) + √x = 5.
+
+- Isolate: √(x + 5) = 5 − √x → x + 5 = 25 − 10√x + x → 10√x = 20 → √x = 2 → x = **4**.
+- Check: 3 + 2 = 5 ✓.
 
 **Example 73.17 — Modeling.** A pendulum has period T = 2π√(L/9.8). For L = 2.45 m: T = 2π√0.25 = π ≈ **3.14 s**.
 

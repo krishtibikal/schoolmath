@@ -20,12 +20,18 @@ By the end of this chapter you will be able to:
 ## 98.1 The Idea of a Limit
 **lim x→a f(x) = L** means: f(x) gets as close to L as we like by taking x close enough to a (but x ≠ a). The value f(a) itself, or whether it exists, does not matter.
 
-**Example 98.1.** f(x) = (x² − 4)/(x − 2) is undefined at x = 2. For x ≠ 2, factor: (x − 2)(x + 2)/(x − 2) = x + 2. So f has the graph of y = x + 2 with a **hole** at (2, 4), and lim x→2 f(x) = **4**.
+**Example 98.1.** f(x) = (x² − 4)/(x − 2) is undefined at x = 2.
+
+- For x ≠ 2, factor: (x − 2)(x + 2)/(x − 2) = x + 2.
+- So f has the graph of y = x + 2 with a **hole** at (2, 4), and lim x→2 f(x) = **4**.
 
 ![A limit at a hole](assets/ch098-hole.svg)
 
 ### Numerical estimates
-**Example 98.2.** Estimate lim x→0 (sin x)/x (x in radians). Evaluate at x = ±0.1, ±0.01, ±0.001: the values are 0.998334, 0.999983, 0.9999998. They approach **1** from both sides.
+**Example 98.2.** Estimate lim x→0 (sin x)/x (x in radians).
+
+- Evaluate at x = ±0.1, ±0.01, ±0.001: the values are 0.998334, 0.999983, 0.9999998.
+- They approach **1** from both sides.
 
 ![Table of values](assets/ch098-table.svg)
 
@@ -38,7 +44,11 @@ lim x→a f(x) = L means: **for every ε > 0 there is a δ > 0 such that 0 < |x 
 
 **Example 98.3.** Prove lim x→3 (2x − 1) = 5. |(2x − 1) − 5| = 2|x − 3| < ε whenever |x − 3| < ε/2, so **δ = ε/2** works.
 
-**Example 98.4.** Prove lim x→2 x² = 4. |x² − 4| = |x − 2||x + 2|. If |x − 2| < 1 then 1 < x < 3 and |x + 2| < 5, so |x² − 4| < 5|x − 2|. Choose **δ = min(1, ε/5)**.
+**Example 98.4.** Prove lim x→2 x² = 4.
+
+- |x² − 4| = |x − 2||x + 2|.
+- If |x − 2| < 1 then 1 < x < 3 and |x + 2| < 5, so |x² − 4| < 5|x − 2|.
+- Choose **δ = min(1, ε/5)**.
 
 ---
 
@@ -79,7 +89,9 @@ Example 98.14: lim x→0 (tan 3x)/(sin 5x) = (3/5)·(1/cos 0) = **3/5**.
 
 ![The squeeze](assets/ch098-squeeze.svg)
 
-**Example 98.15 (x sin(1/x)).** −|x| ≤ x sin(1/x) ≤ |x| and both bounds → 0, so lim x→0 x sin(1/x) = **0**. (Without the factor x the limit of sin(1/x) does not exist: it oscillates between −1 and 1 infinitely often.)
+**Example 98.15 (x sin(1/x)).** −|x| ≤ x sin(1/x) ≤ |x| and both bounds → 0, so lim x→0 x sin(1/x) = **0**.
+
+- (Without the factor x the limit of sin(1/x) does not exist: it oscillates between −1 and 1 infinitely often.)
 
 **Proof that lim x→0 (sin x)/x = 1.** For 0 < x < π/2, compare areas in the unit circle: triangle OAP < sector OAP < triangle OAT, i.e.
 ½ sin x < ½ x < ½ tan x.
@@ -113,11 +125,20 @@ Numerical evidence: (e^0.001 − 1)/0.001 = 1.0005; ln(1.001)/0.001 = 0.9995; (2
 ## 98.6 One-Sided Limits
 lim x→a⁻ is the limit from the left; lim x→a⁺ from the right. The two-sided limit exists **only if both one-sided limits exist and are equal**.
 
-**Example 98.19.** f(x) = x + 1 for x < 2; f(x) = 6 − x for x ≥ 2. Left limit: 3. Right limit: 4. Since 3 ≠ 4, lim x→2 f(x) **does not exist** (a **jump**).
+**Example 98.19.** f(x) = x + 1 for x < 2; f(x) = 6 − x for x ≥ 2.
+
+- Left limit: 3.
+- Right limit: 4.
+- Since 3 ≠ 4, lim x→2 f(x) **does not exist** (a **jump**).
 
 ![Jump discontinuity](assets/ch098-jump.svg)
 
-**Example 98.20 (parking fees).** A garage charges $5 for the first hour (or part) and $3 for each additional hour (or part). Then C(t) = 5 for 0 < t ≤ 1 and 8 for 1 < t ≤ 2. As t → 1⁻, C → 5; as t → 1⁺, C → 8. The limit at t = 1 does not exist.
+**Example 98.20 (parking fees).** A garage charges $5 for the first hour (or part) and $3 for each additional hour (or part).
+
+- Piecewise: C(t) = 5 for 0 < t ≤ 1 and 8 for 1 < t ≤ 2.
+- Left limit: as t → 1⁻, C → 5.
+- Right limit: as t → 1⁺, C → 8.
+- The limit at t = 1 does not exist.
 
 **Example 98.21 (absolute value).** lim x→0 |x|/x: from the right |x|/x = 1, from the left −1. The limit **does not exist**.
 
@@ -131,7 +152,10 @@ f is **continuous at a** if (1) f(a) is defined, (2) lim x→a f(x) exists, and 
 
 Polynomials, sines, cosines, exponentials are continuous everywhere; rational functions are continuous except where the denominator is 0. Sums, products, quotients (denominator ≠ 0) and **compositions** of continuous functions are continuous.
 
-**Example 98.22.** Find k so f(x) = x² + k (x < 2), f(x) = 3x − 1 (x ≥ 2) is continuous. Left limit 4 + k; f(2) = 5. Need 4 + k = 5, so **k = 1**.
+**Example 98.22.** Find k so f(x) = x² + k (x < 2), f(x) = 3x − 1 (x ≥ 2) is continuous.
+
+- Left limit 4 + k; f(2) = 5.
+- Need 4 + k = 5, so **k = 1**.
 
 **Example 98.23 (removing a hole).** f(x) = (x² − 9)/(x − 3) for x ≠ 3. Define f(3) = 6 to make f continuous: lim x→3 (x + 3) = 6.
 
@@ -141,7 +165,10 @@ Polynomials, sines, cosines, exponentials are continuous everywhere; rational fu
 
 ![The Intermediate Value Theorem](assets/ch098-ivt.svg)
 
-**Example 98.25.** f(x) = x³ + x − 1: f(0) = −1 < 0 < f(1) = 1, so there is a root in (0, 1). Since f(0.5) = −0.375 < 0, the root is in (0.5, 1). Bisection narrows it to **≈ 0.6823**.
+**Example 98.25.** f(x) = x³ + x − 1: f(0) = −1 < 0 < f(1) = 1, so there is a root in (0, 1).
+
+- Since f(0.5) = −0.375 < 0, the root is in (0.5, 1).
+- Bisection narrows it to **≈ 0.6823**.
 
 **Example 98.26.** cos x = x has a solution in (0, 1): g(x) = cos x − x has g(0) = 1 > 0 and g(1) = cos 1 − 1 < 0; the root is **≈ 0.7391**.
 

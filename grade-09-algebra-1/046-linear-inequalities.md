@@ -41,7 +41,10 @@ An equation is a statement that two expressions are equal. A **solution** is a v
 - Subtract 5x: x − 7 = 2. Add 7: **x = 9**.
 - Check: 3(17) − 4 = 47 and 5(9) + 2 = 47 ✓.
 
-**Example 46.4 (fractions).** Solve x/2 + x/3 = 10. Multiply every term by the common denominator 6: 3x + 2x = 60 → 5x = 60 → **x = 12**. (Multiplying all terms by the same nonzero number keeps the equation balanced and clears denominators.)
+**Example 46.4 (fractions).** Solve x/2 + x/3 = 10.
+
+- Multiply every term by the common denominator 6: 3x + 2x = 60 → 5x = 60 → **x = 12**
+- (Multiplying all terms by the same nonzero number keeps the equation balanced and clears denominators.)
 
 **Example 46.5 (decimals).** Solve 0.4x + 1.2 = 3.6. Subtract 1.2: 0.4x = 2.4 → **x = 6**.
 
@@ -74,9 +77,14 @@ A **literal equation** has several letters. To solve for one letter, treat the o
 ## 46.3 Writing Equations from Words
 1. Define the variable with units. 2. Translate the words into an equation. 3. Solve. 4. Check in the story.
 
-**Example 46.11.** A phone plan costs $20 per month plus $0.10 per text. A bill was $32. Let t = texts. 20 + 0.10t = 32 → 0.10t = 12 → **t = 120 texts**.
+**Example 46.11.** A phone plan costs $20 per month plus $0.10 per text. A bill was $32.
 
-**Example 46.12 (consecutive integers).** Three consecutive integers sum to 51. Let them be n, n + 1, n + 2: 3n + 3 = 51 → n = 16. The integers are **16, 17, 18**.
+- Let t = texts: 20 + 0.10t = 32 → 0.10t = 12 → **t = 120 texts**
+
+**Example 46.12 (consecutive integers).** Three consecutive integers sum to 51.
+
+- Let them be n, n + 1, n + 2: 3n + 3 = 51 → n = 16
+- The integers are **16, 17, 18**
 
 ---
 
@@ -101,7 +109,11 @@ Solve inequalities exactly like equations, with **one exception**: when you mult
 
 **Example 46.16.** x − 1 < −3 **or** 2x > 6 → x < −2 or x > 3.
 
-**Example 46.17 (constraint).** An amusement park charges $15 entry plus $2.50 per ride. With $40 to spend, 15 + 2.5r ≤ 40 → 2.5r ≤ 25 → r ≤ 10. At most **10 rides**. Since r counts whole rides, the solutions are r = 0, 1, …, 10.
+**Example 46.17 (constraint).** An amusement park charges $15 entry plus $2.50 per ride.
+
+- With $40 to spend, 15 + 2.5r ≤ 40 → 2.5r ≤ 25 → r ≤ 10
+- At most **10 rides**
+- Since r counts whole rides, the solutions are r = 0, 1, …, 10
 
 ---
 
@@ -114,7 +126,12 @@ The **absolute value** |x| is the distance from x to 0, so it is never negative:
 
 **Example 46.18.** |2x + 1| = 7 → 2x + 1 = 7 or 2x + 1 = −7 → **x = 3 or x = −4**.
 
-**Example 46.19 (isolate first).** 2|x − 1| − 3 = 7 → 2|x − 1| = 10 → |x − 1| = 5 → x − 1 = 5 or −5 → **x = 6 or x = −4**.
+**Example 46.19 (isolate first).** 2|x − 1| − 3 = 7.
+
+- Add 3: 2|x − 1| = 10
+- Divide by 2: |x − 1| = 5
+- Split: x − 1 = 5 or −5
+- **x = 6 or x = −4**
 
 **Example 46.20 (no solution).** |x + 2| = −3 has **no solution**, because a distance cannot be negative.
 
@@ -137,7 +154,11 @@ An equation such as x + 2y = 6 has *two* unknowns. A **linear equation in two va
 
 A **solution** is an ordered pair (x, y) that makes the equation true. Unlike a one-variable linear equation (one solution), a two-variable equation has **infinitely many solutions**: pick any x, then solve for y.
 
-**Example 46.24 (which are linear?).** (a) 2x + 3y = 5 is linear. (b) x² + y = 3 is not (x is squared). (c) x = 7 is linear: it is 1·x + 0·y − 7 = 0. (d) xy = 4 is not linear (a product of variables).
+**Example 46.24 (which are linear?).** (a) 2x + 3y = 5 is linear.
+
+- (b) x² + y = 3 is not (x is squared)
+- (c) x = 7 is linear: it is 1·x + 0·y − 7 = 0
+- (d) xy = 4 is not linear (a product of variables)
 
 **Example 46.25 (checking solutions).** Which of (2, −1), (1, 1), (−2, 3) solve 3x + 2y = 4?
 (2, −1): 6 − 2 = 4 ✓. (1, 1): 3 + 2 = 5 ✗. (−2, 3): −6 + 6 = 0 ✗. Only **(2, −1)**.
@@ -159,9 +180,17 @@ Plot the solutions: they all lie on a straight line, and that line is the graph.
 
 ![Solutions of x + 2y = 6 lie on a line](assets/ch046-line-solutions.svg)
 
-**Example 46.28 (a modeling equation).** A notebook costs twice as much as a pen. If a notebook costs $x and a pen costs $y, then x = 2y, i.e. x − 2y = 0. Solutions: (0, 0), (2, 1), (4, 2), (16, 8). The graph passes through the origin; the point (16, 8) says that a $16 notebook goes with an $8 pen. Equations of the form y = mx always pass through the origin.
+**Example 46.28 (a modeling equation).** A notebook costs twice as much as a pen.
 
-**Example 46.29 (temperature).** Fahrenheit and Celsius are related by F = (9/5)C + 32. At C = 0, F = 32; at C = 100, F = 212; at C = −40, F = −40. The scales agree at −40°: set F = C → C = 1.8C + 32 → C = −40.
+- If a notebook costs $x and a pen costs $y, then x = 2y, i.e. x − 2y = 0
+- Solutions: (0, 0), (2, 1), (4, 2), (16, 8)
+- The graph passes through the origin; the point (16, 8) says that a $16 notebook goes with an $8 pen
+- Equations of the form y = mx always pass through the origin
+
+**Example 46.29 (temperature).** Fahrenheit and Celsius are related by F = (9/5)C + 32.
+
+- At C = 0, F = 32; at C = 100, F = 212; at C = −40, F = −40
+- The scales agree at −40°: set F = C → C = 1.8C + 32 → C = −40
 
 ### Lines parallel to the axes
 Consider y = −2, written 0·x + 1·y + 2 = 0. Every point with ordinate −2, whatever its x, is a solution: (−5, −2), (0, −2), (3, −2). These points form a horizontal line. Similarly x = 3 is the vertical line through all points with abscissa 3.
@@ -177,20 +206,37 @@ Consider y = −2, written 0·x + 1·y + 2 = 0. Every point with ordinate −2, 
 
 *Careful:* in the plane, x = 3 is a **line**; on the number line, x = 3 is one **point**. The context (one variable or two) decides.
 
-**Example 46.30.** The line parallel to the x-axis through (3, −4) is y = −4. The line parallel to the y-axis through (3, −4) is x = 3. The two lines meet at (3, −4).
+**Example 46.30.** The line parallel to the x-axis through (3, −4) is y = −4.
 
-**Example 46.31 (area from a graph).** Find the area of the triangle bounded by the axes and 3x + 4y = 12. Intercepts: x = 0 → y = 3; y = 0 → x = 4. The right triangle has legs 4 and 3, so area = ½ · 4 · 3 = **6**.
+- The line parallel to the y-axis through (3, −4) is x = 3
+- The two lines meet at (3, −4)
+
+**Example 46.31 (area from a graph).** Find the area of the triangle bounded by the axes and 3x + 4y = 12.
+
+- Intercepts: x = 0 → y = 3; y = 0 → x = 4
+- The right triangle has legs 4 and 3, so area = ½ · 4 · 3 = **6**
 
 ---
 
 ## 46.7 Equations Reducible to Linear Form
 An equation with the unknown in a denominator is not linear yet, but multiplying by the denominators (cross-multiplying) turns it into a linear equation.
 
-**Example 46.32.** Solve (2x − 1)/(x + 3) = 3/4. Cross-multiply, 4(2x − 1) = 3(x + 3) → 8x − 4 = 3x + 9 → 5x = 13 → x = 13/5. Check: (26/5 − 1)/(13/5 + 3) = (21/5)/(28/5) = 3/4 ✓.
+**Example 46.32.** Solve (2x − 1)/(x + 3) = 3/4.
 
-**Example 46.33.** Solve 3/(x − 1) = 2/(x + 2). Then 3(x + 2) = 2(x − 1) → 3x + 6 = 2x − 2 → **x = −8**. Check: 3/(−9) = −1/3 and 2/(−6) = −1/3 ✓. *Remember the restrictions* x ≠ 1 and x ≠ −2 (a solution that makes a denominator 0 would be extraneous).
+- Cross-multiply, 4(2x − 1) = 3(x + 3) → 8x − 4 = 3x + 9 → 5x = 13 → x = 13/5
+- Check: (26/5 − 1)/(13/5 + 3) = (21/5)/(28/5) = 3/4 ✓
 
-**Example 46.34 (age problem).** A father is three times as old as his son. In 12 years he will be twice as old. Let the son's age be x: 3x + 12 = 2(x + 12) → 3x + 12 = 2x + 24 → x = 12. Son **12**, father **36**. Check: in 12 years 48 = 2 · 24 ✓.
+**Example 46.33.** Solve 3/(x − 1) = 2/(x + 2).
+
+- Then 3(x + 2) = 2(x − 1) → 3x + 6 = 2x − 2 → **x = −8**
+- Check: 3/(−9) = −1/3 and 2/(−6) = −1/3 ✓
+- *Remember the restrictions* x ≠ 1 and x ≠ −2 (a solution that makes a denominator 0 would be extraneous)
+
+**Example 46.34 (age problem).** A father is three times as old as his son. In 12 years he will be twice as old.
+
+- Let the son's age be x: 3x + 12 = 2(x + 12) → 3x + 12 = 2x + 24 → x = 12
+- Son **12**, father **36**
+- Check: in 12 years 48 = 2 · 24 ✓
 
 **Example 46.35 (consecutive numbers).** The sum of three consecutive integers is 96. With n − 1, n, n + 1: 3n = 96 → n = 32, so the integers are **31, 32, 33**.
 

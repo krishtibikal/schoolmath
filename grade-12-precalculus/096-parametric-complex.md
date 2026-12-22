@@ -19,11 +19,16 @@ By the end of this chapter you will be able to:
 ## 96.1 Parametric Equations
 Instead of y as a function of x, give both coordinates as functions of a **parameter** t (often time): x = f(t), y = g(t). The curve is traced as t increases, giving it an **orientation**. Parametric equations can describe curves that fail the vertical line test (circles) and carry extra information (speed and direction).
 
-**Example 96.1 (line).** x = 1 + 2t, y = 3 − t. Solve x for t: t = (x − 1)/2. Then y = 3 − (x − 1)/2 = −x/2 + 7/2. A line with slope −1/2, passing through (1, 3) at t = 0.
+**Example 96.1 (line).** x = 1 + 2t, y = 3 − t. Solve x for t: t = (x − 1)/2.
+
+- Then y = 3 − (x − 1)/2 = −x/2 + 7/2.
+- A line with slope −1/2, passing through (1, 3) at t = 0.
 
 **Example 96.2 (parabola).** x = t + 1, y = t². Then t = x − 1 and y = (x − 1)².
 
-**Example 96.3 (ellipse).** x = 3 cos t, y = 2 sin t. Use cos²t + sin²t = 1: (x/3)² + (y/2)² = 1, i.e. x²/9 + y²/4 = 1. The point starts at (3, 0) and moves counterclockwise, completing a loop when t = 2π.
+**Example 96.3 (ellipse).** x = 3 cos t, y = 2 sin t. Use cos²t + sin²t = 1: (x/3)² + (y/2)² = 1, i.e. x²/9 + y²/4 = 1.
+
+- The point starts at (3, 0) and moves counterclockwise, completing a loop when t = 2π.
 
 ![Parametric ellipse](assets/ch096-ellipse.svg)
 
@@ -36,9 +41,15 @@ Instead of y as a function of x, give both coordinates as functions of a **param
 
 **Example 96.4 (circular motion).** x = 5 cos 2t, y = 5 sin 2t has radius 5 and period 2π/2 = π; its speed is radius × angular rate = 5·2 = 10 units per second.
 
-**Example 96.5 (restricting the parameter).** x = cos t, y = sin t for 0 ≤ t ≤ π is only the upper semicircle; the point goes from (1, 0) to (−1, 0). The same curve with t in [0, 2π] is the full circle. Eliminating the parameter loses this information, so always state the range of x and y.
+**Example 96.5 (restricting the parameter).** x = cos t, y = sin t for 0 ≤ t ≤ π is only the upper semicircle; the point goes from (1, 0) to (−1, 0).
 
-**Example 96.6 (a different parametrization).** x = t², y = t⁴ is only the part of y = x² with x ≥ 0. And x = t³, y = t⁶ gives all of y = x². Both eliminate to y = x² but trace different portions.
+- The same curve with t in [0, 2π] is the full circle.
+- Eliminating the parameter loses this information, so always state the range of x and y.
+
+**Example 96.6 (a different parametrization).** x = t², y = t⁴ is only the part of y = x² with x ≥ 0.
+
+- And x = t³, y = t⁶ gives all of y = x².
+- Both eliminate to y = x² but trace different portions.
 
 ### Projectile motion
 **Example 96.7.** A ball is launched with x = 20t, y = 24t − 5t² (meters, seconds).
@@ -49,7 +60,9 @@ Instead of y as a function of x, give both coordinates as functions of a **param
 
 ![Projectile path](assets/ch096-projectile.svg)
 
-**Example 96.8 (launch at an angle).** A ball is thrown at 30 m/s at 40° above the horizontal: x = 30 cos 40° · t, y = 30 sin 40° · t − 4.9t². It lands at T = 2(30 sin 40°)/9.8 ≈ **3.94 s**, range ≈ **90.4 m**, and rises to (30 sin 40°)²/(2·9.8) ≈ **18.97 m**.
+**Example 96.8 (launch at an angle).** A ball is thrown at 30 m/s at 40° above the horizontal: x = 30 cos 40° · t, y = 30 sin 40° · t − 4.9t².
+
+- It lands at T = 2(30 sin 40°)/9.8 ≈ **3.94 s**, range ≈ **90.4 m**, and rises to (30 sin 40°)²/(2·9.8) ≈ **18.97 m**.
 
 ### Two famous curves
 **The cycloid** x = t − sin t, y = 1 − cos t is the path of a point on the rim of a rolling wheel. One arch has width 2π (the circumference), height 2, area 3π (three times the wheel's area) and arc length 8.
@@ -77,9 +90,21 @@ Powers of i cycle with period 4: i¹ = i, i² = −1, i³ = −i, i⁴ = 1.
 
 **Example 96.12.** (2 + 3i)/(4 − i) = (2 + 3i)(4 + i)/17 = (5 + 14i)/17 ≈ **0.294 + 0.824i**.
 
-**Example 96.13 (quadratics).** x² − 4x + 13 = 0 → x = (4 ± √(16 − 52))/2 = (4 ± 6i)/2 = **2 ± 3i**. For ax² + bx + c = 0 the **discriminant** D = b² − 4ac decides: D > 0 two real roots; D = 0 one repeated real root; D < 0 two complex conjugate roots. Complex roots of real polynomials come in conjugate pairs.
+**Example 96.13 (quadratics).** x² − 4x + 13 = 0 → x = (4 ± √(16 − 52))/2 = (4 ± 6i)/2 = **2 ± 3i**.
 
-**Example 96.14 (square root of a complex number).** Find √(3 + 4i). Let (x + yi)² = 3 + 4i: x² − y² = 3 and 2xy = 4. Since |z| = 5, x² + y² = 5, giving x² = 4, y² = 1. With xy > 0: **±(2 + i)**. Check: (2 + i)² = 4 + 4i − 1 = 3 + 4i ✓. Similarly √(−5 + 12i) = ±(2 + 3i) and √(−8 − 6i) = ±(1 − 3i).
+- Discriminant: for ax² + bx + c = 0, D = b² − 4ac decides the roots.
+- D > 0: two real roots.
+- D = 0: one repeated real root.
+- D < 0: two complex conjugate roots.
+- Complex roots of real polynomials come in conjugate pairs.
+
+**Example 96.14 (square root of a complex number).** Find √(3 + 4i).
+
+- Let (x + yi)² = 3 + 4i: x² − y² = 3 and 2xy = 4.
+- Since |z| = 5, x² + y² = 5, giving x² = 4, y² = 1.
+- With xy > 0: **±(2 + i)**.
+- Check: (2 + i)² = 4 + 4i − 1 = 3 + 4i ✓.
+- Similarly √(−5 + 12i) = ±(2 + 3i) and √(−8 − 6i) = ±(1 − 3i).
 
 ### Conjugate rules
 - conj(z + w) = z̄ + w̄ and conj(zw) = z̄ w̄, conj(zⁿ) = (z̄)ⁿ.
@@ -95,7 +120,11 @@ Plot z = a + bi at the point (a, b): the horizontal axis is the **real axis**, t
 
 **Polar form:** z = r(cos θ + i sin θ) = r cis θ, with r = |z|.
 
-**Example 96.15.** |3 + 4i| = 5. For 1 + i: r = √2, θ = 45°, so 1 + i = √2 cis 45°. For −√3 + i: r = 2, in QII, θ = 150°. For 1 − i: r = √2, principal argument −45°.
+**Example 96.15.** |3 + 4i| = 5.
+
+- For 1 + i: r = √2, θ = 45°, so 1 + i = √2 cis 45°.
+- For −√3 + i: r = 2, in QII, θ = 150°.
+- For 1 − i: r = √2, principal argument −45°.
 
 ### Properties of modulus
 - |zw| = |z||w|, |z/w| = |z|/|w|, |zⁿ| = |z|ⁿ, |z̄| = |z|, z z̄ = |z|².
@@ -107,7 +136,10 @@ Plot z = a + bi at the point (a, b): the horizontal axis is the **real axis**, t
 **Distance** between z₁ and z₂ is |z₁ − z₂|. Example: |(2 + 3i) − (5 − i)| = |−3 + 4i| = 5; their midpoint is 3.5 + i.
 
 ### Loci
-**Example 96.17.** |z − 2| = 3 is the circle of radius 3 centered at 2. |z − 1| = |z + i| is the set of points equidistant from 1 and −i: the perpendicular bisector, the line y = −x. Re z = 2 is a vertical line. Arg z = π/4 is a ray.
+**Example 96.17.** |z − 2| = 3 is the circle of radius 3 centered at 2.
+
+- |z − 1| = |z + i| is the set of points equidistant from 1 and −i: the perpendicular bisector, the line y = −x. Re z = 2 is a vertical line.
+- Arg z = π/4 is a ray.
 
 ### Multiplication is rotation and scaling
 If z₁ = r₁ cis θ₁ and z₂ = r₂ cis θ₂, then
@@ -123,7 +155,9 @@ Multiplying by i = cis 90° rotates by 90° counterclockwise: i(3 + i) = −1 + 
 **Example 96.18.** Rotate 2 + i by 60° counterclockwise: multiply by cis 60° = ½ + (√3/2)i.
 (2 + i)(½ + (√3/2)i) = 1 + √3 i + ½ i − (√3/2) = (1 − √3/2) + (√3 + ½)i ≈ **0.134 + 2.232i**.
 
-**Example 96.19 (Euler's formula).** Writing cis θ = e^(iθ) (justified in calculus via power series) turns the product rule into the exponent rule e^(iα)e^(iβ) = e^(i(α+β)). At θ = π: **e^(iπ) + 1 = 0**.
+**Example 96.19 (Euler's formula).** Writing cis θ = e^(iθ) (justified in calculus via power series) turns the product rule into the exponent rule e^(iα)e^(iβ) = e^(i(α+β)).
+
+- At θ = π: **e^(iπ) + 1 = 0**.
 
 **Example 96.20 (powers spiral).** The powers of z = 0.9 cis 30° (r < 1) spiral inward; the powers of 1.1 cis 30° spiral outward, turning 30° each step.
 
@@ -145,7 +179,9 @@ Multiplying by i = cis 90° rotates by 90° counterclockwise: i(3 + i) = −1 + 
 
 spaced 360°/n apart on a circle of radius ⁿ√r.
 
-**Example 96.23.** Cube roots of 1 (r = 1, θ = 0): cis 0° = 1, cis 120° = −½ + (√3/2)i, cis 240° = −½ − (√3/2)i. They form an equilateral triangle on the unit circle.
+**Example 96.23.** Cube roots of 1 (r = 1, θ = 0):
+
+- cis 0° = 1, cis 120° = −½ + (√3/2)i, cis 240° = −½ − (√3/2)i. They form an equilateral triangle on the unit circle.
 
 ![Cube roots of unity](assets/ch096-roots.svg)
 

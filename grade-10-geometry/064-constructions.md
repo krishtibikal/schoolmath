@@ -42,7 +42,10 @@ By the end of this chapter you will be able to:
 
 (An alternative: every point of line UV is equidistant from A and B, the Perpendicular Bisector Theorem of Chapter 57.)
 
-**Example 64.1.** To find the midpoint of a segment of 7.4 cm: construct the perpendicular bisector. The two halves measure 3.7 cm. To drop a perpendicular from an external point P to line ℓ: draw an arc from P cutting ℓ at X, Y, then construct the perpendicular bisector of XY; it passes through P (P is equidistant from X and Y).
+**Example 64.1.** To find the midpoint of a segment of 7.4 cm: construct the perpendicular bisector.
+
+- The two halves measure 3.7 cm.
+- To drop a perpendicular from an external point P to line ℓ: draw an arc from P cutting ℓ at X, Y, then construct the perpendicular bisector of XY; it passes through P (P is equidistant from X and Y).
 
 ---
 
@@ -72,7 +75,12 @@ By the end of this chapter you will be able to:
 | 135° | 90° + 45° |
 | 22½° | bisect 45° |
 
-**Example 64.2.** Construct 75°. On ray OP construct 60° (ray OQ) and 90° (ray OS). The angle QOS is 30°; bisect it with ray OR. Then ∠POR = 60° + 15° = **75°**. For 105° use the 90° ray and the 120° ray (two adjacent 60° angles), and bisect the 30° between them: 90° + 15°.
+**Example 64.2.** Construct 75°.
+
+- On ray OP construct 60° (ray OQ) and 90° (ray OS).
+- The angle QOS is 30°; bisect it with ray OR.
+- Then ∠POR = 60° + 15° = **75°**.
+- For 105° use the 90° ray and the 120° ray (two adjacent 60° angles), and bisect the 30° between them: 90° + 15°.
 
 ---
 

@@ -43,7 +43,10 @@ A conditional and its **contrapositive always have the same truth value**; the c
 
 A **counterexample** is a single case where the hypothesis is true and the conclusion is false. One counterexample disproves a statement; no number of examples can prove it.
 
-**Example 57.2.** Is "If x² = 9, then x = 3" true? Take x = −3: (−3)² = 9 but x ≠ 3. **False**, with counterexample x = −3.
+**Example 57.2.** Is "If x² = 9, then x = 3" true?
+
+- Take x = −3: (−3)² = 9 but x ≠ 3.
+- **False**, with counterexample x = −3.
 
 A **biconditional** "P if and only if Q" means both P → Q and Q → P are true. Definitions are biconditionals: "A figure is a triangle if and only if it is a polygon with exactly three sides."
 
@@ -205,7 +208,9 @@ Some books state several of the facts above in a slightly different order. They 
 **Example 57.12 (the "bent line" problem).** AB ∥ CD, ∠ABE = 35° and ∠ECD = 50°, E lies between the lines. Find ∠BEC.
 Draw EF ∥ AB through E. Then ∠BEF = 35° (alternate angles) and, as EF ∥ CD, ∠FEC = 50°. So ∠BEC = 35° + 50° = **85°**.
 
-**Example 57.13.** The sides AB and AC of △ABC are extended to D and E. If ∠CBD = 110° and ∠BCE = 130°, find ∠A. Each exterior angle forms a linear pair with an interior angle: ∠ABC = 180° − 110° = 70°, ∠ACB = 180° − 130° = 50°, so ∠A = 180° − 70° − 50° = **60°**.
+**Example 57.13.** The sides AB and AC of △ABC are extended to D and E. If ∠CBD = 110° and ∠BCE = 130°, find ∠A.
+
+- Each exterior angle forms a linear pair with an interior angle: ∠ABC = 180° − 110° = 70°, ∠ACB = 180° − 130° = 50°, so ∠A = 180° − 70° − 50° = **60°**.
 
 **Example 57.14.** The bisectors of ∠B and ∠C of △ABC meet at O. Prove ∠BOC = 90° + ½∠A.
 In △BOC, ∠BOC = 180° − ½∠B − ½∠C = 180° − ½(180° − ∠A) = 90° + ½∠A. ∎
@@ -285,7 +290,9 @@ In △BOC, ∠BOC = 180° − ½∠B − ½∠C = 180° − ½(180° − ∠A) =
 ---
 
 ## Answer Key
-1. Converse: if divisible by 3, then divisible by 6 — **false** (9). Inverse: if not divisible by 6, then not divisible by 3 — **false** (9). Contrapositive: if not divisible by 3, then not divisible by 6 — **true**.
+1. Converse: if divisible by 3, then divisible by 6 — **false** (9).
+   - Inverse: if not divisible by 6, then not divisible by 3 — **false** (9).
+   - Contrapositive: if not divisible by 3, then not divisible by 6 — **true**.
 2. x = −5 (since (−5)² = 25 but x ≠ 5).
 3. 5x + 1 = 36, x = 7; AB = 23, BC = 13.
 4. 7x + 15 = 120 → x = 15; ∠AOB = 70°, ∠BOC = 50°.
@@ -296,7 +303,9 @@ In △BOC, ∠BOC = 180° − ½∠B − ½∠C = 180° − ½(180° − ∠A) =
 9. 6x + 12 = 180 → x = 28; 28°, 56°, 96°.
 10. 47° + 68° = 115°.
 11. Statements/Reasons: (1) m∠1 + m∠2 = 180° — Given/definition of supplementary; (2) m∠2 + m∠3 = 180° — same; (3) m∠1 + m∠2 = m∠2 + m∠3 — Substitution/Transitive; (4) m∠1 = m∠3 — Subtraction Property; (5) ∠1 ≅ ∠3 — definition of congruent angles.
-12. Since ℓ ∥ m, ∠4 ≅ ∠8 (Corresponding Angles Postulate). ∠6 and ∠8 form a linear pair, so m∠6 + m∠8 = 180° (Linear Pair Postulate). Substituting m∠4 for m∠8 gives m∠4 + m∠6 = 180°, so ∠4 and ∠6 are supplementary. ∎
+12. Since ℓ ∥ m, ∠4 ≅ ∠8 (Corresponding Angles Postulate).
+   - ∠6 and ∠8 form a linear pair, so m∠6 + m∠8 = 180° (Linear Pair Postulate).
+   - Substituting m∠4 for m∠8 gives m∠4 + m∠6 = 180°, so ∠4 and ∠6 are supplementary. ∎
 13. ∠1 = ∠4 = ∠5 = ∠8 = 110°; ∠2 = ∠3 = ∠6 = ∠7 = 70°.
 14. (12 − 2)(180) = 1800°; regular 15-gon: 13 × 180 / 15 = 156°.
 15. First argument: **valid** (it uses the contrapositive). Second: **invalid** (affirms the converse; the game could be cancelled for another reason).
@@ -311,6 +320,8 @@ In △BOC, ∠BOC = 180° − ½∠B − ½∠C = 180° − ½(180° − ∠A) =
 24. ∠BOC = 90° + ½(70°) = 125°.
 25. See Section 57.8: a common transversal gives ∠1 ≅ ∠2 ≅ ∠3, so ℓ ∥ n by the converse of corresponding angles.
 26. 2k + 3k + 4k = 180 → k = 20; 40°, 60°, 80°.
-27. Let AB = AC, base angles ∠B = ∠C = b. Extend BA to D; the exterior angle ∠DAC = ∠B + ∠C = 2b (exterior angle theorem). Its bisector AE makes ∠DAE = b = ∠ABC, which are corresponding angles for transversal BD, so AE ∥ BC.
+27. Let AB = AC, base angles ∠B = ∠C = b.
+   - Extend BA to D; the exterior angle ∠DAC = ∠B + ∠C = 2b (exterior angle theorem).
+   - Its bisector AE makes ∠DAE = b = ∠ABC, which are corresponding angles for transversal BD, so AE ∥ BC.
 28. ∠ACD = ∠A + ∠B (exterior angle). ∠ECD = ½∠ACD, ∠EBC = ½∠B. In △EBC the exterior angle ∠ECD = ∠EBC + ∠BEC, so ∠BEC = ½(∠A + ∠B) − ½∠B = ½∠A.
 29. 360 / 24 = 15 sides; sum = 13 × 180° = 2340°.

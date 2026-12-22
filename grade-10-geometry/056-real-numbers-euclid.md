@@ -145,7 +145,7 @@ The trees may be drawn in different ways, but the prime leaves are always the sa
 ## 56.5 HCF and LCM by Prime Factorisation
 
 Write each number as a product of primes. Then
-- **HCF** = product of each *common* prime taken to the **smallest** power it has in any of the numbers;
+- **HCF** = product of each *common* prime taken to the **smallest** power it has in any of the numbers.
 - **LCM** = product of *every* prime that appears taken to the **greatest** power.
 
 ![HCF and LCM from a Venn diagram of prime factors](assets/ch056-hcf-lcm-venn.svg)
@@ -169,7 +169,10 @@ The product is 9 × 360 = 3240, so the other number is 3240 ÷ 45 = **72**. (Che
 **Example 56.22 (a meeting problem).** Two friends jog around a circular track, one in 18 minutes and the other in 12 minutes. If they start together, when do they next meet at the start?
 LCM(18, 12) = 36. They meet again after **36 minutes**.
 
-**Example 56.23 (bells).** Three bells ring every 8, 12 and 15 minutes. LCM(8, 12, 15) = 2³ × 3 × 5 = 120. So after **120 minutes (2 hours)** they ring together.
+**Example 56.23 (bells).** Three bells ring every 8, 12 and 15 minutes.
+
+- LCM(8, 12, 15) = 2³ × 3 × 5 = 120.
+- So after **120 minutes (2 hours)** they ring together.
 
 **Example 56.24 (square tiles).** A courtyard 18 m 72 cm by 13 m 20 cm is to be paved with identical square tiles, as large as possible. Find the tile size and the number of tiles.
 Convert: 1872 cm and 1320 cm. HCF(1872, 1320) = 24 (1872 = 1320 + 552; 1320 = 552 × 2 + 216; 552 = 216 × 2 + 120; 216 = 120 + 96; 120 = 96 + 24; 96 = 24 × 4). Tile side = **24 cm**. Number of tiles = (1872 ÷ 24) × (1320 ÷ 24) = 78 × 55 = **4290**.
@@ -198,13 +201,18 @@ Now p and q have the common factor 2, contradicting the assumption that they hav
 Suppose 3 + 2√5 = a/b with integers a, b (b ≠ 0). Then 2√5 = a/b − 3 = (a − 3b)/b, so √5 = (a − 3b)/(2b). The right side is a ratio of integers, so √5 would be rational. But √5 is irrational (as in Theorem C). Contradiction, so 3 + 2√5 is irrational. ∎
 
 **General facts** (all proved by the same pattern):
-- rational + irrational is irrational; rational − irrational is irrational;
-- (non-zero rational) × irrational is irrational; (non-zero rational) ÷ irrational is irrational.
+- Rational + irrational is irrational; rational − irrational is irrational.
+- (Non-zero rational) × irrational is irrational; (non-zero rational) ÷ irrational is irrational.
 - The sum, difference, product or quotient of **two irrationals can be rational**: √2 + (−√2) = 0; (√3)(√3) = 3; (√5 + 2) − √5 = 2.
 
-**Example 56.26.** Prove that 5 − √3 is irrational. If 5 − √3 = r (rational), then √3 = 5 − r would be rational. Contradiction. ∎
+**Example 56.26.** Prove that 5 − √3 is irrational.
 
-**Example 56.27.** Prove that 1/√2 is irrational. If 1/√2 = r (rational, non-zero) then √2 = 1/r is rational. Contradiction. ∎ (Note 1/√2 = √2/2.)
+- Suppose 5 − √3 = r is rational: then √3 = 5 − r would be rational, a contradiction. ∎
+
+**Example 56.27.** Prove that 1/√2 is irrational.
+
+- Suppose 1/√2 = r is rational (non-zero): then √2 = 1/r is rational, a contradiction. ∎
+- Note: 1/√2 = √2/2.
 
 **Example 56.28.** Prove that √2 + √3 is irrational.
 Suppose √2 + √3 = r is rational. Then √3 = r − √2. Squaring: 3 = r² − 2r√2 + 2, so √2 = (r² − 1)/(2r), a rational number. Contradiction (r ≠ 0 since √2 + √3 > 0). ∎
@@ -221,8 +229,8 @@ Suppose √2 + √3 = r is rational. Then √3 = r − √2. Squaring: 3 = r² �
 ## 56.7 Decimal Expansions of Rational Numbers
 
 **Theorem.** Let x = p/q be a rational number in **lowest terms** (p, q co-prime), q > 0. Then
-- if the prime factorisation of q is **2ᵐ × 5ⁿ** (no other primes), the decimal expansion of x **terminates**;
-- if q has any other prime factor, the expansion is **non-terminating and repeating**.
+- **Terminating:** if the prime factorisation of q is **2ᵐ × 5ⁿ** (no other primes), the decimal expansion of x **terminates**.
+- **Non-terminating and repeating:** if q has any other prime factor, the expansion is **non-terminating and repeating**.
 
 ![Deciding whether a fraction terminates](assets/ch056-decimal-flow.svg)
 
@@ -351,7 +359,9 @@ Suppose √2 + √3 = r is rational. Then √3 = r − √2. Squaring: 3 = r² �
 24. See Example 56.25.
 25. 0.2181818… = **12/55**; 0.363636… = **4/11**.
 26. n = 4q + 1 or 4q + 3 ⇒ n² = 8m + 1 (Example 56.3) ⇒ n² − 1 = 8m.
-27. Among three consecutive integers n, n + 1, n + 2, one is a multiple of 3 and at least one is even. Using the lemma with n = 3q + r (r = 0, 1, 2): n, n + 2 or n + 1 is divisible by 3 respectively. Since 2 and 3 are co-prime and both divide the product, so does 6.
+27. Among three consecutive integers n, n + 1, n + 2, one is a multiple of 3 and at least one is even.
+   - Using the lemma with n = 3q + r (r = 0, 1, 2): n, n + 2 or n + 1 is divisible by 3 respectively.
+   - Since 2 and 3 are co-prime and both divide the product, so does 6.
 28. See Example 56.28.
 29. n + 1 = n × 1 + 1 ⇒ HCF(n + 1, n) = HCF(n, 1) = 1.
 30. Theorem A (see 91.6). Suppose √7 = p/q in lowest terms; p² = 7q² ⇒ 7 | p ⇒ p = 7c ⇒ q² = 7c² ⇒ 7 | q; contradiction.
@@ -359,4 +369,6 @@ Suppose √2 + √3 = r is rational. Then √3 = r − √2. Squaring: 3 = r² �
 32. Rational: 0.11. Irrational: 0.101001000100001… (the zeros increase), which is greater than 0.1 and less than 0.12.
 33. HCF × LCM = product ⇒ the numbers are 6x and 6y, x, y co-prime, 36xy = 6 × 84 = 504 ⇒ xy = 14 ⇒ (x, y) = (1, 14) or (2, 7). Sum 6(x + y) = 54 ⇒ x + y = 9 ⇒ (2, 7), so the numbers are **12 and 42** (HCF 6, LCM 84, sum 54 ✓).
 34. 2n + 1 = n × 2 + 1 ⇒ HCF(2n + 1, n) = HCF(n, 1) = 1.
-35. If m ≥ n: a/(2ᵐ5ⁿ) = a·5ᵐ⁻ⁿ/10ᵐ, so there are at most m places. The last digit is non-zero: if m ≥ 1 and the fraction is in lowest terms, a is not divisible by 2 (when m > 0), so a·5ᵐ⁻ⁿ is odd and not divisible by 10, giving exactly m places. If n > m: a/(2ᵐ5ⁿ) = a·2ⁿ⁻ᵐ/10ⁿ, and a is not divisible by 5, so the last digit is non-zero and there are exactly n places.
+35. If m ≥ n: a/(2ᵐ5ⁿ) = a·5ᵐ⁻ⁿ/10ᵐ, so there are at most m places.
+   - The last digit is non-zero: if m ≥ 1 and the fraction is in lowest terms, a is not divisible by 2 (when m > 0), so a·5ᵐ⁻ⁿ is odd and not divisible by 10, giving exactly m places.
+   - If n > m: a/(2ᵐ5ⁿ) = a·2ⁿ⁻ᵐ/10ⁿ, and a is not divisible by 5, so the last digit is non-zero and there are exactly n places.

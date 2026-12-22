@@ -34,7 +34,12 @@ A matrix with m rows and n columns has mn entries. A matrix with 12 entries can 
 *Solution.* a₁₁ = 2−1 = 1, a₁₂ = 2−2 = 0, a₁₃ = 2−3 = −1; a₂₁ = 4−1 = 3, a₂₂ = 4−2 = 2, a₂₃ = 4−3 = 1. So A = [1 0 −1; 3 2 1].
 
 **Example 91.2.** Write the 3×3 matrix with aᵢⱼ = i² − j.
-*Solution.* Row 1: 1−1, 1−2, 1−3 = 0, −1, −2. Row 2: 4−1, 4−2, 4−3 = 3, 2, 1. Row 3: 9−1, 9−2, 9−3 = 8, 7, 6. So A = [0 −1 −2; 3 2 1; 8 7 6].
+*Solution.*
+
+- Row 1: 1−1, 1−2, 1−3 = 0, −1, −2.
+- Row 2: 4−1, 4−2, 4−3 = 3, 2, 1.
+- Row 3: 9−1, 9−2, 9−3 = 8, 7, 6.
+- So A = [0 −1 −2; 3 2 1; 8 7 6].
 
 ---
 
@@ -57,7 +62,11 @@ A matrix with m rows and n columns has mn entries. A matrix with 12 entries can 
 *Solution.* Equal entries give x + y = 6 and x − y = 2. Adding: 2x = 8, so x = 4, y = 2.
 
 **Example 91.4.** If [2a + b  a − 2b; 5c − d  4c + 3d] = [4 −3; 11 24], find a, b, c, d.
-*Solution.* 2a + b = 4 and a − 2b = −3: from the first b = 4 − 2a; substituting, a − 8 + 4a = −3 → a = 1, b = 2. And 5c − d = 11, 4c + 3d = 24: multiply the first by 3 and add: 15c − 3d + 4c + 3d = 33 + 24 → 19c = 57 → c = 3, d = 4.
+*Solution.*
+
+- First pair: 2a + b = 4 and a − 2b = −3, so b = 4 − 2a from the first equation.
+- Substitute: a − 8 + 4a = −3 → a = 1, b = 2.
+- Second pair: 5c − d = 11, 4c + 3d = 24: multiply the first by 3 and add: 15c − 3d + 4c + 3d = 33 + 24 → 19c = 57 → c = 3, d = 4.
 
 ---
 
@@ -107,9 +116,15 @@ BA (3×3) = [6 4 5; 12 0 −3; −3 10 17]. Even the orders differ: AB ≠ BA.
 
 **Proof of associativity** (sketch). Let A be m×n, B n×p, C p×q. The (i, l) entry of (AB)C is Σₖ (Σⱼ aᵢⱼbⱼₖ) cₖₗ = Σⱼ Σₖ aᵢⱼbⱼₖcₖₗ, and the (i, l) entry of A(BC) is Σⱼ aᵢⱼ (Σₖ bⱼₖcₖₗ), the same double sum with the order of summation exchanged. ∎
 
-**Example 91.8 (AB ≠ BA).** Let A = [1 2; 0 1] and B = [1 0; 3 1]. Then AB = [1+6  2; 3  1] = [7 2; 3 1] but BA = [1 2; 3 7]. Not equal.
+**Example 91.8 (AB ≠ BA).** Let A = [1 2; 0 1] and B = [1 0; 3 1].
 
-**Example 91.9 (AB = O with A ≠ O, B ≠ O).** A = [1 2; 2 4], B = [2 −4; −1 2]. AB = [2−2  −4+4; 4−4  −8+8] = [0 0; 0 0]. In ordinary numbers ab = 0 forces a = 0 or b = 0; for matrices it does not.
+- Then AB = [1+6  2; 3  1] = [7 2; 3 1] but BA = [1 2; 3 7].
+- Not equal.
+
+**Example 91.9 (AB = O with A ≠ O, B ≠ O).** A = [1 2; 2 4], B = [2 −4; −1 2].
+
+- AB = [2−2  −4+4; 4−4  −8+8] = [0 0; 0 0].
+- In ordinary numbers ab = 0 forces a = 0 or b = 0; for matrices it does not.
 
 **Powers.** For a square matrix, A² = AA, A³ = A²A, and so on; A⁰ = I.
 
@@ -121,7 +136,11 @@ BA (3×3) = [6 4 5; 12 0 −3; −3 10 17]. Even the orders differ: AB ≠ BA.
 *Solution.* A² = O. Since I and A commute, the binomial theorem gives (I + A)ⁿ = Iⁿ + nIⁿ⁻¹A + (n choose 2)Iⁿ⁻²A² + … and every term with A² or higher vanishes. So (I + A)ⁿ = I + nA = [1 n; 0 1]. ∎
 
 **Example 91.12.** Find all 2×2 matrices X = [a b; c d] that commute with J = [1 1; 0 1].
-*Solution.* XJ = [a  a+b; c  c+d] and JX = [a+c  b+d; c  d]. Equal entries: a = a + c → c = 0; a + b = b + d → d = a; the other entries then agree. So X = [a b; 0 a] for any a, b.
+*Solution.*
+
+- XJ = [a  a+b; c  c+d] and JX = [a+c  b+d; c  d].
+- Equal entries: a = a + c → c = 0; a + b = b + d → d = a; the other entries then agree.
+- So X = [a b; 0 a] for any a, b.
 
 ---
 
@@ -132,7 +151,9 @@ The **transpose** Aᵀ (also A′) of an m × n matrix A is the n × m matrix ob
 
 **Proof of (iv).** Let A be m × n, B be n × p. The (i, j) entry of (AB)ᵀ is the (j, i) entry of AB, namely Σₖ aⱼₖbₖᵢ. The (i, j) entry of BᵀAᵀ is Σₖ (Bᵀ)ᵢₖ(Aᵀ)ₖⱼ = Σₖ bₖᵢaⱼₖ. These are the same sum. ∎
 
-**Example 91.13.** For A = [2 −1; 1 3] and B = [1 2; 0 −1]: AB = [2 5; 1 −1], so (AB)ᵀ = [2 1; 5 −1]. Also BᵀAᵀ = [1 0; 2 −1][2 1; −1 3] = [2 1; 5 −1]. ✓
+**Example 91.13.** For A = [2 −1; 1 3] and B = [1 2; 0 −1]: AB = [2 5; 1 −1], so (AB)ᵀ = [2 1; 5 −1].
+
+- Also BᵀAᵀ = [1 0; 2 −1][2 1; −1 3] = [2 1; 5 −1]. ✓
 
 **Definitions.** A square matrix A is
 - **symmetric** if Aᵀ = A, i.e. aᵢⱼ = aⱼᵢ for all i, j (a mirror image across the main diagonal);
@@ -203,7 +224,9 @@ R₁ → R₁ − 3R₃: row 1 becomes [1 2 0 | 16 −12 −3]. R₂ → R₂ �
 R₁ → R₁ − 2R₂: row 1 becomes [1 0 0 | −24 18 5].
 Therefore A⁻¹ = [−24 18 5; 20 −15 −4; −5 4 1]. (Check the first row of A times first column of A⁻¹: −24 + 40 − 15 = 1. ✓)
 
-**Example 91.18 (a singular matrix).** Try A = [1 2; 2 4]: R₂ → R₂ − 2R₁ gives [1 2 | 1 0; 0 0 | −2 1]. A zero row appears in the left half, so A has no inverse (also ad − bc = 4 − 4 = 0).
+**Example 91.18 (a singular matrix).** Try A = [1 2; 2 4]: R₂ → R₂ − 2R₁ gives [1 2 | 1 0; 0 0 | −2 1].
+
+- A zero row appears in the left half, so A has no inverse (also ad − bc = 4 − 4 = 0).
 
 **Example 91.19.** For A = [1 2; 2 1], find A², A³, A⁴ and a pattern for Aⁿ.
 A² = [5 4; 4 5].
@@ -236,13 +259,22 @@ A **network** of nodes joined by one-way links is recorded in an **adjacency mat
 
 **Key fact.** The (i, j) entry of **M²** counts the two-step routes from i to j; the entry of Mᵏ counts k-step routes. (Reason: (M²)ᵢⱼ = Σₖ mᵢₖmₖⱼ counts the intermediate nodes k that i links to and that link on to j.)
 
-**Example 91.22.** For the network of the figure (A→B, A→D, B→C, C→D, D→B), M = [0 1 0 1; 0 0 1 0; 0 0 0 1; 0 1 0 0] and M² = [0 1 1 0; 0 0 0 1; 0 1 0 0; 0 0 1 0]. The first row says: from A there is one two-step route to B (A→D→B) and one to C (A→B→C).
+**Example 91.22.** For the network of the figure (A→B, A→D, B→C, C→D, D→B), M = [0 1 0 1; 0 0 1 0; 0 0 0 1; 0 1 0 0] and M² = [0 1 1 0; 0 0 0 1; 0 1 0 0; 0 0 1 0].
+
+- The first row says: from A there is one two-step route to B (A→D→B) and one to C (A→B→C).
 
 ### Production and cost
-**Example 91.23.** Two plants make products P₁, P₂, P₃ in the daily quantities Q = [30 20 10; 25 40 15] (rows are plants). Unit cost (₹) of the products is c = [12; 8; 20] and the unit selling price is p = [20; 15; 30]. Then Qc = [720; 920] is the daily cost at each plant, Qp = [1200; 1550] the daily revenue, and Q(p − c) = [480; 630] the daily profit.
+**Example 91.23.** Two plants make products P₁, P₂, P₃ in the daily quantities Q = [30 20 10; 25 40 15] (rows are plants).
+
+- Unit cost (₹) of the products is c = [12; 8; 20] and the unit selling price is p = [20; 15; 30].
+- Then Qc = [720; 920] is the daily cost at each plant, Qp = [1200; 1550] the daily revenue, and Q(p − c) = [480; 630] the daily profit.
 
 ### Population movement (Markov-type model)
-**Example 91.24.** Each year 10% of city residents move to the suburbs and 20% of suburb residents move to the city. With population vector x = [city; suburb] = [600; 400] (thousands), one year later x₁ = T x where T = [0.9 0.2; 0.1 0.8]: x₁ = [0.9·600 + 0.2·400; 0.1·600 + 0.8·400] = [620; 380]. After two years x₂ = T x₁ = [634; 366]. The columns of T sum to 1, so the total population is preserved.
+**Example 91.24.** Each year 10% of city residents move to the suburbs and 20% of suburb residents move to the city.
+
+- With population vector x = [city; suburb] = [600; 400] (thousands), one year later x₁ = T x where T = [0.9 0.2; 0.1 0.8]: x₁ = [0.9·600 + 0.2·400; 0.1·600 + 0.8·400] = [620; 380].
+- After two years x₂ = T x₁ = [634; 366].
+- The columns of T sum to 1, so the total population is preserved.
 
 ---
 

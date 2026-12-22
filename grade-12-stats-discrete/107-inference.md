@@ -33,13 +33,21 @@ For a random sample of size n (and n small relative to the population):
 
 The **Central Limit Theorem** says that for large n, the sampling distribution of x̄ (or p̂) is approximately normal, no matter the shape of the population. For p̂ the rule of thumb is np ≥ 10 and n(1 − p) ≥ 10.
 
-**Example 107.1.** If 60% of voters favor a measure and we poll n = 100, p̂ has mean 0.60 and standard deviation √(0.6·0.4/100) = √0.0024 ≈ **0.049**. About 95% of polls land within 2(0.049) ≈ 0.098 of 0.60.
+**Example 107.1.** If 60% of voters favor a measure and we poll n = 100:
+
+- p̂ has mean 0.60
+- Standard deviation: √(0.6·0.4/100) = √0.0024 ≈ **0.049**
+- About 95% of polls land within 2(0.049) ≈ 0.098 of 0.60
 
 ![Sampling distribution of the sample proportion](assets/ch107-sampling.svg)
 
 **Population vs. sample.** Some books define the variance of data as σ² = Σ(xᵢ − x̄)²/n. That is the **population** (divide-by-n) formula. In inference we use the **sample** standard deviation s with divisor **n − 1** (Bessel's correction), because the deviations are measured from x̄ rather than from the unknown μ and so come out too small on average. For data 4, 6, 8, 10: σ = 2.236 but s = 2.582.
 
-**Example 107.1b (sampling a mean).** A population has σ = 12. Samples of n = 36 have SE = 12/6 = **2**; samples of n = 144 have SE = **1**. Quadrupling n halves SE.
+**Example 107.1b (sampling a mean).** A population has σ = 12.
+
+- Samples of n = 36 have SE = 12/6 = **2**
+- Samples of n = 144 have SE = **1**
+- Quadrupling n halves SE
 
 ---
 
@@ -133,21 +141,41 @@ SE = 8/√16 = 2; margin = 2.131 × 2 = 4.262.
 - **t interval** (df = 11, t* = 2.201): 50.8 ± 2.668 = **(48.13, 53.47)**.
 - **z interval** (z* = 1.96, treating s as σ): 50.8 ± 2.376 = (48.42, 53.18) — *too narrow*, it captures the true mean less than 95% of the time.
 
-**Example 107.5c (σ known).** A scale has known σ = 12 g. A sample of n = 36 gives x̄ = 54. Because σ is known, use z: SE = 2, 95% CI = 54 ± 3.92 = **(50.08, 57.92)**. Sample size for margin 2 g: n = (1.96·12/2)² = 138.3 → **139**.
+**Example 107.5c (σ known).** A scale has known σ = 12 g. A sample of n = 36 gives x̄ = 54.
 
-**Example 107.5d (n large, σ unknown).** n = 40, x̄ = 72, s = 10. t* (df = 39) = 2.023: (68.80, 75.20). With z*: (68.90, 75.10). Almost identical, but the t interval is the correct one.
+- Because σ is known, use z: SE = 2
+- 95% CI = 54 ± 3.92 = **(50.08, 57.92)**
+- Sample size for margin 2 g: n = (1.96·12/2)² = 138.3 → **139**
 
-**Example 107.5e (small n, 90%).** n = 9, x̄ = 5.2, s = 0.6, t* (df = 8) = 1.860: 5.2 ± 1.860(0.2) = **(4.83, 5.57)**.
+**Example 107.5d (n large, σ unknown).** n = 40, x̄ = 72, s = 10.
+
+- t* (df = 39) = 2.023: (68.80, 75.20)
+- With z*: (68.90, 75.10)
+- Almost identical, but the t interval is the correct one
+
+**Example 107.5e (small n, 90%).** n = 9, x̄ = 5.2, s = 0.6, t* (df = 8) = 1.860.
+
+- Interval: 5.2 ± 1.860(0.2)
+- **= (4.83, 5.57)**
 
 
 ### Paired data and two means
 **Paired t.** When each subject gives two measurements (before/after), analyze the differences d as one sample: t = d̄/(s_d/√n), df = n − 1.
 
-**Example 107.5f.** 10 students' score changes have mean d̄ = 2.1, s_d = 3.0. SE = 0.9487; t = **2.21**, df = 9, two-sided p ≈ **0.054**. 95% CI: 2.1 ± 2.262(0.9487) = **(−0.05, 4.25)**.
+**Example 107.5f.** 10 students' score changes have mean d̄ = 2.1, s_d = 3.0.
+
+- SE = 0.9487
+- t = **2.21**, df = 9
+- Two-sided p ≈ **0.054**
+- 95% CI: 2.1 ± 2.262(0.9487) = **(−0.05, 4.25)**
 
 **Two independent means (Welch).** t = (x̄₁ − x̄₂)/√(s₁²/n₁ + s₂²/n₂) with df from technology (approximately min(n₁ − 1, n₂ − 1) by hand).
 
-**Example 107.5g.** Group 1: x̄ = 82, s = 9, n = 15. Group 2: x̄ = 76, s = 11, n = 12. SE = √(81/15 + 121/12) = 3.935; t = 6/3.935 = **1.52**; Welch p ≈ **0.14**, so no significant difference at 0.05.
+**Example 107.5g.** Group 1: x̄ = 82, s = 9, n = 15. Group 2: x̄ = 76, s = 11, n = 12.
+
+- SE = √(81/15 + 121/12) = 3.935
+- t = 6/3.935 = **1.52**
+- Welch p ≈ **0.14**, so no significant difference at 0.05
 
 ---
 
@@ -179,13 +207,31 @@ SE = √(0.3·0.7/200) ≈ 0.0324; z = 0.06/0.0324 ≈ **1.85**; p-value = P(Z >
 ### One-sample t-test for a mean
 t = (x̄ − μ₀)/(s/√n), with df = n − 1.
 
-**Example 107.8.** H₀: μ = 100, Hₐ: μ ≠ 100. A sample of n = 25 has x̄ = 106, s = 15. SE = 15/5 = 3; t = 6/3 = **2.00**, df = 24. Two-sided p-value ≈ **0.057** > 0.05, so we **fail to reject** H₀. (A z-test with the same numbers would give p = 0.0455 — the t distribution's heavier tails make the test more cautious.)
+**Example 107.8.** H₀: μ = 100, Hₐ: μ ≠ 100. A sample of n = 25 has x̄ = 106, s = 15.
 
-**Example 107.8b (σ known, z-test).** H₀: μ = 100 with *known* σ = 15, n = 36, x̄ = 103. z = 3/2.5 = **1.20**; two-sided p = **0.230**; fail to reject.
+- SE = 15/5 = 3
+- t = 6/3 = **2.00**, df = 24
+- Two-sided p-value ≈ **0.057** > 0.05, so we **fail to reject** H₀
+- (A z-test with the same numbers would give p = 0.0455 — the t distribution's heavier tails make the test more cautious.)
 
-**Example 107.8c (z versus t, same data).** n = 12, x̄ = 50.8, s = 4.2, H₀: μ = 48. Statistic = 2.8/1.2124 = **2.31**. The correct t test (df = 11) gives p = **0.041**; the incorrect z test gives p = 0.021. At α = 0.05 both reject here, but the z p-value is only half the true one, an overstatement of the evidence.
+**Example 107.8b (σ known, z-test).** H₀: μ = 100 with *known* σ = 15, n = 36, x̄ = 103.
 
-**Example 107.8d (one-sided t).** H₀: μ = 5 vs Hₐ: μ > 5, n = 9, x̄ = 5.2, s = 0.6: t = 0.2/0.2 = **1.00**, df = 8, p = **0.173** → fail to reject.
+- z = 3/2.5 = **1.20**
+- Two-sided p = **0.230**
+- Fail to reject
+
+**Example 107.8c (z versus t, same data).** n = 12, x̄ = 50.8, s = 4.2, H₀: μ = 48.
+
+- Statistic = 2.8/1.2124 = **2.31**
+- The correct t test (df = 11) gives p = **0.041**
+- The incorrect z test gives p = 0.021
+- At α = 0.05 both reject here, but the z p-value is only half the true one, an overstatement of the evidence
+
+**Example 107.8d (one-sided t).** H₀: μ = 5 vs Hₐ: μ > 5, n = 9, x̄ = 5.2, s = 0.6.
+
+- t = 0.2/0.2 = **1.00**, df = 8
+- p = **0.173**
+- Fail to reject
 
 ### Link between intervals and tests
 A two-sided test at level α rejects H₀: p = p₀ exactly when p₀ falls outside the (1 − α) confidence interval (this match is exact for means and approximate for proportions).
@@ -207,7 +253,11 @@ Our decision can be wrong in two ways.
 
 **How to increase power:** larger n, larger α, a bigger true effect, smaller variability. Power cannot be improved by only lowering α, which raises β.
 
-**Example 107.11 (power).** Test H₀: p = 0.5 versus Hₐ: p > 0.5 with n = 100, α = 0.05. Reject if p̂ > 0.5 + 1.645(0.05) = 0.582. If the true p is 0.6, then SE = √(0.6·0.4/100) ≈ 0.049 and power = P(p̂ > 0.582) = P(Z > (0.582 − 0.6)/0.049) = P(Z > −0.37) ≈ **0.64**.
+**Example 107.11 (power).** Test H₀: p = 0.5 versus Hₐ: p > 0.5 with n = 100, α = 0.05.
+
+- Rejection cutoff: reject if p̂ > 0.5 + 1.645(0.05) = 0.582
+- If the true p is 0.6, then SE = √(0.6·0.4/100) ≈ 0.049
+- Power = P(p̂ > 0.582) = P(Z > (0.582 − 0.6)/0.049) = P(Z > −0.37) ≈ **0.64**
 
 ---
 
@@ -291,9 +341,16 @@ Our decision can be wrong in two ways.
 8. At α = 0.05: reject H₀. At α = 0.01: fail to reject H₀.
 9. p̂ = 0.60, SE ≈ 0.0163; **(0.568, 0.632)**.
 10. (2.576/0.03)² · 0.25 ≈ 1843.3 → **1,844**.
-11. t = (48.5 − 52)/(6/4) ≈ **−2.33**, df = 15, p ≈ **0.017** < 0.05 → reject H₀; evidence the mean fill is below 52 oz.
+11. Test the mean fill:
+   - t = (48.5 − 52)/(6/4) ≈ **−2.33**, df = 15
+   - p ≈ **0.017** < 0.05 → reject H₀
+   - Evidence the mean fill is below 52 oz
 12. **(0.017, 0.283)**; 0 is outside, so it suggests pₐ > p_b.
-13. Pooled p̂ = 105/200 = 0.525; SE = √(0.525·0.475·(2/100)) ≈ 0.0706; z = 0.15/0.0706 ≈ **2.12**; p ≈ **0.034** → reject H₀ at 0.05.
+13. Two-proportion z-test:
+   - Pooled p̂ = 105/200 = 0.525
+   - SE = √(0.525·0.475·(2/100)) ≈ 0.0706
+   - z = 0.15/0.0706 ≈ **2.12**
+   - p ≈ **0.034** → reject H₀ at 0.05
 14. Type I: alarm sounds with no fire (false alarm, annoying). Type II: no alarm during a real fire (dangerous). **Type II** is far more costly.
 15. Reject if p̂ > 0.582; z = (0.582 − 0.6)/0.049 ≈ −0.37; power = P(Z > −0.37) ≈ **0.64**.
 16. m ∝ 1/√n, so m/3 needs √n × 3, i.e. n × 9.
@@ -311,5 +368,11 @@ Our decision can be wrong in two ways.
 28. t (df = 39, t* = 2.023): (68.80, 75.20); z: (68.90, 75.10). Nearly identical.
 29. t: p ≈ 0.041; z: p ≈ 0.021 (overstates the evidence).
 30. For a Bernoulli population σ = √(p(1 − p)) depends only on p, so no independent estimate of spread is needed; the large-sample normal approximation is used directly (conditions: ≥ 10 successes and failures).
-31. p̂ = 0.31; 60 and 140 expected: conditions met. SE = √(0.3·0.7/200) = 0.0324; z = **0.31**; p ≈ **0.76** → fail to reject.
-32. Cutoff = 100 + 1.645(3) = 104.94; power = P(Z > (104.94 − 106)/3) = P(Z > −0.35) ≈ **0.64**.
+31. Check conditions, then test:
+   - p̂ = 0.31; 60 and 140 expected: conditions met
+   - SE = √(0.3·0.7/200) = 0.0324
+   - z = **0.31**
+   - p ≈ **0.76** → fail to reject
+32. Power:
+   - Cutoff = 100 + 1.645(3) = 104.94
+   - Power = P(Z > (104.94 − 106)/3) = P(Z > −0.35) ≈ **0.64**

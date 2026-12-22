@@ -62,7 +62,10 @@ A graph shows all (x, y) pairs. If a vertical line can touch the graph at **two 
 
 ![Vertical line test](assets/ch034-vertical-line.svg)
 
-**Example 34.4.** The parabola y = x² passes the test (it is a function). The circle x² + y² = 9 fails: the line x = 1 crosses it at two points, so the input 1 has two outputs (about 2.83 and −2.83). Not a function.
+**Example 34.4.** The parabola y = x² passes the test (it is a function).
+
+- The circle x² + y² = 9 fails: the line x = 1 crosses it at two points, so the input 1 has two outputs (about 2.83 and −2.83).
+- Not a function.
 
 ---
 
@@ -116,7 +119,11 @@ A function is linear if its graph is a straight line, i.e. the rate of change is
 | y = −x/2 | y = 4/x |
 | Perimeter of a square, P = 4s | Area of a square, A = s² |
 
-**Example 34.10.** Is y = x² + 1 linear? Test: x = 0, 1, 2, 3 → y = 1, 2, 5, 10. Differences: 1, 3, 5 — not constant. **Non-linear.**
+**Example 34.10.** Is y = x² + 1 linear?
+
+- Test: x = 0, 1, 2, 3 → y = 1, 2, 5, 10.
+- Differences: 1, 3, 5 — not constant.
+- **Non-linear.**
 
 **Example 34.11.** A square of side s: perimeter P = 4s (rate 4 per unit of s, linear). Area A = s² goes 1, 4, 9, 16 for s = 1, 2, 3, 4 — differences 3, 5, 7. **Non-linear.**
 
@@ -140,7 +147,10 @@ To model a situation with y = mx + b:
 - Use a point: 11 = 3(2) + b → b = 5.
 - **y = 3x + 5.** Check with (5, 20): 3(5) + 5 = 20 ✓.
 
-**Example 34.14 (decreasing).** A candle is 18 cm tall after 2 hours and 9 cm tall after 5 hours. m = (9 − 18) ÷ (5 − 2) = −3 cm per hour. b: 18 = −3(2) + b → b = 24. **h = −3t + 24.** Meaning: the candle started at 24 cm and burns 3 cm each hour. It burns out when −3t + 24 = 0 → **t = 8 hours**.
+**Example 34.14 (decreasing).** A candle is 18 cm tall after 2 hours and 9 cm tall after 5 hours. m = (9 − 18) ÷ (5 − 2) = −3 cm per hour. b: 18 = −3(2) + b → b = 24.
+
+- **h = −3t + 24.** Meaning: the candle started at 24 cm and burns 3 cm each hour.
+- It burns out when −3t + 24 = 0 → **t = 8 hours**.
 
 **Example 34.15 (from a table).** Savings: week 0: $40; week 3: $85. m = 45 ÷ 3 = $15 per week, b = 40. **S = 15w + 40.**
 
@@ -175,7 +185,10 @@ A point on an axis, such as (0, −4), lies in **no** quadrant.
 
 ![The Cartesian plane with the four quadrants and sample points](assets/ch034-quadrants.svg)
 
-**Example 34.18.** In which quadrant is (−3, −7)? Both coordinates are negative, so Quadrant III. The point (5, −2) has abscissa 5 and ordinate −2, in Quadrant IV.
+**Example 34.18.** In which quadrant is (−3, −7)?
+
+- Both coordinates are negative, so Quadrant III.
+- The point (5, −2) has abscissa 5 and ordinate −2, in Quadrant IV.
 
 ### Distance–time graphs
 A **line graph** joins points to show change over time. On a **distance–time graph** the **slope is the speed**: slope = distance ÷ time. A steeper line means a faster object, a horizontal line means the object is at rest.
@@ -190,7 +203,10 @@ If y = kx, then y ÷ x = k is constant, and the graph is a **straight line throu
 
 ![Graph of y = 4x, notebooks at 4 rupees each](assets/ch034-direct.svg)
 
-**Example 34.20.** Simple interest on ₹1000 at 5% a year is I = (1000 × 5 × t)/100 = 50t. The graph of I against t is a line through the origin with slope 50 (₹ per year). After 3 years I = ₹150.
+**Example 34.20.** Simple interest on ₹1000 at 5% a year is I = (1000 × 5 × t)/100 = 50t.
+
+- The graph of I against t is a line through the origin with slope 50 (₹ per year).
+- After 3 years I = ₹150.
 
 ### From a pattern to a function
 Squares made in a row from matchsticks need 4, 7, 10, 13, … sticks. Each extra square adds 3 sticks, so the rate of change is 3 and y = 3n + 1.

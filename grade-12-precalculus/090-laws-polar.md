@@ -34,7 +34,10 @@ Use it for **AAS, ASA** (two angles and a side) and **SSA** (two sides and a non
 **Example 90.1 (AAS).** A = 40°, B = 60°, a = 12. Then C = 180° − 100° = 80°.
 b = 12 sin 60° / sin 40° ≈ **16.17**; c = 12 sin 80° / sin 40° ≈ **18.39**.
 
-**Example 90.2 (ASA).** A = 50°, B = 70°, c = 10. C = 60°. a = 10 sin 50°/sin 60° ≈ **8.85**, b = 10 sin 70°/sin 60° ≈ **10.85**.
+**Example 90.2 (ASA).** A = 50°, B = 70°, c = 10.
+
+- C = 60°.
+- a = 10 sin 50°/sin 60° ≈ **8.85**, b = 10 sin 70°/sin 60° ≈ **10.85**.
 
 ### The ambiguous case (SSA)
 Given angle A and sides a (opposite) and b, let h = b sin A. The sine of an angle cannot distinguish θ from 180° − θ, so the data may fit two triangles.
@@ -54,11 +57,23 @@ sin B = 10 sin 30° / 7 = 0.7143 → B ≈ 45.58° or B = 180° − 45.58° = 13
 - Triangle 2: B = 134.42°, C = 15.58°, c = 7 sin 15.58°/ sin 30° ≈ **3.76**.
 (Check triangle 2: A + B = 164.42° < 180°, so it is valid.)
 
-**Example 90.4.** A = 40°, a = 12, b = 15. h = 15 sin 40° ≈ 9.64 < 12 < 15: two triangles. B = 53.46° or 126.54°; C = 86.54° or 13.46°; c = 18.63 or 4.35.
+**Example 90.4.** A = 40°, a = 12, b = 15.
 
-**Example 90.5 (one solution).** A = 40°, a = 12, b = 8: a ≥ b, so exactly one triangle. sin B = 8 sin 40°/12 = 0.4285, B ≈ 25.37° (the obtuse option 154.63° would make A + B > 180°). C ≈ 114.63°.
+- h = 15 sin 40° ≈ 9.64 < 12 < 15: two triangles.
+- Angles: B = 53.46° or 126.54°.
+- Third angle: C = 86.54° or 13.46°.
+- Third side: c = 18.63 or 4.35.
 
-**Example 90.6 (application).** Points A and B on a shore are 200 m apart. A tree C across a lake is sighted with ∠A = 65°, ∠B = 48°. Then ∠C = 67°. AC = 200 sin 48°/sin 67° ≈ **161.5 m**; BC = 200 sin 65°/sin 67° ≈ **196.9 m**.
+**Example 90.5 (one solution).** A = 40°, a = 12, b = 8: a ≥ b, so exactly one triangle.
+
+- sin B = 8 sin 40°/12 = 0.4285, B ≈ 25.37° (the obtuse option 154.63° would make A + B > 180°).
+- C ≈ 114.63°.
+
+**Example 90.6 (application).** Points A and B on a shore are 200 m apart. A tree C across a lake is sighted with ∠A = 65°, ∠B = 48°.
+
+- Third angle: ∠C = 67°.
+- Side AC = 200 sin 48°/sin 67° ≈ **161.5 m**.
+- Side BC = 200 sin 65°/sin 67° ≈ **196.9 m**.
 
 ---
 
@@ -78,13 +93,23 @@ cos C = (49 + 81 − 144)/(2·7·9) = −14/126 = −0.1111 → **C ≈ 96.38°*
 Then cos A = (81 + 144 − 49)/(2·9·12) = 0.8148 → A ≈ 35.43°, and B = 180° − 35.43° − 96.38° ≈ 48.19°.
 (Find the largest angle first: its cosine tells you whether the triangle is obtuse, and the Law of Sines then cannot mislead you about an obtuse/acute choice.)
 
-**Example 90.9 (application).** Two ships leave port. Ship A sails 60 km, ship B sails 45 km, and the angle between their paths is 100°. d² = 60² + 45² − 2(60)(45)cos 100° = 5625 + 937.7 ≈ 6562.7 → **d ≈ 81.0 km**. (cos 100° is negative, so the distance exceeds what a right angle would give.)
+**Example 90.9 (application).** Two ships leave port. Ship A sails 60 km, ship B sails 45 km, and the angle between their paths is 100°.
 
-**Example 90.10 (navigation).** A plane flies 300 km on one heading, turns 50° (so the angle between the legs inside the path is 130°), and flies 400 km. Distance from start: d² = 300² + 400² − 2(300)(400)cos 130° ≈ 404,267 → **d ≈ 635.8 km**.
+- Law of Cosines: d² = 60² + 45² − 2(60)(45)cos 100° = 5625 + 937.7 ≈ 6562.7 → **d ≈ 81.0 km**.
+- Note: cos 100° is negative, so the distance exceeds what a right angle would give.
 
-**Example 90.11 (median).** Triangle with sides 5, 7, 8. The median to the side 8 has length m = ½√(2·5² + 2·7² − 8²) = ½√84 = √21 ≈ **4.58** (apply the Law of Cosines to the two halves, or use Apollonius' theorem).
+**Example 90.10 (navigation).** A plane flies 300 km on one heading, turns 50° (so the angle between the legs inside the path is 130°), and flies 400 km.
 
-**Example 90.12 (parallelogram).** A parallelogram with sides 6 and 8 and angle 60°: short diagonal √(36 + 64 − 48) = √52 ≈ 7.21; long diagonal √(36 + 64 + 48) = √148 ≈ 12.17.
+- Distance from start: d² = 300² + 400² − 2(300)(400)cos 130° ≈ 404,267 → **d ≈ 635.8 km**.
+
+**Example 90.11 (median).** Triangle with sides 5, 7, 8.
+
+- The median to the side 8 has length m = ½√(2·5² + 2·7² − 8²) = ½√84 = √21 ≈ **4.58** (apply the Law of Cosines to the two halves, or use Apollonius' theorem).
+
+**Example 90.12 (parallelogram).** A parallelogram with sides 6 and 8 and angle 60°:
+
+- Short diagonal: √(36 + 64 − 48) = √52 ≈ 7.21.
+- Long diagonal: √(36 + 64 + 48) = √148 ≈ 12.17. = √148 ≈ 12.17.
 
 ---
 
@@ -105,7 +130,10 @@ sin²C = 1 − cos²C = (1 − cos C)(1 + cos C) = [(c² − (a − b)²)/(2ab)]
 With s = (a + b + c)/2 each factor is 2(s − a), 2(s − b), 2(s − c), 2s, so sin²C = 16s(s−a)(s−b)(s−c)/(4a²b²) and
 Area = ½ab sin C = ¼·√(16 s(s−a)(s−b)(s−c)) = √(s(s−a)(s−b)(s−c)). ∎
 
-**Example 90.16 (application).** A triangular lot has sides 120 ft and 150 ft with a 75° included angle. Area = ½(120)(150) sin 75° ≈ **8,693 ft²**; third side = √(120² + 150² − 2(120)(150)cos 75°) ≈ **166.1 ft**.
+**Example 90.16 (application).** A triangular lot has sides 120 ft and 150 ft with a 75° included angle.
+
+- Area: ½(120)(150) sin 75° ≈ **8,693 ft²**.
+- Third side: √(120² + 150² − 2(120)(150)cos 75°) ≈ **166.1 ft**.
 
 ---
 
@@ -123,7 +151,9 @@ Rectangular → polar: r = √(x² + y²), tan θ = y/x (choose θ in the correc
 **Example 90.17.** (4, 120°) → x = 4 cos 120° = −2, y = 4 sin 120° = 2√3 ≈ 3.46. Point **(−2, 2√3)**.
 **Example 90.18.** (−3, 3) → r = √18 = 3√2; the point is in QII so θ = 135°. Polar **(3√2, 135°)**.
 **Example 90.19.** (5, 210°) → (5 cos 210°, 5 sin 210°) = (−4.33, −2.50).
-**Example 90.20.** (−2, 5π/6) → (−2 cos 5π/6, −2 sin 5π/6) = **(√3, −1)**: the negative r sends the point to the opposite side. The same point is (2, −π/6).
+**Example 90.20.** (−2, 5π/6) → (−2 cos 5π/6, −2 sin 5π/6) = **(√3, −1)**: the negative r sends the point to the opposite side.
+
+- The same point is (2, −π/6).
 
 ### Distance between polar points
 d² = r₁² + r₂² − 2r₁r₂ cos(θ₁ − θ₂) (the Law of Cosines at the pole).
@@ -144,7 +174,9 @@ Make a table of r for key angles, then plot. Symmetry saves work:
 - Replace r by −r unchanged → symmetric about the pole.
 (Passing a test proves symmetry; failing one does not disprove it, because points have many names.)
 
-**Example 90.26 (cardioid).** r = 1 + cos θ: r = 2 at θ = 0, r = 1 at 90°, r = 0 at 180° (a cusp at the pole), r = 1 at 270°. cos(−θ) = cos θ, so the curve is symmetric about the polar axis.
+**Example 90.26 (cardioid).** r = 1 + cos θ: r = 2 at θ = 0, r = 1 at 90°, r = 0 at 180° (a cusp at the pole), r = 1 at 270°.
+
+- cos(−θ) = cos θ, so the curve is symmetric about the polar axis.
 
 ![Cardioid](assets/ch090-cardioid.svg)
 
@@ -157,9 +189,13 @@ Make a table of r for key angles, then plot. Symmetry saves work:
 
 ![Gallery of polar curves](assets/ch090-gallery.svg)
 
-**Example 90.27 (rose).** r = 3 sin 2θ has 4 petals of length 3; the tips are at θ = π/4, 3π/4, 5π/4, 7π/4 (where |sin 2θ| = 1). r = sin 5θ has 5 petals.
+**Example 90.27 (rose).** r = 3 sin 2θ has 4 petals of length 3; the tips are at θ = π/4, 3π/4, 5π/4, 7π/4 (where |sin 2θ| = 1).
 
-**Example 90.28 (limaçon with inner loop).** r = 1 + 2cos θ has r = 0 when cos θ = −1/2 (θ = 2π/3, 4π/3). Between these angles r < 0, which draws the small inner loop.
+- r = sin 5θ has 5 petals.
+
+**Example 90.28 (limaçon with inner loop).** r = 1 + 2cos θ has r = 0 when cos θ = −1/2 (θ = 2π/3, 4π/3).
+
+- Between these angles r < 0, which draws the small inner loop.
 
 ### Intersections of polar curves
 Solve the two equations simultaneously, **and** check the pole separately, because the pole lies on a curve at different θ-values.
@@ -168,7 +204,10 @@ Solve the two equations simultaneously, **and** check the pole separately, becau
 
 **Example 90.29.** r = 1 + cos θ and r = 1. cos θ = 0, so θ = 90°, 270°: the points (0, 1) and (0, −1) in rectangular coordinates. The pole is not on r = 1.
 **Example 90.30.** r = sin θ and r = cos θ: tan θ = 1, θ = π/4, giving (√2/2, π/4). The pole is on both curves (θ = 0 for r = sin θ, θ = π/2 for r = cos θ), so the pole is a second intersection.
-**Example 90.31.** r = 1 + sin θ and r = 1 − sin θ: sin θ = 0, so θ = 0 and π give (1, 0) and (1, π) → (1, 0) and (−1, 0). The pole is also on both curves (θ = 3π/2 and θ = π/2). Three intersections in total.
+**Example 90.31.** r = 1 + sin θ and r = 1 − sin θ: sin θ = 0, so θ = 0 and π give (1, 0) and (1, π) → (1, 0) and (−1, 0).
+
+- The pole is also on both curves (θ = 3π/2 and θ = π/2).
+- Three intersections in total.
 
 ---
 

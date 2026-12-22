@@ -144,7 +144,10 @@ A **zero** of p(x) is an input x with p(x) = 0. If p(x) = (x − r)·q(x), then 
 
 **Example 50.18.** f(x) = x³ − 4x = x(x − 2)(x + 2). Zeros: **0, 2, −2**.
 
-**Example 50.19.** Is x − 2 a factor of x³ − x² − 4x + 4? Evaluate at 2: 8 − 4 − 8 + 4 = 0 ✓. Indeed x³ − x² − 4x + 4 = (x − 2)(x² + x − 2) = **(x − 2)(x + 2)(x − 1)**.
+**Example 50.19.** Is x − 2 a factor of x³ − x² − 4x + 4?
+
+- Evaluate at 2: 8 − 4 − 8 + 4 = 0 ✓
+- Indeed x³ − x² − 4x + 4 = (x − 2)(x² + x − 2) = **(x − 2)(x + 2)(x − 1)**
 
 **End behavior** is determined by the degree and the sign of the leading coefficient: for large |x| the leading term dominates. Odd degree → ends go opposite ways; even degree → ends go the same way (up if the leading coefficient is positive).
 
@@ -314,9 +317,16 @@ Check: sum = 7/6 = −(−7)/6 ✓; product = −1/2 = −3/6 ✓.
 - α² + β² = (α + β)² − 2αβ = 49/4 − 3 = **37/4**.
 - 1/α + 1/β = (α + β)/(αβ) = (7/2)/(3/2) = **7/3**.
 
-**Example 50.40 (cubic from zeros).** Zeros 2, −1, 3: sum 4, pair-sum (2)(−1) + (−1)(3) + (3)(2) = 1, product −6, so p(x) = x³ − 4x² + x + 6. Check: (x − 2)(x + 1)(x − 3) = x³ − 4x² + x + 6 ✓.
+**Example 50.40 (cubic from zeros).** Zeros 2, −1, 3.
 
-**Example 50.41.** For what k is the sum of the zeros of kx² + 2x + 3k equal to their product? Sum = −2/k, product = 3k/k = 3. So −2/k = 3 → **k = −2/3**.
+- Sum 4, pair-sum (2)(−1) + (−1)(3) + (3)(2) = 1, product −6
+- So p(x) = x³ − 4x² + x + 6
+- Check: (x − 2)(x + 1)(x − 3) = x³ − 4x² + x + 6 ✓
+
+**Example 50.41.** For what k is the sum of the zeros of kx² + 2x + 3k equal to their product?
+
+- Sum = −2/k, product = 3k/k = 3
+- So −2/k = 3 → **k = −2/3**
 
 ---
 

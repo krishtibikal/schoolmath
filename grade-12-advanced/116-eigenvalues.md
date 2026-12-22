@@ -416,7 +416,10 @@ For a unit vector x, the quadratic form xᵀAx lies between the smallest and lar
 
 ## Answer Key
 
-**1.** trace 9, det 20: λ² − 9λ + 20 = (λ − 4)(λ − 5). λ = 4: (A − 4I) = [[2, −1], [2, −1]] ⇒ y = 2x ⇒ (1, 2). λ = 5: [[1, −1], [2, −2]] ⇒ x = y ⇒ (1, 1). Check A(1, 2) = (4, 8) ✓, A(1, 1) = (5, 5) ✓.
+**1.** trace 9, det 20: λ² − 9λ + 20 = (λ − 4)(λ − 5)
+   - λ = 4: (A − 4I) = [[2, −1], [2, −1]] ⇒ y = 2x ⇒ (1, 2)
+   - λ = 5: [[1, −1], [2, −2]] ⇒ x = y ⇒ (1, 1)
+   - Check A(1, 2) = (4, 8) ✓, A(1, 1) = (5, 5) ✓.
 
 **2.** λ² − 1 = 0 ⇒ λ = ±1. λ = 1: (1, 1); λ = −1: (1, −1). A swaps coordinates: reflection in the line y = x (fixes (1, 1), flips (1, −1)).
 
@@ -430,48 +433,86 @@ For a unit vector x, the quadratic form xᵀAx lies between the smallest and lar
 
 **7.** Not diagonalizable: λ = 1 has algebraic multiplicity 2 but A − I = [[0, 1], [0, 0]] has a 1-dimensional null space (geometric multiplicity 1), so there is only one independent eigenvector.
 
-**8.** trace 3, det −4: λ² − 3λ − 4 = (λ − 4)(λ + 1). λ = 4: [[−3, 3], [2, −2]] ⇒ (1, 1). λ = −1: [[2, 3], [2, 3]] ⇒ (3, −2). P = [[1, 3], [1, −2]], D = diag(4, −1), det P = −5, P⁻¹ = (1/5)[[2, 3], [1, −1]]. (Check: PDP⁻¹ = A.)
+**8.** trace 3, det −4: λ² − 3λ − 4 = (λ − 4)(λ + 1)
+   - λ = 4: [[−3, 3], [2, −2]] ⇒ (1, 1)
+   - λ = −1: [[2, 3], [2, 3]] ⇒ (3, −2)
+   - P = [[1, 3], [1, −2]], D = diag(4, −1), det P = −5, P⁻¹ = (1/5)[[2, 3], [1, −1]]
+   - (Check: PDP⁻¹ = A.)
 
-**9.** A⁵ = P·diag(1024, −1)·P⁻¹ = [[409, 615], [410, 614]]. Check: trace = 1023 = 4⁵ + (−1)⁵ ✓; det = 409·614 − 615·410 = 251126 − 252150 = −1024 = (det A)⁵ = (−4)⁵ ✓.
+**9.** A⁵ = P·diag(1024, −1)·P⁻¹ = [[409, 615], [410, 614]]
+   - Check: trace = 1023 = 4⁵ + (−1)⁵ ✓
+   - det = 409·614 − 615·410 = 251126 − 252150 = −1024 = (det A)⁵ = (−4)⁵ ✓.
 
 **10.** λ² − 7λ + 10 = 0 ⇒ λ = 2, 5.
 
-**11.** Solve (P − I)s = 0: −0.1x + 0.5y = 0 ⇒ x = 5y; with x + y = 1: **s = (5/6, 1/6)**. Check: P s = (0.9·5/6 + 0.5/6, 0.1·5/6 + 0.5/6) = (5/6, 1/6) ✓.
+**11.** Solve (P − I)s = 0: −0.1x + 0.5y = 0 ⇒ x = 5y
+   - With x + y = 1: **s = (5/6, 1/6)**
+   - Check: P s = (0.9·5/6 + 0.5/6, 0.1·5/6 + 0.5/6) = (5/6, 1/6) ✓.
 
-**12.** λ² = λ + 2 ⇒ λ = 2, −1; aₙ = A·2ⁿ + B(−1)ⁿ; A + B = 0, 2A − B = 1 ⇒ A = 1/3, B = −1/3. **aₙ = (2ⁿ − (−1)ⁿ)/3.** Sequence 0, 1, 1, 3, 5, 11, 21: a₆ = (64 − 1)/3 = **21** ✓.
+**12.** λ² = λ + 2 ⇒ λ = 2, −1
+   - aₙ = A·2ⁿ + B(−1)ⁿ
+   - A + B = 0, 2A − B = 1 ⇒ A = 1/3, B = −1/3
+   - **aₙ = (2ⁿ − (−1)ⁿ)/3.** Sequence 0, 1, 1, 3, 5, 11, 21: a₆ = (64 − 1)/3 = **21** ✓.
 
 **13.** (a) (Jₙ₊₁, Aₙ₊₁) = [[0, 3], [0.5, 0.5]](Jₙ, Aₙ). (b) trace 0.5, det −1.5: λ² − 0.5λ − 1.5 = (λ − 1.5)(λ + 1) ⇒ λ = 1.5, −1. (c) Long-run growth factor **1.5 per period** (50% growth). Eigenvector for 1.5: 3y = 1.5x ⇒ x = 2y: **J : A = 2 : 1**. The λ = −1 mode alternates sign and is not dominant (|−1| < 1.5).
 
-**14.** Ps with s = (15, 9, 4)/28: row 1: 0.8·15 + 0.2·9 + 0.3·4 = 12 + 1.8 + 1.2 = 15 ✓; row 2: 0.1·15 + 0.7·9 + 0.3·4 = 1.5 + 6.3 + 1.2 = 9 ✓; row 3: 0.1·15 + 0.1·9 + 0.4·4 = 1.5 + 0.9 + 1.6 = 4 ✓. All /28, so Ps = s; entries sum to 28/28 = 1.
+**14.** Ps with s = (15, 9, 4)/28: row 1: 0.8·15 + 0.2·9 + 0.3·4 = 12 + 1.8 + 1.2 = 15 ✓
+   - row 2: 0.1·15 + 0.7·9 + 0.3·4 = 1.5 + 6.3 + 1.2 = 9 ✓
+   - row 3: 0.1·15 + 0.1·9 + 0.4·4 = 1.5 + 0.9 + 1.6 = 4 ✓
+   - All /28, so Ps = s
+   - Entries sum to 28/28 = 1.
 
 **15.** From Example 116.13: x₁ = 5e^{−t} + 5e^{−3t}, x₂ = 5e^{−t} − 5e^{−3t}. Sum = 10e^{−t} ✓ (also d/dt(x₁ + x₂) = −(x₁ + x₂), consistent with the system, since adding the equations gives s′ = −s).
 
-**16.** x = (y, y′), A = [[0, 1], [−6, 5]], λ = 2, 3 with eigenvectors (1, 2), (1, 3). y = c₁e^{2t} + c₂e^{3t}: c₁ + c₂ = 1, 2c₁ + 3c₂ = 0 ⇒ **y = 3e^{2t} − 2e^{3t}**. Check y′(0) = 6 − 6 = 0 ✓.
+**16.** x = (y, y′), A = [[0, 1], [−6, 5]], λ = 2, 3 with eigenvectors (1, 2), (1, 3)
+   - y = c₁e^{2t} + c₂e^{3t}: c₁ + c₂ = 1, 2c₁ + 3c₂ = 0 ⇒ **y = 3e^{2t} − 2e^{3t}**
+   - Check y′(0) = 6 − 6 = 0 ✓.
 
 **17.** aₙ = (n + 2)2ⁿ⁻¹. a₂ = 8; a₃ = 4·8 − 4·3 = 20; formula: 5·4 = 20 ✓.
 
 **18.** det(Aᵀ − λI) = det((A − λI)ᵀ) = det(A − λI) because a matrix and its transpose have the same determinant. So the characteristic polynomials coincide, hence the eigenvalues do. ∎
 
-**19.** If λ = 0, then Av = 0 with v ≠ 0 contradicts invertibility (A⁻¹Av = v ≠ 0 but A⁻¹0 = 0). So λ ≠ 0. Apply A⁻¹ to Av = λv: v = λA⁻¹v ⇒ A⁻¹v = (1/λ)v. ∎
+**19.** If λ = 0, then Av = 0 with v ≠ 0 contradicts invertibility (A⁻¹Av = v ≠ 0 but A⁻¹0 = 0)
+   - Therefore: λ ≠ 0
+   - Apply A⁻¹ to Av = λv: v = λA⁻¹v ⇒ A⁻¹v = (1/λ)v. ∎
 
 **20.** If Av = λv with v ≠ 0, then 0 = A²v = λ²v, so λ² = 0 and λ = 0. ∎
 
-**21.** p(λ) = λ² − 5λ − 2. A² = [[7, 10], [15, 22]]; A² − 5A − 2I = [[7 − 5 − 2, 10 − 10], [15 − 15, 22 − 20 − 2]] = O ✓. Then A(A − 5I) = 2I, so A⁻¹ = (A − 5I)/2 = (1/2)[[−4, 2], [3, −1]] = **[[−2, 1], [3/2, −1/2]]** (check: det A = −2, and the usual formula (1/−2)[[4, −2], [−3, 1]] agrees).
+**21.** p(λ) = λ² − 5λ − 2
+   - A² = [[7, 10], [15, 22]]
+   - A² − 5A − 2I = [[7 − 5 − 2, 10 − 10], [15 − 15, 22 − 20 − 2]] = O ✓
+   - Next: A(A − 5I) = 2I, so A⁻¹ = (A − 5I)/2 = (1/2)[[−4, 2], [3, −1]] = **[[−2, 1], [3/2, −1/2]]** (check: det A = −2, and the usual formula (1/−2)[[4, −2], [−3, 1]] agrees).
 
 **22.** See Fact 1: compare p(λ) = λ² − (a + d)λ + (ad − bc) with (λ − λ₁)(λ − λ₂) = λ² − (λ₁ + λ₂)λ + λ₁λ₂. ∎
 
-**23.** Q = columns (−1, 0, 1)/√2, (1, √2, 1)/2, (1, −√2, 1)/2; D = diag(2, 2 − √2, 2 + √2). Verify (−1, 0, 1): S(−1, 0, 1) = (−2 − 0, 1 − 1, 0 + 2) = (−2, 0, 2) = 2(−1, 0, 1) ✓. Verify (1, √2, 1): S(1, √2, 1) = (2 − √2, −1 + 2√2 − 1, −√2 + 2) = (2 − √2)(1, √2, 1) ✓ since (2 − √2)√2 = 2√2 − 2 ✓.
+**23.** Q = columns (−1, 0, 1)/√2, (1, √2, 1)/2, (1, −√2, 1)/2
+   - D = diag(2, 2 − √2, 2 + √2)
+   - Verify (−1, 0, 1): S(−1, 0, 1) = (−2 − 0, 1 − 1, 0 + 2) = (−2, 0, 2) = 2(−1, 0, 1) ✓
+   - Verify (1, √2, 1): S(1, √2, 1) = (2 − √2, −1 + 2√2 − 1, −√2 + 2) = (2 − √2)(1, √2, 1) ✓ since (2 − √2)√2 = 2√2 − 2 ✓.
 
-**24.** Ellipse X²/6 + Y² = 1, semi-axes √6 ≈ 2.449 along the direction (1, −2)/√5 (λ = 1) and 1 along (2, 1)/√5 (λ = 6). (Main axis makes angle arctan(−2) ≈ −63.4° with the x-axis.) Check a point: (X, Y) = (√6, 0) corresponds to (x, y) = √6(1, −2)/√5; 5x² + 4xy + 2y² = (6/5)(5 − 8 + 8) = 6 ✓.
+**24.** Ellipse X²/6 + Y² = 1, semi-axes √6 ≈ 2.449 along the direction (1, −2)/√5 (λ = 1) and 1 along (2, 1)/√5 (λ = 6)
+   - (Main axis makes angle arctan(−2) ≈ −63.4° with the x-axis.)
+   - Check a point: (X, Y) = (√6, 0) corresponds to (x, y) = √6(1, −2)/√5
+   - 5x² + 4xy + 2y² = (6/5)(5 − 8 + 8) = 6 ✓.
 
 **25.** See the proof of part (2) of the Spectral Theorem: λ(v·w) = (Av)·w = v·(Aw) = μ(v·w) ⇒ v·w = 0. ∎
 
-**26.** P = [[1, 1], [1, −2]], det P = −3, P⁻¹ = (1/−3)[[−2, −1], [−1, 1]] = (1/3)[[2, 1], [1, −1]]. A = PDP⁻¹ = [[1, 1], [2, 0]]. Check: A(1, 1) = (2, 2) ✓, A(1, −2) = (−1, 2) = −1·(1, −2) ✓.
+**26.** P = [[1, 1], [1, −2]]
+   - det P = −3
+   - P⁻¹ = (1/−3)[[−2, −1], [−1, 1]] = (1/3)[[2, 1], [1, −1]]
+   - A = PDP⁻¹ = [[1, 1], [2, 0]]
+   - Check: A(1, 1) = (2, 2) ✓, A(1, −2) = (−1, 2) = −1·(1, −2) ✓.
 
 **27.** Let **1** = (1, …, 1)ᵀ. Each column sum is 1 ⇒ Pᵀ**1** = **1**. So 1 is an eigenvalue of Pᵀ, and A, Aᵀ share eigenvalues (Problem 18). ∎
 
-**28.** Fₙ = (φⁿ − ψⁿ)/√5 with |ψ/φ| < 1. Fₙ₊₁/Fₙ = (φⁿ⁺¹ − ψⁿ⁺¹)/(φⁿ − ψⁿ) ; divide top and bottom by φⁿ to get (φ − ψ(ψ/φ)ⁿ)/(1 − (ψ/φ)ⁿ) → (φ − 0)/(1 − 0) = φ since (ψ/φ)ⁿ → 0. ∎
+**28.** Fₙ = (φⁿ − ψⁿ)/√5 with |ψ/φ| < 1
+   - Fₙ₊₁/Fₙ = (φⁿ⁺¹ − ψⁿ⁺¹)/(φⁿ − ψⁿ)
+   - Divide top and bottom by φⁿ to get (φ − ψ(ψ/φ)ⁿ)/(1 − (ψ/φ)ⁿ) → (φ − 0)/(1 − 0) = φ since (ψ/φ)ⁿ → 0. ∎
 
-**29.** The matrix is upper triangular, so eigenvalues are k and 0.5. All solutions → 0 iff all |λ| < 1 iff **|k| < 1** (i.e. −1 < k < 1). (Diagonalizable if k ≠ 0.5; if k = 0.5 the system is defective but still decays since |0.5| < 1: terms like n·0.5ⁿ → 0.)
+**29.** The matrix is upper triangular, so eigenvalues are k and 0.5
+   - All solutions → 0 iff all |λ| < 1 iff **|k| < 1** (i.e. −1 < k < 1)
+   - (Diagonalizable if k ≠ 0.5; if k = 0.5 the system is defective but still decays since |0.5| < 1: terms like n·0.5ⁿ → 0.)
 
-**30.** trace 2, det 2: λ² − 2λ + 2 = 0 ⇒ λ = 1 ± i = √2·e^{±iπ/4}. R = √2[[cos 45°, −sin 45°], [sin 45°, cos 45°]] ✓. Hence R⁸ = (√2)⁸·(rotation by 360°) = 16I = **[[16, 0], [0, 16]]** (matches the eigenvalue check (1 ± i)⁸ = 16).
+**30.** trace 2, det 2: λ² − 2λ + 2 = 0 ⇒ λ = 1 ± i = √2·e^{±iπ/4}
+   - R = √2[[cos 45°, −sin 45°], [sin 45°, cos 45°]] ✓
+   - Therefore: R⁸ = (√2)⁸·(rotation by 360°) = 16I = **[[16, 0], [0, 16]]** (matches the eigenvalue check (1 ± i)⁸ = 16).

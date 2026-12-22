@@ -215,7 +215,7 @@ AᵀA is symmetric and positive semi-definite, so by the spectral theorem AᵀA 
 
 ### Example 117.13 — A full 2×2 SVD
 A = [[3, 0], [4, 5]]. Then AᵀA = [[25, 20], [20, 25]] with trace 50 and det 625 − 400 = 225: λ² − 50λ + 225 = 0 ⇒ λ = 45, 5 (spectral: eigenvectors (1, 1), (−1, 1)).
-- σ₁ = √45 = 3√5 ≈ 6.708, v₁ = (1, 1)/√2;
+- σ₁ = √45 = 3√5 ≈ 6.708, v₁ = (1, 1)/√2.
 - σ₂ = √5 ≈ 2.236, v₂ = (−1, 1)/√2.
 - u₁ = Av₁/σ₁ = (3, 9)/(√2·3√5) = (1, 3)/√10, u₂ = Av₂/σ₂ = (−3, 1)/(√2·√5) = (−3, 1)/√10.
 
@@ -337,13 +337,22 @@ Noise filtering (drop tiny σᵢ), recommender systems (low-rank matrix of user�
 
 **4.** proj = [(1 + 2 + 3)/3](1, 1, 1) = (2, 2, 2); residual (−1, 0, 1); distance **√2** ≈ 1.414.
 
-**5.** Dot products: (1, 1, 0)·(1, −1, 0) = 0; (1, 1, 0)·(0, 0, 2) = 0; (1, −1, 0)·(0, 0, 2) = 0 ✓. Coefficients 4/2 = 2, 2/2 = 1, 8/4 = 2 ⇒ **w = 2u₁ + u₂ + 2u₃** (check: (3, 1, 4)).
+**5.** Dot products: (1, 1, 0)·(1, −1, 0) = 0
+   - (1, 1, 0)·(0, 0, 2) = 0
+   - (1, −1, 0)·(0, 0, 2) = 0 ✓
+   - Coefficients 4/2 = 2, 2/2 = 1, 8/4 = 2 ⇒ **w = 2u₁ + u₂ + 2u₃** (check: (3, 1, 4)).
 
 **6.** e₁ = (1, 1)/√2. u₂ = (1, 2) − [(1 + 2)/2](1, 1) = (−1/2, 1/2); e₂ = (−1, 1)/√2.
 
 **7.** Q = (1/√2)[[1, −1], [1, 1]], R = QᵀA = [[√2, 3/√2], [0, 1/√2]] (that is, [[1.414, 2.121], [0, 0.707]]). Check QR = A.
 
-**8.** AᵀA = [[3, 6], [6, 14]], Aᵀb = (5, 11); det = 42 − 36 = 6, inverse = (1/6)[[14, −6], [−6, 3]]; x̂ = (1/6)(70 − 66, −30 + 33) = (2/3, 1/2). Line **ŷ = 2/3 + x/2**. Projection Ax̂ = (7/6, 5/3, 13/6); residual (−1/6, 1/3, −1/6); check orthogonal to (1, 1, 1): −1/6 + 1/3 − 1/6 = 0 ✓ and to (1, 2, 3): −1/6 + 2/3 − 1/2 = 0 ✓.
+**8.** AᵀA = [[3, 6], [6, 14]], Aᵀb = (5, 11)
+   - det = 42 − 36 = 6, inverse = (1/6)[[14, −6], [−6, 3]]
+   - x̂ = (1/6)(70 − 66, −30 + 33) = (2/3, 1/2)
+   - Line **ŷ = 2/3 + x/2**
+   - Projection Ax̂ = (7/6, 5/3, 13/6)
+   - Residual (−1/6, 1/3, −1/6)
+   - Check orthogonal to (1, 1, 1): −1/6 + 1/3 − 1/6 = 0 ✓ and to (1, 2, 3): −1/6 + 2/3 − 1/2 = 0 ✓.
 
 **9.** Columns (3, −4)/5 and (4, 3)/5: lengths 1, dot 12 − 12 = 0, so QᵀQ = I. det = (9 + 16)/25 = 1: rotation with cos θ = 3/5, sin θ = −4/5, **θ ≈ −53.13°** (clockwise).
 
@@ -353,7 +362,9 @@ Noise filtering (drop tiny σᵢ), recommender systems (low-rank matrix of user�
 
 **12.** AᵀA = [[2, 2], [2, 2]] ⇒ σ₁ = 2, v₁ = (1, 1)/√2, u₁ = Av₁/2 = (2, 2, 0)/(2√2) = (1, 1, 0)/√2. A = 2·u₁v₁ᵀ = 2·(1/2)[[1, 1], [1, 1], [0, 0]] ✓.
 
-**13.** x̄ = 1.5, ȳ = 3: Sxx = 5, Sxy = (−1.5)(−2) + (−0.5)(0) + (0.5)(1) + (1.5)(1) = 5; b = 1, a = 1.5. **ŷ = 1.5 + x**, predictions 1.5, 2.5, 3.5, 4.5, residuals (−0.5, 0.5, 0.5, −0.5), squared sum 1.
+**13.** x̄ = 1.5, ȳ = 3: Sxx = 5, Sxy = (−1.5)(−2) + (−0.5)(0) + (0.5)(1) + (1.5)(1) = 5
+   - b = 1, a = 1.5
+   - **ŷ = 1.5 + x**, predictions 1.5, 2.5, 3.5, 4.5, residuals (−0.5, 0.5, 0.5, −0.5), squared sum 1.
 
 **14.** See Example 117.10: **ŷ = −0.15 + 0.05x + 1.25x²** (check normal equations: 4(−0.15) + 2(0.05) + 6(1.25) = −0.6 + 0.1 + 7.5 = 7 ✓).
 
@@ -363,7 +374,9 @@ Noise filtering (drop tiny σᵢ), recommender systems (low-rank matrix of user�
 
 **17.** Columns have length 1 and are pairwise orthogonal, so QᵀQ = I. det Q = −1 (e.g. by cofactor expansion: (1/27)·det[[1, 2, 2], [2, 1, −2], [2, −2, 1]] = (1/27)(1·(1 − 4) − 2·(2 + 4) + 2·(−4 − 2)) = (−3 − 12 − 12)/27 = −1).
 
-**18.** (Qx)·(Qy) = (Qx)ᵀ(Qy) = xᵀQᵀQy = xᵀy = x·y; with y = x this gives ‖Qx‖ = ‖x‖. Also 1 = det I = det(QᵀQ) = det(Qᵀ)det Q = (det Q)², so det Q = ±1. ∎
+**18.** (Qx)·(Qy) = (Qx)ᵀ(Qy) = xᵀQᵀQy = xᵀy = x·y
+   - With y = x this gives ‖Qx‖ = ‖x‖
+   - Also 1 = det I = det(QᵀQ) = det(Qᵀ)det Q = (det Q)², so det Q = ±1. ∎
 
 **19.** See Theorem 117.2 (dot the relation c₁u₁ + ⋯ + c_ku_k = 0 with uⱼ). ∎
 
@@ -375,16 +388,34 @@ Noise filtering (drop tiny σᵢ), recommender systems (low-rank matrix of user�
 
 **23.** See Example 117.13: σ₁ = 3√5, σ₂ = √5; V = (1/√2)[[1, −1], [1, 1]]; U = (1/√10)[[1, −3], [3, 1]]. σ₁σ₂ = 15 = |det A| = |3·5 − 0·4| ✓.
 
-**24.** A₁ = [[1.5, 1.5], [4.5, 4.5]]; error matrix [[1.5, −1.5], [−0.5, 0.5]]; Frobenius error √5 ≈ 2.236 = σ₂; relative error √5/√50 = 1/√10 ≈ 31.6% (and the first term captures 90% of the squared energy: 45/50).
+**24.** A₁ = [[1.5, 1.5], [4.5, 4.5]]
+   - Error matrix [[1.5, −1.5], [−0.5, 0.5]]
+   - Frobenius error √5 ≈ 2.236 = σ₂
+   - Relative error √5/√50 = 1/√10 ≈ 31.6% (and the first term captures 90% of the squared energy: 45/50).
 
-**25.** Covariance [[2.5, 2.5], [2.5, 2.8]]; eigenvalues **5.1545** and **0.1455**; first axis (0.686, 0.728) (angle ≈ 46.7° above the x-axis); explains 5.1545/5.3 ≈ **97.3%** of the variance.
+**25.** Covariance [[2.5, 2.5], [2.5, 2.8]]
+   - Eigenvalues **5.1545** and **0.1455**
+   - First axis (0.686, 0.728) (angle ≈ 46.7° above the x-axis)
+   - Explains 5.1545/5.3 ≈ **97.3%** of the variance.
 
-**26.** Suppose AᵀAx = 0. Then xᵀAᵀAx = ‖Ax‖² = 0, so Ax = 0; independence of the columns forces x = 0. So AᵀA has trivial null space, hence is invertible. ∎
+**26.** Suppose AᵀAx = 0
+   - Next: xᵀAᵀAx = ‖Ax‖² = 0, so Ax = 0
+   - Independence of the columns forces x = 0
+   - Therefore: AᵀA has trivial null space, hence is invertible. ∎
 
-**27.** Ax = (x₁ + x₂)(1, 1, 0) = (2, 2, 0) whenever x₁ + x₂ = 2: infinitely many solutions (a line). The shortest solution lies on this line closest to the origin, x = (1, 1) (length √2). A⁺b = (1/4)[[1, 1, 0], [1, 1, 0]](2, 2, 0) = (1, 1) ✓.
+**27.** Ax = (x₁ + x₂)(1, 1, 0) = (2, 2, 0) whenever x₁ + x₂ = 2: infinitely many solutions (a line)
+   - The shortest solution lies on this line closest to the origin, x = (1, 1) (length √2)
+   - A⁺b = (1/4)[[1, 1, 0], [1, 1, 0]](2, 2, 0) = (1, 1) ✓.
 
 **28.** ‖A‖_F² = trace(AᵀA) = trace(VΣᵀΣVᵀ) = trace(ΣᵀΣ) = Σσᵢ² (trace is invariant under cyclic permutation and V is orthogonal). For A = [[3, 0], [4, 5]]: 9 + 0 + 16 + 25 = 50 = 45 + 5 ✓. ∎
 
-**29.** AᵀA = [[3, 3], [3, 5]] with inverse (1/6)[[5, −3], [−3, 3]]. P = [[5/6, 1/3, −1/6], [1/3, 1/3, 1/3], [−1/6, 1/3, 5/6]]. Pᵀ = P is visible; P² = P follows from A(AᵀA)⁻¹AᵀA(AᵀA)⁻¹Aᵀ = A(AᵀA)⁻¹Aᵀ; trace = 5/6 + 1/3 + 5/6 = 2 ✓. (Check Pb for b = (6, 0, 0): (5, 2, −1) ✓, matching Example 117.7.)
+**29.** AᵀA = [[3, 3], [3, 5]] with inverse (1/6)[[5, −3], [−3, 3]]
+   - P = [[5/6, 1/3, −1/6], [1/3, 1/3, 1/3], [−1/6, 1/3, 5/6]]
+   - Pᵀ = P is visible
+   - P² = P follows from A(AᵀA)⁻¹AᵀA(AᵀA)⁻¹Aᵀ = A(AᵀA)⁻¹Aᵀ
+   - Trace = 5/6 + 1/3 + 5/6 = 2 ✓
+   - (Check Pb for b = (6, 0, 0): (5, 2, −1) ✓, matching Example 117.7.)
 
-**30.** For [[3, 0], [4, 5]]: κ = 3√5/√5 = **3** (very well-conditioned). For [[1, 1], [1, 1.0001]]: κ ≈ 2.00005/0.00005 ≈ **40 002**. The second system is far more sensitive: a relative error of 10⁻⁶ in b can be amplified by up to a factor of about 4·10⁴ in the solution.
+**30.** For [[3, 0], [4, 5]]: κ = 3√5/√5 = **3** (very well-conditioned)
+   - For [[1, 1], [1, 1.0001]]: κ ≈ 2.00005/0.00005 ≈ **40 002**
+   - The second system is far more sensitive: a relative error of 10⁻⁶ in b can be amplified by up to a factor of about 4·10⁴ in the solution.

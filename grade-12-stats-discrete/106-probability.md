@@ -34,16 +34,28 @@ P(A) = (number of outcomes in A) ÷ (number of outcomes in S).
 ![Venn diagram](assets/ch106-venn.svg)
 
 **Example 106.1.** A fair die is rolled. Let A = "even" = {2, 4, 6} and B = "greater than 3" = {4, 5, 6}.
-A ∩ B = {4, 6}, so P(A ∪ B) = 3/6 + 3/6 − 2/6 = 4/6 = **2/3**. Check by listing: A ∪ B = {2, 4, 5, 6}, which has 4 outcomes ✓.
 
-**Example 106.2 (complement shortcut).** Roll two dice. P(at least one 6) = 1 − P(no 6) = 1 − (5/6)² = 1 − 25/36 = **11/36**.
+- Intersect: A ∩ B = {4, 6}
+- Add and subtract: P(A ∪ B) = 3/6 + 3/6 − 2/6 = 4/6 = **2/3**
+- Check by listing: A ∪ B = {2, 4, 5, 6}, which has 4 outcomes ✓
+
+**Example 106.2 (complement shortcut).** Roll two dice. Find P(at least one 6).
+
+- Use the complement: P(at least one 6) = 1 − P(no 6)
+- Square 5/6: 1 − (5/6)² = 1 − 25/36
+- **= 11/36**
 
 ### Sample Spaces and Events
 A **random experiment** has outcomes that cannot be predicted in advance but whose set of possible outcomes is known. Its sample space lists them: tossing 3 coins gives S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}, with n(S) = 8. Each outcome is an **elementary event**. An event is **sure** if it equals S and **impossible** if it is ∅. Events E and F are **exhaustive** if E ∪ F = S.
 
 ![Sample space of two dice](assets/ch106-sample-space.svg)
 
-**Example 106.2b.** For three coins, "exactly two heads" = {HHT, HTH, THH}, so P = **3/8**. For two dice, P(sum = 7) = 6/36 = **1/6** and P(doubles) = **1/6**. Given at least one 6 (11 outcomes), P(sum = 8) = 2/11 because only (2,6) and (6,2) qualify.
+**Example 106.2b.** Three coins, two dice, and a conditional probability.
+
+- Three coins, "exactly two heads" = {HHT, HTH, THH}, so P = **3/8**
+- Two dice: P(sum = 7) = 6/36 = **1/6**
+- Two dice: P(doubles) = **1/6**
+- Given at least one 6 (11 outcomes), P(sum = 8) = **2/11**, because only (2,6) and (6,2) qualify
 
 ### The Axiomatic Approach
 Probability is a function P on events satisfying
@@ -56,9 +68,17 @@ Everything else follows. **Complement:** S = E ∪ Eᶜ are exclusive, so 1 = P(
 
 For **equally likely** outcomes the axioms reproduce the classical formula n(E)/n(S). For other situations (a biased coin), probabilities of elementary events are assigned directly, subject to summing to 1.
 
-**Example 106.2c.** Is the assignment P(a) = 0.5, P(b) = 0.3, P(c) = 0.4 valid? The sum is 1.2 ≠ 1, so **no**. The assignment 0.5, 0.3, 0.2 is valid.
+**Example 106.2c.** Is the assignment P(a) = 0.5, P(b) = 0.3, P(c) = 0.4 valid?
 
-**Example 106.2d.** If P(A) = 0.54, P(B) = 0.69, P(A ∩ B) = 0.35: P(A ∪ B) = 0.88; P(Aᶜ ∩ Bᶜ) = 1 − 0.88 = **0.12** (De Morgan); P(A ∩ Bᶜ) = 0.54 − 0.35 = **0.19**.
+- Add the probabilities: 0.5 + 0.3 + 0.4 = 1.2 ≠ 1
+- **No**, it is not valid
+- The assignment 0.5, 0.3, 0.2 is valid
+
+**Example 106.2d.** If P(A) = 0.54, P(B) = 0.69, P(A ∩ B) = 0.35:
+
+- Union: P(A ∪ B) = 0.88
+- De Morgan: P(Aᶜ ∩ Bᶜ) = 1 − 0.88 = **0.12**
+- Difference: P(A ∩ Bᶜ) = 0.54 − 0.35 = **0.19**
 
 ---
 
@@ -88,22 +108,42 @@ Events A and B are **independent** if knowing one does not change the other: P(A
 - P(grade 9 | band) = 60/90 = **2/3**.
 Since P(band | grade 10) = 0.30 ≠ 0.45 = P(band), band and grade are **not independent**.
 
-**Example 106.4 (without replacement).** Two cards are drawn from a standard deck without replacement. P(both hearts) = (13/52)·(12/51) = 156/2652 = **1/17 ≈ 0.059**. The second draw depends on the first, so we use the conditional probability 12/51.
+**Example 106.4 (without replacement).** Two cards are drawn from a standard deck without replacement. Find P(both hearts).
+
+- Multiply: P(both hearts) = (13/52)·(12/51)
+- Simplify: 156/2652 = **1/17 ≈ 0.059**
+- The second draw depends on the first, so we use the conditional probability 12/51
 
 **Multiplication theorem.** P(A ∩ B) = P(A)P(B | A) = P(B)P(A | B), and for three events P(A ∩ B ∩ C) = P(A)·P(B | A)·P(C | A ∩ B). Conditional probability behaves like probability: P(Aᶜ | B) = 1 − P(A | B), and P((A ∪ C) | B) = P(A | B) + P(C | B) − P((A ∩ C) | B).
 
-**Example 106.4b (two dice).** Given the first die is even, P(sum = 8) = 3/18 = **1/6**: the favorable pairs (2,6), (4,4), (6,2) among 18 with an even first die.
+**Example 106.4b (two dice).** Given the first die is even, find P(sum = 8).
 
-**Example 106.4c (three cards).** Without replacement, P(all four cards are hearts) = (13/52)(12/51)(11/50)(10/49) = **11/4165**.
+- Favorable pairs (2,6), (4,4), (6,2) among 18 with an even first die
+- P(sum = 8) = 3/18 = **1/6**
+
+**Example 106.4c (three cards).** Without replacement, find P(all four cards are hearts).
+
+- Multiply: (13/52)(12/51)(11/50)(10/49)
+- **= 11/4165**
 
 ### Independence of Three Events
 A, B, C are **mutually independent** if *all four* conditions hold: P(A ∩ B) = P(A)P(B), P(A ∩ C) = P(A)P(C), P(B ∩ C) = P(B)P(C), and P(A ∩ B ∩ C) = P(A)P(B)P(C). The first three alone give only **pairwise independence**.
 
-**Example 106.4d.** Toss two fair coins. A = first is H, B = second is H, C = both coins match. Each has probability 1/2; P(A ∩ B) = P(A ∩ C) = P(B ∩ C) = 1/4 = (1/2)(1/2), so they are pairwise independent. But P(A ∩ B ∩ C) = 1/4 ≠ 1/8, so they are **not** mutually independent.
+**Example 106.4d.** Toss two fair coins. A = first is H, B = second is H, C = both coins match.
+
+- Each has probability 1/2
+- Pairs: P(A ∩ B) = P(A ∩ C) = P(B ∩ C) = 1/4 = (1/2)(1/2), so they are pairwise independent
+- Triple: P(A ∩ B ∩ C) = 1/4 ≠ 1/8
+- So they are **not** mutually independent
 
 **Independence of complements.** If A and B are independent, so are A and Bᶜ, Aᶜ and B, Aᶜ and Bᶜ (since P(A ∩ Bᶜ) = P(A) − P(A)P(B) = P(A)(1 − P(B))).
 
-**Example 106.5 (independence test).** P(A) = 0.3, P(B) = 0.5, and A, B are mutually exclusive. Then P(A ∩ B) = 0 but P(A)·P(B) = 0.15. So they are **not independent**. *Mutually exclusive events with positive probabilities are never independent.*
+**Example 106.5 (independence test).** P(A) = 0.3, P(B) = 0.5, and A, B are mutually exclusive.
+
+- Mutually exclusive: P(A ∩ B) = 0
+- Product: P(A)·P(B) = 0.15
+- So they are **not independent**
+- *Mutually exclusive events with positive probabilities are never independent.*
 
 ---
 
@@ -119,13 +159,25 @@ Events E₁, E₂, …, Eₙ form a **partition** of S if they are pairwise disj
 
 **Bayes' theorem (general form).** **P(Eᵢ | A) = P(Eᵢ)P(A | Eᵢ) / Σⱼ P(Eⱼ)P(A | Eⱼ).** The P(Eᵢ) are **prior** probabilities (the "causes"); P(Eᵢ | A) is the **posterior** after observing A.
 
-**Example 106.5b (two bags).** Bag I has 3 red and 4 black balls; bag II has 5 red and 6 black. A bag is chosen at random and a ball drawn: it is red. P(red) = ½(3/7) + ½(5/11) = **34/77**; P(bag I | red) = (3/14)/(34/77) = **33/68**.
+**Example 106.5b (two bags).** Bag I has 3 red and 4 black balls; bag II has 5 red and 6 black. A bag is chosen at random and a ball drawn: it is red.
 
-**Example 106.5c (three machines).** Machines produce 50%, 30%, 20% of items with 1%, 2%, 3% defect rates. P(defective) = 0.005 + 0.006 + 0.006 = **0.017**. P(machine 1 | defective) = 0.005/0.017 = **5/17**.
+- Total probability: P(red) = ½(3/7) + ½(5/11) = **34/77**
+- Bayes: P(bag I | red) = (3/14)/(34/77) = **33/68**
 
-**Example 106.5d (trick coin).** One of four coins has two heads; the others are fair. A random coin is tossed and shows heads. P(H) = ¼(1) + ¾(½) = 5/8, so P(two-headed | H) = (1/4)/(5/8) = **2/5**.
+**Example 106.5c (three machines).** Machines produce 50%, 30%, 20% of items with 1%, 2%, 3% defect rates.
 
-**Example 106.5e (insurance).** 2000 scooter, 4000 car, 6000 truck drivers have accident probabilities 0.01, 0.03, 0.15. P(accident) = (20 + 120 + 900)/12000 = 13/150. P(scooter | accident) = 20/1040 = **1/52**.
+- Total probability: P(defective) = 0.005 + 0.006 + 0.006 = **0.017**
+- Bayes: P(machine 1 | defective) = 0.005/0.017 = **5/17**
+
+**Example 106.5d (trick coin).** One of four coins has two heads; the others are fair. A random coin is tossed and shows heads.
+
+- Total probability: P(H) = ¼(1) + ¾(½) = 5/8
+- Bayes: P(two-headed | H) = (1/4)/(5/8) = **2/5**
+
+**Example 106.5e (insurance).** 2000 scooter, 4000 car, 6000 truck drivers have accident probabilities 0.01, 0.03, 0.15.
+
+- Total probability: P(accident) = (20 + 120 + 900)/12000 = 13/150
+- Bayes: P(scooter | accident) = 20/1040 = **1/52**
 
 ### Bayes' Theorem (two events)
 Often we know P(B | A) but need P(A | B). Since P(A ∩ B) can be written two ways, P(A | B)·P(B) = P(B | A)·P(A), so
@@ -149,7 +201,10 @@ Even with a good test, only about 28% of positives are truly sick, because healt
 
 **Natural-frequency check:** of 1,000 people, 20 are sick and 19 of them test positive; of 980 healthy, 49 test positive. So 19 of 68 positives are sick ✓.
 
-**Example 106.7 (factory).** Machine A makes 60% of items with a 2% defect rate; machine B makes 40% with a 5% defect rate. P(defect) = 0.6(0.02) + 0.4(0.05) = 0.012 + 0.020 = 0.032. P(A | defect) = 0.012/0.032 = **0.375**.
+**Example 106.7 (factory).** Machine A makes 60% of items with a 2% defect rate; machine B makes 40% with a 5% defect rate.
+
+- Total probability: P(defect) = 0.6(0.02) + 0.4(0.05) = 0.012 + 0.020 = 0.032
+- Bayes: P(A | defect) = 0.012/0.032 = **0.375**
 
 ---
 
@@ -161,22 +216,43 @@ The **expected value** (mean) is the long-run average:
 
 The **variance** is Var(X) = Σ (x − μ)² · P(x) and the **standard deviation** is σ = √Var(X).
 
-**Example 106.8.** A game: roll a die. If the roll is even you win that many dollars; if odd you lose $3. Then
-E(X) = (2 + 4 + 6)(1/6) + (−3)(3/6) = 2 − 1.5 = **$0.50** per play. Over many plays you average a 50¢ profit.
+**Example 106.8.** A game: roll a die. If the roll is even you win that many dollars; if odd you lose $3. Find the expected value.
 
-**Example 106.9 (sum of two dice).** The distribution of the sum S is symmetric about 7, with P(S = k) = (6 − |k − 7|)/36. By symmetry E(S) = **7**. This equals E(die) + E(die) = 3.5 + 3.5: expected values **add**.
+- Weight each outcome: E(X) = (2 + 4 + 6)(1/6) + (−3)(3/6)
+- Evaluate: 2 − 1.5 = **$0.50** per play
+- Over many plays you average a 50¢ profit
+
+**Example 106.9 (sum of two dice).** The distribution of the sum S is symmetric about 7, with P(S = k) = (6 − |k − 7|)/36.
+
+- By symmetry E(S) = **7**
+- This equals E(die) + E(die) = 3.5 + 3.5: expected values **add**
 
 ![Sum of two dice](assets/ch106-dice.svg)
 
 **Variance of the sum:** one die has Var = 35/12 ≈ 2.92. For independent dice, variances add, so Var(S) = 35/6 ≈ 5.83 and σ ≈ **2.42**.
 
-**Example 106.10 (fair price).** A raffle has 1,000 tickets: one $500 prize, four $50 prizes, twenty $10 prizes. E(prize) = (500 + 4·50 + 20·10)/1000 = 900/1000 = $0.90. A $2 ticket has expected net gain 0.90 − 2 = **−$1.10**.
+**Example 106.10 (fair price).** A raffle has 1,000 tickets: one $500 prize, four $50 prizes, twenty $10 prizes.
 
-**Example 106.10b (a pmf from a constant).** P(X = x) = kx for x = 1, 2, 3, 4. Σ = 10k = 1, so k = 1/10; E(X) = Σ x²/10 = 30/10 = **3**.
+- Expected prize: E(prize) = (500 + 4·50 + 20·10)/1000 = 900/1000 = $0.90
+- A $2 ticket has expected net gain 0.90 − 2 = **−$1.10**
 
-**Example 106.10c (max of two dice).** Let M = larger of two dice. P(M = m) = (2m − 1)/36. E(M) = 161/36 ≈ **4.47**, Var(M) = 2555/1296 ≈ 1.97, σ ≈ **1.40**.
+**Example 106.10b (a pmf from a constant).** P(X = x) = kx for x = 1, 2, 3, 4.
 
-**Example 106.10d (aces).** Draw two cards without replacement; X = number of aces. P(0) = 188/221, P(1) = 32/221, P(2) = 1/221; E(X) = **2/13** and Var(X) = 400/2873.
+- Total probability: Σ = 10k = 1, so k = 1/10
+- Expected value: E(X) = Σ x²/10 = 30/10 = **3**
+
+**Example 106.10c (max of two dice).** Let M = larger of two dice.
+
+- Distribution: P(M = m) = (2m − 1)/36
+- Mean: E(M) = 161/36 ≈ **4.47**
+- Variance: Var(M) = 2555/1296 ≈ 1.97
+- Standard deviation: σ ≈ **1.40**
+
+**Example 106.10d (aces).** Draw two cards without replacement; X = number of aces.
+
+- Distribution: P(0) = 188/221, P(1) = 32/221, P(2) = 1/221
+- Mean: E(X) = **2/13**
+- Variance: Var(X) = 400/2873
 
 **Properties.** E(aX + b) = aE(X) + b and Var(aX + b) = a²Var(X). A shortcut: Var(X) = E(X²) − [E(X)]².
 
@@ -202,17 +278,39 @@ A **binomial experiment** has: a fixed number n of trials; each trial is success
 
 **Mean and standard deviation:** μ = np, σ = √(np(1 − p)).
 
-**Example 106.11.** A basketball player makes 80% of free throws. In 5 shots, P(at least 4 made) = C(5,4)(0.8)⁴(0.2) + (0.8)⁵ = 0.4096 + 0.32768 = **0.73728**.
+**Example 106.11.** A basketball player makes 80% of free throws. Find P(at least 4 made) in 5 shots.
 
-**Example 106.12.** A multiple-choice test has 10 questions with 4 choices each. Guessing, X ~ Binomial(10, 0.25). P(X ≥ 8) = Σ C(10,k)(0.25)ᵏ(0.75)¹⁰⁻ᵏ for k = 8, 9, 10 ≈ **0.0004**.
+- Add the cases: C(5,4)(0.8)⁴(0.2) + (0.8)⁵
+- Evaluate: 0.4096 + 0.32768
+- **= 0.73728**
 
-**Example 106.12b.** A die is thrown 4 times. P(at least one 6) = 1 − (5/6)⁴ = **0.5177**. For 24 throws of two dice, P(at least one double six) = 1 − (35/36)²⁴ = 0.4914, which is why the first bet is favorable and the second is not (the chevalier de Méré's puzzle).
+**Example 106.12.** A multiple-choice test has 10 questions with 4 choices each. Guessing, X ~ Binomial(10, 0.25). Find P(X ≥ 8).
 
-**Example 106.12c.** A coin is tossed 10 times: P(at least 5 heads) = 0.623; P(exactly 5) = 0.246.
+- Sum the tail: Σ C(10,k)(0.25)ᵏ(0.75)¹⁰⁻ᵏ for k = 8, 9, 10
+- **≈ 0.0004**
 
-**Example 106.12d (build the distribution).** X ~ Binomial(3, 0.4): P(0..3) = 0.216, 0.432, 0.288, 0.064; mean 1.2, σ = 0.849.
+**Example 106.12b.** A die is thrown 4 times. Find P(at least one 6). Compare with 24 throws of two dice.
 
-**Example 106.13.** For n = 10 and p = 0.3: P(X = 3) = C(10,3)(0.3)³(0.7)⁷ ≈ 0.267, μ = 3, σ = √2.1 ≈ 1.45.
+- Four throws: P(at least one 6) = 1 − (5/6)⁴ = **0.5177**
+- 24 throws of two dice: P(at least one double six) = 1 − (35/36)²⁴ = 0.4914
+- This is why the first bet is favorable and the second is not (the chevalier de Méré's puzzle)
+
+**Example 106.12c.** A coin is tossed 10 times.
+
+- P(at least 5 heads) = 0.623
+- P(exactly 5) = 0.246
+
+**Example 106.12d (build the distribution).** X ~ Binomial(3, 0.4).
+
+- P(0..3) = 0.216, 0.432, 0.288, 0.064
+- Mean 1.2
+- σ = 0.849
+
+**Example 106.13.** For n = 10 and p = 0.3:
+
+- P(X = 3) = C(10,3)(0.3)³(0.7)⁷ ≈ 0.267
+- μ = 3
+- σ = √2.1 ≈ 1.45
 
 ![Binomial distribution](assets/ch106-binomial.svg)
 
@@ -223,7 +321,11 @@ Many measurements (heights, test scores, errors) are modeled by a bell-shaped **
 
 ![Normal distribution](assets/ch106-normal.svg)
 
-**Example 106.14.** Scores have μ = 500, σ = 100. A score of 650 has z = 1.5, and P(X > 650) = P(Z > 1.5) ≈ **0.0668**. About 68.3% score between 400 and 600.
+**Example 106.14.** Scores have μ = 500, σ = 100. Find P(X > 650).
+
+- z-score for 650: z = 1.5
+- Tail probability: P(X > 650) = P(Z > 1.5) ≈ **0.0668**
+- About 68.3% score between 400 and 600
 
 ---
 
@@ -303,7 +405,9 @@ Many measurements (heights, test scores, errors) are modeled by a bell-shaped **
 3. (13/52)(12/51) = **1/17 ≈ 0.0588**.
 4. 60/200 = **0.30**; 60/100 = **0.60**.
 5. 0.009 / (0.009 + 0.99 × 0.08) = 0.009/0.0882 ≈ **0.102**.
-6. Winning outcomes: roll 6 → +6, roll 1 → +1, rolls 2–5 → −2 each. E = (6 + 1 − 8)/6 = **−1/6 ≈ −$0.17**.
+6. Expected value per roll:
+   - Winning outcomes: roll 6 → +6, roll 1 → +1, rolls 2–5 → −2 each
+   - E = (6 + 1 − 8)/6 = **−1/6 ≈ −$0.17**
 7. C(6,4)/64 = 15/64 ≈ **0.234**.
 8. μ = 10, σ = √8 ≈ **2.83**.
 9. 0.02/0.032 = **0.625** (0.4 × 0.05 = 0.02).
@@ -315,7 +419,10 @@ Many measurements (heights, test scores, errors) are modeled by a bell-shaped **
 15. 1 − (365·364·…·343)/365²³ ≈ **0.507**.
 16. P(A ∩ B) = P(A | B)P(B) = P(B | A)P(A); divide by P(B). Expand P(B) with total probability for the denominator form.
 17. E = 1 + (5/6)E → E/6 = 1 → **E = 6**.
-18. Var(one die) = 91/6 − 49/4 = 35/12; Var(S) = 35/6 ≈ **5.83**; σ ≈ **2.42**.
+18. Variance of the sum of two dice:
+   - Var(one die) = 91/6 − 49/4 = 35/12
+   - Var(S) = 35/6 ≈ **5.83**
+   - σ ≈ **2.42**
 19. Staying wins 1/3 of the time; switching wins whenever your first pick was wrong: **2/3**.
 20. (3/14)/(34/77) = **33/68**.
 21. 0.005/0.017 = **5/17**.
@@ -327,7 +434,9 @@ Many measurements (heights, test scores, errors) are modeled by a bell-shaped **
 27. E(X) = 0·(188/221) + 1·(32/221) + 2·(1/221) = 34/221 = **2/13**.
 28. P(A ∪ B) = 0.88, so P(Aᶜ ∩ Bᶜ) = **0.12**; P(A ∩ Bᶜ) = 0.54 − 0.35 = **0.19**.
 29. 3 of the 4 outcomes starting with H have at least 2 heads: **3/4**.
-30. P(∅) = P(∅ ∪ ∅) = 2P(∅) by axiom 3, so 0 (or 1 − P(S)). For E ⊆ F: P(F) = P(E) + P(F − E) ≥ P(E).
+30. Proofs:
+   - P(∅) = P(∅ ∪ ∅) = 2P(∅) by axiom 3, so 0 (or 1 − P(S))
+   - For E ⊆ F: P(F) = P(E) + P(F − E) ≥ P(E)
 31. μ = 3, σ = √2.25 = **1.5**; P(X = 3) = C(12,3)(¼)³(¾)⁹ = **0.258**.
 32. P(A) = P(A | B)P(B) + P(A | Bᶜ)P(Bᶜ) = P(A | B)[P(B) + P(Bᶜ)] = P(A | B), so P(A ∩ B) = P(A)P(B).
 33. P(accident) = (20 + 120 + 900)/12000; scooter share 20/1040 = **1/52**.

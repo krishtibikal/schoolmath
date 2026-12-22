@@ -32,7 +32,10 @@ These are just the fractions θ/2π of the circumference 2πr and the area πr²
 **Example 88.2.** A sector has radius 10 cm and central angle 135° = 3π/4.
 l = 10 · 3π/4 = 7.5π ≈ **23.56 cm**; A = ½ · 100 · 3π/4 = 37.5π ≈ **117.81 cm²**.
 
-**Example 88.3 (clock).** A minute hand 14 cm long moves for 20 minutes. It turns 20/60 of a full circle = 120° = 2π/3 rad. The tip travels l = 14 · 2π/3 = 28π/3 ≈ **29.32 cm**.
+**Example 88.3 (clock).** A minute hand 14 cm long moves for 20 minutes.
+
+- It turns 20/60 of a full circle = 120° = 2π/3 rad.
+- The tip travels l = 14 · 2π/3 = 28π/3 ≈ **29.32 cm**.
 
 **Example 88.4 (pendulum).** A pendulum 75 cm long swings through 20° = π/9 rad. Its tip travels 75π/9 = 25π/3 ≈ **26.18 cm**.
 
@@ -74,7 +77,11 @@ For any θ:
 - sin(π/2 − θ) = cos θ, cos(π/2 − θ) = sin θ (co-function identities);
 - sin(π/2 + θ) = cos θ, cos(π/2 + θ) = −sin θ.
 
-**Example 88.6.** sin 570° = sin(360° + 210°) = sin 210° = −1/2. cos(−300°) = cos 300° = cos 60° = 1/2. tan 225° = tan 45° = 1. sec 240° = 1/cos 240° = 1/(−1/2) = −2.
+**Example 88.6.** sin 570° = sin(360° + 210°) = sin 210° = −1/2.
+
+- cos(−300°) = cos 300° = cos 60° = 1/2.
+- tan 225° = tan 45° = 1.
+- sec 240° = 1/cos 240° = 1/(−1/2) = −2.
 
 ### Domains, ranges and periods
 | Function | Domain | Range | Period |
@@ -91,7 +98,12 @@ y = A sin(B(x − C)) + D has amplitude |A|, period 2π/|B|, phase shift C and m
 
 ![Sine and cosine graphs](assets/ch088-graphs.svg)
 
-**Example 88.7.** Graph y = 3 sin(2x − π/3) + 1. Factor: 3 sin(2(x − π/6)) + 1. Amplitude 3, period π, phase shift π/6 to the right, midline y = 1. One cycle begins at x = π/6 at the midline and rises to a maximum 4 at x = π/6 + π/4 = 5π/12. The range is [−2, 4].
+**Example 88.7.** Graph y = 3 sin(2x − π/3) + 1.
+
+- Factor: 3 sin(2(x − π/6)) + 1.
+- Amplitude 3, period π, phase shift π/6 to the right, midline y = 1.
+- One cycle begins at x = π/6 at the midline and rises to a maximum 4 at x = π/6 + π/4 = 5π/12.
+- The range is [−2, 4].
 
 ![Phase shift and amplitude](assets/ch088-phase.svg)
 
@@ -217,17 +229,38 @@ Strategy: isolate a trig function, solve for the angle using the unit circle, th
 
 ![Solving sin x = 1/2](assets/ch088-solve.svg)
 
-**Example 88.25.** Solve 2 cos x + 1 = 0 on [0, 2π). cos x = −1/2 → x = **2π/3, 4π/3**. All real solutions: 2π/3 + 2πk, 4π/3 + 2πk.
+**Example 88.25.** Solve 2 cos x + 1 = 0 on [0, 2π).
 
-**Example 88.26 (factoring).** Solve 2sin²x − sin x − 1 = 0. Let s = sin x: (2s + 1)(s − 1) = 0, so sin x = −1/2 or 1. On [0, 2π): **x = π/2, 7π/6, 11π/6**.
+- cos x = −1/2 → x = **2π/3, 4π/3**.
+- All real solutions: 2π/3 + 2πk, 4π/3 + 2πk.
 
-**Example 88.27 (identity substitution).** Solve cos 2x = cos x. Use cos 2x = 2cos²x − 1: 2c² − c − 1 = 0 → (2c + 1)(c − 1) = 0. c = 1 → x = 0; c = −1/2 → x = 2π/3, 4π/3. Solutions: **0, 2π/3, 4π/3**.
+**Example 88.26 (factoring).** Solve 2sin²x − sin x − 1 = 0.
 
-**Example 88.28 (sin² to cos).** Solve 2cos²x + 3 sin x = 0. Write 2(1 − s²) + 3s = 0 → 2s² − 3s − 2 = 0 → (2s + 1)(s − 2) = 0. s = 2 is impossible; s = −1/2 gives **x = 7π/6, 11π/6**.
+- Let s = sin x: (2s + 1)(s − 1) = 0, so sin x = −1/2 or 1.
+- On [0, 2π): **x = π/2, 7π/6, 11π/6**.
 
-**Example 88.29 (sum to product).** Solve cos x + cos 3x = 0 on [0, 2π). 2 cos 2x cos x = 0. cos 2x = 0 → 2x = π/2 + kπ → x = π/4 + kπ/2: π/4, 3π/4, 5π/4, 7π/4. cos x = 0 → π/2, 3π/2. All six: **π/4, π/2, 3π/4, 5π/4, 3π/2, 7π/4**.
+**Example 88.27 (identity substitution).** Solve cos 2x = cos x. Use cos 2x = 2cos²x − 1: 2c² − c − 1 = 0 → (2c + 1)(c − 1) = 0.
 
-**Example 88.30 (a sin x + b cos x = c).** Solve √3 cos x + sin x = √2 on [0, 2π). Write the left side as R cos(x − α) with R = √(3 + 1) = 2 and tan α = 1/√3, so α = π/6: 2 cos(x − π/6) = √2 → cos(x − π/6) = √2/2 → x − π/6 = ±π/4 → **x = 5π/12 or 23π/12** (that is, −π/12 + 2π).
+- c = 1 → x = 0.
+- c = −1/2 → x = 2π/3, 4π/3. → x = 2π/3, 4π/3.
+- Solutions: **0, 2π/3, 4π/3**.
+
+**Example 88.28 (sin² to cos).** Solve 2cos²x + 3 sin x = 0.
+
+- Write 2(1 − s²) + 3s = 0 → 2s² − 3s − 2 = 0 → (2s + 1)(s − 2) = 0.
+- Reject s = 2 (impossible).
+- Accept s = −1/2: **x = 7π/6, 11π/6**.
+
+**Example 88.29 (sum to product).** Solve cos x + cos 3x = 0 on [0, 2π).
+
+- 2 cos 2x cos x = 0.
+- cos 2x = 0 → 2x = π/2 + kπ → x = π/4 + kπ/2: π/4, 3π/4, 5π/4, 7π/4.
+- cos x = 0 → π/2, 3π/2.
+- All six: **π/4, π/2, 3π/4, 5π/4, 3π/2, 7π/4**.
+
+**Example 88.30 (a sin x + b cos x = c).** Solve √3 cos x + sin x = √2 on [0, 2π).
+
+- Write the left side as R cos(x − α) with R = √(3 + 1) = 2 and tan α = 1/√3, so α = π/6: 2 cos(x − π/6) = √2 → cos(x − π/6) = √2/2 → x − π/6 = ±π/4 → **x = 5π/12 or 23π/12** (that is, −π/12 + 2π).
 
 ### General solutions
 For integer n:
@@ -236,11 +269,17 @@ For integer n:
 - tan x = tan α ⟺ **x = nπ + α**
 In particular sin x = 0 ⟺ x = nπ; cos x = 0 ⟺ x = π/2 + nπ; tan x = 0 ⟺ x = nπ.
 
-**Example 88.31.** General solution of sin x = −√3/2: α = −π/3, so x = nπ + (−1)ⁿ(−π/3). Within [0, 2π): n = 1 gives π + π/3 = 4π/3; n = 2 gives 2π − π/3 = 5π/3.
+**Example 88.31.** General solution of sin x = −√3/2: α = −π/3, so x = nπ + (−1)ⁿ(−π/3).
+
+- Within [0, 2π): n = 1 gives π + π/3 = 4π/3; n = 2 gives 2π − π/3 = 5π/3.
 
 **Example 88.32.** General solution of 3 tan²x = 1. tan x = ±1/√3, so x = nπ ± π/6.
 
-**Example 88.33.** Solve sin 2x = sin x. sin 2x − sin x = 0 → sin x (2 cos x − 1) = 0. sin x = 0 → x = nπ; cos x = 1/2 → x = 2nπ ± π/3. On [0, 2π): **0, π/3, π, 5π/3**.
+**Example 88.33.** Solve sin 2x = sin x. sin 2x − sin x = 0 → sin x (2 cos x − 1) = 0.
+
+- Factor: sin x = 0 → x = nπ.
+- Other factor: cos x = 1/2 → x = 2nπ ± π/3.
+- On [0, 2π): **0, π/3, π, 5π/3**.
 
 **Example 88.34 (tangent).** tan x = −1 repeats every π: x = 3π/4 + πk.
 
@@ -252,13 +291,20 @@ Careful: arcsin(sin x) = x only when x is in [−π/2, π/2]; for example arcsin
 ---
 
 ## 88.7 Modeling with Sinusoids
-**Example 88.35 (Ferris wheel).** A Ferris wheel's height (m) is h(t) = 10 − 8cos(πt/15), t in seconds (period 30 s; min 2 m at t = 0, max 18 m at t = 15). When is h = 14? cos(πt/15) = −1/2 → πt/15 = 2π/3 or 4π/3 → **t = 10 s and t = 20 s**.
+**Example 88.35 (Ferris wheel).** A Ferris wheel's height (m) is h(t) = 10 − 8cos(πt/15), t in seconds (period 30 s; min 2 m at t = 0, max 18 m at t = 15). When is h = 14?
+
+- Solve: cos(πt/15) = −1/2 → πt/15 = 2π/3 or 4π/3 → **t = 10 s and t = 20 s**.
 
 ![Ferris wheel height](assets/ch088-ferris.svg)
 
-**Example 88.36 (tides).** The water depth at a harbor is d(t) = 5 + 2 sin(πt/6) meters, t in hours. A ship needs d ≥ 6. sin(πt/6) ≥ 1/2 → π/6 ≤ πt/6 ≤ 5π/6 → 1 ≤ t ≤ 5. So the ship can enter for **4 hours** in each 12-hour cycle: from t = 1 to t = 5 (and again 13 to 17).
+**Example 88.36 (tides).** The water depth at a harbor is d(t) = 5 + 2 sin(πt/6) meters, t in hours. A ship needs d ≥ 6.
 
-**Example 88.37 (maximum of a sum).** 3 sin x + 4 cos x = 5 sin(x + φ) with tan φ = 4/3, since √(3² + 4²) = 5. So the maximum is **5**, reached where x + φ = π/2, i.e. x = arctan(3/4) ≈ 0.6435 rad.
+- Solve: sin(πt/6) ≥ 1/2 → π/6 ≤ πt/6 ≤ 5π/6 → 1 ≤ t ≤ 5.
+- Duration: the ship can enter for **4 hours** in each 12-hour cycle: from t = 1 to t = 5 (and again 13 to 17).
+
+**Example 88.37 (maximum of a sum).** 3 sin x + 4 cos x = 5 sin(x + φ) with tan φ = 4/3, since √(3² + 4²) = 5.
+
+- Maximum: **5**, reached where x + φ = π/2, i.e. x = arctan(3/4) ≈ 0.6435 rad.
 
 ---
 

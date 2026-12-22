@@ -112,11 +112,22 @@ Rules: no division by 0; no even root of a negative number; the argument of a lo
 (c) f(x) = √(9 − x²): 9 − x² runs over [0, 9], so f runs over **[0, 3]** (upper half of the circle x² + y² = 9).
 (d) f(x) = 1/(x − 2): domain R − {2}; y = 1/(x − 2) gives x = 2 + 1/y, which exists for every y ≠ 0, so range **R − {0}**.
 
-**Example 70.10 — The "find x in terms of y" method.** Range of f(x) = (x + 1)/(x − 3). Put y = (x + 1)/(x − 3) and solve for x: yx − 3y = x + 1, so x(y − 1) = 3y + 1 and x = (3y + 1)/(y − 1). This exists for every y ≠ 1, so the range is **R − {1}** (and the domain is R − {3}).
+**Example 70.10 — The "find x in terms of y" method.** Range of f(x) = (x + 1)/(x − 3).
 
-**Example 70.11 — A removable gap.** f(x) = (x² − 4)/(x − 2) has domain R − {2}. For x ≠ 2 it equals x + 2, whose values cover every real number except 2 + 2 = 4. Range **R − {4}**. Notice f is *not* the same function as g(x) = x + 2 (domain R); functions are equal only when they have the same domain and the same rule.
+- Put y = (x + 1)/(x − 3) and solve for x: yx − 3y = x + 1, so x(y − 1) = 3y + 1 and x = (3y + 1)/(y − 1).
+- This exists for every y ≠ 1, so the range is **R − {1}** (and the domain is R − {3}).
 
-**Example 70.12 — Range with a discriminant.** Range of f(x) = 3x/(x² + 1). Put y = 3x/(x² + 1): yx² − 3x + y = 0. For a real x we need discriminant ≥ 0: 9 − 4y² ≥ 0, so |y| ≤ 3/2. Range **[−3/2, 3/2]**; the maximum 3/2 occurs at x = 1.
+**Example 70.11 — A removable gap.** f(x) = (x² − 4)/(x − 2) has domain R − {2}.
+
+- For x ≠ 2 it equals x + 2, whose values cover every real number except 2 + 2 = 4.
+- Range **R − {4}**.
+- Notice f is *not* the same function as g(x) = x + 2 (domain R); functions are equal only when they have the same domain and the same rule.
+
+**Example 70.12 — Range with a discriminant.** Range of f(x) = 3x/(x² + 1).
+
+- Put y = 3x/(x² + 1): yx² − 3x + y = 0.
+- For a real x we need discriminant ≥ 0: 9 − 4y² ≥ 0, so |y| ≤ 3/2.
+- Range **[−3/2, 3/2]**; the maximum 3/2 occurs at x = 1.
 
 Graphs of some standard real functions — constant, identity, modulus, signum, greatest integer, polynomial and rational — are collected in Chapter 71, Section 71.2.
 
@@ -127,14 +138,17 @@ Graphs of some standard real functions — constant, identity, modulus, signum, 
 ## 70.5 Piecewise Functions
 A **piecewise function** uses different formulas on different parts of its domain. Evaluate by finding which condition the input meets.
 
-**Example 70.13.** f(x) = x + 2 for x < 1 and f(x) = x² for x ≥ 1. Then f(−3) = −1, f(1) = 1, f(3) = 9. The left piece approaches 3 as x → 1 but is not defined at 1 (open circle at (1, 3)); the right piece starts at (1, 1) (filled).
+**Example 70.13.** f(x) = x + 2 for x < 1 and f(x) = x² for x ≥ 1.
+
+- Then f(−3) = −1, f(1) = 1, f(3) = 9.
+- The left piece approaches 3 as x → 1 but is not defined at 1 (open circle at (1, 3)); the right piece starts at (1, 1) (filled).
 
 ![Graph of a piecewise function](assets/ch070-piecewise.svg)
 
 **Example 70.14 — Modulus as a piecewise function.** |x| = x if x ≥ 0; −x if x < 0. Hence |x − 2| + |x + 1|:
-- if x < −1: −(x − 2) − (x + 1) = **1 − 2x**;
-- if −1 ≤ x < 2: (2 − x) + (x + 1) = **3**;
-- if x ≥ 2: (x − 2) + (x + 1) = **2x − 1**.
+- For x < −1: −(x − 2) − (x + 1) = **1 − 2x**
+- For −1 ≤ x < 2: (2 − x) + (x + 1) = **3**
+- For x ≥ 2: (x − 2) + (x + 1) = **2x − 1**
 The "break points" are where each modulus changes sign.
 
 **Example 70.15 — A mobile plan.** A plan charges ₹200 for up to 100 minutes and then ₹1.50 for each extra minute: C(x) = 200 for 0 ≤ x ≤ 100; C(x) = 200 + 1.5(x − 100) for x > 100. C(60) = ₹200, C(160) = 200 + 90 = **₹290**. For a bill of ₹350: 200 + 1.5(x − 100) = 350 gives x = **200 minutes**.
@@ -143,8 +157,8 @@ The "break points" are where each modulus changes sign.
 
 ## 70.6 Algebra of Real Functions
 If f and g are real functions with domains D_f and D_g, define on D_f ∩ D_g:
-- **(f + g)(x) = f(x) + g(x)**, **(f − g)(x) = f(x) − g(x)**,
-- **(fg)(x) = f(x)·g(x)**, **(cf)(x) = c·f(x)**,
+- **(f + g)(x) = f(x) + g(x)**, **(f − g)(x) = f(x) − g(x)**
+- **(fg)(x) = f(x)·g(x)**, **(cf)(x) = c·f(x)**
 - **(f/g)(x) = f(x)/g(x)**, with the extra requirement **g(x) ≠ 0**.
 
 **Example 70.16.** Let f(x) = x² and g(x) = 2x + 1 (both defined on R). Then

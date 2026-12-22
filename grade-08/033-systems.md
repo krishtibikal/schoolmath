@@ -43,7 +43,10 @@ Two lines in a plane can meet in exactly one point, never meet, or be the same l
 | Parallel lines | same slope, different intercepts | **none** | inconsistent |
 | Same line | same slope, same intercept | **infinitely many** | coincident |
 
-**Example 33.3 (parallel).** y = 2x + 1 and y = 2x − 2: both have slope 2 but different y-intercepts. They never meet → **no solution**. Algebraically: 2x + 1 = 2x − 2 gives 1 = −2, false.
+**Example 33.3 (parallel).** y = 2x + 1 and y = 2x − 2: both have slope 2 but different y-intercepts.
+
+- They never meet → **no solution**.
+- Algebraically: 2x + 1 = 2x − 2 gives 1 = −2, false.
 
 ![Parallel lines: no solution](assets/ch033-no-solution.svg)
 
@@ -98,11 +101,18 @@ a + c = 120 and 8a + 5c = 780.
 Substitute c = 120 − a: 8a + 5(120 − a) = 780 → 3a + 600 = 780 → a = 60, c = 60.
 **60 adult and 60 child tickets.** Check: 480 + 300 = 780 ✓.
 
-**Example 33.11 (two gyms).** Gym A: $15 + $5 per visit. Gym B: $9 + $7 per visit. Solve 15 + 5v = 9 + 7v → 6 = 2v → v = 3; both cost $30 after 3 visits. The graph shows Gym B is cheaper for fewer than 3 visits and Gym A for more.
+**Example 33.11 (two gyms).** Gym A: $15 + $5 per visit.
+
+- Gym B: $9 + $7 per visit.
+- Solve 15 + 5v = 9 + 7v → 6 = 2v → v = 3; both cost $30 after 3 visits.
+- The graph shows Gym B is cheaper for fewer than 3 visits and Gym A for more.
 
 ![Two gyms: break-even point](assets/ch033-gyms.svg)
 
-**Example 33.12 (boat and current).** A boat goes 24 km/h downstream and 16 km/h upstream. Let b = boat speed, c = current: b + c = 24, b − c = 16. Add: 2b = 40 → b = 20, c = 4. **Boat 20 km/h, current 4 km/h.**
+**Example 33.12 (boat and current).** A boat goes 24 km/h downstream and 16 km/h upstream.
+
+- Let b = boat speed, c = current: b + c = 24, b − c = 16.
+- Add: 2b = 40 → b = 20, c = 4. **Boat 20 km/h, current 4 km/h.**
 
 **Example 33.13 (coins).** 25 coins, all dimes and quarters, worth $4.30. d + q = 25; 10d + 25q = 430. Then 10(25 − q) + 25q = 430 → 15q = 180 → q = 12, d = 13.
 
@@ -144,11 +154,17 @@ If the variables sit in denominators, substitute u = 1/x, v = 1/y.
 
 **Example 33.13 (ages).** A father and son's ages total 70, and the father is 10 more than twice the son's age. f + s = 70, f = 2s + 10 → 3s + 10 = 70, s = 20, f = 50.
 
-**Example 33.14 (fixed plus per-day charges).** A hostel charges a fixed amount plus a per-day amount. A student staying 20 days pays ₹1,000 and another staying 26 days pays ₹1,180. f + 20d = 1000 and f + 26d = 1180 → 6d = 180, d = 30, f = 400. **Fixed ₹400, ₹30 per day.**
+**Example 33.14 (fixed plus per-day charges).** A hostel charges a fixed amount plus a per-day amount.
+
+- A student staying 20 days pays ₹1,000 and another staying 26 days pays ₹1,180. f + 20d = 1000 and f + 26d = 1180 → 6d = 180, d = 30, f = 400.
+- **Fixed ₹400, ₹30 per day.**
 
 **Example 33.15 (geometry).** A rectangle's length is 8 more than its width and its perimeter is 52. l − w = 8, l + w = 26 → **l = 17, w = 9**.
 
-**Example 33.16 (mixtures).** A chemist wants 30 L of a 30% acid solution from 20% and 40% solutions. With a litres of 20% and b litres of 40%: a + b = 30, 0.2a + 0.4b = 9 → 0.2a + 0.4(30 − a) = 9 → 12 − 0.2a = 9 → a = 15. **15 L of each.**
+**Example 33.16 (mixtures).** A chemist wants 30 L of a 30% acid solution from 20% and 40% solutions.
+
+- With a litres of 20% and b litres of 40%: a + b = 30, 0.2a + 0.4b = 9 → 0.2a + 0.4(30 − a) = 9 → 12 − 0.2a = 9 → a = 15.
+- **15 L of each.**
 
 ---
 

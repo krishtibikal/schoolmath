@@ -304,7 +304,11 @@ For a general group, this recipe (aN)(bN) = (ab)N is well defined exactly when N
 
 *Sketch.* Send the coset g(ker f) to f(g). This is well defined and injective because g(ker f) = g′(ker f) ⇔ f(g) = f(g′); it respects the operation because f does; its image is f(G). ∎
 
-**Example 122.16.** *Applying the theorem to f : ℤ → ℤₙ, f(k) = k mod n.* Here ker f = nℤ and f is onto, so ℤ/nℤ ≅ ℤₙ. This is the formal justification of modular arithmetic: ℤₙ *is* "ℤ with multiples of n collapsed to 0". The same idea with the ring operation is the content of Chapter 123.
+**Example 122.16.** *Applying the theorem to f : ℤ → ℤₙ, f(k) = k mod n.*
+
+- Here ker f = nℤ and f is onto, so ℤ/nℤ ≅ ℤₙ
+- This is the formal justification of modular arithmetic: ℤₙ *is* "ℤ with multiples of n collapsed to 0"
+- The same idea with the ring operation is the content of Chapter 123.
 
 ---
 
@@ -397,13 +401,21 @@ For a general group, this recipe (aN)(bN) = (ab)N is well defined exactly when N
 
 **8.** det A = 2·1 − 1·1 = 1, so A ∈ SL₂(ℝ). A⁻¹ = (1/1)[[1, −1], [−1, 2]]. Check: A A⁻¹ = [[2−1, −2+2], [1−1, −1+2]] = I.
 
-**9.** f(a + b) = 2a + 2b = f(a) + f(b): yes. ker f = {0}, so f is one-to-one; image = 2ℤ. Not onto ℤ (1 is missed), so not an isomorphism to ℤ, but ℤ → 2ℤ is an isomorphism.
+**9.** f(a + b) = 2a + 2b = f(a) + f(b): yes
+   - ker f = {0}, so f is one-to-one
+   - Image = 2ℤ
+   - Not onto ℤ (1 is missed), so not an isomorphism to ℤ, but ℤ → 2ℤ is an isomorphism.
 
 **10.** 3⁶ = 729 = 104·7 + 1 ≡ 1 and 5⁶ = 15625 = 2232·7 + 1 ≡ 1 (mod 7), as Fermat predicts (p − 1 = 6). But 3⁴ = 81 = 11·7 + 4 ≡ 4: the order of 3 in ℤ₇* is 6, so 3ᵏ ≡ 1 only when 6 | k.
 
 **11.** Multiply ba = ca on the right by a⁻¹: (ba)a⁻¹ = (ca)a⁻¹ ⇒ b(aa⁻¹) = c(aa⁻¹) ⇒ be = ce ⇒ b = c.
 
-**12.** (ab)(b⁻¹a⁻¹) = a(bb⁻¹)a⁻¹ = e; similarly on the other side; uniqueness of inverse. If (ab)⁻¹ = a⁻¹b⁻¹ then b⁻¹a⁻¹ = a⁻¹b⁻¹; invert both sides: ab = ba. Conversely if ab = ba then b⁻¹a⁻¹ = (ab)⁻¹ = (ba)⁻¹ = a⁻¹b⁻¹.
+**12.** (ab)(b⁻¹a⁻¹) = a(bb⁻¹)a⁻¹ = e
+   - Similarly on the other side
+   - Uniqueness of inverse
+   - If (ab)⁻¹ = a⁻¹b⁻¹ then b⁻¹a⁻¹ = a⁻¹b⁻¹
+   - Invert both sides: ab = ba
+   - Conversely if ab = ba then b⁻¹a⁻¹ = (ab)⁻¹ = (ba)⁻¹ = a⁻¹b⁻¹.
 
 **13.** For x, y ∈ G: xy = (xy)⁻¹ (since (xy)² = e) = y⁻¹x⁻¹ = yx (since x⁻¹ = x, y⁻¹ = y). So G is abelian.
 
@@ -411,11 +423,17 @@ For a general group, this recipe (aN)(bN) = (ab)N is well defined exactly when N
 
 **15.** H = {0, 4, 8}. Cosets: {0, 4, 8}, {1, 5, 9}, {2, 6, 10}, {3, 7, 11}. Index 4 (and 12 = 3 · 4).
 
-**16.** (2 3)(1 2): apply (1 2) first. 1 → 2 → 3, 2 → 1 → 1, 3 → 3 → 2: (1 3 2). So (2 3)H = {(2 3), (1 3 2)}. Right cosets H(1 3) = {(1 3), (1 2)(1 3) = (1 3 2)} and H(2 3) = {(2 3), (1 2)(2 3) = (1 2 3)}: these are different sets from the left cosets ({(1 3), (1 2 3)} etc.), which shows H is not normal.
+**16.** (2 3)(1 2): apply (1 2) first
+   - 1 → 2 → 3, 2 → 1 → 1, 3 → 3 → 2: (1 3 2)
+   - Therefore: (2 3)H = {(2 3), (1 3 2)}
+   - Right cosets H(1 3) = {(1 3), (1 2)(1 3) = (1 3 2)} and H(2 3) = {(2 3), (1 2)(2 3) = (1 2 3)}: these are different sets from the left cosets ({(1 3), (1 2 3)} etc.), which shows H is not normal.
 
 **17.** (a) Orders divide 35: 1, 5, 7, 35. (b) No: 4 does not divide 15. (c) Yes: 7 is prime (Lagrange ⇒ cyclic).
 
-**18.** If x ≡ y (mod 12) then x ≡ y (mod 4) because 4 | 12, so f is well defined. f(x + y) = (x + y) mod 4 = f(x) + f(y). ker f = {0, 4, 8}; image = ℤ₄ (onto).
+**18.** If x ≡ y (mod 12) then x ≡ y (mod 4) because 4 | 12, so f is well defined
+   - f(x + y) = (x + y) mod 4 = f(x) + f(y)
+   - ker f = {0, 4, 8}
+   - Image = ℤ₄ (onto).
 
 **19.** See Theorem 122.7(iv): (⇒) f(e) = e, so only e can map to e. (⇐) f(a) = f(b) ⇒ f(ab⁻¹) = e ⇒ ab⁻¹ ∈ ker f = {e} ⇒ a = b.
 
@@ -423,22 +441,45 @@ For a general group, this recipe (aN)(bN) = (ab)N is well defined exactly when N
 
 **21.** (a) 2¹⁰ ≡ 1 (mod 11) so 2⁵⁰ = (2¹⁰)⁵ ≡ **1**. (b) **4** (Example 122.11). (c) **1**. (d) φ(12) = 4, so 5⁴ ≡ 1 and 5²⁰⁰ ≡ **1** (mod 12).
 
-**22.** Orders: 1 (e), 2 ((1 2) and (1 2)(3 4)), 3 ((1 2 3)), 4 ((1 2 3 4)). Largest: **4**. No element of order 5 (5 ∤ 24) or order 6 (a 6-cycle needs 6 points; a 3-cycle times a disjoint 2-cycle needs 5 points).
+**22.** Orders: 1 (e), 2 ((1 2) and (1 2)(3 4)), 3 ((1 2 3)), 4 ((1 2 3 4))
+   - Largest: **4**
+   - No element of order 5 (5 ∤ 24) or order 6 (a 6-cycle needs 6 points; a 3-cycle times a disjoint 2-cycle needs 5 points).
 
 **23.** Proof in Theorem 122.4. For ℤ₃₆: number of subgroups = number of divisors of 36 = **9** (1, 2, 3, 4, 6, 9, 12, 18, 36).
 
-**24.** Take a ≠ e; |⟨a⟩| divides p and is > 1, so equals p and ⟨a⟩ = G. Each of the p − 1 non-identity elements has order p, so generates G. Hence p − 1 generators.
+**24.** Take a ≠ e
+   - |⟨a⟩| divides p and is > 1, so equals p and ⟨a⟩ = G
+   - Each of the p − 1 non-identity elements has order p, so generates G
+   - Therefore: p − 1 generators.
 
-**25.** If a ∈ H then aH = H = Ha. If a ∉ H then aH is the other left coset, which must be G \ H (only two cosets); likewise Ha = G \ H. So aH = Ha for all a, i.e. aHa⁻¹ = H.
+**25.** If a ∈ H then aH = H = Ha
+   - If a ∉ H then aH is the other left coset, which must be G \ H (only two cosets)
+   - Likewise Ha = G \ H
+   - Therefore: aH = Ha for all a, i.e. aHa⁻¹ = H.
 
-**26.** D₄ has five elements of order 2 (four reflections and r²); ℤ₈ has exactly one element of order 2 (4), and ℤ₄ × ℤ₂ has three (those (a, b) with 2(a, b) = 0 other than (0, 0): (2, 0), (0, 1), (2, 1)). Hence D₄ is not isomorphic to either.
+**26.** D₄ has five elements of order 2 (four reflections and r²)
+   - ℤ₈ has exactly one element of order 2 (4), and ℤ₄ × ℤ₂ has three (those (a, b) with 2(a, b) = 0 other than (0, 0): (2, 0), (0, 1), (2, 1))
+   - Therefore: D₄ is not isomorphic to either.
 
 **27.** Elements of G with x ≠ x⁻¹ come in pairs {x, x⁻¹}, so there is an even number of them. |G| is even and e satisfies e = e⁻¹, so the number of elements with x = x⁻¹ is even and ≥ 2 (it counts e), so there is at least one x ≠ e with x = x⁻¹, i.e. x² = e: order 2.
 
-**28.** If f is an isomorphism and aⁿ = e then f(a)ⁿ = f(aⁿ) = e, and conversely by injectivity f(aᵐ) = e ⇒ aᵐ = e. So the orders match. ℤ₈ has an element of order 8; in ℤ₄ × ℤ₂ every (a, b) satisfies 4(a, b) = (0, 0) so no element has order 8. Hence not isomorphic.
+**28.** If f is an isomorphism and aⁿ = e then f(a)ⁿ = f(aⁿ) = e, and conversely by injectivity f(aᵐ) = e ⇒ aᵐ = e
+   - Therefore: the orders match
+   - ℤ₈ has an element of order 8
+   - In ℤ₄ × ℤ₂ every (a, b) satisfies 4(a, b) = (0, 0) so no element has order 8
+   - Therefore: not isomorphic.
 
-**29.** R(θ)ⁿ = R(nθ) so R(2π/n) has order n and ⟨R(2π/n)⟩ = {R(2πk/n)}, isomorphic to ℤₙ via k ↦ R(2πk/n). R(2π/12)⁵ = R(10π/12) = R(5π/6), a rotation by 150°. All rotation matrices have determinant cos² + sin² = 1, so the group is in SL₂(ℝ): yes.
+**29.** R(θ)ⁿ = R(nθ) so R(2π/n) has order n and ⟨R(2π/n)⟩ = {R(2πk/n)}, isomorphic to ℤₙ via k ↦ R(2πk/n)
+   - R(2π/12)⁵ = R(10π/12) = R(5π/6), a rotation by 150°
+   - All rotation matrices have determinant cos² + sin² = 1, so the group is in SL₂(ℝ): yes.
 
-**30.** N = {0, 4, 8}; cosets N, 1 + N, 2 + N, 3 + N (index 4). Cayley table is that of ℤ₄: [a] + [b] = [a + b mod 4]. With f(x) = x mod 4, ker f = N and f is onto ℤ₄, so ℤ₁₂/N ≅ ℤ₄.
+**30.** N = {0, 4, 8}
+   - Cosets N, 1 + N, 2 + N, 3 + N (index 4)
+   - Cayley table is that of ℤ₄: [a] + [b] = [a + b mod 4]
+   - With f(x) = x mod 4, ker f = N and f is onto ℤ₄, so ℤ₁₂/N ≅ ℤ₄.
 
-**31.** Divisors of 24: 1, 2, 3, 4, 6, 8, 12, 24. Examples: order 2 — {e, a 180° rotation about an axis through opposite edge midpoints (or face centers)}; order 3 — rotations by 0°, 120°, 240° about a body diagonal; order 4 — rotations by 0°, 90°, 180°, 270° about an axis through opposite face centers. (The full group is isomorphic to S₄.)
+**31.** Divisors of 24: 1, 2, 3, 4, 6, 8, 12, 24
+   - Examples: order 2 — {e, a 180° rotation about an axis through opposite edge midpoints (or face centers)}
+   - Order 3 — rotations by 0°, 120°, 240° about a body diagonal
+   - Order 4 — rotations by 0°, 90°, 180°, 270° about an axis through opposite face centers
+   - (The full group is isomorphic to S₄.)

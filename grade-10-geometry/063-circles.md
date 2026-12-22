@@ -33,7 +33,10 @@ A **circle** is the set of all points in a plane at a fixed distance (the **radi
 **Consequence.** Circumference ÷ diameter is the same number for every circle. We call it **π**:
 C = πd = 2πr, and the area is A = πr².
 
-**Example 63.1.** A circle has radius 7 cm. Circumference = 2π(7) = 14π ≈ 43.98 cm. Area = π(7²) = 49π ≈ 153.94 cm².
+**Example 63.1.** A circle has radius 7 cm.
+
+- Circumference = 2π(7) = 14π ≈ 43.98 cm.
+- Area = π(7²) = 49π ≈ 153.94 cm².
 
 ---
 
@@ -60,7 +63,10 @@ An arc is a *fraction* of the circle: the fraction is θ/360, where θ is the ce
 
 With θ in radians, the formulas are simpler: **s = rθ** and **A = ½r²θ**.
 
-**Example 63.3.** r = 6, θ = 2π/3. s = 6 · 2π/3 = 4π ≈ 12.57. A = ½(36)(2π/3) = 12π ≈ 37.70.
+**Example 63.3.** r = 6, θ = 2π/3.
+
+- s = 6 · 2π/3 = 4π ≈ 12.57.
+- A = ½(36)(2π/3) = 12π ≈ 37.70.
 
 ---
 
@@ -81,7 +87,10 @@ An **inscribed angle** has its vertex *on* the circle and its sides are chords. 
 
 ![Thales and cyclic quadrilateral](assets/ch063-thales-cyclic.svg)
 
-**Example 63.4.** Arc AB = 100°. The inscribed angle on it is 50°. If an inscribed angle is 35°, its arc is 70°.
+**Example 63.4.** Arc AB = 100°.
+
+- The inscribed angle on it is 50°.
+- If an inscribed angle is 35°, its arc is 70°.
 
 **Example 63.5.** In a cyclic quadrilateral ABCD, ∠A = 85° and ∠B = 110°. Then ∠C = 180° − 85° = 95° and ∠D = 180° − 110° = 70°.
 
@@ -92,7 +101,10 @@ An **inscribed angle** has its vertex *on* the circle and its sides are chords. 
 - **A radius (or diameter) perpendicular to a chord bisects the chord** (and its arc). Conversely, the perpendicular bisector of a chord passes through the center.
 - **Congruent chords** have congruent arcs and lie the **same distance** from the center.
 
-**Example 63.6.** A chord of length 24 in a circle of radius 13. The perpendicular from the center bisects the chord into 12 and 12. The distance d from the center satisfies d² + 12² = 13², so d² = 25 and **d = 5**.
+**Example 63.6.** A chord of length 24 in a circle of radius 13.
+
+- The perpendicular from the center bisects the chord into 12 and 12.
+- The distance d from the center satisfies d² + 12² = 13², so d² = 25 and **d = 5**.
 
 **Intersecting Chords Theorem.** If chords AB and CD cross at P inside the circle, then **PA · PB = PC · PD**.
 
@@ -134,15 +146,18 @@ An **inscribed angle** has its vertex *on* the circle and its sides are chords. 
 | **Outside** (two secants, or secant + tangent, or two tangents) | ½ (far arc − near arc) | far 110°, near 40° → 35° |
 | **On the circle** (tangent + chord) | ½ the intercepted arc | arc 140° → 70° |
 
-**Example 63.11.** Two tangents from P meet the circle, cutting off a minor arc of 130° (near arc) and so a major arc of 230° (far arc). ∠P = ½(230 − 130) = **50°**. This agrees with Example 63.9.
+**Example 63.11.** Two tangents from P meet the circle, cutting off a minor arc of 130° (near arc) and so a major arc of 230° (far arc).
+
+- ∠P = ½(230 − 130) = **50°**.
+- This agrees with Example 63.9.
 
 ---
 
 ## 63.7 Inscribed and Circumscribed Circles (G-C.A.3)
 
 Every triangle has
-- a **circumscribed circle** through all three vertices. Its center, the **circumcenter**, is where the **perpendicular bisectors** of the sides meet (it is equally distant from the three vertices);
-- an **inscribed circle** tangent to all three sides. Its center, the **incenter**, is where the **angle bisectors** meet (equally distant from the three sides).
+- A **circumscribed circle** through all three vertices. Its center, the **circumcenter**, is where the **perpendicular bisectors** of the sides meet (it is equally distant from the three vertices).
+- An **inscribed circle** tangent to all three sides. Its center, the **incenter**, is where the **angle bisectors** meet (equally distant from the three sides).
 
 ![Circumscribed and inscribed circle](assets/ch063-incircle.svg)
 
@@ -175,7 +190,10 @@ Throughout, O is the centre. A chord *subtends* an angle at a point when the lin
 **Theorem 3. Equal chords are equidistant from the centre, and chords equidistant from the centre are equal.**
 *Proof.* If AB = CD, the perpendiculars OM and ON bisect them (Theorem 2), so AM = CN. In the right triangles OMA and ONC, OA = OC and AM = CN, so by RHS they are congruent and OM = ON. Conversely, if OM = ON then the same RHS argument gives AM = CN, and doubling gives AB = CD. ∎
 
-**Example 63.13.** Chord AB = CD and ∠AOB = 70°. Find ∠COD and ∠OAB. By Theorem 1, ∠COD = **70°**. Triangle OAB is isosceles, so ∠OAB = (180° − 70°)/2 = **55°**.
+**Example 63.13.** Chord AB = CD and ∠AOB = 70°. Find ∠COD and ∠OAB.
+
+- By Theorem 1, ∠COD = **70°**.
+- Triangle OAB is isosceles, so ∠OAB = (180° − 70°)/2 = **55°**.
 
 **Example 63.14 (two parallel chords).** In a circle of radius 5 cm, two parallel chords have lengths 6 cm and 8 cm. Find the distance between them.
 The distances from the centre are d₁ = √(5² − 3²) = 4 (for the 6 cm chord) and d₂ = √(5² − 4²) = 3 (for the 8 cm chord). If the chords lie on opposite sides of the centre the distance between them is 4 + 3 = **7 cm**; if on the same side it is 4 − 3 = **1 cm**. Both cases are possible, so give both.
@@ -183,7 +201,10 @@ The distances from the centre are d₁ = √(5² − 3²) = 4 (for the 6 cm chor
 **Example 63.15 (common chord).** Two circles of radii 13 cm and 15 cm intersect, and their common chord is 24 cm long. Find the distance between the centres.
 The line of centres is the perpendicular bisector of the common chord, so each centre sees a half-chord of 12 cm. The distances from the centres to the chord are √(13² − 12²) = 5 and √(15² − 12²) = 9. If the centres are on opposite sides of the chord, the distance is 5 + 9 = **14 cm**; if on the same side it is 9 − 5 = **4 cm**.
 
-**Example 63.16 (circle through three points).** Through three points A, B, C not on one line there is exactly one circle. *Reason:* the centre must lie on the perpendicular bisector of AB and of BC (Theorem 2′), and two non-parallel lines meet in exactly one point. Three *collinear* points lie on no circle, since the perpendicular bisectors would be parallel.
+**Example 63.16 (circle through three points).** Through three points A, B, C not on one line there is exactly one circle.
+
+- *Reason:* the centre must lie on the perpendicular bisector of AB and of BC (Theorem 2′), and two non-parallel lines meet in exactly one point.
+- Three *collinear* points lie on no circle, since the perpendicular bisectors would be parallel.
 
 ---
 
@@ -403,7 +424,9 @@ OA, OB, OC, OD bisect the angles at the vertices (Theorem 11 consequence). Write
 14. Triangle PAB is isosceles: ∠PAB = (180 − 64)/2 = 58°; ∠OAP = 90°, so ∠OAB = 90 − 58 = 32°.
 15. PT² = 5 · 12 = 60, PT = √60 = 2√15 ≈ 7.75.
 16. ½(130 − 40) = 45°.
-17. Let AB be a diameter and C on the circle, O the center. OA = OB = OC, so triangles OAC and OBC are isosceles with base angles α (at A and C) and β (at B and C). The angles of triangle ABC sum to α + β + (α + β) = 180°, so α + β = 90°, and ∠C = α + β = 90°.
+17. Let AB be a diameter and C on the circle, O the center.
+   - OA = OB = OC, so triangles OAC and OBC are isosceles with base angles α (at A and C) and β (at B and C).
+   - The angles of triangle ABC sum to α + β + (α + β) = 180°, so α + β = 90°, and ∠C = α + β = 90°.
 18. Hypotenuse 13, area 30, s = 15, inradius = 30/15 = 2; circumradius = 13/2 = 6.5.
 19. Half-chord = √(10² − 6²) = 8, so chord = 16.
 20. A = ½rs → 20π = ½r(5π) → r = 8. θ = s/r = 5π/8 rad = 112.5°.
@@ -424,10 +447,14 @@ OA, OB, OC, OD bisect the angles at the vertices (Theorem 11 consequence). Write
 35. ∠ABD = ∠ACD with B, C on the same side of AD; by Theorem 7 (converse of same segment), A, B, C, D are concyclic.
 36. Each tangent is perpendicular to the diameter (Theorem 10), so the tangents are parallel (co-interior angles 90° + 90° = 180°, or equal corresponding angles).
 37. 6 + 4 = 7 + AD ⇒ AD = 3 cm.
-38. Let the tangent touch at T. If the perpendicular at T did not pass through O, then OT would not be perpendicular to the tangent, contradicting Theorem 10. (Equivalently, the line through T perpendicular to the tangent is the line TO, since the radius OT is also perpendicular there and perpendiculars at a point are unique.)
+38. Let the tangent touch at T.
+   - If the perpendicular at T did not pass through O, then OT would not be perpendicular to the tangent, contradicting Theorem 10.
+   - (Equivalently, the line through T perpendicular to the tangent is the line TO, since the radius OT is also perpendicular there and perpendiculars at a point are unique.)
 39. A circle touching all four sides of a rhombus has its centre equidistant from all sides, so it lies on the bisectors of all angles; the diagonals of a rhombus bisect its angles and meet at the centre point O′, so the centre is the intersection of the diagonals.
 40. In kite PAOB, ∠PAO = ∠PBO = 90°, so ∠APB + ∠AOB = 360° − 180° = 180°.
-41. Let ABCD be a cyclic trapezium, AB ∥ DC. Then ∠A + ∠D = 180° (co-interior) and ∠A + ∠C = 180° (cyclic). So ∠D = ∠C; the base angles are equal, hence AD = BC (equal angles ⇒ equal chords), i.e. isosceles.
+41. Let ABCD be a cyclic trapezium, AB ∥ DC.
+   - Then ∠A + ∠D = 180° (co-interior) and ∠A + ∠C = 180° (cyclic).
+   - So ∠D = ∠C; the base angles are equal, hence AD = BC (equal angles ⇒ equal chords), i.e. isosceles.
 42. ∠DAB = ∠DCB (same segment, both on chord DB), and ∠AED = ∠CEB (vertical). So △AED ~ △CEB (AA), giving AE/CE = ED/EB ⇒ AE·EB = CE·ED.
 43. Direct: √(13² − (8 − 3)²) = √(169 − 25) = 12. Transverse: √(13² − (8 + 3)²) = √(169 − 121) = √48 = 4√3 ≈ 6.93.
 44. Chord through P at distance d from O: half-chord = √(r² − d²), where d is the distance from O to the chord. d ≤ OP, with d = OP exactly when the chord ⟂ OP. The shortest chord corresponds to the largest d, i.e. the chord perpendicular to OP.

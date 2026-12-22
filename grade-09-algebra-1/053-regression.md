@@ -36,11 +36,20 @@ By the end of this chapter you will be able to:
 ### Standard deviation
 SD measures a typical distance from the mean: take each deviation from the mean, square, average, take the square root.
 
-**Example 53.2.** Data 2, 4, 4, 4, 5, 5, 7, 9. Mean = 5. Deviations: −3, −1, −1, −1, 0, 0, 2, 4. Squares: 9, 1, 1, 1, 0, 0, 4, 16 → sum 32. Divide by n = 8: 4. **SD = √4 = 2.** (For a *sample*, divide by n − 1 = 7: s = √(32/7) ≈ 2.14.)
+**Example 53.2.** Data 2, 4, 4, 4, 5, 5, 7, 9.
+
+- Mean = 5
+- Deviations: −3, −1, −1, −1, 0, 0, 2, 4
+- Squares: 9, 1, 1, 1, 0, 0, 4, 16 → sum 32
+- Divide by n = 8: 4
+- **SD = √4 = 2.** (For a *sample*, divide by n − 1 = 7: s = √(32/7) ≈ 2.14.)
 
 **Which to use?** For symmetric data without outliers, use **mean and SD**. For skewed data or data with outliers, use **median and IQR**.
 
-**Example 53.3 (outlier effect).** 3, 4, 5, 6, 7 has mean 5 and median 5. Replace 7 with 70: mean = 88/5 = **17.6**, median still **5**. The median is *resistant*; the mean is not.
+**Example 53.3 (outlier effect).** 3, 4, 5, 6, 7 has mean 5 and median 5.
+
+- Replace 7 with 70: mean = 88/5 = **17.6**, median still **5**
+- The median is *resistant*; the mean is not
 
 ### Shape
 A **histogram** groups values into intervals; bars touch because the intervals are continuous.
@@ -118,7 +127,11 @@ The **correlation coefficient r** (−1 ≤ r ≤ 1) measures the strength and d
 
 **Influential points.** One extreme point can change a regression line dramatically. Adding (9, 20) to the study data changes the slope from 5.24 to about **0.30** and r to about **0.04**!
 
-**Example 53.7 (residuals sum to zero).** For (1, 2), (2, 3), (3, 7) the least-squares line is ŷ = 2.5x − 1. Predictions: 1.5, 4, 6.5. Residuals: 0.5, −1, 0.5 → sum **0**. This is always true for the least-squares line.
+**Example 53.7 (residuals sum to zero).** For (1, 2), (2, 3), (3, 7) the least-squares line is ŷ = 2.5x − 1.
+
+- Predictions: 1.5, 4, 6.5
+- Residuals: 0.5, −1, 0.5 → sum **0**
+- This is always true for the least-squares line
 
 ---
 
@@ -144,13 +157,23 @@ The **correlation coefficient r** (−1 ≤ r ≤ 1) measures the strength and d
 - **Median:** arrange in order. For n observations: if n is odd, it is the ((n + 1)/2)th value; if n is even, it is the average of the (n/2)th and (n/2 + 1)th values.
 - **Mode:** the value with the highest frequency.
 
-**Example 53.9.** For the quiz data in Example 53.8: Σfx = 4 + 10 + 30 + 42 + 24 + 18 + 10 = 138, so the **mean = 138/20 = 6.9**. n = 20: cumulative frequencies are 1, 3, 8, 14, … so the 10th and 11th values are both 7: **median = 7**. The highest frequency (6) is at 7: **mode = 7**.
+**Example 53.9.** For the quiz data in Example 53.8.
+
+- Σfx = 4 + 10 + 30 + 42 + 24 + 18 + 10 = 138, so the **mean = 138/20 = 6.9**
+- n = 20: cumulative frequencies are 1, 3, 8, 14, … so the 10th and 11th values are both 7: **median = 7**
+- The highest frequency (6) is at 7: **mode = 7**
 
 **Example 53.10.** Values 5, 10, 15, 20, 25 with frequencies 3, 5, 8, 3, 1: Σf = 20, Σfx = 15 + 50 + 120 + 60 + 25 = 270, **mean = 13.5**.
 
-**Example 53.11 (missing value).** The mean of five numbers is 13. Four of them are 10, 14, 9 and 15. The total is 65 and the four sum to 48, so the fifth is **17**.
+**Example 53.11 (missing value).** The mean of five numbers is 13.
 
-**Example 53.12 (an outlier moves the mean).** For 3, 5, 6, 8, 18: mean = 40/5 = 8 but median = 6. Removing 18 gives mean 5.5 and median 5.5. The mean is pulled by extreme values; the median is not.
+- Four of them are 10, 14, 9 and 15
+- The total is 65 and the four sum to 48, so the fifth is **17**
+
+**Example 53.12 (an outlier moves the mean).** For 3, 5, 6, 8, 18: mean = 40/5 = 8 but median = 6.
+
+- Removing 18 gives mean 5.5 and median 5.5
+- The mean is pulled by extreme values; the median is not
 
 ![The mean as a balance point](assets/ch053-mean-balance.svg)
 

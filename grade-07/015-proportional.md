@@ -32,7 +32,11 @@ To decide which ratio is greater, turn each into a fraction and compare (common 
 
 **Example 15.4.** Which is greater, 3 : 4 or 5 : 6? 3/4 = 9/12 and 5/6 = 10/12, so **5 : 6 is greater**.
 
-**Example 15.5 (age).** Ravi is 12 and his sister is 8. Ratio of ages = 12 : 8 = 3 : 2. In 4 years the ratio becomes 16 : 12 = 4 : 3. A ratio of *ages* changes over time because the *difference* stays fixed, not the ratio.
+**Example 15.5 (age).** Ravi is 12 and his sister is 8.
+
+- Ratio of ages = 12 : 8 = 3 : 2
+- In 4 years the ratio becomes 16 : 12 = 4 : 3
+- A ratio of *ages* changes over time because the *difference* stays fixed, not the ratio
 
 ### Equivalent ratios and ratio tables
 Multiplying (or dividing) both parts of a ratio by the same non-zero number gives an **equivalent ratio**. In a ratio table, every column is equivalent.
@@ -59,7 +63,11 @@ Find the value of **one unit** first, then multiply to get the value you want.
 
 ![Unitary method](assets/ch015-unitary.svg)
 
-**Example 15.8.** 12 notebooks cost $54. Cost of 20 notebooks? One notebook: 54 ÷ 12 = $4.50. Twenty: 20 × 4.50 = **$90**.
+**Example 15.8.** 12 notebooks cost $54.
+
+- Cost of 20 notebooks?
+- One notebook: 54 ÷ 12 = $4.50
+- Twenty: 20 × 4.50 = **$90**
 
 **Example 15.9.** A tap fills a 30-litre bucket in 2 1/2 minutes. How many litres per minute? 30 ÷ 2.5 = **12 L/min**.
 
@@ -73,7 +81,10 @@ Rates may involve fractions. Divide the fractions.
 ### Unit price and better buys
 To compare prices, find the price per single unit.
 
-**Example 15.12.** Brand A: 12 oz for $3.00 → $0.25 per oz. Brand B: 20 oz for $4.40 → $0.22 per oz. Brand B is cheaper per ounce.
+**Example 15.12.** Brand A: 12 oz for $3.00 → $0.25 per oz.
+
+- Brand B: 20 oz for $4.40 → $0.22 per oz
+- Brand B is cheaper per ounce
 
 ![Unit price comparison](assets/ch015-unit-price.svg)
 
@@ -85,9 +96,16 @@ Two quantities are in a **proportional relationship** (also called **direct prop
 
 **k = y/x**, so **y = kx**.
 
-**Example 15.13.** Table: (1, 4), (2, 8), (3, 12), (5, 20). Ratios: 4/1 = 8/2 = 12/3 = 20/5 = 4. All equal → proportional with **k = 4**.
+**Example 15.13.** Table: (1, 4), (2, 8), (3, 12), (5, 20).
 
-**Example 15.14.** Table: (1, 5), (2, 7), (3, 9), (5, 13). Ratios: 5, 3.5, 3, 2.6. Not constant → **not proportional**. (Here y = 2x + 3, which adds a fixed amount instead of multiplying.)
+- Ratios: 4/1 = 8/2 = 12/3 = 20/5 = 4
+- All equal → proportional with **k = 4**
+
+**Example 15.14.** Table: (1, 5), (2, 7), (3, 9), (5, 13).
+
+- Ratios: 5, 3.5, 3, 2.6
+- Not constant → **not proportional**
+- (Here y = 2x + 3, which adds a fixed amount instead of multiplying.)
 
 ![Checking y/x](assets/ch015-constant-k.svg)
 
@@ -144,20 +162,30 @@ A **proportion** says two ratios are equal: a : b = c : d, also written a : b ::
 
 **Why it works:** Multiply both sides of a/b = c/d by b × d. The left side becomes a × d, the right side b × c.
 
-**Example 15.21 (check a proportion).** Is 4 : 6 :: 10 : 15? Extremes: 4 × 15 = 60. Means: 6 × 10 = 60. Equal, so **yes**.
+**Example 15.21 (check a proportion).** Is 4 : 6 :: 10 : 15?
+
+- Extremes: 4 × 15 = 60
+- Means: 6 × 10 = 60
+- Equal, so **yes**
 
 **Example 15.22 (find the missing term).** 3/5 = x/20 → 3 × 20 = 5x → 60 = 5x → **x = 12**. (x is called the *fourth proportional* to 3, 5, 20.)
 
 **Example 15.23.** A car uses 9 gallons to go 252 miles. How many gallons for 420 miles?
 Rate: 252 ÷ 9 = 28 mpg. Gallons = 420 ÷ 28 = **15**. (Or: 9/252 = g/420 → 252g = 3,780 → g = 15.)
 
-**Example 15.24 (scale).** On a map, 1 inch represents 25 miles. Two towns are 3 1/2 inches apart: (3.5)(25) = **87.5 miles**. If 1 cm on a map stands for 5 km, an 8.4 cm road is 8.4 × 5 = **42 km** long.
+**Example 15.24 (scale).** On a map, 1 inch represents 25 miles.
+
+- Two towns are 3 1/2 inches apart: (3.5)(25) = **87.5 miles**
+- Scale 1 cm : 5 km, so an 8.4 cm road is 8.4 × 5 = **42 km** long
 
 **Example 15.25 (units).** Convert 54 km/h to meters per second: 54 × 1000 m ÷ 3600 s = **15 m/s**. In general **km/h × 5/18 = m/s**, and m/s × 18/5 = km/h.
 
 ![Speed conversion](assets/ch015-speed-units.svg)
 
-**Example 15.26 (prove it).** *If a : b = c : d, show that (a + b) : b = (c + d) : d.* Let a/b = c/d. Add 1 to both sides: a/b + 1 = c/d + 1, so (a + b)/b = (c + d)/d. ∎ (Use it: if x : y = 3 : 5 then (x + y) : y = 8 : 5.)
+**Example 15.26 (prove it).** *If a : b = c : d, show that (a + b) : b = (c + d) : d.* Let a/b = c/d.
+
+- Add 1 to both sides: a/b + 1 = c/d + 1, so (a + b)/b = (c + d)/d. ∎
+- (Use it: if x : y = 3 : 5 then (x + y) : y = 8 : 5.)
 
 **Estimation habit:** Before computing, ask whether the answer should be bigger or smaller than the given number. In Example 15.23, 420 miles is more than 252, so more than 9 gallons are needed.
 
@@ -173,11 +201,17 @@ To divide a quantity in the ratio m : n, think of m + n equal **parts**. One par
 
 **Example 15.28 (three shares).** Divide $480 in the ratio 3 : 4 : 5. Parts = 12, one part = 40; shares **$120, $160, $200**.
 
-**Example 15.29 (paint).** Blue and yellow paint are mixed 2 : 3. How much of each in 15 liters? 5 parts, each 15 ÷ 5 = 3 L. Blue = 6 L, yellow = **9 L**.
+**Example 15.29 (paint).** Blue and yellow paint are mixed 2 : 3. How much of each in 15 liters?
+
+- 5 parts, each 15 ÷ 5 = 3 L
+- Blue = 6 L, yellow = **9 L**
 
 **Example 15.30 (ages).** A father's and son's ages are in the ratio 7 : 2 and sum to 72. Parts 9, one part 8: father **56**, son **16**.
 
-**Example 15.31 (given one share).** Profit is shared 5 : 3 between Rahul and Priya. Priya gets $1,200. 3 parts = 1,200, so 1 part = 400 and Rahul gets 5 × 400 = **$2,000** (total $3,200).
+**Example 15.31 (given one share).** Profit is shared 5 : 3 between Rahul and Priya.
+
+- Priya gets $1,200
+- 3 parts = 1,200, so 1 part = 400 and Rahul gets 5 × 400 = **$2,000** (total $3,200)
 
 ---
 
@@ -187,7 +221,10 @@ In **inverse proportion**, when one quantity increases, the other **decreases** 
 
 ![Inverse proportion graph](assets/ch015-inverse.svg)
 
-**Example 15.32.** 8 workers finish a job in 15 days. Work = 8 × 15 = 120 worker-days. With 12 workers: 120 ÷ 12 = **10 days**.
+**Example 15.32.** 8 workers finish a job in 15 days.
+
+- Work = 8 × 15 = 120 worker-days
+- With 12 workers: 120 ÷ 12 = **10 days**
 
 **Example 15.33.** A car at 60 km/h takes 5 h for a trip. The distance is 300 km; at 75 km/h the time is 300 ÷ 75 = **4 h**.
 

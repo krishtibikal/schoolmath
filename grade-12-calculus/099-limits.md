@@ -25,7 +25,12 @@ and say "as x gets closer and closer to a (from both sides, but x ≠ a), the va
 
 **The limit depends on what f does *near* a, not at a.** The function may be undefined at a, or have a different value there.
 
-**Example 99.1 — A hole.** Let f(x) = (x² − 1)/(x − 1). It is undefined at x = 1 (0/0). For x ≠ 1, factor: (x − 1)(x + 1)/(x − 1) = x + 1. The graph is the line y = x + 1 with a hole at (1, 2). Hence lim (x→1) f(x) = **2**.
+**Example 99.1 — A hole.** Let f(x) = (x² − 1)/(x − 1).
+
+- It is undefined at x = 1 (0/0).
+- For x ≠ 1, factor: (x − 1)(x + 1)/(x − 1) = x + 1.
+- The graph is the line y = x + 1 with a hole at (1, 2).
+- Hence lim (x→1) f(x) = **2**.
 
 ![Limit with a hole](assets/ch099-hole.svg)
 
@@ -43,13 +48,25 @@ A table suggests a limit but does not prove it; algebra or a theorem (62.4) does
 
 > **Theorem.** lim (x→a) f(x) = L **if and only if** both one-sided limits exist and equal L.
 
-**Example 99.3 — Jump.** In the graph below, the left-hand limit at x = 3 is 2 and the right-hand limit is 4. Since 2 ≠ 4, **lim (x→3) f(x) does not exist (DNE)**. Note that f(3) = 4 (filled dot) is irrelevant to the limit.
+**Example 99.3 — Jump.** In the graph below, the left-hand limit at x = 3 is 2 and the right-hand limit is 4.
+
+- Since 2 ≠ 4, **lim (x→3) f(x) does not exist (DNE)**.
+- Note that f(3) = 4 (filled dot) is irrelevant to the limit.
 
 ![Jump discontinuity](assets/ch099-jump.svg)
 
-**Example 99.4 — Absolute value.** Let f(x) = |x|/x (x ≠ 0). For x > 0, f(x) = 1; for x < 0, f(x) = −1. So lim (x→0⁺) f = 1 and lim (x→0⁻) f = −1, and **lim (x→0) |x|/x does not exist**.
+**Example 99.4 — Absolute value.** Let f(x) = |x|/x (x ≠ 0).
 
-**Example 99.5 — Greatest integer function.** [x] is the greatest integer ≤ x, so [2.7] = 2, [−1.2] = −2, [3] = 3. Near x = 3: just left of 3, [x] = 2; just right, [x] = 3. Hence lim (x→3⁻) [x] = 2, lim (x→3⁺) [x] = 3, and lim (x→3) [x] DNE. But lim (x→2.5) [x] = 2, since [x] is constant (= 2) near 2.5.
+- For x > 0: f(x) = 1.
+- For x < 0: f(x) = −1.
+- So lim (x→0⁺) f = 1 and lim (x→0⁻) f = −1, and **lim (x→0) |x|/x does not exist**.
+
+**Example 99.5 — Greatest integer function.** [x] is the greatest integer ≤ x, so [2.7] = 2, [−1.2] = −2, [3] = 3.
+
+- Just left of 3: [x] = 2.
+- Just right of 3: [x] = 3.
+- Hence lim (x→3⁻) [x] = 2, lim (x→3⁺) [x] = 3, and lim (x→3) [x] DNE.
+- But lim (x→2.5) [x] = 2, since [x] is constant (= 2) near 2.5.
 
 ### The ε–δ definition (what "gets closer" really means)
 > lim (x→a) f(x) = L means: for **every** ε > 0 there is a δ > 0 such that 0 < |x − a| < δ ⟹ |f(x) − L| < ε.
@@ -58,9 +75,18 @@ Think of it as a game: an opponent picks a tolerance ε around L on the y-axis; 
 
 ![Epsilon–delta picture](assets/ch099-epsdelta.svg)
 
-**Example 99.6.** Prove lim (x→2)(3x − 1) = 5. *Scratch work:* |(3x − 1) − 5| = 3|x − 2|, which is < ε when |x − 2| < ε/3. *Proof:* Given ε > 0 choose **δ = ε/3**. If 0 < |x − 2| < δ then |(3x − 1) − 5| = 3|x − 2| < 3δ = ε. ∎
+**Example 99.6.** Prove lim (x→2)(3x − 1) = 5.
 
-**Example 99.7 — A quadratic.** Prove lim (x→3) x² = 9. Here |x² − 9| = |x − 3||x + 3|. First restrict δ ≤ 1, so 2 < x < 4 and |x + 3| < 7. Then |x² − 9| < 7|x − 3|, which is < ε if |x − 3| < ε/7. Choose **δ = min(1, ε/7)**. ∎
+- *Scratch work:* |(3x − 1) − 5| = 3|x − 2|, which is < ε when |x − 2| < ε/3.
+- *Proof:* Given ε > 0 choose **δ = ε/3**.
+- If 0 < |x − 2| < δ then |(3x − 1) − 5| = 3|x − 2| < 3δ = ε. ∎
+
+**Example 99.7 — A quadratic.** Prove lim (x→3) x² = 9.
+
+- Here |x² − 9| = |x − 3||x + 3|.
+- First restrict δ ≤ 1, so 2 < x < 4 and |x + 3| < 7.
+- Then |x² − 9| < 7|x − 3|, which is < ε if |x − 3| < ε/7.
+- Choose **δ = min(1, ε/7)**. ∎
 
 ---
 
@@ -99,7 +125,10 @@ If substitution gives 0/0, the limit may be anything or not exist. Rewrite the e
 
 **Example 99.14 — Two radicals.** lim (x→0) (√(1 + x) − √(1 − x))/x. Multiply by the conjugate: [(1 + x) − (1 − x)]/[x(√(1 + x) + √(1 − x))] = 2/(√(1 + x) + √(1 − x)) → 2/2 = **1**.
 
-**Example 99.15 — Complex fraction.** lim (h→0) [1/(3 + h) − 1/3]/h. Combine: [3 − (3 + h)]/[3h(3 + h)] ÷ h = −1/[3(3 + h)] → **−1/9**. (This is the derivative of 1/x at 3 — Chapter 100.)
+**Example 99.15 — Complex fraction.** lim (h→0) [1/(3 + h) − 1/3]/h.
+
+- Combine: [3 − (3 + h)]/[3h(3 + h)] ÷ h = −1/[3(3 + h)] → **−1/9**.
+- Note: this is the derivative of 1/x at 3 (Chapter 100).
 
 **Example 99.16 — Combine fractions.** lim (x→1) [1/(x − 1) − 2/(x² − 1)] = lim [(x + 1) − 2]/[(x − 1)(x + 1)] = lim 1/(x + 1) = **1/2**.
 
@@ -123,7 +152,11 @@ If substitution gives 0/0, the limit may be anything or not exist. Rewrite the e
 ### Infinite limits and vertical asymptotes
 If f(x) grows without bound as x → a, write lim f(x) = ∞ (or −∞). The limit still *does not exist* as a number; the notation describes the behavior. The line x = a is a **vertical asymptote**.
 
-**Example 99.20.** f(x) = 1/(x − 1). As x → 1⁺, x − 1 is a tiny positive number, so f → +∞. As x → 1⁻, f → −∞. Therefore lim (x→1) f(x) DNE, and x = 1 is a vertical asymptote.
+**Example 99.20.** f(x) = 1/(x − 1).
+
+- As x → 1⁺, x − 1 is a tiny positive number, so f → +∞.
+- As x → 1⁻, f → −∞.
+- Therefore lim (x→1) f(x) DNE, and x = 1 is a vertical asymptote.
 
 ### Limits at infinity and horizontal asymptotes
 lim (x→∞) f(x) = L means f(x) approaches L as x grows without bound; then y = L is a **horizontal asymptote**.
@@ -141,7 +174,10 @@ lim (x→∞) f(x) = L means f(x) approaches L as x grows without bound; then y 
 
 ![Asymptotes](assets/ch099-asymptotes.svg)
 
-**Example 99.22 — Radicals.** lim (x→∞) √(4x² + 1)/(x + 3). For x > 0, √(4x² + 1) ≈ 2x, so divide by x: √(4 + 1/x²)/(1 + 3/x) → **2**. As x → −∞, √(x²) = |x| = −x, so the limit is **−2**.
+**Example 99.22 — Radicals.** lim (x→∞) √(4x² + 1)/(x + 3).
+
+- For x > 0, √(4x² + 1) ≈ 2x, so divide by x: √(4 + 1/x²)/(1 + 3/x) → **2**.
+- As x → −∞, √(x²) = |x| = −x, so the limit is **−2**.
 
 **Example 99.23 — ∞ − ∞ form.** lim (x→∞) (√(x² + x) − x). Multiply by the conjugate: x/(√(x² + x) + x) = 1/(√(1 + 1/x) + 1) → **1/2**.
 
@@ -151,7 +187,11 @@ lim (x→∞) f(x) = L means f(x) approaches L as x grows without bound; then y 
 
 > **Squeeze (Sandwich) Theorem.** If g(x) ≤ f(x) ≤ h(x) near a (except possibly at a) and lim g = lim h = L, then lim f = L.
 
-**Example 99.24.** Find lim (x→0) x² sin(1/x). The sine factor oscillates, so we cannot substitute. But −1 ≤ sin(1/x) ≤ 1, so −x² ≤ x² sin(1/x) ≤ x². Both bounds → 0, hence the limit is **0**.
+**Example 99.24.** Find lim (x→0) x² sin(1/x).
+
+- The sine factor oscillates, so we cannot substitute.
+- Bound the sine: −1 ≤ sin(1/x) ≤ 1, so −x² ≤ x² sin(1/x) ≤ x².
+- Squeeze: both bounds → 0, so the limit is **0**.
 
 ![Squeeze theorem](assets/ch099-squeeze.svg)
 
@@ -177,11 +217,20 @@ Multiply by 2/sin x: 1 < x/sin x < 1/cos x, i.e. **cos x < sin x / x < 1**. As x
 
 **Example 99.26.** lim (x→0) sin(3x)/sin(7x) = lim [sin 3x/(3x)]·[7x/sin 7x]·(3/7) = **3/7**.
 
-**Example 99.27.** lim (x→0) (tan x − sin x)/x³. Write tan x − sin x = tan x (1 − cos x). Then (tan x/x)·[(1 − cos x)/x²] → 1·½ = **1/2**.
+**Example 99.27.** lim (x→0) (tan x − sin x)/x³.
 
-**Example 99.28 — Shift the variable.** lim (x→π/2) (1 − sin x)/(π/2 − x)². Let y = π/2 − x → 0; sin x = cos y, so the limit is lim (1 − cos y)/y² = **1/2**.
+- Write tan x − sin x = tan x (1 − cos x).
+- Split: (tan x/x)·[(1 − cos x)/x²] → 1·½ = **1/2**.
 
-**Example 99.29.** lim (x→a) (sin x − sin a)/(x − a). With h = x − a: [sin(a + h) − sin a]/h = [sin a (cos h − 1) + cos a sin h]/h = −sin a·(1 − cos h)/h + cos a·(sin h)/h → 0 + cos a = **cos a**. (This is the derivative of sin at a; likewise lim (cos x − cos a)/(x − a) = −sin a.)
+**Example 99.28 — Shift the variable.** lim (x→π/2) (1 − sin x)/(π/2 − x)².
+
+- Let y = π/2 − x → 0.
+- Then sin x = cos y, so the limit is lim (1 − cos y)/y² = **1/2**.
+
+**Example 99.29.** lim (x→a) (sin x − sin a)/(x − a).
+
+- With h = x − a: [sin(a + h) − sin a]/h = [sin a (cos h − 1) + cos a sin h]/h = −sin a·(1 − cos h)/h + cos a·(sin h)/h → 0 + cos a = **cos a**.
+- Note: this is the derivative of sin at a; likewise lim (cos x − cos a)/(x − a) = −sin a.
 
 **Example 99.30.** lim (x→0) (cos x − cos 3x)/x². Use cos x − cos 3x = 2 sin 2x sin x: 2·[sin 2x/x]·[sin x/x] → 2·2·1 = **4**.
 
@@ -204,7 +253,10 @@ From this definition (and continuity of ln and exp) we get three more standard l
 
 **Example 99.33.** lim (x→0) ln(1 + 5x)/x = 5·lim ln(1 + 5x)/(5x) = **5**.
 
-**Example 99.34.** lim (x→∞) (1 + 2/x)ˣ. Put t = x/2: (1 + 1/t)^(2t) = [(1 + 1/t)ᵗ]² → **e²**. (In finance this is *continuous compounding*: P(1 + r/n)^(nt) → Peʳᵗ as n → ∞.)
+**Example 99.34.** lim (x→∞) (1 + 2/x)ˣ.
+
+- Put t = x/2: (1 + 1/t)^(2t) = [(1 + 1/t)ᵗ]² → **e²**.
+- Application: in finance this is *continuous compounding*: P(1 + r/n)^(nt) → Peʳᵗ as n → ∞.
 
 ---
 
@@ -232,12 +284,15 @@ Consequently, every **polynomial** is continuous on ℝ; every **rational functi
 - **Removable:** limit exists but ≠ f(a) or f(a) undefined (a hole). Can be "repaired" by redefining f(a) = the limit.
 - **Jump:** one-sided limits exist but differ.
 - **Infinite:** at least one one-sided limit is ±∞ (vertical asymptote).
-- (**Oscillating:** like sin(1/x) at 0; the one-sided limits do not exist at all.)
+- **Oscillating:** like sin(1/x) at 0; the one-sided limits do not exist at all.
 
 **Example 99.36 — Making a function continuous.** Find k so that f(x) = { kx + 1 if x ≤ 3; x² − k if x > 3 } is continuous at 3.
 Left: 3k + 1. Right: 9 − k. Set equal: 4k = 8, so **k = 2**. Check: f(3) = 7 and the right limit is 9 − 2 = 7 ✓.
 
-**Example 99.37 — Classify.** g(x) = (x² − 4)/(x² − 3x + 2) = (x − 2)(x + 2)/[(x − 1)(x − 2)]. At x = 2 the factor cancels: lim = 4/1 = 4, a **removable** discontinuity. At x = 1 the denominator → 0 but the numerator → −3, so there is an **infinite** discontinuity (vertical asymptote x = 1).
+**Example 99.37 — Classify.** g(x) = (x² − 4)/(x² − 3x + 2) = (x − 2)(x + 2)/[(x − 1)(x − 2)].
+
+- At x = 2 the factor cancels: lim = 4/1 = 4, a **removable** discontinuity.
+- At x = 1 the denominator → 0 but the numerator → −3, so there is an **infinite** discontinuity (vertical asymptote x = 1).
 
 **Example 99.38 — Removing a discontinuity.** f(x) = sin 3x / x (x ≠ 0), f(0) = k. Since lim (x→0) sin 3x / x = 3, f is continuous at 0 exactly when **k = 3**.
 
@@ -256,11 +311,20 @@ is continuous at 0. *Left:* (1 − cos 4x)/x² = 2 sin²(2x)/x² = 8·[sin 2x/(2
 
 Continuous functions cannot skip values.
 
-**Example 99.42.** Show x³ − 2x − 1 = 0 has a root in (1, 2). Let f(x) = x³ − 2x − 1, continuous everywhere. f(1) = −2 < 0 and f(2) = 3 > 0, so by IVT there is a c in (1, 2) with f(c) = 0. (Indeed x³ − 2x − 1 = (x + 1)(x² − x − 1), with root (1 + √5)/2 ≈ 1.618.)
+**Example 99.42.** Show x³ − 2x − 1 = 0 has a root in (1, 2).
+
+- Let f(x) = x³ − 2x − 1, continuous everywhere. f(1) = −2 < 0 and f(2) = 3 > 0, so by IVT there is a c in (1, 2) with f(c) = 0.
+- Check: x³ − 2x − 1 = (x + 1)(x² − x − 1), with root (1 + √5)/2 ≈ 1.618.
 
 ![Intermediate Value Theorem](assets/ch099-ivt.svg)
 
-**Example 99.43 — Bisection.** To locate the root of x³ + x − 1 = 0 more precisely: f(0) = −1, f(1) = 1. Midpoint 0.5: f = −0.375 < 0, so the root lies in (0.5, 1). Midpoint 0.75: f = 0.172 > 0, so root in (0.5, 0.75). Midpoint 0.625: f = −0.131, so root in (0.625, 0.75). Repeating halves the interval each time; the root is ≈ 0.682.
+**Example 99.43 — Bisection.** To locate the root of x³ + x − 1 = 0 more precisely:
+
+- Endpoints: f(0) = −1, f(1) = 1.
+- Midpoint 0.5: f = −0.375 < 0, so the root lies in (0.5, 1).
+- Midpoint 0.75: f = 0.172 > 0, so the root lies in (0.5, 0.75).
+- Midpoint 0.625: f = −0.131, so the root lies in (0.625, 0.75).
+- Repeating halves the interval each time: the root is ≈ 0.682.
 
 ---
 
@@ -377,4 +441,7 @@ Continuous functions cannot skip values.
 37. |x sin(1/x)| ≤ |x| → 0, so by the Squeeze Theorem lim (x→0) x sin(1/x) = 0 = f(0).
 38. Given ε > 0 take δ = min(1, ε/7). If 0 < |x − 3| < δ then |x + 3| < 7 (since 2 < x < 4) and |x² − 9| = |x − 3||x + 3| < 7δ ≤ ε.
 39. xⁿ − aⁿ = (x − a)(xⁿ⁻¹ + … + aⁿ⁻¹), n terms each → aⁿ⁻¹, giving n aⁿ⁻¹. For the application, (x¹⁰ − 1)/(x⁵ − 1) = [(x¹⁰ − 1)/(x − 1)]/[(x⁵ − 1)/(x − 1)] → 10/5 = **2** (indeed it simplifies to x⁵ + 1 → 2).
-40. For |x| − [x]: |x| is continuous and [x] has jumps at integers, so the difference jumps at every integer n (left limit |n| − (n − 1), right limit |n| − n; the jump is 1) and is continuous elsewhere. For x − [x]: the left limit at n is 1 and f(n) = 0, so there is a jump of size 1 at every integer.
+40. For |x| − [x]:
+
+- |x| is continuous and [x] has jumps at integers, so the difference jumps at every integer n (left limit |n| − (n − 1), right limit |n| − n; the jump is 1) and is continuous elsewhere.
+- For x − [x]: the left limit at n is 1 and f(n) = 0, so there is a jump of size 1 at every integer.

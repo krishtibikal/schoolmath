@@ -511,13 +511,18 @@ For an n × n matrix the following are equivalent (the "big theorem" so far): A 
 
 ## Answer Key
 
-**1.** R₂ − 2R₁ = (0, 1, 1); R₃ − R₁ = (0, −1, −1); R₃ + R₂ = 0; R₁ − 2R₂ = (1, 0, −1). RREF = ⎡1 0 −1 / 0 1 1 / 0 0 0⎤. Rank 2; pivot columns 1, 2; free column 3.
+**1.** R₂ − 2R₁ = (0, 1, 1)
+   - Row operations: R₃ − R₁ = (0, −1, −1), R₃ + R₂ = 0, R₁ − 2R₂ = (1, 0, −1)
+   - RREF = ⎡1 0 −1 / 0 1 1 / 0 0 0⎤
+   - Result: rank 2, pivot columns 1, 2, free column 3.
 
 **2.** Yes. (0, 0) ∈ W (0 = 2·0). If y = 2x and y′ = 2x′ then y + y′ = 2(x + x′); and cy = 2(cx). It is the line y = 2x through O.
 
 **3.** No. (1, 0) and (0, 1) are in W (products 0) but (1, 1) is not (product 1): not closed under addition.
 
-**4.** a(1,1,0) + b(0,1,1) = (a, a + b, b). For (3,5,1): a = 3, b = 1, a + b = 4 ≠ 5 — not in the span. For (2,3,1): a = 2, b = 1, a + b = 3 ✓ — it is in the span.
+**4.** a(1,1,0) + b(0,1,1) = (a, a + b, b)
+   - For (3,5,1): a = 3, b = 1, a + b = 4 ≠ 5 — not in the span
+   - For (2,3,1): a = 2, b = 1, a + b = 3 ✓ — it is in the span.
 
 **5.** (3, 6) = 3(1, 2): dependent. det ⎡1 3 / 2 5⎤ = −1 ≠ 0 (also neither is a multiple of the other): independent.
 
@@ -531,39 +536,73 @@ For an n × n matrix the following are equivalent (the "big theorem" so far): A 
 
 **10.** (a) yes; (b) no (does not contain 0); (c) no (the sum x² + (−x²) = 0 has degree not 2; also 0 ∉ set); (d) yes (p(0) = 0 preserved by sums and scalar multiples; dimension 3, basis x, x², x³).
 
-**11.** RREF = ⎡1 −1 0 −2 / 0 0 1 1 / 0 0 0 0⎤ (pivots in cols 1, 3). Row(B): (1,−1,0,−2), (0,0,1,1). Col(B): (1,2,3)ᵀ, (2,5,7)ᵀ. Null(B): free x₂ = s, x₄ = t, x₁ = s + 2t, x₃ = −t; basis (1,1,0,0), (2,0,−1,1). Rank 2 + nullity 2 = 4 ✓.
+**11.** RREF = ⎡1 −1 0 −2 / 0 0 1 1 / 0 0 0 0⎤ (pivots in cols 1, 3)
+   - Row(B): (1,−1,0,−2), (0,0,1,1)
+   - Col(B): (1,2,3)ᵀ, (2,5,7)ᵀ
+   - Null(B): free x₂ = s, x₄ = t, x₁ = s + 2t, x₃ = −t
+   - Basis (1,1,0,0), (2,0,−1,1)
+   - Rank 2 + nullity 2 = 4 ✓.
 
 **12.** A = ⎡a b / b d⎤ = aE₁₁ + b(E₁₂ + E₂₁) + dE₂₂. Closure by (cA + dB)ᵀ = cAᵀ + dBᵀ. Basis {E₁₁, E₁₂ + E₂₁, E₂₂}, dim 3.
 
-**13.** If p(1) = 0 = q(1) then (cp + dq)(1) = 0, and the zero polynomial is in T. A general member is p = a + bx + cx² with a + b + c = 0, i.e. p = b(x − 1) + c(x² − 1). Basis {x − 1, x² − 1}, dim 2.
+**13.** If p(1) = 0 = q(1) then (cp + dq)(1) = 0, and the zero polynomial is in T
+   - A general member is p = a + bx + cx² with a + b + c = 0, i.e. p = b(x − 1) + c(x² − 1)
+   - Basis {x − 1, x² − 1}, dim 2.
 
-**14.** Matching coefficients (Example 114.11) shows they span with unique coefficients; determinant 2 ≠ 0 gives independence. dim P₂ = 3 and three independent vectors: a basis.
+**14.** Matching coefficients (Example 114.11) shows they span with unique coefficients
+   - Determinant 2 ≠ 0 gives independence
+   - dim P₂ = 3 and three independent vectors: a basis.
 
 **15.** det ⎡1 1 1 / 1 2 4 / 1 3 k⎤ = 1(2k − 12) − 1(k − 4) + 1(3 − 2) = 2k − 12 − k + 4 + 1 = k − 7. Dependent iff **k = 7** (indeed (1,3,7) = 2(1,2,4) − (1,1,1)).
 
-**16.** 0 ∈ U and 0 ∈ W so 0 ∈ U ∩ W. If u, v ∈ U ∩ W then u + v ∈ U (U subspace) and u + v ∈ W; likewise cu. By the subspace test U ∩ W is a subspace.
+**16.** 0 ∈ U and 0 ∈ W so 0 ∈ U ∩ W
+   - If u, v ∈ U ∩ W then u + v ∈ U (U subspace) and u + v ∈ W
+   - Likewise cu ∈ U ∩ W for scalars c
+   - By the subspace test U ∩ W is a subspace.
 
-**17.** (⟸) If U ⊆ W then U ∪ W = W, a subspace. (⟹) Suppose neither contains the other: pick u ∈ U \ W and w ∈ W \ U. If u + w ∈ U then w = (u + w) − u ∈ U, contradiction; if u + w ∈ W then u = (u + w) − w ∈ W, contradiction. So u + w ∉ U ∪ W and the union is not closed under addition.
+**17.** (⟸) If U ⊆ W then U ∪ W = W, a subspace
+   - (⟹) Suppose neither contains the other: pick u ∈ U \ W and w ∈ W \ U
+   - If u + w ∈ U then w = (u + w) − u ∈ U, contradiction
+   - Similarly, if u + w ∈ W then u = (u + w) − w ∈ W, contradiction
+   - Therefore: u + w ∉ U ∪ W and the union is not closed under addition.
 
 **18.** Put the vectors as columns of an n × (n + 1) matrix. A homogeneous system with more unknowns (n + 1) than equations (n) has a non-zero solution (Theorem 114.7), which is a non-trivial dependence.
 
-**19.** a sin x + b cos x = 0 for all x; x = 0 gives b = 0, x = π/2 gives a = 0: independent. 3·(sin x) − 1·(3 sin x) = 0 is a non-trivial relation: dependent.
+**19.** a sin x + b cos x = 0 for all x
+   - x = 0 gives b = 0, x = π/2 gives a = 0: independent
+   - 3·(sin x) − 1·(3 sin x) = 0 is a non-trivial relation: dependent.
 
 **20.** Computed in Example 114.2: x = (1, 0, 2, 0) + s(−2, 1, 0, 0) + t(−3, 0, −4, 1); two free parameters (n − r = 4 − 2).
 
-**21.** The set {I₁ + I₂ + I₃ = 0} contains 0 and is closed under +, scalar × (as in Example 114.6): a subspace of dimension 3 − 1 = 2; basis (1, −1, 0), (1, 0, −1) (or (−1, 1, 0), (−1, 0, 1)). With I₁ = 3, I₂ = −5: I₃ = −(3 − 5) = 2 A.
+**21.** The set {I₁ + I₂ + I₃ = 0} contains 0 and is closed under +, scalar × (as in Example 114.6): a subspace of dimension 3 − 1 = 2
+   - Basis (1, −1, 0), (1, 0, −1) (or (−1, 1, 0), (−1, 0, 1))
+   - With I₁ = 3, I₂ = −5: I₃ = −(3 − 5) = 2 A.
 
-**22.** A vector a(1,0,0,1) + b(0,1,0,0) = c(0,1,0,0) + d(0,0,1,1) forces a = 0 (first coordinate), d = 0 (third), and then b = c: U ∩ W = span{(0,1,0,0)}, dim 1. dim U = dim W = 2. dim(U + W) = 2 + 2 − 1 = 3 (U + W = span{(1,0,0,1), (0,1,0,0), (0,0,1,1)}, independent) ✓.
+**22.** A vector a(1,0,0,1) + b(0,1,0,0) = c(0,1,0,0) + d(0,0,1,1) forces a = 0 (first coordinate), d = 0 (third), and then b = c: U ∩ W = span{(0,1,0,0)}, dim 1
+   - dim U = dim W = 2
+   - dim(U + W) = 2 + 2 − 1 = 3 (U + W = span{(1,0,0,1), (0,1,0,0), (0,0,1,1)}, independent) ✓.
 
-**23.** Swapping rows or scaling a row (by c ≠ 0) obviously keeps the span of the rows. For Rᵢ → Rᵢ + cRⱼ the new row lies in the old row space, so the new row space ⊆ old; the operation Rᵢ → Rᵢ − cRⱼ undoes it, so old ⊆ new. Equality holds after every step.
+**23.** Swapping rows or scaling a row (by c ≠ 0) obviously keeps the span of the rows
+   - For Rᵢ → Rᵢ + cRⱼ the new row lies in the old row space, so the new row space ⊆ old
+   - The operation Rᵢ → Rᵢ − cRⱼ undoes it, so old ⊆ new
+   - Equality holds after every step.
 
-**24.** Lemma 114.5 proved in the text. For the extension: (1,0,0) ∉ span (Example 114.16). Adding it gives three independent vectors in ℝ³ which, by Theorem 114.9(b), form a basis.
+**24.** Lemma 114.5 proved in the text
+   - For the extension: (1,0,0) ∉ span (Example 114.16)
+   - Adding it gives three independent vectors in ℝ³ which, by Theorem 114.9(b), form a basis.
 
-**25.** Uniqueness is Theorem 114.6. If u = Σaᵢbᵢ and v = Σcᵢbᵢ then u + v = Σ(aᵢ + cᵢ)bᵢ so [u + v]_B has entries aᵢ + cᵢ; and kv = Σ(kcᵢ)bᵢ gives [kv]_B = k[v]_B (uniqueness of coordinates identifies them).
+**25.** Uniqueness is Theorem 114.6
+   - If u = Σaᵢbᵢ and v = Σcᵢbᵢ then u + v = Σ(aᵢ + cᵢ)bᵢ so [u + v]_B has entries aᵢ + cᵢ, and kv = Σ(kcᵢ)bᵢ gives [kv]_B = k[v]_B (uniqueness of coordinates identifies them).
 
-**26.** Over ℚ: a + b√2 = 0 with a, b ∈ ℚ forces b = 0 (else √2 rational), then a = 0. Over ℝ as scalars: (√2)·1 + (−1)·√2 = 0 is a non-trivial relation, since the scalar √2 is allowed — so {1, √2} is dependent. (The dimension of ℝ over itself is 1.)
+**26.** Over ℚ: a + b√2 = 0 with a, b ∈ ℚ forces b = 0 (else √2 rational), then a = 0
+   - Over ℝ as scalars: (√2)·1 + (−1)·√2 = 0 is a non-trivial relation, since the scalar √2 is allowed — so {1, √2} is dependent
+   - (The dimension of ℝ over itself is 1.)
 
-**27.** If y = a cos x + b sin x then y″ = −y: it solves the equation. Conversely if y″ + y = 0, let z = y − y(0) cos x − y′(0) sin x; then z″ + z = 0, z(0) = 0, z′(0) = 0. Put E = z² + z′²; E′ = 2zz′ + 2z′z″ = 2z′(z + z″) = 0, so E is constant = E(0) = 0, giving z ≡ 0. Hence every solution is a cos x + b sin x with independent cos, sin (Example 114.14): dim 2.
+**27.** If y = a cos x + b sin x then y″ = −y: it solves the equation
+   - Conversely if y″ + y = 0, let z = y − y(0) cos x − y′(0) sin x, then z″ + z = 0, z(0) = 0, z′(0) = 0
+   - Put E = z² + z′²
+   - E′ = 2zz′ + 2z′z″ = 2z′(z + z″) = 0, so E is constant = E(0) = 0, giving z ≡ 0
+   - Therefore: every solution is a cos x + b sin x with independent cos, sin (Example 114.14): dim 2.
 
 **28.** ⎡a b / c −a⎤ = aH + bE + cF with H = ⎡1 0 / 0 −1⎤, E = E₁₂, F = E₂₁: dimension 3 (4 entries minus 1 condition). Closure is easy: trace(cA + dB) = c·tr A + d·tr B.
 
@@ -573,4 +612,8 @@ For an n × n matrix the following are equivalent (the "big theorem" so far): A 
 
 **31.** dim Row = 3; dim Col = 3; dim Null(A) = 7 − 3 = 4; dim Null(Aᵀ) = 5 − 3 = 2.
 
-**32.** Suppose a(u + v) + b(v + w) + c(w + u) = 0. Collect: (a + c)u + (a + b)v + (b + c)w = 0 ⟹ a + c = a + b = b + c = 0 ⟹ a = b = c = 0 (subtract a + b = 0 from a + c = 0 to get c = b; with b + c = 0 this gives 2b = 0, so b = c = 0 and then a = 0). Independent. Over a field with 1 + 1 = 0 the conclusion fails: (u + v) + (v + w) + (w + u) = 2(u + v + w) = 0 is a non-trivial relation. (This shows the division by 2 is essential.)
+**32.** Suppose a(u + v) + b(v + w) + c(w + u) = 0
+   - Collect: (a + c)u + (a + b)v + (b + c)w = 0 ⟹ a + c = a + b = b + c = 0 ⟹ a = b = c = 0 (subtract a + b = 0 from a + c = 0 to get c = b; with b + c = 0 this gives 2b = 0, so b = c = 0 and then a = 0)
+   - Independent
+   - Over a field with 1 + 1 = 0 the conclusion fails: (u + v) + (v + w) + (w + u) = 2(u + v + w) = 0 is a non-trivial relation
+   - (This shows the division by 2 is essential.)

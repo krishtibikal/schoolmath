@@ -36,11 +36,16 @@ A **series** Σ aₙ is an infinite sum a₁ + a₂ + a₃ + … . Its **partial
 ### Telescoping Series
 **Example 105.4.** Σ_{n=1}^∞ 1/(n(n + 1)) = Σ (1/n − 1/(n + 1)). S_N = 1 − 1/(N + 1) → **1**.
 
-**Example 105.4b (partial fractions telescoping).** Σ_{n=1}^∞ 1/(n(n + 2)) = ½ Σ (1/n − 1/(n + 2)). S_N = ½(1 + ½ − 1/(N + 1) − 1/(N + 2)) → ½ · 3/2 = **3/4**. Likewise Σ 1/((2n − 1)(2n + 1)) = **1/2**.
+**Example 105.4b (partial fractions telescoping).** Σ_{n=1}^∞ 1/(n(n + 2)) = ½ Σ (1/n − 1/(n + 2)).
+
+- S_N = ½(1 + ½ − 1/(N + 1) − 1/(N + 2)) → ½ · 3/2 = **3/4**.
+- Likewise Σ 1/((2n − 1)(2n + 1)) = **1/2**.
 
 **Link to finite series.** Earlier chapters sum *finite* geometric progressions, S_n = a(rⁿ − 1)/(r − 1), and the "sum to infinity" a/(1 − r) for |r| < 1 appears in the earlier chapters on progressions. What this chapter adds is the *language of limits*: an infinite sum is *defined* as lim S_N. The arithmetic series Σk = n(n + 1)/2 and Σk² = n(n + 1)(2n + 1)/6 give the partial sums of divergent series, whose terms do not → 0.
 
-**Example 105.4c (a doubly-indexed bounce).** A ball dropped from 10 m rebounds to 3/5 of the previous height each time. Distance = 10 + 2(10)(3/5)/(1 − 3/5) = 10 + 30 = **40 m**. (Down once, then up-and-down for every later bounce.)
+**Example 105.4c (a doubly-indexed bounce).** A ball dropped from 10 m rebounds to 3/5 of the previous height each time.
+
+- Distance = 10 + 2(10)(3/5)/(1 − 3/5) = 10 + 30 = **40 m** (down once, then up-and-down for every later bounce).
 
 ### The nth-Term Test
 If Σ aₙ converges, then aₙ → 0. **Contrapositive:** if aₙ does *not* → 0, the series **diverges**. (The converse is false!)
@@ -63,7 +68,11 @@ If Σ aₙ converges, then aₙ → 0. **Contrapositive:** if aₙ does *not* �
 If the integral test applies and S_N is the N-th partial sum, the **tail** R_N = S − S_N satisfies
 **∫_(N+1)^∞ f(x) dx ≤ R_N ≤ ∫_N^∞ f(x) dx.**
 
-**Example 105.6a.** For Σ 1/n² with N = 10: S₁₀ = 1.5498, and 1/11 ≤ R₁₀ ≤ 1/10 (0.0909 ≤ R ≤ 0.1). The true tail is π²/6 − S₁₀ = 0.0952, inside the window. So 1.5498 + 0.0909 = 1.6407 ≤ π²/6 ≤ 1.6498.
+**Example 105.6a.** For Σ 1/n² with N = 10:
+
+- S₁₀ = 1.5498, and 1/11 ≤ R₁₀ ≤ 1/10 (0.0909 ≤ R ≤ 0.1).
+- The true tail is π²/6 − S₁₀ = 0.0952, inside the window.
+- Bounds: 1.5498 + 0.0909 = 1.6407 ≤ π²/6 ≤ 1.6498.
 
 ![p-series boundary](assets/ch105-pseries.svg)
 
@@ -79,11 +88,18 @@ If the integral test applies and S_N is the N-th partial sum, the **tail** R_N =
 
 **Example 105.8.** Σ 1/(n² + 3) ≤ Σ 1/n² (converges) → **converges**.
 **Example 105.9.** Σ_{n=2}^∞ 1/(√n − 1) ≥ Σ 1/√n (p = 1/2, diverges) → **diverges**.
-**Example 105.10.** Σ (3n + 1)/(n³ + 2n): compare with 1/n². (3n + 1)/(n³ + 2n) ÷ (1/n²) → 3, so it **converges** (p = 2).
+**Example 105.10.** Σ (3n + 1)/(n³ + 2n):
+
+- Compare with 1/n².
+- Limit comparison: (3n + 1)/(n³ + 2n) ÷ (1/n²) → 3, so it **converges** (p = 2).
 
 *Strategy:* For rational/radical terms, compare with the p-series made of the highest powers.
 
-**Example 105.10b (a failed comparison).** Σ 1/(n² − 1) for n ≥ 2: 1/(n² − 1) > 1/n², and Σ 1/n² converges, so direct comparison says **nothing**. Use limit comparison instead: (1/(n² − 1))/(1/n²) → 1, so it **converges**. (Indeed it equals 3/4 — telescoping.)
+**Example 105.10b (a failed comparison).** Σ 1/(n² − 1) for n ≥ 2:
+
+- 1/(n² − 1) > 1/n², and Σ 1/n² converges, so direct comparison says **nothing**.
+- Use limit comparison instead: (1/(n² − 1))/(1/n²) → 1, so it **converges**.
+- Check: the sum equals 3/4 (telescoping).
 
 **Example 105.10c.** Σ sin²n / n²: 0 ≤ sin²n/n² ≤ 1/n² → **converges**.
 
@@ -123,7 +139,10 @@ Let L = lim ⁿ√|aₙ|. If L < 1 the series converges absolutely, if L > 1 it 
 
 **Example 105.13c.** Σ (n/(2n + 1))ⁿ: ⁿ√aₙ = n/(2n + 1) → 1/2 < 1 → **converges**.
 
-**Example 105.14.** Σ 1/n: ratio → 1, inconclusive (it diverges); Σ 1/n²: ratio → 1, inconclusive (it converges).
+**Example 105.14.** Apply the ratio test to Σ 1/n and Σ 1/n².
+
+- Σ 1/n: ratio → 1, inconclusive (it diverges).
+- Σ 1/n²: ratio → 1, inconclusive (it converges).
 
 ---
 
@@ -138,7 +157,10 @@ A **power series** centered at c is Σ aₙ(x − c)ⁿ. There is a **radius of 
 
 ![Interval of convergence](assets/ch105-interval.svg)
 
-**Example 105.15b (radius with a coefficient).** Σ n²xⁿ/4ⁿ: ratio → |x|/4, so R = 4. At x = ±4 the terms n²(±1)ⁿ do not → 0, so both endpoints diverge: **(−4, 4)**.
+**Example 105.15b (radius with a coefficient).** Σ n²xⁿ/4ⁿ:
+
+- Ratio test: the ratio → |x|/4, so R = 4.
+- At x = ±4 the terms n²(±1)ⁿ do not → 0, so both endpoints diverge: **(−4, 4)**.
 
 **Example 105.15c (entire function).** Σ xⁿ/n!: ratio |x|/(n + 1) → 0 for every x, so **R = ∞** (this is eˣ).
 
@@ -171,13 +193,23 @@ With c = 0 it is the **Maclaurin series**. The n-th degree **Taylor polynomial**
 
 ![Maclaurin polynomials of e^x](assets/ch105-taylor-exp.svg)
 
-**Example 105.16 (new series from old).** Substitute x → −x²: e^(−x²) = 1 − x² + x⁴/2 − x⁶/6 + … . Replacing x by −x² in 1/(1 − x) gives 1/(1 + x²) = 1 − x² + x⁴ − …; integrating term by term gives arctan x. Differentiating 1/(1 − x) gives 1/(1 − x)² = Σ (n + 1)xⁿ.
+**Example 105.16 (new series from old).** Substitute x → −x²:
+
+- Exponential: e^(−x²) = 1 − x² + x⁴/2 − x⁶/6 + … .
+- Geometric: replacing x by −x² in 1/(1 − x) gives 1/(1 + x²) = 1 − x² + x⁴ − … .
+- Integrate term by term: this gives arctan x.
+- Differentiate 1/(1 − x): this gives 1/(1 − x)² = Σ (n + 1)xⁿ.
 
 ![Maclaurin polynomials of ln(1+x)](assets/ch105-taylor-ln.svg)
 
 **Example 105.16b (e as a series).** Setting x = 1 in eˣ gives e = Σ 1/k! = 1 + 1 + ½ + 1/6 + … . Through k = 8 the sum is 2.71827877 (true e = 2.71828183).
 
-**Example 105.16c (more series).** x·cos(x²) = x − x⁵/2 + x⁹/24 − …; eˣ cos x = 1 + x − x³/3 − x⁴/6 − …; x²eˣ = x² + x³ + x⁴/2 + x⁵/6 + … ; ln(1 + x)/x = 1 − x/2 + x²/3 − x³/4 + … .
+**Example 105.16c (more series).** Expand four more functions.
+
+- x·cos(x²) = x − x⁵/2 + x⁹/24 − … .
+- eˣ cos x = 1 + x − x³/3 − x⁴/6 − … .
+- x²eˣ = x² + x³ + x⁴/2 + x⁵/6 + … .
+- ln(1 + x)/x = 1 − x/2 + x²/3 − x³/4 + … .
 
 **Example 105.17 (series about c ≠ 0).** ln x about c = 1: f(1) = 0, f′ = 1/x → 1, f″ = −1/x² → −1, f‴ = 2/x³ → 2.
 ln x = (x − 1) − (x − 1)²/2 + (x − 1)³/3 − … . So ln 1.1 ≈ 0.1 − 0.005 + 0.000333 = **0.09533** (true 0.09531).
@@ -200,9 +232,15 @@ When k is a non-negative integer the series stops: this is the **binomial theore
 If |f⁽ⁿ⁺¹⁾(t)| ≤ M between c and x, then
 **|f(x) − Pₙ(x)| ≤ M |x − c|ⁿ⁺¹ / (n + 1)!.**
 
-**Example 105.19.** Approximate e^0.5 with P₃(0.5) = 1 + 0.5 + 0.125 + 0.0208333 = 1.64583. On [0, 0.5] every derivative of eˣ is ≤ e^0.5 < 2, so error ≤ 2(0.5)⁴/4! = 0.00521. (Actual error 0.00289.)
+**Example 105.19.** Approximate e^0.5 with P₃(0.5) = 1 + 0.5 + 0.125 + 0.0208333 = 1.64583.
 
-**Example 105.19b (choosing n).** How many terms of the Maclaurin series of eˣ are needed to compute e (x = 1) within 10⁻⁵? Error ≤ 3/(n + 1)! < 10⁻⁵ needs (n + 1)! > 3·10⁵, so n + 1 = 9 and **n = 8**. Check: P₈(1) = 2.718279, error 3.06 × 10⁻⁶.
+- On [0, 0.5] every derivative of eˣ is ≤ e^0.5 < 2, so error ≤ 2(0.5)⁴/4! = 0.00521.
+- Actual error: 0.00289.
+
+**Example 105.19b (choosing n).** How many terms of the Maclaurin series of eˣ are needed to compute e (x = 1) within 10⁻⁵?
+
+- Error ≤ 3/(n + 1)! < 10⁻⁵ needs (n + 1)! > 3·10⁵, so n + 1 = 9 and **n = 8**.
+- Check: P₈(1) = 2.718279, error 3.06 × 10⁻⁶.
 
 **Example 105.19c (a root).** For f(x) = √x centered at 4, P₂(x) = 2 + (x − 4)/4 − (x − 4)²/64. At x = 4.2: P₂ = 2.049375 versus √4.2 = 2.049390, error 1.5 × 10⁻⁵, within the bound M|x − 4|³/3! = (3/256)(0.008)/6 = 1.56 × 10⁻⁵ (M = max|f‴| = (3/8)·4^(−5/2) = 3/256).
 

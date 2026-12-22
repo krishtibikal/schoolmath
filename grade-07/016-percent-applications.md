@@ -64,7 +64,10 @@ Every percent problem relates **part = percent × whole**.
 
 **Example 16.7 (mental math).** 10% of a number is one tenth, 5% is half of that, 1% is one hundredth. 15% of 80 = 8 + 4 = **12**.
 
-**Example 16.8 (class).** A class of 30 has 40% boys. Boys = 12, girls = 18. If 50% of the girls play sports, 9 girls do.
+**Example 16.8 (class).** A class of 30 has 40% boys.
+
+- Boys = 12, girls = 18
+- Girls playing sports (50%): 9 girls
 
 ---
 
@@ -113,7 +116,10 @@ A shopkeeper buys goods at a **cost price (CP)** and sells at a **selling price 
 
 **Example 16.19 (find CP, loss).** SP = $810 with loss 10%: 0.9 × CP = 810, CP = **$900**.
 
-**Example 16.20 (breaking even).** A store buys an item at $80, marks it up 25% (to $100) and then sells at a 20% discount (to $80). Profit = $0. The 25% markup and 20% discount are based on *different* amounts.
+**Example 16.20 (breaking even).** A store buys an item at $80, marks it up 25% (to $100) and then sells at a 20% discount (to $80).
+
+- Profit = $0
+- The 25% markup and 20% discount are based on *different* amounts
 
 **Overheads.** Repairs, transport and similar costs add to the cost price. A scooter bought at $4,000 and repaired for $500 has CP = $4,500.
 
@@ -151,7 +157,10 @@ Single equivalent discount: 1 − 0.8 × 0.9 = 1 − 0.72 = **28%**, not 30%.
 
 ![Percent change](assets/ch016-percent-change.svg)
 
-**Example 16.26.** 40 → 50: change 10; 10/40 = 25% **increase**. 50 → 40: change 10; 10/50 = **20% decrease**. (The same change of 10 gives different percents because the starting amounts differ.)
+**Example 16.26.** 40 → 50: change 10; 10/40 = 25% **increase**.
+
+- 50 → 40: change 10; 10/50 = **20% decrease**
+- (The same change of 10 gives different percents because the starting amounts differ.)
 
 **Example 16.27.** A price rose from $60 to $75: (75 − 60)/60 = 0.25 = **25% increase**.
 
@@ -180,9 +189,16 @@ With **compound interest**, each year's interest is added to the principal, so i
 
 ![Simple vs compound](assets/ch016-simple-vs-compound.svg)
 
-**Example 16.33.** $1,000 at 10% for 2 years. Simple: I = $200. Compound: year 1 gives $1,100; year 2 gives 1,100 × 1.1 = $1,210, so interest $210. Compound is $10 more.
+**Example 16.33.** $1,000 at 10% for 2 years.
 
-**Example 16.34 (doubling).** At simple interest, money doubles when I = P. 100 = R × T so R × T = 100. At 5% it takes 20 years; at 12.5%, 8 years.
+- Simple: I = $200
+- Compound: year 1 gives $1,100; year 2 gives 1,100 × 1.1 = $1,210, so interest $210
+- Compound is $10 more
+
+**Example 16.34 (doubling).** At simple interest, money doubles when I = P.
+
+- 100 = R × T so R × T = 100
+- At 5% it takes 20 years; at 12.5%, 8 years
 
 ---
 

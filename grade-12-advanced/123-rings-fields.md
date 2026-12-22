@@ -66,7 +66,10 @@ Extra conditions give special rings: *commutative* (ab = ba), *with identity* (a
 
 **Basic consequences** (proved from the axioms). In every ring: (i) 0·a = 0, because 0a = (0 + 0)a = 0a + 0a, and subtracting 0a gives 0 = 0a. (ii) (−a)b = −(ab) = a(−b). (iii) (−a)(−b) = ab. (iv) In a ring with 1 ≠ 0, the element 0 has no inverse. (Compare with the school rule "minus times minus is plus": it is a theorem about *every* ring.)
 
-**Example 123.1.** *Check that 2ℤ is a ring.* The even integers are closed under + and under ×, (2ℤ, +) is a subgroup of (ℤ, +) so an abelian group, and associativity and distributivity are inherited from ℤ. There is no multiplicative identity in 2ℤ (the only candidate would be 1 ∉ 2ℤ). ∎
+**Example 123.1.** *Check that 2ℤ is a ring.*
+
+- The even integers are closed under + and under ×, (2ℤ, +) is a subgroup of (ℤ, +) so an abelian group, and associativity and distributivity are inherited from ℤ
+- There is no multiplicative identity in 2ℤ (the only candidate would be 1 ∉ 2ℤ). ∎
 
 ## 123.2 Integers Mod n, Units, and Fields
 
@@ -90,7 +93,11 @@ Let ℤₙ = {0, 1, …, n − 1} with addition and multiplication mod n. It is 
 
 In the field ℤ₇, 5⁻¹ = 3 (5·3 = 15 ≡ 1). Multiply both sides by 3: x ≡ 9 ≡ **2**. Check: 5·2 = 10 ≡ 3. ✓ (A linear equation in a field always has exactly one solution; in ℤ₆ the equation 2x ≡ 3 has *none*, and 2x ≡ 2 has *two*, x = 1, 4.)
 
-**Example 123.4.** *Units and zero divisors of ℤ₁₀.* Units: 1, 3, 7, 9 (gcd with 10 is 1; there are φ(10) = 4). Zero divisors: 2, 4, 5, 6, 8 (e.g. 2·5 = 10 ≡ 0, 4·5 = 20 ≡ 0). The units form a group under × (the group ℤ₁₀* of Chapter 122).
+**Example 123.4.** *Units and zero divisors of ℤ₁₀.*
+
+- Units: 1, 3, 7, 9 (gcd with 10 is 1; there are φ(10) = 4)
+- Zero divisors: 2, 4, 5, 6, 8 (e.g. 2·5 = 10 ≡ 0, 4·5 = 20 ≡ 0)
+- The units form a group under × (the group ℤ₁₀* of Chapter 122).
 
 ## 123.3 Integral Domains
 
@@ -116,7 +123,11 @@ For a commutative ring R, R[x] is the set of polynomials f = a₀ + a₁x + … 
 
 **The theorem fails in rings with zero divisors.** In ℤ₆[x], (2x + 1)(3x + 1) = 6x² + 5x + 1 = 5x + 1, of degree 1 rather than 2; and 2x · 3x = 0 although neither factor is zero. In ℤ₄[x], (1 + 2x)² = 1 + 4x + 4x² = 1, so 1 + 2x is a **unit of degree 1**.
 
-**Example 123.5.** *Degrees.* Let f = 3x² + 2 and g = 2x² + x. Over ℤ, fg = 6x⁴ + 3x³ + 4x² + 2x, degree 4. Over ℤ₆ the leading coefficient 6 ≡ 0, so fg = 3x³ + 4x² + 2x, of degree 3.
+**Example 123.5.** *Degrees.*
+
+- Let f = 3x² + 2 and g = 2x² + x
+- Over ℤ, fg = 6x⁴ + 3x³ + 4x² + 2x, degree 4
+- Over ℤ₆ the leading coefficient 6 ≡ 0, so fg = 3x³ + 4x² + 2x, of degree 3.
 
 ## 123.5 Division Algorithm and Roots
 
@@ -146,7 +157,16 @@ Subtraction is the same as addition mod 2. Leading terms: x⁴ ÷ x² = x². Sub
 
 **This fails with zero divisors.** In ℤ₈, x² − 1 has four roots: 1, 3, 5, 7 (since 3² = 9 ≡ 1, 5² = 25 ≡ 1, 7² = 49 ≡ 1). In ℤ₆, x² + x = x(x + 1) has roots 0, 2, 3, 5: four roots! (2·3 = 6 ≡ 0, 3·4 = 12 ≡ 0.)
 
-**Example 123.8.** *The zero-product failure in ℤ₆.* Solve (x − 2)(x − 3) ≡ 0 in ℤ₆. Candidates: x = 0: (−2)(−3) = 6 ≡ 0 ✓; x = 1: (−1)(−2) = 2; x = 2: 0 ✓; x = 3: 0 ✓; x = 4: 2·1 = 2; x = 5: 3·2 = 6 ≡ 0 ✓. Four solutions {0, 2, 3, 5}, although the equation has degree 2 — impossible over a field.
+**Example 123.8.** *The zero-product failure in ℤ₆.*
+
+- Solve (x − 2)(x − 3) ≡ 0 in ℤ₆
+- Candidates: x = 0: (−2)(−3) = 6 ≡ 0 ✓
+- x = 1: (−1)(−2) = 2
+- x = 2: 0 ✓
+- x = 3: 0 ✓
+- x = 4: 2·1 = 2
+- x = 5: 3·2 = 6 ≡ 0 ✓
+- Four solutions {0, 2, 3, 5}, although the equation has degree 2 — impossible over a field.
 
 ## 123.6 Irreducible Polynomials
 
@@ -169,7 +189,12 @@ A non-constant polynomial f ∈ F[x] is **irreducible over F** if it cannot be w
 
 **Rational root theorem.** If p/q (in lowest terms) is a root of aₙxⁿ + … + a₀ ∈ ℤ[x], then p | a₀ and q | aₙ.
 
-**Example 123.10.** *Factor 2x³ − 3x² − 8x + 12 over ℚ.* Candidates p/q with p | 12, q | 2: ±1, ±2, ±3, ±4, ±6, ±12, ±1/2, ±3/2. Test 3/2: 2(27/8) − 3(9/4) − 12 + 12 = 27/4 − 27/4 = 0 ✓. Divide: 2x³ − 3x² − 8x + 12 = (2x − 3)(x² − 4) = (2x − 3)(x − 2)(x + 2). Roots: 3/2, 2, −2.
+**Example 123.10.** *Factor 2x³ − 3x² − 8x + 12 over ℚ.*
+
+- Candidates p/q with p | 12, q | 2: ±1, ±2, ±3, ±4, ±6, ±12, ±1/2, ±3/2
+- Test 3/2: 2(27/8) − 3(9/4) − 12 + 12 = 27/4 − 27/4 = 0 ✓
+- Divide: 2x³ − 3x² − 8x + 12 = (2x − 3)(x² − 4) = (2x − 3)(x − 2)(x + 2)
+- Roots: 3/2, 2, −2.
 
 **Eisenstein's criterion.** Let f = aₙxⁿ + … + a₀ ∈ ℤ[x]. If a prime p satisfies: p ∤ aₙ, p | aᵢ for all i < n, and p² ∤ a₀, then f is irreducible over ℚ.
 
@@ -334,7 +359,9 @@ The beautiful point: an impossibility in geometry is proved by counting a *degre
 
 **3.** Units {1, 3, 7, 9}; zero divisors {2, 4, 5, 6, 8}. Examples: 2·5 = 10 ≡ 0, 4·5 = 20 ≡ 0, 5·6 = 30 ≡ 0.
 
-**4.** 5⁻¹ = 3 in ℤ₇ so x ≡ 9 ≡ **2**. 2x ≡ 2 (mod 6): x = 1 and x = 4 (2·4 = 8 ≡ 2). 2x ≡ 3 (mod 6): LHS is always even mod 6, 3 is odd: **no solution**.
+**4.** 5⁻¹ = 3 in ℤ₇ so x ≡ 9 ≡ **2**
+   - 2x ≡ 2 (mod 6): x = 1 and x = 4 (2·4 = 8 ≡ 2)
+   - 2x ≡ 3 (mod 6): LHS is always even mod 6, 3 is odd: **no solution**.
 
 **5.** Quotient 2x² − 3x + 6, remainder −10: 2x³ − x² + 3x − 4 = (x + 1)(2x² − 3x + 6) − 10. f(−1) = −2 − 1 − 3 − 4 = −10 ✓.
 
@@ -342,7 +369,9 @@ The beautiful point: an impossibility in geometry is proved by counting a *degre
 
 **7.** ℤ₅: roots 2 and 3 (4 + 1 = 5 ≡ 0; 9 + 1 = 10 ≡ 0), so x² + 1 = (x − 2)(x − 3) is reducible. ℤ₇: squares are 0, 1, 2, 4, none ≡ −1 = 6, so no roots; irreducible.
 
-**8.** Irreducible over ℚ (√2 is irrational, so no rational root; degree 2). Reducible over ℝ: (x − √2)(x + √2). Over ℤ₇: 2 is a square (3² = 9 ≡ 2), so x² − 2 = (x − 3)(x + 3) is **reducible**.
+**8.** Irreducible over ℚ (√2 is irrational, so no rational root; degree 2)
+   - Reducible over ℝ: (x − √2)(x + √2)
+   - Over ℤ₇: 2 is a square (3² = 9 ≡ 2), so x² − 2 = (x − 3)(x + 3) is **reducible**.
 
 **9.** Over ℤ: 6x⁴ + 3x³ + 4x² + 2x, degree **4**. Over ℤ₆: 6 ≡ 0, so 3x³ + 4x² + 2x, degree **3**.
 
@@ -356,9 +385,21 @@ The beautiful point: an impossibility in geometry is proved by counting a *degre
 
 **14.** (a) x³ + 1 = (x + 1)(x² + x + 1). (b) x⁴ + x² + 1 = (x² + x + 1)² (cross-term 2x³ + 2x vanishes mod 2). (c) x⁴ + 1 = (x + 1)⁴. (d) x³ − x = x(x − 1)(x + 1) = x(x − 1)(x − 2) over ℤ₃.
 
-**15.** Check each of the 9 monic quadratics x² + bx + c for roots in {0, 1, 2}. Reducible ones: (x − a)(x − b) with a ≤ b: 6 of them. Hence 9 − 6 = 3 irreducible: **x² + 1, x² + x + 2, x² + 2x + 2**. Check x² + x + 2: f(0) = 2, f(1) = 4 ≡ 1, f(2) = 8 ≡ 2, no roots ✓.
+**15.** Check each of the 9 monic quadratics x² + bx + c for roots in {0, 1, 2}
+   - Reducible ones: (x − a)(x − b) with a ≤ b: 6 of them
+   - Therefore: 9 − 6 = 3 irreducible: **x² + 1, x² + x + 2, x² + 2x + 2**
+   - Check x² + x + 2: f(0) = 2, f(1) = 4 ≡ 1, f(2) = 8 ≡ 2, no roots ✓.
 
-**16.** p = 3: 3 divides −6, 9, −3, 3; 3 ∤ 1 (leading); 9 ∤ 3. Irreducible by Eisenstein. For x⁴ + 1: (y + 1)⁴ + 1 = y⁴ + 4y³ + 6y² + 4y + 2; p = 2 divides 4, 6, 4, 2; 4 ∤ 2; leading 1. A factorization of x⁴ + 1 over ℚ would give one of the shifted polynomial of the same degrees by substituting x = y + 1; this one is irreducible, so x⁴ + 1 is too.
+**16.** p = 3: 3 divides −6, 9, −3, 3
+   - 3 ∤ 1 (leading)
+   - 9 ∤ 3
+   - Irreducible by Eisenstein
+   - For x⁴ + 1: (y + 1)⁴ + 1 = y⁴ + 4y³ + 6y² + 4y + 2
+   - p = 2 divides 4, 6, 4, 2
+   - 4 ∤ 2
+   - Leading 1
+   - A factorization of x⁴ + 1 over ℚ would give one of the shifted polynomial of the same degrees by substituting x = y + 1
+   - This one is irreducible, so x⁴ + 1 is too.
 
 **17.** Rational roots: 3/2, 2, −2. Factorization (2x − 3)(x − 2)(x + 2).
 
@@ -366,25 +407,51 @@ The beautiful point: an impossibility in geometry is proved by counting a *degre
 
 **19.** If u ∈ I is a unit, 1 = u⁻¹u ∈ I (absorption), and then r = r·1 ∈ I for all r, so I = R. In a field every non-zero element is a unit, so an ideal is {0} or the whole field.
 
-**20.** In the quotient, x² = −1 (as x² + 1 ≡ 0). (a + bx)(c + dx) = ac + (ad + bc)x + bdx² = (ac − bd) + (ad + bc)x, which is the rule for (a + bi)(c + di). For (1 + 2x)(3 − x) = 3 − x + 6x − 2x² = 3 + 5x + 2 = **5 + 5x** (as −2x² = 2). Check with complex numbers: (1 + 2i)(3 − i) = 3 − i + 6i − 2i² = 5 + 5i ✓.
+**20.** In the quotient, x² = −1 (as x² + 1 ≡ 0)
+   - (a + bx)(c + dx) = ac + (ad + bc)x + bdx² = (ac − bd) + (ad + bc)x, which is the rule for (a + bi)(c + di)
+   - For (1 + 2x)(3 − x) = 3 − x + 6x − 2x² = 3 + 5x + 2 = **5 + 5x** (as −2x² = 2)
+   - Check with complex numbers: (1 + 2i)(3 − i) = 3 − i + 6i − 2i² = 5 + 5i ✓.
 
-**21.** (1 + i)(1 + 2i) = 1 + 3i + 2i²; here 3i ≡ 0 and i² = −1, so the product is 1 − 2 = −1 ≡ **2**. For the inverse: (1 + i)(1 − i) = 1 − i² = 2, so (1 + i)⁻¹ = (1 − i)·2⁻¹ = 2(1 − i) = 2 − 2i ≡ **2 + i**. Check: (1 + i)(2 + i) = 2 + 3i + i² = 2 + 0 − 1 = 1 ✓.
+**21.** (1 + i)(1 + 2i) = 1 + 3i + 2i²
+   - Here 3i ≡ 0 and i² = −1, so the product is 1 − 2 = −1 ≡ **2**
+   - For the inverse: (1 + i)(1 − i) = 1 − i² = 2, so (1 + i)⁻¹ = (1 − i)·2⁻¹ = 2(1 − i) = 2 − 2i ≡ **2 + i**
+   - Check: (1 + i)(2 + i) = 2 + 3i + i² = 2 + 0 − 1 = 1 ✓.
 
-**22.** x² + x = x(x + 1) ≡ 0 (mod 6) has roots 0, 2, 3, 5 (e.g. 2·3 = 6, 5·6 = 30). Four roots for degree 2: allowed because ℤ₆ has zero divisors; the corollary needs an integral domain.
+**22.** x² + x = x(x + 1) ≡ 0 (mod 6) has roots 0, 2, 3, 5 (e.g. 2·3 = 6, 5·6 = 30)
+   - Four roots for degree 2: allowed because ℤ₆ has zero divisors
+   - The corollary needs an integral domain.
 
-**23.** f(0) = f(1) = 1 in F₂, so no linear factor; a reducible quadratic would have one, so f is irreducible. Elements of F₂[x]/(f) are remainders a + bx, a, b ∈ {0, 1}: 4 of them. In general F_p[x]/(f) has pⁿ elements: remainders of degree < n have n free coefficients, each of p values.
+**23.** f(0) = f(1) = 1 in F₂, so no linear factor
+   - a reducible quadratic would have one, so f is irreducible
+   - Elements of F₂[x]/(f) are remainders a + bx, a, b ∈ {0, 1}: 4 of them
+   - In general F_p[x]/(f) has pⁿ elements: remainders of degree < n have n free coefficients, each of p values.
 
 **24.** F₄* has 3 elements, so by Lagrange a³ = 1 for every non-zero a. Frobenius: (a + b)² = a² + 2ab + b² = a² + b² (char 2) and (ab)² = a²b², 1² = 1.
 
-**25.** A rational root of x³ − 2 would be ±1 or ±2 (divisors of 2); the values at 1, −1, 2, −2 are −1, −3, 6, −10, none zero. Degree 3 with no root ⇒ irreducible ⇒ ∛2 has degree 3, not a power of 2 ⇒ not constructible, so a cube of volume 2 (side ∛2) cannot be constructed.
+**25.** A rational root of x³ − 2 would be ±1 or ±2 (divisors of 2)
+   - The values at 1, −1, 2, −2 are −1, −3, 6, −10, none zero
+   - Degree 3 with no root ⇒ irreducible ⇒ ∛2 has degree 3, not a power of 2 ⇒ not constructible, so a cube of volume 2 (side ∛2) cannot be constructed.
 
-**26.** Rational roots must be ±1, ±1/2, ±1/4, ±1/8. Values of 8x³ − 6x − 1: at 1: 1; at −1: −3; at 1/2: −3; at −1/2: 1; at 1/4: −19/8; at −1/4: 3/8; at 1/8: −111/64; at −1/8: −17/64 (all non-zero; verified by computer). So the cubic is irreducible over ℚ, cos 20° has degree 3, and by Theorem 123.9 a 20° angle (hence trisecting 60°) is not constructible.
+**26.** Rational roots must be ±1, ±1/2, ±1/4, ±1/8
+   - Values of 8x³ − 6x − 1: at 1: 1
+   - Remaining values: at −1: −3; at 1/2: −3; at −1/2: 1; at 1/4: −19/8; at −1/4: 3/8; at 1/8: −111/64; at −1/8: −17/64 (all non-zero; verified by computer)
+   - Therefore: the cubic is irreducible over ℚ, cos 20° has degree 3, and by Theorem 123.9 a 20° angle (hence trisecting 60°) is not constructible.
 
 **27.** See the proof after Theorem 123.5. Counterexample: x² − 1 has roots 1, 3, 5, 7 in ℤ₈; x² + x has roots 0, 2, 3, 5 in ℤ₆.
 
-**28.** By Fermat, every a ∈ F_p* is a root of xᵖ⁻¹ − 1; this has at most p − 1 roots, so xᵖ⁻¹ − 1 = ∏(x − a) over a = 1, …, p − 1. Constant terms: −1 = (−1)ᵖ⁻¹(p − 1)!. For odd p, (−1)ᵖ⁻¹ = 1, so (p − 1)! ≡ −1. For p = 2, 1! = 1 ≡ −1 (mod 2). Check p = 5: 24 ≡ 4 ≡ −1 ✓.
+**28.** By Fermat, every a ∈ F_p* is a root of xᵖ⁻¹ − 1
+   - This has at most p − 1 roots, so xᵖ⁻¹ − 1 = ∏(x − a) over a = 1, …, p − 1
+   - Constant terms: −1 = (−1)ᵖ⁻¹(p − 1)!
+   - For odd p, (−1)ᵖ⁻¹ = 1, so (p − 1)! ≡ −1
+   - For p = 2, 1! = 1 ≡ −1 (mod 2)
+   - Check p = 5: 24 ≡ 4 ≡ −1 ✓.
 
-**29.** Total monic quadratics: p². Reducible ones are (x − a)(x − b); the number of unordered pairs {a, b} with repetition allowed is p(p + 1)/2. Irreducible: p² − p(p + 1)/2 = p(p − 1)/2 = (p² − p)/2. For p = 2: 1 (x² + x + 1); for p = 3: 3 (Problem 15) ✓.
+**29.** Total monic quadratics: p²
+   - Reducible ones are (x − a)(x − b)
+   - The number of unordered pairs {a, b} with repetition allowed is p(p + 1)/2
+   - Irreducible: p² − p(p + 1)/2 = p(p − 1)/2 = (p² − p)/2
+   - For p = 2: 1 (x² + x + 1)
+   - For p = 3: 3 (Problem 15) ✓.
 
 **30.** If z·w = 1, N(z)N(w) = 1 with both norms non-negative integers, so N(z) = 1: a² + b² = 1, i.e. (a, b) = (±1, 0) or (0, ±1): z ∈ {1, −1, i, −i}. These four are indeed units (i · (−i) = 1).
 

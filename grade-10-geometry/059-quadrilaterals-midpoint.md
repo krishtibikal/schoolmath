@@ -72,7 +72,10 @@ Every square is a rectangle, a rhombus and a parallelogram; every parallelogram 
 
 **Example 59.4.** One angle of a parallelogram is 65°. The opposite angle is 65°, and the two others are 180° − 65° = **115°** each.
 
-**Example 59.5.** Diagonals meet at O with AO = 3x − 1 and OC = x + 7. Diagonals bisect: 3x − 1 = x + 7 → x = 4; AO = 11 and AC = **22**.
+**Example 59.5.** Diagonals meet at O with AO = 3x − 1 and OC = x + 7.
+
+- Diagonals bisect: 3x − 1 = x + 7 → x = 4
+- AO = 11 and AC = **22**.
 
 ---
 
@@ -105,9 +108,15 @@ Together: **a quadrilateral is a parallelogram iff** (any one of) opposite sides
 
 **Example 59.7.** A rhombus has side 13 and one diagonal 24. Half-diagonals: 12 and √(13² − 12²) = 5, so the other diagonal is 10 and the area is ½(24)(10) = **120**.
 
-**Example 59.8.** A rhombus has one angle 70°. Opposite angle 70°, the others 110°. Each diagonal bisects the angles it passes through, so the diagonal from a 70° vertex makes **35°** with each side and the other diagonal makes **55°**.
+**Example 59.8.** A rhombus has one angle 70°.
 
-**Example 59.9 (classification).** A quadrilateral has the diagonals AC = 10 and BD = 10 that bisect each other at 90°. Bisecting ⇒ parallelogram; equal ⇒ rectangle; perpendicular ⇒ rhombus. Hence a **square**.
+- Opposite angle 70°, the others 110°.
+- Each diagonal bisects the angles it passes through, so the diagonal from a 70° vertex makes **35°** with each side and the other diagonal makes **55°**.
+
+**Example 59.9 (classification).** A quadrilateral has the diagonals AC = 10 and BD = 10 that bisect each other at 90°.
+
+- Bisecting ⇒ parallelogram; equal ⇒ rectangle; perpendicular ⇒ rhombus.
+- Hence a **square**.
 
 ---
 
@@ -123,7 +132,10 @@ Together: **a quadrilateral is a parallelogram iff** (any one of) opposite sides
 - Now CF and DB are equal and parallel, so DBCF is a parallelogram (Theorem 59.8). Hence DF ∥ BC, i.e. DE ∥ BC, and DF = BC.
 - Since DE = ½DF, **DE = ½BC**. ∎
 
-**Example 59.10.** D, E, F are the midpoints of the sides of △ABC with AB = 9, BC = 12, CA = 15. Each midsegment is half the opposite side: 4.5, 6, 7.5, so △DEF has perimeter **18**, half of 36. (It is also similar to △ABC with ratio ½, hence area ¼ of △ABC.)
+**Example 59.10.** D, E, F are the midpoints of the sides of △ABC with AB = 9, BC = 12, CA = 15.
+
+- Each midsegment is half the opposite side: 4.5, 6, 7.5, so △DEF has perimeter **18**, half of 36.
+- (It is also similar to △ABC with ratio ½, hence area ¼ of △ABC.)
 
 **Theorem 59.10 (Converse).** The line drawn through the midpoint of one side of a triangle, parallel to another side, bisects the third side.
 
@@ -252,16 +264,31 @@ Using the diagonal BD in the same way: PS = QR = ½BD, and PS ∥ BD ∥ QR.
 14. Rhombus: AB = AD, OB = OD, AO common → △AOB ≅ △AOD (SSS) → ∠AOB = ∠AOD = 90° (linear pair). Converse: AC ⊥ BD, so AB² = AO² + BO² = AO² + DO² = AD² → AB = AD, so the parallelogram is a rhombus.
 15. DE = ½(20) = 10. E is the midpoint of AC by the converse (Theorem 59.10).
 16. Angles 70°, 110°, 70°, 110°. Diagonal from the 70° vertices makes 35° with the sides; diagonal from the 110° vertices makes 55°.
-17. AE = ½AB = ½CD = CF and AE ∥ CF, so AECF is a parallelogram (Theorem 59.8). Let AF and EC meet BD at P and Q. In △ABP, E is the midpoint of AB and EQ ∥ AP, so Q is the midpoint of BP: BQ = QP. In △DCQ, F is the midpoint of DC and FP ∥ CQ, so P is the midpoint of DQ: DP = PQ. So BQ = QP = PD: BD is trisected.
+17. AE = ½AB = ½CD = CF and AE ∥ CF, so AECF is a parallelogram (Theorem 59.8).
+   - Let AF and EC meet BD at P and Q.
+   - In △ABP, E is the midpoint of AB and EQ ∥ AP, so Q is the midpoint of BP: BQ = QP.
+   - In △DCQ, F is the midpoint of DC and FP ∥ CQ, so P is the midpoint of DQ: DP = PQ.
+   - So BQ = QP = PD: BD is trisected.
 18. Diagonals of the rectangle are equal (10), so Varignon's parallelogram is a rhombus with side 5, perimeter 20 (= 10 + 10).
 19. The diagonals bisect each other, so it is a parallelogram (Theorem 59.7); the diagonals are perpendicular, so it is a rhombus (Q14).
 20. A parallelogram of perimeter 40 + 30 = 70 m.
-21. Trapezoid ABCD with AB ∥ DC; M is the midpoint of AD and ME ∥ AB meets BC at E. Draw the diagonal AC meeting ME at G. In △ADC, M is the midpoint of AD and MG ∥ DC, so G is the midpoint of AC (converse). In △CAB, G is the midpoint of AC and GE ∥ AB, so E is the midpoint of BC.
-22. Let the midsegment MN (M on AD, N on BC) meet the diagonals AC at P and BD at Q, with AB = b₁ the longer base and DC = b₂. In △ADC, M is the midpoint of AD and MP ∥ DC, so MP = ½b₂. In △ABD, MQ ∥ AB gives MQ = ½b₁. So PQ = MQ − MP = ½(b₁ − b₂) = ½(14 − 8) = **3**.
+21. Trapezoid ABCD with AB ∥ DC; M is the midpoint of AD and ME ∥ AB meets BC at E.
+   - Draw the diagonal AC meeting ME at G.
+   - In △ADC, M is the midpoint of AD and MG ∥ DC, so G is the midpoint of AC (converse).
+   - In △CAB, G is the midpoint of AC and GE ∥ AB, so E is the midpoint of BC.
+22. Let the midsegment MN (M on AD, N on BC) meet the diagonals AC at P and BD at Q, with AB = b₁ the longer base and DC = b₂.
+   - In △ADC, M is the midpoint of AD and MP ∥ DC, so MP = ½b₂.
+   - In △ABD, MQ ∥ AB gives MQ = ½b₁.
+   - So PQ = MQ − MP = ½(b₁ − b₂) = ½(14 − 8) = **3**.
 23. ∠A + ∠B = 180° (co-interior). Half of each: ½∠A + ½∠B = 90°. In △APB, ∠APB = 180° − 90° = 90°.
 24. By Q23 each of the four angles where adjacent bisectors meet is 90°, so the quadrilateral formed has four right angles: a rectangle.
 25. The Varignon sides are ½AC and ½BD, equal (AC = BD), so PQRS is a rhombus; PQ ∥ AC and PS ∥ BD with AC ⊥ BD, so ∠QPS = 90°: a square.
-26. Draw DG ∥ BF meeting AC at G. In △BCF, D is the midpoint of BC and DG ∥ BF, so G is the midpoint of CF. In △ADG, E is the midpoint of AD and EF ∥ DG, so F is the midpoint of AG. Hence AF = FG = GC, so AF = ⅓AC.
+26. Draw DG ∥ BF meeting AC at G.
+   - In △BCF, D is the midpoint of BC and DG ∥ BF, so G is the midpoint of CF.
+   - In △ADG, E is the midpoint of AD and EF ∥ DG, so F is the midpoint of AG.
+   - Hence AF = FG = GC, so AF = ⅓AC.
 27. Sides 5 and 7: a rectangle with perimeter 24 and area 35.
 28. △ABC ≅ △ADC (SSS) so ∠BAC = ∠DAC; in isosceles △BAD the bisector AC is the perpendicular bisector of BD. Area = ½ · 8 · 6 = 24.
-29. In trapezoid ABCD (AB ∥ DC), let P and Q be the midpoints of AC and BD, and M the midpoint of AD. In △ADC, MP ∥ DC; in △ADB, MQ ∥ AB. Both lines through M are parallel to the bases (which are parallel to each other), so M, P, Q lie on one line parallel to the bases.
+29. In trapezoid ABCD (AB ∥ DC), let P and Q be the midpoints of AC and BD, and M the midpoint of AD.
+   - In △ADC, MP ∥ DC; in △ADB, MQ ∥ AB.
+   - Both lines through M are parallel to the bases (which are parallel to each other), so M, P, Q lie on one line parallel to the bases.

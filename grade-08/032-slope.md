@@ -115,7 +115,10 @@ Two quantities x and y vary **directly** if y/x = k stays constant (y = kx): dou
 
 **Example 32.9 (direct).** 12 notebooks cost ₹180, so one costs ₹15 and 18 notebooks cost 18 × 15 = **₹270**. Equivalently 12/180 = 18/y gives y = 270.
 
-**Example 32.10 (inverse).** 6 workers finish a job in 12 days, so the job is 6 × 12 = 72 worker-days. With 9 workers: 72/9 = **8 days**. Five pumps empty a tank in 12 hours; 8 pumps take 5 × 12/8 = **7.5 hours**.
+**Example 32.10 (inverse).** 6 workers finish a job in 12 days, so the job is 6 × 12 = 72 worker-days.
+
+- With 9 workers: 72/9 = **8 days**.
+- Five pumps empty a tank in 12 hours; 8 pumps take 5 × 12/8 = **7.5 hours**.
 
 **Deciding which.** Ask: if one quantity increases, does the other increase (direct) or decrease (inverse)? More workers → fewer days: inverse. More notebooks → more cost: direct.
 

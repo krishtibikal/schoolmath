@@ -200,9 +200,15 @@ On the number line, adding a **positive** integer means moving **right**, and ad
 (c) Opposites → **0**.
 (d) 5 − 3 = 2, positive → **2**.
 
-**Example 7.14 (temperature).** The temperature is 8°C in the evening and falls by 11°C overnight, then rises 5°C by noon. 8 + (−11) = −3°C; then −3 + 5 = **2°C**.
+**Example 7.14 (temperature).** The temperature is 8°C in the evening and falls by 11°C overnight, then rises 5°C by noon.
 
-**Example 7.15 (money).** A bank account has a balance of −₹450 (an overdraft). A deposit of ₹1,200 gives −450 + 1200 = **₹750**. A withdrawal of ₹900 then gives 750 + (−900) = **−₹150**.
+- Overnight: 8 + (−11) = −3°C
+- By noon: −3 + 5 = **2°C**
+
+**Example 7.15 (money).** A bank account has a balance of −₹450 (an overdraft).
+
+- A deposit of ₹1,200 gives −450 + 1200 = **₹750**
+- A withdrawal of ₹900 then gives 750 + (−900) = **−₹150**
 
 **Example 7.16 (elevator).** A lift starts at floor 3, goes down 5 floors, then up 2: 3 + (−5) + 2 = −2 + 2 = **0** (ground floor).
 
@@ -277,15 +283,25 @@ Let a, b, c be integers.
 
 **Subtraction is not commutative and not associative:** 3 − 5 = −2 but 5 − 3 = 2; (10 − 4) − 3 = 3 but 10 − (4 − 3) = 9. Whole numbers are not closed under subtraction (3 − 5 is not a whole number), which is exactly why we introduced negative integers: **the integers are closed under subtraction**.
 
-**Example 7.24 (using properties to compute quickly).** 128 + (−46) + (−128) + 46. Regroup using commutativity and associativity: [128 + (−128)] + [(−46) + 46] = 0 + 0 = **0**.
+**Example 7.24 (using properties to compute quickly).** 128 + (−46) + (−128) + 46.
+
+- Regroup using commutativity and associativity: [128 + (−128)] + [(−46) + 46]
+- Simplify: 0 + 0 = **0**
 
 **Example 7.25.** −34 + 12 + 34 = (−34 + 34) + 12 = 0 + 12 = **12**.
 
 **Example 7.26 (game scores).** Four rounds of a game score +15, −8, −12 and +20. Running totals: 15, 7, −5, 15. Final score **15**.
 
-**Example 7.27 (proof).** Show that a − (−b) = a + b. By the rule "subtract = add the opposite", a − (−b) = a + [−(−b)] = a + b, since the opposite of −b is b.
+**Example 7.27 (proof).** Show that a − (−b) = a + b.
 
-**Example 7.28 (proof).** Show that −(a + b) = (−a) + (−b). Add (a + b) to the right side: (−a) + (−b) + a + b = [(−a) + a] + [(−b) + b] = 0 + 0 = 0 (commutative and associative). A number that adds to (a + b) to give 0 is the opposite of (a + b), so the right side equals −(a + b). Test a = 3, b = −5: −(−2) = 2 and (−3) + 5 = 2 ✓.
+- By the rule "subtract = add the opposite", a − (−b) = a + [−(−b)]
+- = a + b, since the opposite of −b is b.
+
+**Example 7.28 (proof).** Show that −(a + b) = (−a) + (−b).
+
+- Add (a + b) to the right side: (−a) + (−b) + a + b = [(−a) + a] + [(−b) + b] = 0 + 0 = 0 (commutative and associative)
+- A number that adds to (a + b) to give 0 is the opposite of (a + b), so the right side equals −(a + b)
+- Test a = 3, b = −5: −(−2) = 2 and (−3) + 5 = 2 ✓.
 
 **Example 7.29 (frog on a number line).** A frog starts at 0 and jumps 5 right, 8 left, 4 right, 6 left. Position = 5 − 8 + 4 − 6 = **−5**.
 

@@ -45,7 +45,11 @@ Meaning: (1) the slope of the tangent line at x = a; (2) the **instantaneous rat
 ### Tangent and normal lines
 Tangent at x = a: **y − f(a) = f′(a)(x − a)**. The **normal line** is perpendicular, with slope −1/f′(a) (when f′(a) ≠ 0); if f′(a) = 0 the normal is the vertical line x = a.
 
-**Example 100.6.** f(x) = x³ − 3x at x = 2: f(2) = 2, f′(x) = 3x² − 3, f′(2) = 9. Tangent: y − 2 = 9(x − 2), i.e. **y = 9x − 16**. Normal: y − 2 = −(1/9)(x − 2).
+**Example 100.6.** f(x) = x³ − 3x at x = 2:
+
+- f(2) = 2, f′(x) = 3x² − 3, f′(2) = 9.
+- Tangent: y − 2 = 9(x − 2), i.e. **y = 9x − 16**.
+- Normal: y − 2 = −(1/9)(x − 2).
 
 ![Tangent line to a cubic](assets/ch100-tangent.svg)
 
@@ -73,7 +77,10 @@ f′(x) = (3/2)x^(−1/2) + 4x⁻³ = **3/(2√x) + 4/x³**.
 ### Motion
 For position s(t): **velocity v = s′**, **acceleration a = s″** (second derivative: see 63.8).
 
-**Example 100.9.** s(t) = t³ − 6t² + 9t. v = 3t² − 12t + 9 = 3(t − 1)(t − 3), a = 6t − 12. The object is at rest at t = 1 and t = 3. At t = 2: v = −3 (moving backward), a = 0.
+**Example 100.9.** s(t) = t³ − 6t² + 9t. v = 3t² − 12t + 9 = 3(t − 1)(t − 3), a = 6t − 12.
+
+- The object is at rest at t = 1 and t = 3.
+- At t = 2: v = −3 (moving backward), a = 0.
 
 ---
 
@@ -156,24 +163,58 @@ h′ = 2x sin(3x) + x² · 3cos(3x) = **2x sin 3x + 3x² cos 3x**.
 ### Implicit differentiation
 When y is not isolated, differentiate both sides with respect to x, treating y as a function of x (so d/dx[y²] = 2y·y′), then solve for y′.
 
-**Example 100.23 — A circle.** x² + y² = 25. 2x + 2y y′ = 0, so **y′ = −x/y**. At (3, 4), the slope is **−3/4**; the tangent is y − 4 = −(3/4)(x − 3).
+**Example 100.23 — A circle.** x² + y² = 25. 2x + 2y y′ = 0, so **y′ = −x/y**.
+
+- Slope at (3, 4): **−3/4**.
+- Tangent: y − 4 = −(3/4)(x − 3).
 
 ![Tangent to a circle](assets/ch100-implicit.svg)
 
-**Example 100.24.** x² + xy + y² = 7 at (1, 2). Differentiate: 2x + y + x y′ + 2y y′ = 0, so y′ = −(2x + y)/(x + 2y) = −(2 + 2)/(1 + 4) = **−4/5**.
+**Example 100.24.** Find y′ for x² + xy + y² = 7 at (1, 2).
 
-**Example 100.25 — Folium of Descartes.** x³ + y³ = 3xy. 3x² + 3y²y′ = 3y + 3x y′ → y′(y² − x) = y − x² → **y′ = (y − x²)/(y² − x)**. At (3/2, 3/2) the slope is (1.5 − 2.25)/(2.25 − 1.5) = **−1**.
+- Differentiate both sides: 2x + y + x y′ + 2y y′ = 0
+- Collect y′ terms: y′(x + 2y) = −(2x + y)
+- Solve: y′ = −(2x + y)/(x + 2y)
+- Substitute (1, 2): y′ = −(2 + 2)/(1 + 4)
+- **y′ = −4/5**
+
+**Example 100.25 — Folium of Descartes.** Find y′ for x³ + y³ = 3xy, and the slope at (3/2, 3/2).
+
+- Differentiate: 3x² + 3y² y′ = 3y + 3x y′
+- Collect y′ terms: y′(y² − x) = y − x²
+- Solve: **y′ = (y − x²)/(y² − x)**
+- At (3/2, 3/2): (1.5 − 2.25)/(2.25 − 1.5)
+- **Slope = −1**
 
 ### Logarithmic differentiation
 Useful for variable exponents and for long products/quotients: take ln of both sides, differentiate implicitly.
 
-**Example 100.26.** y = xˣ. ln y = x ln x → y′/y = ln x + 1 → **y′ = xˣ(ln x + 1)**. At x = 2: 4(1 + ln 2) ≈ 6.77.
+**Example 100.26.** Differentiate y = xˣ.
 
-**Example 100.27 — f(x)^g(x).** y = x^(sin x). ln y = sin x · ln x → y′/y = cos x ln x + sin x / x, so **y′ = x^(sin x)[cos x ln x + (sin x)/x]**. Likewise (sin x)ˣ has derivative (sin x)ˣ[ln sin x + x cot x].
+- Take ln: ln y = x ln x
+- Differentiate: y′/y = ln x + 1
+- Multiply by y: **y′ = xˣ(ln x + 1)**
+- At x = 2: 4(1 + ln 2) ≈ **6.77**
 
-**Example 100.28 — Product/quotient.** y = √[(x − 1)(x − 2)/(x − 3)]. ln y = ½[ln(x − 1) + ln(x − 2) − ln(x − 3)], so **y′ = (y/2)[1/(x − 1) + 1/(x − 2) − 1/(x − 3)]**.
+**Example 100.27 — f(x)^g(x).** Differentiate y = x^(sin x).
 
-**Example 100.29 — Both variable.** If x^y = y^x, then y ln x = x ln y. Differentiate: y′ ln x + y/x = ln y + (x/y)y′, so y′(ln x − x/y) = ln y − y/x and **y′ = y(x ln y − y)/[x(y ln x − x)]**.
+- Take ln: ln y = sin x · ln x
+- Differentiate: y′/y = cos x ln x + sin x / x
+- Multiply by y: **y′ = x^(sin x)[cos x ln x + (sin x)/x]**
+- Likewise, (sin x)ˣ has derivative (sin x)ˣ[ln sin x + x cot x]
+
+**Example 100.28 — Product/quotient.** Differentiate y = √[(x − 1)(x − 2)/(x − 3)].
+
+- Take ln: ln y = ½[ln(x − 1) + ln(x − 2) − ln(x − 3)]
+- Differentiate: y′/y = ½[1/(x − 1) + 1/(x − 2) − 1/(x − 3)]
+- **y′ = (y/2)[1/(x − 1) + 1/(x − 2) − 1/(x − 3)]**
+
+**Example 100.29 — Both variable.** Find y′ if x^y = y^x.
+
+- Take ln: y ln x = x ln y
+- Differentiate: y′ ln x + y/x = ln y + (x/y) y′
+- Collect y′ terms: y′(ln x − x/y) = ln y − y/x
+- **y′ = y(x ln y − y)/[x(y ln x − x)]**
 
 ### Parametric differentiation
 If x = x(t) and y = y(t) (t is the **parameter**), then by the chain rule
@@ -206,11 +247,18 @@ If g = f⁻¹, then **g′(b) = 1/f′(g(b))**.
 
 **Example 100.33.** Derive (sin⁻¹ x)′: y = sin⁻¹ x ⇒ sin y = x ⇒ cos y · y′ = 1 ⇒ y′ = 1/cos y = 1/√(1 − x²) (cos y ≥ 0 because y ∈ [−π/2, π/2]).
 
-**Example 100.34.** Derive (tan⁻¹ x)′: tan y = x ⇒ sec² y · y′ = 1 ⇒ y′ = 1/(1 + tan² y) = 1/(1 + x²). Also d/dx[tan⁻¹(2x)] = 2/(1 + 4x²).
+**Example 100.34.** Derive (tan⁻¹ x)′:
+
+- Differentiate tan y = x: sec² y · y′ = 1 ⇒ y′ = 1/(1 + tan² y) = **1/(1 + x²)**.
+- Chain-rule variant: d/dx[tan⁻¹(2x)] = 2/(1 + 4x²).
 
 **Example 100.35 — Chain.** d/dx[sin⁻¹(x²)] = 2x/√(1 − x⁴).
 
-**Example 100.36 — Simplify first by a substitution.** Differentiate y = tan⁻¹[2x/(1 − x²)]. Put x = tan θ: 2x/(1 − x²) = tan 2θ, so y = 2θ = 2 tan⁻¹ x (for |x| < 1), giving **y′ = 2/(1 + x²)**. Similarly, with x = sin θ, sin⁻¹(2x√(1 − x²)) = 2 sin⁻¹ x for |x| < 1/√2, derivative 2/√(1 − x²); and with x = tan θ, cos⁻¹[(1 − x²)/(1 + x²)] = 2 tan⁻¹ x (x ≥ 0), derivative 2/(1 + x²).
+**Example 100.36 — Simplify first by a substitution.** Differentiate y = tan⁻¹[2x/(1 − x²)].
+
+- Put x = tan θ: 2x/(1 − x²) = tan 2θ, so y = 2θ = 2 tan⁻¹ x (for |x| < 1), and **y′ = 2/(1 + x²)**.
+- Similar case, x = sin θ: sin⁻¹(2x√(1 − x²)) = 2 sin⁻¹ x for |x| < 1/√2, with derivative 2/√(1 − x²).
+- Similar case, x = tan θ: cos⁻¹[(1 − x²)/(1 + x²)] = 2 tan⁻¹ x (x ≥ 0), with derivative 2/(1 + x²).
 
 ---
 
@@ -226,7 +274,10 @@ f″ = (f′)′ = d²y/dx² is the second derivative; f‴ the third. For posit
 **Example 100.40 — Parametric second derivative.** For x = a(θ − sin θ), y = a(1 − cos θ): dy/dx = cot(θ/2), so
 d²y/dx² = [d/dθ(dy/dx)]/(dx/dθ) = [−½ csc²(θ/2)]/[a(1 − cos θ)] = **−1/[a(1 − cos θ)²]** = −1/(4a sin⁴(θ/2)).
 
-**Example 100.41 — Prove (1 − x²)y″ − x y′ = 0 for y = sin⁻¹ x.** y′ = (1 − x²)^(−1/2), so √(1 − x²)·y′ = 1. Differentiate: √(1 − x²)·y″ − x y′/√(1 − x²) = 0; multiply by √(1 − x²): (1 − x²)y″ − x y′ = 0. ∎
+**Example 100.41 — Prove (1 − x²)y″ − x y′ = 0 for y = sin⁻¹ x.** y′ = (1 − x²)^(−1/2), so √(1 − x²)·y′ = 1.
+
+- Differentiate: √(1 − x²)·y″ − x y′/√(1 − x²) = 0.
+- Multiply by √(1 − x²): (1 − x²)y″ − x y′ = 0. ∎
 
 **Example 100.42 — x = sin t, y = sin pt.** Show (1 − x²)y″ − x y′ + p² y = 0. Here dy/dx = p cos pt / cos t, and y″ = [(−p² sin pt cos t + p cos pt sin t)/cos² t]/cos t. Multiply by 1 − x² = cos² t: (1 − x²)y″ = −p² sin pt + p cos pt tan t, while x y′ = p cos pt tan t. Subtracting gives −p² sin pt = −p² y, so (1 − x²)y″ − x y′ + p² y = 0. ∎
 
@@ -250,13 +301,24 @@ The **converse is false**: |x| is continuous at 0 but not differentiable there (
 
 For piecewise functions, test **left-hand derivative = right-hand derivative** at the join: lim (h→0⁻) and lim (h→0⁺) of [f(a + h) − f(a)]/h.
 
-**Example 100.43.** f(x) = { x², x ≤ 1; ax + b, x > 1 }. For differentiability at 1 we need (i) continuity: a + b = 1, (ii) equal slopes: a = 2. So **a = 2, b = −1**.
+**Example 100.43.** f(x) = { x², x ≤ 1; ax + b, x > 1 }.
 
-**Example 100.44 — |x − 2|.** Continuous everywhere. At 2: right-hand derivative = lim (h→0⁺) |h|/h = 1; left-hand = lim (h→0⁻) |h|/h = −1. Not differentiable at 2 (a corner). Likewise |x − 1| + |x − 2| fails to be differentiable exactly at x = 1 and x = 2.
+- For differentiability at 1 we need (i) continuity: a + b = 1, (ii) equal slopes: a = 2.
+- So **a = 2, b = −1**.
+
+**Example 100.44 — |x − 2|.** Continuous everywhere.
+
+- Right-hand derivative at 2: lim (h→0⁺) |h|/h = 1.
+- Left-hand derivative at 2: lim (h→0⁻) |h|/h = −1.
+- Not differentiable at 2 (a corner).
+- Likewise |x − 1| + |x − 2| fails to be differentiable exactly at x = 1 and x = 2.
 
 **Example 100.45 — x|x|.** f′(0) = lim (h→0) h|h|/h = lim |h| = 0, so x|x| **is** differentiable at 0, with f′(0) = 0.
 
-**Example 100.46 — A subtle case.** f(x) = x² sin(1/x), f(0) = 0. At 0: [f(h) − f(0)]/h = h sin(1/h) → 0 by Squeeze, so f′(0) = 0. But for x ≠ 0, f′(x) = 2x sin(1/x) − cos(1/x), which has no limit as x → 0: the derivative exists everywhere yet is not continuous at 0.
+**Example 100.46 — A subtle case.** f(x) = x² sin(1/x), f(0) = 0.
+
+- At 0: [f(h) − f(0)]/h = h sin(1/h) → 0 by Squeeze, so f′(0) = 0.
+- But for x ≠ 0, f′(x) = 2x sin(1/x) − cos(1/x), which has no limit as x → 0: the derivative exists everywhere yet is not continuous at 0.
 
 **The derivative function.** The sign of f′ tells whether f rises or falls, and f′ = 0 at flat tangents.
 
@@ -272,11 +334,18 @@ For piecewise functions, test **left-hand derivative = right-hand derivative** a
 
 **To verify:** check the hypotheses, then solve f′(c) = 0 (or = the average slope) and confirm c lies *inside* (a, b).
 
-**Example 100.47 — Rolle.** f(x) = x² − 5x + 6 on [2, 3]. Polynomial, so continuous and differentiable; f(2) = f(3) = 0. f′(x) = 2x − 5 = 0 ⇒ **c = 5/2** ∈ (2, 3). ✓
+**Example 100.47 — Rolle.** f(x) = x² − 5x + 6 on [2, 3].
+
+- Polynomial, so continuous and differentiable.
+- Check endpoints: f(2) = f(3) = 0.
+- Solve f′(x) = 2x − 5 = 0 ⇒ **c = 5/2** ∈ (2, 3). ✓
 
 **Example 100.48 — MVT.** f(x) = x³ − 5x² − 3x on [1, 3]. f(1) = −7, f(3) = −27, average slope = −10. f′(x) = 3x² − 10x − 3 = −10 ⇒ 3x² − 10x + 7 = 0 ⇒ x = 1 or 7/3. Only **c = 7/3** lies in the open interval (1, 3).
 
-**Example 100.49 — When it does not apply.** f(x) = [x] on [5, 9]: f(5) = 5, f(9) = 9 differ, and f is not continuous at 6, 7, 8. Also f(x) = |x| on [−1, 1] has f(−1) = f(1) but f′(0) fails to exist, so Rolle's conclusion fails (f′ is never 0): hypothesis (ii) is essential.
+**Example 100.49 — When it does not apply.** f(x) = [x] on [5, 9]:
+
+- Rolle fails: f(5) = 5 and f(9) = 9 differ, and f is not continuous at 6, 7, 8.
+- Also f(x) = |x| on [−1, 1] has f(−1) = f(1) but f′(0) fails to exist, so Rolle's conclusion fails (f′ is never 0): hypothesis (ii) is essential.
 
 ---
 

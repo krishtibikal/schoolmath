@@ -49,10 +49,14 @@ The highest derivative is d²y/dx² (order 2) raised to the power 3, so **order 
 A **solution** is a function that makes the equation true. The **general solution** of an nth-order DE contains **n arbitrary constants** (a family of curves). An initial condition such as y(0) = 4 picks one **particular solution**.
 
 **Example 104.2 — Verifying a solution.** Show y = x − 1 + 2e⁻ˣ solves dy/dx = x − y.
-- dy/dx = 1 − 2e⁻ˣ.
-- x − y = x − (x − 1 + 2e⁻ˣ) = 1 − 2e⁻ˣ ✓.
 
-**Example 104.3.** y = Ce^(3x) solves dy/dx = 3y for every C: dy/dx = 3Ce^(3x) = 3y ✓. If y(0) = 4 then C = 4, so y = 4e^(3x).
+- Differentiate: dy/dx = 1 − 2e⁻ˣ.
+- Right side: x − y = x − (x − 1 + 2e⁻ˣ) = 1 − 2e⁻ˣ ✓.
+
+**Example 104.3.** y = Ce^(3x) solves dy/dx = 3y for every C:
+
+- Differentiate: dy/dx = 3Ce^(3x) = 3y ✓.
+- If y(0) = 4 then C = 4, so y = 4e^(3x).
 
 **Example 104.4 (second order).** Show y = A cos 2x + B sin 2x solves y″ + 4y = 0.
 y′ = −2A sin 2x + 2B cos 2x; y″ = −4A cos 2x − 4B sin 2x = −4y ✓. Two constants for a second-order equation.
@@ -62,7 +66,10 @@ y′ = −2A sin 2x + 2B cos 2x; y″ = −4A cos 2x − 4B sin 2x = −4y ✓. 
 ### Forming a Differential Equation
 Given a family of curves with n arbitrary constants, **differentiate n times** and **eliminate the constants** to get a DE of order n having that family as general solution.
 
-**Example 104.5 (one constant).** Family y = Cx². Then y′ = 2Cx, so C = y′/(2x); substituting: y = (y′/(2x))x² = xy′/2 → **x dy/dx = 2y**.
+**Example 104.5 (one constant).** Eliminate C from the family y = Cx².
+
+- Differentiate: y′ = 2Cx, so C = y′/(2x).
+- Substitute: y = (y′/(2x))x² = xy′/2 → **x dy/dx = 2y**.
 
 **Example 104.6 (two constants).** Family y = ae^(3x) + be^(−x).
 y′ = 3ae^(3x) − be^(−x); y″ = 9ae^(3x) + be^(−x).
@@ -70,7 +77,10 @@ Eliminate a and b: y′ + y = 4ae^(3x) and y″ + y′ = 12ae^(3x), so y″ + y�
 
 **Example 104.7 (parabolas y² = 4ax).** Differentiate: 2yy′ = 4a. Substitute 4a = y²/x: 2yy′ = y²/x → **y = 2xy′** (for y ≠ 0).
 
-**Example 104.8 (circles touching the x-axis at the origin).** x² + (y − a)² = a² → x² + y² = 2ay. Differentiate: 2x + 2yy′ = 2ay′, so a = (x + yy′)/y′. Substitute: x² + y² = 2y(x + yy′)/y′ → (x² + y²)y′ = 2xy + 2y²y′ → **(x² − y²) dy/dx = 2xy**.
+**Example 104.8 (circles touching the x-axis at the origin).** x² + (y − a)² = a² → x² + y² = 2ay.
+
+- Differentiate: 2x + 2yy′ = 2ay′, so a = (x + yy′)/y′.
+- Substitute: x² + y² = 2y(x + yy′)/y′ → (x² + y²)y′ = 2xy + 2y²y′ → **(x² − y²) dy/dx = 2xy**.
 
 **Example 104.9 (one constant, two terms).** Family y = a sin(x + b): two constants, so differentiate twice: y′ = a cos(x + b), y″ = −a sin(x + b) = −y, giving **y″ + y = 0**.
 
@@ -115,7 +125,12 @@ So y(2) ≈ **7.125**. The exact solution y = 2eˣ − x − 1 gives y(2) = 2e²
 
 ![Euler's method](assets/ch104-euler.svg)
 
-**Example 104.12 (the effect of h).** For dy/dx = y, y(0) = 1, the exact y(1) = e ≈ 2.71828. With h = 0.25, Euler gives (1.25)⁴ = 2.4414; with h = 0.5, (1.5)² = 2.25; with h = 1, 2. Each halving of h roughly halves the error.
+**Example 104.12 (the effect of h).** For dy/dx = y, y(0) = 1, the exact y(1) = e ≈ 2.71828.
+
+- Euler with h = 0.25: (1.25)⁴ = 2.4414.
+- Euler with h = 0.5: (1.5)² = 2.25.
+- Euler with h = 1: 2.
+- Each halving of h roughly halves the error.
 
 ---
 
@@ -129,8 +144,8 @@ A DE is **separable** if it can be written dy/dx = g(x)·h(y). Then put all y's 
 **Steps:** (1) Separate. (2) Integrate both sides — put **+C on one side only**. (3) Solve for y if possible. (4) Use the initial condition.
 
 **Example 104.13.** dy/dx = 2xy, y(0) = 3.
-- dy/y = 2x dx → ln|y| = x² + C → y = Ae^(x²).
-- y(0) = 3 gives A = 3. **y = 3e^(x²)**. Check: y′ = 3e^(x²)·2x = 2x·y ✓.
+- Separate and integrate: dy/y = 2x dx → ln|y| = x² + C → y = Ae^(x²).
+- Initial condition: y(0) = 3 gives A = 3. **y = 3e^(x²)**. Check: y′ = 3e^(x²)·2x = 2x·y ✓.
 
 ![Separable equation steps](assets/ch104-separable.svg)
 
@@ -164,13 +179,21 @@ A first-order DE dy/dx = F(x, y) is **homogeneous** if F is homogeneous of degre
 
 **Example 104.20.** dy/dx = (x + y)/x, y(1) = 2. Put y = vx: v + x v′ = 1 + v → x v′ = 1 → v = ln|x| + C. So y = x ln|x| + Cx. y(1) = 2 gives C = 2: **y = x(ln x + 2)**.
 
-**Example 104.21.** dy/dx = (x² + y²)/(xy), y(1) = 1. y = vx: v + x v′ = (1 + v²)/v → x v′ = 1/v → v dv = dx/x → v²/2 = ln|x| + C → y² = 2x²(ln|x| + C). y(1) = 1: C = 1/2. **y² = x²(2 ln x + 1)**, so y = x√(2 ln x + 1).
+**Example 104.21.** dy/dx = (x² + y²)/(xy), y(1) = 1. y = vx:
+
+- Separate: v + x v′ = (1 + v²)/v → x v′ = 1/v → v dv = dx/x.
+- Integrate: v²/2 = ln|x| + C → y² = 2x²(ln|x| + C).
+- Initial condition y(1) = 1: C = 1/2.
+- **y² = x²(2 ln x + 1)**, so y = x√(2 ln x + 1).
 
 **Example 104.22.** Solve (x² − y²) dy/dx = 2xy (the circle family of Example 104.8).
 dy/dx = 2xy/(x² − y²) = 2v/(1 − v²) with y = vx. x v′ = 2v/(1 − v²) − v = v(1 + v²)/(1 − v²).
 Separate: (1 − v²)/(v(1 + v²)) dv = dx/x. Partial fractions: 1/v − 2v/(1 + v²). Integrate: ln|v| − ln(1 + v²) = ln|x| + c → v/(1 + v²) = Cx → xy/(x² + y²) = Cx → **x² + y² = ky**, circles through the origin tangent to the x-axis ✓ (this is the family we started from).
 
-**Example 104.23.** Solve dy/dx = y/x + tan(y/x), y(1) = π/6. y = vx: x v′ = tan v → cot v dv = dx/x → ln|sin v| = ln|x| + c → sin(y/x) = Cx. At (1, π/6): C = 1/2, so **sin(y/x) = x/2**, y = x sin⁻¹(x/2).
+**Example 104.23.** Solve dy/dx = y/x + tan(y/x), y(1) = π/6. y = vx:
+
+- Separate and integrate: x v′ = tan v → cot v dv = dx/x → ln|sin v| = ln|x| + c → sin(y/x) = Cx. = dx/x → ln|sin v| = ln|x| + c → sin(y/x) = Cx.
+- At (1, π/6): C = 1/2, so **sin(y/x) = x/2**, y = x sin⁻¹(x/2).
 
 **How to recognize homogeneous DEs:** replace x → λx, y → λy; if λ cancels completely, substitute y = vx. (If the DE is homogeneous in dx/dy form, x = vy is easier.)
 
@@ -200,7 +223,11 @@ Integrate: **y · e^(∫P dx) = ∫ Q · e^(∫P dx) dx + C.**
 
 **Example 104.26.** dy/dx + y tan x = sec x, y(0) = 0. I.F. = e^(∫tan x dx) = e^(ln|sec x|) = sec x. (y sec x)′ = sec²x → y sec x = tan x + C → y = sin x + C cos x. y(0) = 0: **y = sin x**.
 
-**Example 104.27 (family of solutions).** y′ + y = x. I.F. = eˣ: (yeˣ)′ = xeˣ → yeˣ = (x − 1)eˣ + C → **y = x − 1 + Ce^(−x)**. All the curves approach the line y = x − 1 (the "steady-state" solution) as x grows; the Ce^(−x) part is the "transient".
+**Example 104.27 (family of solutions).** y′ + y = x. I.F. = eˣ:
+
+- Integrate: (yeˣ)′ = xeˣ → yeˣ = (x − 1)eˣ + C → **y = x − 1 + Ce^(−x)**.
+- Steady state: all the curves approach the line y = x − 1 as x grows.
+- Transient: the Ce^(−x) part dies out.
 
 ![Solutions of y′ + y = x approach y = x − 1](assets/ch104-linear-if.svg)
 
@@ -218,9 +245,14 @@ If a quantity changes at a rate **proportional to itself**, dy/dt = ky, then sep
 
 ![Exponential growth and decay](assets/ch104-exponential.svg)
 
-**Example 104.29 (bacteria).** A culture has 500 cells and doubles every 3 hours. Then y = 500·2^(t/3) = 500e^(kt) with k = (ln 2)/3. After 10 h: ≈ **5,040** cells.
+**Example 104.29 (bacteria).** A culture has 500 cells and doubles every 3 hours.
 
-**Example 104.30 (population).** A city's population is 100,000 in 1990 and 200,000 in 2000. Assuming growth proportional to size, find the population in 2010. Doubling in 10 years means the population doubles again: **400,000**.
+- Model: y = 500·2^(t/3) = 500e^(kt) with k = (ln 2)/3. = 500e^(kt) with k = (ln 2)/3.
+- After 10 h: ≈ **5,040** cells.
+
+**Example 104.30 (population).** A city's population is 100,000 in 1990 and 200,000 in 2000. Assuming growth proportional to size, find the population in 2010.
+
+- Doubling in 10 years means the population doubles again: **400,000**.
 
 **Example 104.31 (radioactive decay).** If 10% of a substance decays in 5 years, find its half-life. 0.9 = e^(5k) → k = ln 0.9/5 ≈ −0.02107; half-life = ln 2/0.02107 ≈ **32.9 years**.
 
@@ -231,12 +263,18 @@ If a quantity changes at a rate **proportional to itself**, dy/dt = ky, then sep
 ### Newton's Law of Cooling
 The temperature T of an object changes at a rate proportional to the *difference* from the surroundings A: **dT/dt = −k(T − A).** This is both separable and linear; the substitution u = T − A turns it into exponential decay: **T = A + (T₀ − A)e^(−kt).**
 
-**Example 104.34.** Coffee at 90 °C in a 20 °C room cools to 70 °C in 10 min. Then 50 = 70e^(−10k), so k = (ln 1.4)/10 ≈ 0.0336. It reaches 40 °C when 20 = 70e^(−kt): t = ln 3.5/k ≈ **37.2 min**.
+**Example 104.34.** Coffee at 90 °C in a 20 °C room cools to 70 °C in 10 min.
+
+- Model: 50 = 70e^(−10k), so k = (ln 1.4)/10 ≈ 0.0336., so k = (ln 1.4)/10 ≈ 0.0336.
+- It reaches 40 °C when 20 = 70e^(−kt): t = ln 3.5/k ≈ **37.2 min**.
 
 ### Mixing problems
 If a tank holds Q(t) kg of salt, then dQ/dt = (rate in) − (rate out).
 
-**Example 104.35.** A 100-L tank contains 10 kg of salt. Pure water enters at 5 L/min and the well-mixed solution leaves at 5 L/min. Concentration Q/100, so dQ/dt = −5·Q/100 = −Q/20, Q = 10e^(−t/20). Q = 2 kg when e^(−t/20) = 1/5: t = 20 ln 5 ≈ **32.2 min**.
+**Example 104.35.** A 100-L tank contains 10 kg of salt. Pure water enters at 5 L/min and the well-mixed solution leaves at 5 L/min.
+
+- Concentration Q/100, so dQ/dt = −5·Q/100 = −Q/20, Q = 10e^(−t/20).
+- Q = 2 kg when e^(−t/20) = 1/5: t = 20 ln 5 ≈ **32.2 min**.
 
 **Example 104.36 (a limit).** A 100-L tank of pure water receives brine of 0.5 kg/L at 4 L/min, with the mixture leaving at 4 L/min. dQ/dt = 2 − 0.04Q — linear with I.F. e^(0.04t) — giving Q = 50(1 − e^(−0.04t)). The salt approaches **50 kg** (the equilibrium where in = out), and at t = 25 min Q = 50(1 − e⁻¹) ≈ **31.6 kg**.
 
@@ -245,7 +283,10 @@ If a tank holds Q(t) kg of salt, then dQ/dt = (rate in) − (rate out).
 ### Orthogonal trajectories
 A curve that meets every member of a family at right angles is an **orthogonal trajectory**. Find the DE of the family, replace dy/dx by −dx/dy (the negative reciprocal slope), and solve.
 
-**Example 104.37.** Family y = Cx²: y′ = 2y/x. Orthogonal slope −x/(2y): 2y dy = −x dx → **x²/2 + y² = C′** (ellipses).
+**Example 104.37.** Family y = Cx²:
+
+- y′ = 2y/x.
+- Orthogonal slope −x/(2y): 2y dy = −x dx → **x²/2 + y² = C′** (ellipses).
 
 ---
 

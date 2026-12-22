@@ -55,7 +55,7 @@ An experiment suggests it: cut off the three corners of any paper triangle and p
 - ∠PAB = ∠B (alternate angles, PQ ∥ BC, transversal AB).
 - ∠QAC = ∠C (alternate angles, transversal AC).
 - ∠PAB + ∠BAC + ∠QAC = 180° (angles on a straight line PQ).
-- Hence **∠A + ∠B + ∠C = 180°**. ∎
+- Conclude: **∠A + ∠B + ∠C = 180°**. ∎
 
 **Example 20.3.** Two angles are 50° and 60°; the third is 180 − 110 = **70°**.
 
@@ -86,7 +86,10 @@ An exterior angle is therefore **greater than either** interior opposite angle.
 
 **Example 20.7.** An exterior angle is 120° and one interior opposite angle is 45°: the other is **75°**.
 
-**Example 20.8 (algebra).** Interior opposite angles (x + 30)° and 2x°; exterior angle 4x°. 4x = 3x + 30 → x = 30. The exterior angle is **120°**.
+**Example 20.8 (algebra).** Interior opposite angles (x + 30)° and 2x°; exterior angle 4x°.
+
+- 4x = 3x + 30 → x = 30
+- The exterior angle is **120°**
 
 **Example 20.9.** One exterior angle at *each* vertex sum to 360°. ext at A = ∠B + ∠C, at B = ∠A + ∠C, at C = ∠A + ∠B; adding gives 2(∠A + ∠B + ∠C) = 360°.
 
@@ -104,7 +107,11 @@ The straight route A → B is shorter than the detour via C. Equivalently, the d
 
 ![Impossible triangle](assets/ch020-impossible.svg)
 
-**Example 20.10.** 3, 4, 5: 3 + 4 = 7 > 5 → **yes**. 2, 3, 6: 2 + 3 = 5 < 6 → **no**. 5, 7, 12: 5 + 7 = 12, not greater → **no** (it collapses to a straight segment). 6, 6, 11: 12 > 11 → **yes**.
+**Example 20.10.** 3, 4, 5: 3 + 4 = 7 > 5 → **yes**.
+
+- 2, 3, 6: 2 + 3 = 5 < 6 → **no**
+- 5, 7, 12: 5 + 7 = 12, not greater → **no** (it collapses to a straight segment)
+- 6, 6, 11: 12 > 11 → **yes**
 
 **Example 20.11 (range).** Two sides are 7 and 10. The third side x satisfies 10 − 7 < x < 10 + 7: **3 < x < 17**.
 

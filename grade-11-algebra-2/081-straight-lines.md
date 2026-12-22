@@ -48,7 +48,10 @@ If two lines have slopes m₁ and m₂, the acute angle θ between them satisfie
 
 **Example 81.3.** Lines 2x − y + 3 = 0 (m₁ = 2) and x + 3y − 1 = 0 (m₂ = −1/3): tan θ = |(−1/3 − 2)/(1 − 2/3)| = |(−7/3)/(1/3)| = 7, so θ ≈ **81.87°**.
 
-**Example 81.4.** Lines making 45° with y = 2x: |(m − 2)/(1 + 2m)| = 1. Either m − 2 = 1 + 2m, so m = −3; or m − 2 = −1 − 2m, so m = 1/3. The lines through the origin are **y = −3x** and **y = x/3**.
+**Example 81.4.** Lines making 45° with y = 2x: |(m − 2)/(1 + 2m)| = 1.
+
+- Either m − 2 = 1 + 2m, so m = −3; or m − 2 = −1 − 2m, so m = 1/3.
+- The lines through the origin are **y = −3x** and **y = x/3**.
 
 ## 81.4 Forms of the Equation of a Line
 
@@ -97,7 +100,10 @@ The lines through the intersection of L₁ = 0 and L₂ = 0 are **L₁ + λL₂ 
 
 ![A family of lines through a common point](assets/ch081-family.svg)
 
-**Example 81.12.** Find the line through the intersection of x + 2y − 3 = 0 and 2x − y − 1 = 0 and the point (3, −2). Substituting: (3 − 4 − 3) + λ(6 + 2 − 1) = 0 ⇒ −4 + 7λ = 0 ⇒ λ = 4/7. So 7(x + 2y − 3) + 4(2x − y − 1) = 0 ⇒ **3x + 2y − 5 = 0**.
+**Example 81.12.** Find the line through the intersection of x + 2y − 3 = 0 and 2x − y − 1 = 0 and the point (3, −2).
+
+- Substituting: (3 − 4 − 3) + λ(6 + 2 − 1) = 0 ⇒ −4 + 7λ = 0 ⇒ λ = 4/7.
+- So 7(x + 2y − 3) + 4(2x − y − 1) = 0 ⇒ **3x + 2y − 5 = 0**.
 
 **Example 81.13 (fixed point).** (x + y − 4) + λ(2x − y + 1) = 0 always passes through the solution of x + y = 4, 2x − y = −1: the point **(1, 3)**.
 

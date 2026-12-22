@@ -47,13 +47,20 @@ Vector addition is commutative and associative; the zero vector is the identity;
 
 **Example 93.4.** u = ⟨4, 1⟩, v = ⟨2, 3⟩. u + v = ⟨6, 4⟩. 2u − 3v = ⟨8, 2⟩ − ⟨6, 9⟩ = **⟨2, −7⟩**.
 
-**Example 93.5 (velocity).** A plane flies due east at 300 mph while the wind blows south at 50 mph. Resultant = ⟨300, 0⟩ + ⟨0, −50⟩ = ⟨300, −50⟩. Ground speed = √(90000 + 2500) ≈ **304.1 mph**, heading ≈ 9.46° south of east.
+**Example 93.5 (velocity).** A plane flies due east at 300 mph while the wind blows south at 50 mph.
+
+- Resultant = ⟨300, 0⟩ + ⟨0, −50⟩ = ⟨300, −50⟩.
+- Ground speed = √(90000 + 2500) ≈ **304.1 mph**, heading ≈ 9.46° south of east.
 
 **Example 93.6 (boat).** A boat heads straight across a river at 5 m/s; the current is 3 m/s. Ground speed = √(25 + 9) = √34 ≈ 5.83 m/s, drifting arctan(3/5) ≈ 31° downstream.
 
-**Example 93.7 (equilibrium).** Forces F₁ = ⟨3, 4⟩ N and F₂ = ⟨−1, 2⟩ N act at a point. Equilibrium needs F₁ + F₂ + F₃ = 0, so F₃ = −⟨2, 6⟩ = **⟨−2, −6⟩ N**.
+**Example 93.7 (equilibrium).** Forces F₁ = ⟨3, 4⟩ N and F₂ = ⟨−1, 2⟩ N act at a point.
 
-**Example 93.8 (the triangle inequality).** |u + v| ≤ |u| + |v|, with equality only when u and v point the same way. For ⟨3, 0⟩ and ⟨0, 4⟩: |u + v| = 5 < 7.
+- Equilibrium needs F₁ + F₂ + F₃ = 0, so F₃ = −⟨2, 6⟩ = **⟨−2, −6⟩ N**.
+
+**Example 93.8 (the triangle inequality).** |u + v| ≤ |u| + |v|, with equality only when u and v point the same way.
+
+- For ⟨3, 0⟩ and ⟨0, 4⟩: |u + v| = 5 < 7.
 
 ---
 
@@ -73,7 +80,10 @@ The **scalar projection** of u on v is |u| cos θ = (u · v)/|v|; the **vector p
 
 ![Projection of u onto v](assets/ch093-projection.svg)
 
-**Example 93.12.** u = ⟨3, 4⟩, v = ⟨5, 12⟩. u · v = 63, v · v = 169. Scalar projection = 63/13 ≈ **4.846**; vector projection = (63/169)⟨5, 12⟩ ≈ **⟨1.864, 4.473⟩**.
+**Example 93.12.** u = ⟨3, 4⟩, v = ⟨5, 12⟩.
+
+- u · v = 63, v · v = 169.
+- Scalar projection = 63/13 ≈ **4.846**; vector projection = (63/169)⟨5, 12⟩ ≈ **⟨1.864, 4.473⟩**.
 
 ---
 
@@ -118,9 +128,15 @@ AB = [[19, 22], [43, 50]], but BA = [[23, 34], [31, 46]]. Matrix multiplication 
 
 The **identity matrix** I = [[1, 0], [0, 1]] satisfies AI = IA = A.
 
-**Example 93.23 (application).** Two stores sell 3 items: S = [[10, 5, 8], [6, 9, 4]] (rows: stores). Prices p = [2, 3, 5] (as a column). Revenue S·p = [10·2 + 5·3 + 8·5, 6·2 + 9·3 + 4·5] = **[75, 59]** dollars.
+**Example 93.23 (application).** Two stores sell 3 items: S = [[10, 5, 8], [6, 9, 4]] (rows: stores).
 
-**Example 93.24 (transpose rules).** For A = [[2, 1], [1, 3]] and B = [[0, 1], [−1, 2]]: AB = [[−1, 4], [−3, 7]], so (AB)ᵀ = [[−1, −3], [4, 7]], which equals BᵀAᵀ (note the **reversed order**).
+- Prices p = [2, 3, 5] (as a column).
+- Revenue S·p = [10·2 + 5·3 + 8·5, 6·2 + 9·3 + 4·5] = **[75, 59]** dollars.
+
+**Example 93.24 (transpose rules).** For A = [[2, 1], [1, 3]] and B = [[0, 1], [−1, 2]]:
+
+- Product: AB = [[−1, 4], [−3, 7]], so (AB)ᵀ = [[−1, −3], [4, 7]].
+- Compare: this equals BᵀAᵀ (note the **reversed order**).
 
 ---
 
@@ -153,11 +169,19 @@ Write a system as M x = c. Then x = M⁻¹ c when det M ≠ 0.
 
 ![A system of equations](assets/ch093-system.svg)
 
-**Example 93.28.** x + y = 5, x − y = 1: M = [[1, 1], [1, −1]], det = −2, M⁻¹ = [[1/2, 1/2], [1/2, −1/2]]. x = M⁻¹[5, 1] = [3, 2]. The solution is **(3, 2)**.
+**Example 93.28.** x + y = 5, x − y = 1: M = [[1, 1], [1, −1]], det = −2, M⁻¹ = [[1/2, 1/2], [1/2, −1/2]].
 
-**Example 93.29 (3 × 3).** x + y + z = 6, 2y + 5z = −4, 2x + 5y − z = 27. Solving (by elimination or the inverse) gives **(5, 3, −2)**. Check: 5 + 3 − 2 = 6 ✓, 6 − 10 = −4 ✓, 10 + 15 + 2 = 27 ✓.
+- x = M⁻¹[5, 1] = [3, 2].
+- The solution is **(3, 2)**.
 
-**Example 93.30 (no inverse).** [[2, 4], [1, 2]] has det 0: the rows are proportional, so the system 2x + 4y = a, x + 2y = b is either inconsistent or has infinitely many solutions. Determinant 0 ⟺ the columns are parallel ⟺ the plane is flattened onto a line.
+**Example 93.29 (3 × 3).** x + y + z = 6, 2y + 5z = −4, 2x + 5y − z = 27.
+
+- Solving (by elimination or the inverse) gives **(5, 3, −2)**.
+- Check: 5 + 3 − 2 = 6 ✓, 6 − 10 = −4 ✓, 10 + 15 + 2 = 27 ✓.
+
+**Example 93.30 (no inverse).** [[2, 4], [1, 2]] has det 0: the rows are proportional, so the system 2x + 4y = a, x + 2y = b is either inconsistent or has infinitely many solutions.
+
+- Determinant 0 ⟺ the columns are parallel ⟺ the plane is flattened onto a line.
 
 *Forward reference:* Chapter 92 develops Cramer's rule and the adjoint method A⁻¹ = adj(A)/|A| for n × n systems and the consistency test for systems with 3 unknowns.
 

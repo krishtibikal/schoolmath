@@ -24,7 +24,12 @@ An **expression** is a combination of numbers, variables and operations. Its **t
 
 ![Anatomy of an expression](assets/ch044-anatomy.svg)
 
-**Example 44.1.** In 4x² − 3x + 7: the terms are 4x², −3x and 7 (the sign belongs to the term). Coefficients: 4 and −3. Constant: 7. Degree: 2. Notice the −3: subtraction is adding the opposite.
+**Example 44.1.** In 4x² − 3x + 7: the terms are 4x², −3x and 7 (the sign belongs to the term).
+
+- Coefficients: 4 and −3
+- Constant: 7
+- Degree: 2
+- Notice the −3: subtraction is adding the opposite
 
 **Interpreting structure (HSA-SSE.A.1).** Each piece of an expression tells a story.
 
@@ -139,7 +144,12 @@ To make x² + bx a perfect square, add (b/2)². The picture shows x² + 6x as a 
 **Example 44.17.** Solve x² + 6x − 7 = 0.
 x² + 6x = 7 → x² + 6x + 9 = 16 → (x + 3)² = 16 → x + 3 = ±4 → **x = 1 or x = −7**.
 
-**Example 44.18 (a ≠ 1).** Solve 2x² − 12x + 4 = 0. Divide by 2: x² − 6x + 2 = 0 → x² − 6x + 9 = 7 → (x − 3)² = 7 → **x = 3 ± √7**.
+**Example 44.18 (a ≠ 1).** Solve 2x² − 12x + 4 = 0.
+
+- Divide by 2: x² − 6x + 2 = 0
+- x² − 6x + 9 = 7
+- (x − 3)² = 7
+- **x = 3 ± √7**
 
 ### The quadratic formula
 Completing the square on ax² + bx + c = 0 gives **x = (−b ± √(b² − 4ac)) / 2a**. The **discriminant** D = b² − 4ac tells the number of real solutions: D > 0 → two; D = 0 → one; D < 0 → none.
@@ -167,7 +177,10 @@ Completing the square on ax² + bx + c = 0 gives **x = (−b ± √(b² − 4ac)
 ---
 
 ## 44.7 Creating and Rearranging Equations
-**Example 44.23 (HSA-CED.A.1).** A rectangle is 3 m longer than twice its width and has area 65 m². Let w = width: w(2w + 3) = 65 → 2w² + 3w − 65 = 0 → (2w + 13)(w − 5) = 0 → w = 5 (reject −13/2). Dimensions **5 m by 13 m**.
+**Example 44.23 (HSA-CED.A.1).** A rectangle is 3 m longer than twice its width and has area 65 m².
+
+- Let w = width: w(2w + 3) = 65 → 2w² + 3w − 65 = 0 → (2w + 13)(w − 5) = 0 → w = 5 (reject −13/2)
+- Dimensions **5 m by 13 m**
 
 **Literal equations (HSA-CED.A.4).** Solve for the variable you need, treating the others as numbers.
 
@@ -201,7 +214,11 @@ Points on an axis belong to **no** quadrant.
 **Example 44.25 (naming locations).** State where each point lies: (a) (−5, 2) (b) (4, −7) (c) (0, −3) (d) (−6, 0) (e) (−1, −1).
 (a) x < 0, y > 0 → Quadrant II. (b) x > 0, y < 0 → Quadrant IV. (c) x = 0 → on the y-axis. (d) y = 0 → on the x-axis. (e) both negative → Quadrant III.
 
-**Example 44.26 (plotting a figure).** Plot A(−3, 2), B(1, 2), C(1, −1), D(−3, −1) and join them in order. The points A and B share y = 2, so AB is horizontal with length |1 − (−3)| = 4. Points B and C share x = 1, so BC is vertical with length |2 − (−1)| = 3. The figure is a rectangle with area 4 × 3 = **12 square units**.
+**Example 44.26 (plotting a figure).** Plot A(−3, 2), B(1, 2), C(1, −1), D(−3, −1) and join them in order.
+
+- The points A and B share y = 2, so AB is horizontal with length |1 − (−3)| = 4
+- Points B and C share x = 1, so BC is vertical with length |2 − (−1)| = 3
+- The figure is a rectangle with area 4 × 3 = **12 square units**
 
 **Reflections.** Reflecting a point in the y-axis changes the sign of x; in the x-axis changes the sign of y; in the origin changes both.
 
@@ -218,14 +235,20 @@ On the y-axis the abscissa is 0: k − 3 = 0 → k = 3 (the point is (0, 10)). I
 ## 44.9 Zeroes of a Polynomial, the Remainder and Factor Theorems
 A **zero** (or root) of a polynomial p(x) is a number c with p(c) = 0. Graphically, a real zero is an x-intercept. A linear polynomial ax + b has exactly one zero, −b/a; a quadratic has at most two; a cubic at most three; in general a polynomial of degree n has at most n zeroes.
 
-**Example 44.29.** p(x) = 3x − 7 has zero 7/3 since 3(7/3) − 7 = 0. The polynomial q(x) = x² − 5x + 6 = (x − 2)(x − 3) has zeroes 2 and 3. The polynomial x² + 1 has no real zero.
+**Example 44.29.** p(x) = 3x − 7 has zero 7/3 since 3(7/3) − 7 = 0.
+
+- The polynomial q(x) = x² − 5x + 6 = (x − 2)(x − 3) has zeroes 2 and 3
+- The polynomial x² + 1 has no real zero
 
 ### Remainder Theorem
 **Theorem.** When a polynomial p(x) is divided by x − c, the remainder is p(c).
 
 *Proof.* By division, p(x) = (x − c)·q(x) + r, where the remainder r is a constant (its degree is less than the degree 1 of x − c). Put x = c: p(c) = 0·q(c) + r = r. ∎
 
-**Example 44.30.** Find the remainder when p(x) = x³ − 2x² + 5x − 3 is divided by x − 2. Remainder = p(2) = 8 − 8 + 10 − 3 = **7**. For division by x + 1 = x − (−1), p(x) = 2x³ − 3x² + x − 5 leaves p(−1) = −2 − 3 − 1 − 5 = **−11**.
+**Example 44.30.** Find the remainder when p(x) = x³ − 2x² + 5x − 3 is divided by x − 2.
+
+- Remainder = p(2) = 8 − 8 + 10 − 3 = **7**
+- For division by x + 1 = x − (−1), p(x) = 2x³ − 3x² + x − 5 leaves p(−1) = −2 − 3 − 1 − 5 = **−11**
 
 ### Factor Theorem
 **Theorem.** x − c is a factor of p(x) if and only if p(c) = 0.
@@ -238,7 +261,10 @@ p(1) = 1 − 6 + 11 − 6 = 0, so x − 1 is a factor. Divide: x³ − 6x² + 11
 **Example 44.32 (finding an unknown).** Find k if x + 2 is a factor of x³ + 3x² + kx + 6.
 p(−2) = −8 + 12 − 2k + 6 = 10 − 2k = 0 → **k = 5**.
 
-**Example 44.33.** Factor x³ − 7x + 6. p(1) = 1 − 7 + 6 = 0, so x³ − 7x + 6 = (x − 1)(x² + x − 6) = **(x − 1)(x − 2)(x + 3)**.
+**Example 44.33.** Factor x³ − 7x + 6.
+
+- p(1) = 1 − 7 + 6 = 0, so x³ − 7x + 6 = (x − 1)(x² + x − 6)
+- = **(x − 1)(x − 2)(x + 3)**
 
 ### Algebraic identities
 An **identity** is true for *every* value of the variables (unlike an equation, which is true only for some). Besides the special products of Section 44.3:
@@ -250,7 +276,11 @@ An **identity** is true for *every* value of the variables (unlike an equation, 
 
 *Why the cube identity works:* (a + b)³ = (a + b)(a² + 2ab + b²) = a³ + 2a²b + ab² + a²b + 2ab² + b³ = a³ + 3a²b + 3ab² + b³.
 
-**Example 44.34.** (a) (2x − y + 3)² = 4x² + y² + 9 − 4xy − 6y + 12x. (b) (2x + 3)(4x² − 6x + 9) = (2x)³ + 3³ = **8x³ + 27**. (c) 103 × 97 = (100 + 3)(100 − 3) = 10000 − 9 = **9991**. (d) 105³ = (100 + 5)³ = 1,000,000 + 150,000 + 7,500 + 125 = **1,157,625**.
+**Example 44.34.** (a) (2x − y + 3)² = 4x² + y² + 9 − 4xy − 6y + 12x.
+
+- (b) (2x + 3)(4x² − 6x + 9) = (2x)³ + 3³ = **8x³ + 27**
+- (c) 103 × 97 = (100 + 3)(100 − 3) = 10000 − 9 = **9991**
+- (d) 105³ = (100 + 5)³ = 1,000,000 + 150,000 + 7,500 + 125 = **1,157,625**
 
 **Example 44.35 (a consequence).** If a + b + c = 0, then a³ + b³ + c³ = 3abc, because the identity's right side contains the factor (a + b + c) = 0. Thus (−12)³ + 7³ + 5³ = 3(−12)(7)(5) = **−1260**, with no cubing needed.
 
@@ -360,4 +390,7 @@ An **identity** is true for *every* value of the variables (unlike an equation, 
 30. (a) x³ + 6x² + 12x + 8 (b) 8a³ − 36a²b + 54ab² − 27b³; 103 × 97 = 9991; 105³ = 1,157,625.
 31. (3x + 4y)(9x² − 12xy + 16y²); (2a − 5)(4a² + 10a + 25).
 32. x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx) = 0 when x + y + z = 0. Here −12 + 7 + 5 = 0, so the sum is 3(−12)(7)(5) = −1260 (check: −1728 + 343 + 125 = −1260).
-33. p(2) = 4a + 2b + 2 = 0 → 2a + b = −1; p(−3) = 9a − 3b − 33 = 0 → 3a − b = 11. Add: a = 2, b = −5. p(x) = x³ + 2x² − 5x − 6 = (x − 2)(x + 3)(x + 1); the third factor is **x + 1**.
+33. p(2) = 4a + 2b + 2 = 0 → 2a + b = −1
+   - p(−3) = 9a − 3b − 33 = 0 → 3a − b = 11
+   - Add: a = 2, b = −5
+   - Factor: p(x) = x³ + 2x² − 5x − 6 = (x − 2)(x + 3)(x + 1), so the third factor is **x + 1**.

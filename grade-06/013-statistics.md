@@ -42,7 +42,10 @@ The **mean** is the sum of the values divided by how many there are. It is the *
 
 Mean = (2 + 3 + 3 + 4 + 4 + 4 + 5 + 5 + 6 + 9) ÷ 10 = 45 ÷ 10 = **4.5**.
 
-**Example 13.1 (fair share).** Five stacks of books have 2, 3, 6, 5, 4 books. Total = 20. Moving books from tall stacks to short ones until all are equal gives 20 ÷ 5 = **4** each.
+**Example 13.1 (fair share).** Five stacks of books have 2, 3, 6, 5, 4 books.
+
+- Total = 20
+- Moving books from tall stacks to short ones until all are equal gives 20 ÷ 5 = **4** each.
 
 ![The mean as fair share](assets/ch013-mean-leveling.svg)
 
@@ -158,7 +161,11 @@ A **pictograph** uses a small picture (symbol) to stand for a number of items. T
 
 ![Pictograph of books read](assets/ch013-pictograph.svg)
 
-**Example 13.13.** With the key ☺ = 4 books: Asha 12 books (3 symbols), Ben 8 (2), Chen 14 (3½: three whole and a half = 3 × 4 + 2), Divya 6 (1½). Total books = 12 + 8 + 14 + 6 = **40**. Mean per student = 40 ÷ 4 = **10 books**. A half-symbol stands for half the key value, so choose a key that keeps the pictures easy to draw (a key of 4 works well here).
+**Example 13.13.** With the key ☺ = 4 books: Asha 12 books (3 symbols), Ben 8 (2), Chen 14 (3½: three whole and a half = 3 × 4 + 2), Divya 6 (1½).
+
+- Total books = 12 + 8 + 14 + 6 = **40**
+- Mean per student = 40 ÷ 4 = **10 books**
+- A half-symbol stands for half the key value, so choose a key that keeps the pictures easy to draw (a key of 4 works well here).
 
 ### Bar graphs
 A **bar graph** shows data with bars of equal width whose lengths are proportional to the values. Choose a scale so the largest value fits; keep the spacing between bars equal; label both axes and give the graph a title.
@@ -267,7 +274,10 @@ A bar graph compares separate categories (gaps between bars); a histogram shows 
 14. Range 20 − 4 = 16; IQR 14 − 6 = 8; about 25%; the middle half lies between 6 and 14 cm.
 15. Total before 60; after 7 × 11 = 77; seventh number 17.
 16. One example: 3, 7, 7, 10, 13 (sum 40, mean 8, median 7, range 10).
-17. Before: mean 5.4, median 5. After (4, 5, 5, 6, 7, 100): mean 127 ÷ 6 ≈ 21.2, median (5 + 6) ÷ 2 = 5.5. The mean changed much more because it uses every value, including the outlier.
+17.
+   - Before: mean 5.4, median 5
+   - After (4, 5, 5, 6, 7, 100): mean 127 ÷ 6 ≈ 21.2, median (5 + 6) ÷ 2 = 5.5
+   - The mean changed much more because it uses every value, including the outlier.
 18. Set A: 4, 5, 5, 5, 6 (mean 5, median 5, MAD 0.4). Set B: 1, 3, 5, 7, 9 (mean 5, median 5, MAD 2.4).
 19. Red 6, Blue 4, Green 2; total 12 ✓; mode red.
 20. Monday: 3½ × 4 = 14 cars. Tuesday: 5 × 4 = 20 cars. Total 34 cars.
@@ -276,4 +286,9 @@ A bar graph compares separate categories (gaps between bars); a histogram shows 
 23. Heights: Walk 3 cm, Bicycle 5 cm, Bus 7 cm, Car 2 cm.
 24. Test 1 total 61, Test 2 total 67. Changes: Maths +2, Science −1, English +3, Hindi +2; smallest change is Science (1 mark).
 25. Starting at 50 cuts the bars so that a difference of 4 looks like the bar is more than twice as tall. Start the axis at 0 (or mark a break) so bar lengths are proportional.
-26. Marks 5:1, 6:1, 7:2, 8:4, 9:1, 10:1 (total 10). Mode 8. Mean 76 ÷ 10 = 7.6. Sorted 5, 6, 7, 7, 8, 8, 8, 8, 9, 10 so median 8. A bar graph or dot plot suits it.
+26.
+   - Marks 5:1, 6:1, 7:2, 8:4, 9:1, 10:1 (total 10)
+   - Mode 8
+   - Mean 76 ÷ 10 = 7.6
+   - Sorted 5, 6, 7, 7, 8, 8, 8, 8, 9, 10 so median 8
+   - A bar graph or dot plot suits it.

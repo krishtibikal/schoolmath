@@ -36,7 +36,10 @@ Three ways to think about a fraction (all are the same number):
 2. **A point on the number line.** ¾ is the point reached after 3 steps of size ¼ from 0.
 3. **A division.** 3 ÷ 4 = ¾. If 3 pizzas are shared equally by 4 children, each gets ¾ of a pizza. (Cut each pizza into 4 quarters: 12 quarters ÷ 4 children = 3 quarters each.)
 
-**Example 2.1 — Naming a fraction.** A chocolate bar has 12 equal squares; Meera eats 5. She ate **5/12** of the bar, and **7/12** is left. Notice 5/12 + 7/12 = 12/12 = 1 whole.
+**Example 2.1 — Naming a fraction.** A chocolate bar has 12 equal squares; Meera eats 5.
+
+- She ate **5/12** of the bar, and **7/12** is left
+- Notice 5/12 + 7/12 = 12/12 = 1 whole.
 
 **Example 2.2 — Fraction of a collection.** In a class of 30, 12 are girls. The fraction of girls is 12/30. Here the "whole" is the group of 30 students, not one object.
 
@@ -102,7 +105,11 @@ We are multiplying by 1, which does not change the value.
 
 **Example 2.7 — Missing numerator.** 5/8 = ?/56. Since 8 × 7 = 56, multiply the top by 7 as well: **35/56**.
 
-**Example 2.8 — Testing equivalence (cross products).** Are 4/6 and 10/15 equivalent? 4 × 15 = 60 and 6 × 10 = 60. The cross products are equal, so **yes**. (Why? 4/6 = (4 × 15)/(6 × 15) and 10/15 = (10 × 6)/(15 × 6); both have denominator 90, so they are equal exactly when 4 × 15 = 10 × 6.)
+**Example 2.8 — Testing equivalence (cross products).** Are 4/6 and 10/15 equivalent?
+
+- Cross products: 4 × 15 = 60 and 6 × 10 = 60
+- The cross products are equal, so **yes**
+- (Why? 4/6 = (4 × 15)/(6 × 15) and 10/15 = (10 × 6)/(15 × 6); both have denominator 90, so they are equal exactly when 4 × 15 = 10 × 6.)
 
 ### Simplest form (lowest terms)
 A fraction is in **simplest form** when its numerator and denominator have no common factor except 1 (they are **co-prime**). To reduce, divide top and bottom by their **GCF (HCF)**.
@@ -307,9 +314,13 @@ Check by Method B: 25/4 − 17/6 = 75/12 − 34/12 = 41/12 = 3 5/12 ✓.
 24. 10/15 + 9/15 = 19/15 = 1 4/15 km.
 25. 3/7 = 30/70 and 4/7 = 40/70, so e.g. 31/70, 35/70 (= 1/2), 39/70.
 26. Multiply both sides of a/b < c/d by the positive number b·d: (a/b)(bd) = ad and (c/d)(bd) = cb. Since multiplying by a positive number preserves order, a/b < c/d ⇔ ad < cb. (Equivalent: write both over bd, then compare numerators ad and bc.)
-27. 2/3 + 3/4 = 8/12 + 9/12 = 17/12 = 1 5/12. Argument 2: 5/7 < 1 but the sum is bigger than 3/4 alone (and 3/4 > 5/7 since 21 > 20), so the sum must exceed 3/4 > 5/7. The error: adding numerators and adding denominators (2 + 3)/(3 + 4).
+27. 2/3 + 3/4 = 8/12 + 9/12 = 17/12 = 1 5/12.
+   - Argument 2: 5/7 < 1 but the sum is bigger than 3/4 alone (and 3/4 > 5/7 since 21 > 20), so the sum must exceed 3/4 > 5/7
+   - The error: adding numerators and adding denominators (2 + 3)/(3 + 4).
 28. Let the numerator be n: (n + 3)/(n + 8) = 3/4 → 4n + 12 = 3n + 24 → n = 12. Fraction **12/17** (check: 15/20 = 3/4 ✓).
-29. Largest: 5/2 + 4/3 = 15/6 + 8/6 = 23/6 (put the biggest numerators over the smallest denominators). Least: 2/4 + 3/5 = 5/10 + 6/10 = 11/10 (smallest numerators over largest denominators, pairing 2 with 4... all 24 arrangements checked).
+29.
+   - Largest: 5/2 + 4/3 = 15/6 + 8/6 = 23/6 (put the biggest numerators over the smallest denominators)
+   - Least: 2/4 + 3/5 = 5/10 + 6/10 = 11/10 (smallest numerators over largest denominators, pairing 2 with 4... all 24 arrangements checked).
 30. 3/4 = 1/2 + 1/4; 5/6 = 1/2 + 1/3; 2/3 = 1/2 + 1/6.
 31. 1/6 + 1/4 = 2/12 + 3/12 = 5/12 per day; 10/12 = 5/6 in two days; 1/6 is left.
 32. 2/7 = 4/14 > 3/14, so Sita ate more (by 1/14). Together 4/14 + 3/14 = 7/14 = 1/2 the cake.

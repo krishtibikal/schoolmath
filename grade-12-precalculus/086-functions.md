@@ -35,7 +35,10 @@ Before we study fancy functions, we fix the language. In many books these ideas 
 
 **Vertical line test.** A graph in the plane is the graph of a function exactly when every vertical line meets it at most once (one output per input).
 
-**Example 86.2.** Is {(1, 2), (2, 3), (3, 2), (4, 5)} a function? Yes: no first coordinate repeats (the output 2 appearing twice is allowed). Is {(1, 2), (1, 3)}? No: the input 1 has two outputs.
+**Example 86.2.** Is {(1, 2), (2, 3), (3, 2), (4, 5)} a function?
+
+- Yes: no first coordinate repeats (the output 2 appearing twice is allowed).
+- Second set: {(1, 2), (1, 3)} is not a function, since the input 1 has two outputs.
 
 ---
 
@@ -102,7 +105,10 @@ If f and g have domains D_f and D_g, then
 ## 86.4 Piecewise, Even and Odd Functions
 A **piecewise function** uses different rules on different parts of the domain.
 
-**Example 86.8.** f(x) = x + 2 if x < 1; f(x) = x² if x ≥ 1. Then f(−3) = −1, f(1) = 1, f(4) = 16. At x = 1 the left piece approaches 3 but f(1) = 1, so the graph has a jump.
+**Example 86.8.** f(x) = x + 2 if x < 1; f(x) = x² if x ≥ 1.
+
+- Evaluate: f(−3) = −1, f(1) = 1, f(4) = 16.
+- Jump: at x = 1 the left piece approaches 3 but f(1) = 1, so the graph has a jump.
 
 ![Piecewise function with a jump](assets/ch086-piecewise.svg)
 
@@ -127,7 +133,10 @@ Starting from y = f(x), the graph of y = a·f(b(x − h)) + k is obtained by:
 
 **Why it works:** y = f(x − h) gives the same output at x = h that f gave at x = 0, so every point moves h units to the right.
 
-**Example 86.10.** Describe g(x) = −2|x + 1| + 3. Start with |x|: shift left 1, stretch vertically by 2, reflect in the x-axis, shift up 3. The vertex is (−1, 3) and the graph opens downward.
+**Example 86.10.** Describe g(x) = −2|x + 1| + 3.
+
+- Start with |x|: shift left 1, stretch vertically by 2, reflect in the x-axis, shift up 3.
+- The vertex is (−1, 3) and the graph opens downward.
 
 ![Transformations of the square root function](assets/ch086-transform.svg)
 
@@ -135,9 +144,16 @@ Starting from y = f(x), the graph of y = a·f(b(x − h)) + k is obtained by:
 - **y = |f(x)|:** keep the part of the graph above the x-axis and reflect the part below it upward.
 - **y = f(|x|):** keep the part for x ≥ 0 and replace the part for x < 0 by its mirror image in the y-axis (the result is always even).
 
-**Example 86.11.** f(x) = x − 2. Then |f(x)| = |x − 2| has a V at (2, 0). But f(|x|) = |x| − 2 has a V at (0, −2) and x-intercepts ±2.
+**Example 86.11.** Compare |f(x)| and f(|x|) for f(x) = x − 2.
 
-**Example 86.12 (order matters).** Describe y = 3f(2x) versus y = f(2x) + 3 for f(x) = x². The first is 3·4x² = 12x², a vertical stretch of the compressed graph. The second is 4x² + 3: compress, then shift up 3. The order "stretch/compress first, shift last" is the safe rule.
+- |f(x)| = |x − 2| has a V at (2, 0).
+- f(|x|) = |x| − 2 has a V at (0, −2) and x-intercepts ±2.
+
+**Example 86.12 (order matters).** Describe y = 3f(2x) versus y = f(2x) + 3 for f(x) = x².
+
+- The first is 3·4x² = 12x², a vertical stretch of the compressed graph.
+- The second is 4x² + 3: compress, then shift up 3.
+- The order "stretch/compress first, shift last" is the safe rule.
 
 ---
 
@@ -149,15 +165,22 @@ The **composite** (f ∘ g)(x) = f(g(x)): apply g first, then f. The domain cons
 **Example 86.13.** Let f(x) = 2x − 3 and g(x) = x² + 1.
 - (f ∘ g)(x) = 2(x² + 1) − 3 = **2x² − 1**.
 - (g ∘ f)(x) = (2x − 3)² + 1 = **4x² − 12x + 10**.
-- (f ∘ g)(2) = 7 and (g ∘ f)(2) = g(1) = 2.
-So composition is **not commutative**.
+- (g ∘ f)(2) = g(1) = 2, while (f ∘ g)(2) = 7.
+- Conclusion: composition is **not commutative**.
 
 **Example 86.14 (domains).** f(x) = √x, g(x) = x − 4. (f ∘ g)(x) = √(x − 4): domain x ≥ 4. (g ∘ f)(x) = √x − 4: domain x ≥ 0.
 For f(x) = 1/(x − 1), g(x) = 1/x: (f ∘ g)(x) = 1/(1/x − 1) = x/(1 − x). Domain: x ≠ 0 (g undefined) and x ≠ 1 (then g(x) = 1, which f cannot accept). Note that simplifying first would hide x ≠ 0.
 
-**Example 86.15 (decomposing).** h(x) = (3x² + 1)⁵ = f(g(x)) with g(x) = 3x² + 1 and f(u) = u⁵. Likewise √(ln x) = f(g(x)) with g = ln x, f = √. Decomposing is the first step of the chain rule in calculus.
+**Example 86.15 (decomposing).** h(x) = (3x² + 1)⁵ = f(g(x)) with g(x) = 3x² + 1 and f(u) = u⁵.
 
-**Example 86.16 (application).** A circular ripple has radius r(t) = 3t cm at time t seconds. Its area is A(r) = πr². Then A(r(t)) = π(3t)² = 9πt². At t = 2: 36π ≈ 113.1 cm².
+- Likewise √(ln x) = f(g(x)) with g = ln x, f = √.
+- Decomposing is the first step of the chain rule in calculus.
+
+**Example 86.16 (application).** A circular ripple has radius r(t) = 3t cm at time t seconds.
+
+- Its area is A(r) = πr².
+- Compose: A(r(t)) = π(3t)² = 9πt².
+- At t = 2: 36π ≈ 113.1 cm².
 
 **Associativity.** Composition is associative: (f ∘ g) ∘ h = f ∘ (g ∘ h), because both send x to f(g(h(x))). The identity function I(x) = x satisfies f ∘ I = I ∘ f = f.
 
@@ -172,13 +195,27 @@ A function has an inverse function only if it is **one-to-one (injective)**: no 
 
 **Finding an inverse.** 1) Write y = f(x). 2) Swap x and y. 3) Solve for y. 4) State the domain.
 
-**Example 86.17.** f(x) = x³ − 4. Swap: x = y³ − 4 → y = ∛(x + 4). So f⁻¹(x) = **∛(x + 4)**. Check: f(f⁻¹(x)) = (∛(x + 4))³ − 4 = x ✓.
+**Example 86.17.** f(x) = x³ − 4.
 
-**Example 86.18 (rational).** f(x) = (2x + 1)/(x − 3). Swap: x = (2y + 1)/(y − 3) → xy − 3x = 2y + 1 → y(x − 2) = 3x + 1 → **f⁻¹(x) = (3x + 1)/(x − 2)**. Domain of f⁻¹: x ≠ 2, which matches the range found in Example 86.5(b).
+- Swap: x = y³ − 4 → y = ∛(x + 4).
+- Inverse: f⁻¹(x) = **∛(x + 4)**.
+- Check: f(f⁻¹(x)) = (∛(x + 4))³ − 4 = x ✓.
 
-**Example 86.19 (restricting the domain).** f(x) = x² − 4x + 1 is not one-to-one, but on x ≥ 2 it is. Complete the square: y = (x − 2)² − 3. Swap and solve: x = (y − 2)² − 3 → y = 2 + √(x + 3) (choose + because y ≥ 2). So f⁻¹(x) = 2 + √(x + 3), domain x ≥ −3.
+**Example 86.18 (rational).** f(x) = (2x + 1)/(x − 3).
 
-**Example 86.20 (exponential).** f(x) = eˣ + 1 has range (1, ∞). Swap: x = e^y + 1 → y = ln(x − 1). So f⁻¹(x) = ln(x − 1), domain x > 1.
+- Swap: x = (2y + 1)/(y − 3) → xy − 3x = 2y + 1 → y(x − 2) = 3x + 1 → **f⁻¹(x) = (3x + 1)/(x − 2)**.
+- Domain of f⁻¹: x ≠ 2, which matches the range found in Example 86.5(b).
+
+**Example 86.19 (restricting the domain).** f(x) = x² − 4x + 1 is not one-to-one, but on x ≥ 2 it is.
+
+- Complete the square: y = (x − 2)² − 3.
+- Swap and solve: x = (y − 2)² − 3 → y = 2 + √(x + 3) (choose + because y ≥ 2).
+- Inverse: f⁻¹(x) = 2 + √(x + 3), domain x ≥ −3.
+
+**Example 86.20 (exponential).** f(x) = eˣ + 1 has range (1, ∞).
+
+- Swap: x = e^y + 1 → y = ln(x − 1).
+- Inverse: f⁻¹(x) = ln(x − 1), domain x > 1.
 
 **Graphical fact:** the graphs of f and f⁻¹ are mirror images across the line y = x.
 
@@ -186,7 +223,10 @@ A function has an inverse function only if it is **one-to-one (injective)**: no 
 
 **Theorem (inverse of a composite).** If f and g are invertible, then (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹.
 *Proof.* (g⁻¹ ∘ f⁻¹)((f ∘ g)(x)) = g⁻¹(f⁻¹(f(g(x)))) = g⁻¹(g(x)) = x, and similarly in the other order. ∎ (Socks and shoes: you put on socks then shoes, but undo shoes first.)
-**Example 86.21.** f(x) = 2x + 1, g(x) = x³. f ∘ g = 2x³ + 1, with inverse ∛((x − 1)/2). And g⁻¹(f⁻¹(x)) = ∛((x − 1)/2). ✓
+**Example 86.21.** f(x) = 2x + 1, g(x) = x³.
+
+- f ∘ g = 2x³ + 1, with inverse ∛((x − 1)/2).
+- Compare: g⁻¹(f⁻¹(x)) = ∛((x − 1)/2). ✓
 
 ---
 
@@ -218,7 +258,12 @@ p(3) = 3: 27 + 9a + 3b + 6 = 3 → 3a + b = −10.
 Subtract: a = −3, then b = −1. So p(x) = x³ − 3x² − x + 6. Check p(2) = 8 − 12 − 2 + 6 = 0 ✓, p(3) = 27 − 27 − 3 + 6 = 3 ✓.
 
 **Rational Root Theorem.** If p(x) = aₙxⁿ + … + a₀ has integer coefficients and p(r/s) = 0 with r/s in lowest terms, then r divides a₀ and s divides aₙ.
-**Example 86.26.** p(x) = 2x³ − 3x² − 11x + 6. Candidates ±1, ±2, ±3, ±6, ±½, ±3/2. Try 3: 54 − 27 − 33 + 6 = 0 ✓. Divide: 2x³ − 3x² − 11x + 6 = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2). Zeros: **3, ½, −2**.
+**Example 86.26.** p(x) = 2x³ − 3x² − 11x + 6.
+
+- Candidates ±1, ±2, ±3, ±6, ±½, ±3/2.
+- Try 3: 54 − 27 − 33 + 6 = 0 ✓.
+- Divide: 2x³ − 3x² − 11x + 6 = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2).
+- Zeros: **3, ½, −2**.
 
 **Zeros and coefficients (Vieta).** For a cubic ax³ + bx² + cx + d with zeros α, β, γ:
 α + β + γ = −b/a, αβ + βγ + γα = c/a, αβγ = −d/a.
@@ -228,7 +273,12 @@ Check with Example 86.26: sum 3 + ½ − 2 = 3/2 = −(−3)/2 ✓; pairs 3/2 �
 
 **Fundamental Theorem of Algebra.** A degree-n polynomial has exactly n complex zeros counting multiplicity. For real coefficients, non-real zeros come in conjugate pairs.
 
-**Example 86.27.** Find all zeros of x⁴ − 2x³ + 6x² − 8x + 8 given that 1 + i is a zero. Then 1 − i is too; (x − 1 − i)(x − 1 + i) = x² − 2x + 2. Dividing: x⁴ − 2x³ + 6x² − 8x + 8 = (x² − 2x + 2)(x² + 4). Zeros: **1 ± i, ±2i**.
+**Example 86.27.** Find all zeros of x⁴ − 2x³ + 6x² − 8x + 8 given that 1 + i is a zero.
+
+- Conjugate zero: 1 − i is also a zero.
+- Quadratic factor: (x − 1 − i)(x − 1 + i) = x² − 2x + 2.
+- Divide: x⁴ − 2x³ + 6x² − 8x + 8 = (x² − 2x + 2)(x² + 4).
+- Zeros: **1 ± i, ±2i**.
 
 **Multiplicity.** A zero of even multiplicity touches the x-axis (and turns); odd multiplicity crosses.
 
@@ -242,15 +292,27 @@ A rational function is f(x) = p(x)/q(x).
 - **Horizontal asymptote:** compare degrees. deg p < deg q → y = 0; deg p = deg q → y = ratio of leading coefficients; deg p > deg q → none.
 - **Slant (oblique) asymptote:** exists when deg p = deg q + 1; divide to find the line.
 
-**Example 86.28.** f(x) = (x + 1)/(x − 2). Vertical asymptote x = 2; degrees equal with leading coefficients 1 and 1, so y = 1. Zero: x = −1; y-intercept −1/2.
+**Example 86.28.** f(x) = (x + 1)/(x − 2).
+
+- Vertical asymptote: x = 2.
+- Horizontal asymptote: degrees equal with leading coefficients 1 and 1, so y = 1.
+- Zero: x = −1.
+- y-intercept: −1/2.
 
 ![Rational function with asymptotes](assets/ch086-rational.svg)
 
 **Example 86.29.** f(x) = 3x²/(x² − 4): vertical asymptotes x = 2 and x = −2; horizontal asymptote y = 3.
 
-**Example 86.30 (hole).** g(x) = (x² − x − 6)/(x² − 2x − 3) = (x − 3)(x + 2)/[(x − 3)(x + 1)]. The factor (x − 3) cancels: **hole** at x = 3, where the reduced value is (3 + 2)/(3 + 1) = 5/4, so the hole is (3, 5/4). Vertical asymptote x = −1, horizontal asymptote y = 1, x-intercept −2, y-intercept 2.
+**Example 86.30 (hole).** g(x) = (x² − x − 6)/(x² − 2x − 3) = (x − 3)(x + 2)/[(x − 3)(x + 1)].
 
-**Example 86.31 (slant).** f(x) = (x² + 1)/(x − 1). Divide: x² + 1 = (x − 1)(x + 1) + 2, so f(x) = x + 1 + 2/(x − 1). As |x| → ∞ the fraction tends to 0, so the graph approaches the slant asymptote **y = x + 1**. The vertical asymptote is x = 1.
+- The factor (x − 3) cancels: **hole** at x = 3, where the reduced value is (3 + 2)/(3 + 1) = 5/4, so the hole is (3, 5/4).
+- Vertical asymptote x = −1, horizontal asymptote y = 1, x-intercept −2, y-intercept 2.
+
+**Example 86.31 (slant).** f(x) = (x² + 1)/(x − 1).
+
+- Divide: x² + 1 = (x − 1)(x + 1) + 2, so f(x) = x + 1 + 2/(x − 1).
+- As |x| → ∞ the fraction tends to 0, so the graph approaches the slant asymptote **y = x + 1**.
+- The vertical asymptote is x = 1.
 
 ![Slant asymptote](assets/ch086-slant.svg)
 
@@ -273,19 +335,34 @@ y = bˣ (b > 0, b ≠ 1) and y = log_b x are inverses: log_b(bˣ) = x and b^(log
 
 **Example 86.32.** Solve 5ˣ = 40: x = ln 40 / ln 5 ≈ 3.689/1.609 ≈ **2.292**.
 
-**Example 86.33.** Solve log₂ x + log₂(x − 2) = 3. Combine: log₂[x(x − 2)] = 3 → x² − 2x = 8 → (x − 4)(x + 2) = 0. x = −2 is rejected (log of a negative), so **x = 4**.
+**Example 86.33.** Solve log₂ x + log₂(x − 2) = 3.
 
-**Example 86.34 (hidden quadratic).** Solve 4ˣ − 3·2ˣ − 4 = 0. Let u = 2ˣ > 0: u² − 3u − 4 = 0 → (u − 4)(u + 1) = 0. u = −1 is impossible, so 2ˣ = 4 and **x = 2**.
+- Combine: log₂[x(x − 2)] = 3 → x² − 2x = 8 → (x − 4)(x + 2) = 0.
+- x = −2 is rejected (log of a negative), so **x = 4**.
 
-**Example 86.35 (different bases).** Solve 3^(2x−1) = 7ˣ. Take ln: (2x − 1) ln 3 = x ln 7 → x(2 ln 3 − ln 7) = ln 3 → x = ln 3/(2 ln 3 − ln 7) ≈ **4.371**.
+**Example 86.34 (hidden quadratic).** Solve 4ˣ − 3·2ˣ − 4 = 0.
 
-**Example 86.36 (quotient of logs).** Solve log(x + 1) − log(x − 1) = 1 (base 10). Then (x + 1)/(x − 1) = 10 → x + 1 = 10x − 10 → x = 11/9. Both x + 1 and x − 1 are positive, so **x = 11/9**.
+- Let u = 2ˣ > 0: u² − 3u − 4 = 0 → (u − 4)(u + 1) = 0.
+- u = −1 is impossible, so 2ˣ = 4 and **x = 2**.
+
+**Example 86.35 (different bases).** Solve 3^(2x−1) = 7ˣ.
+
+- Take ln: (2x − 1) ln 3 = x ln 7 → x(2 ln 3 − ln 7) = ln 3 → x = ln 3/(2 ln 3 − ln 7) ≈ **4.371**.
+
+**Example 86.36 (quotient of logs).** Solve log(x + 1) − log(x − 1) = 1 (base 10).
+
+- Clear the logs: (x + 1)/(x − 1) = 10 → x + 1 = 10x − 10 → x = 11/9.
+- Check: both x + 1 and x − 1 are positive, so **x = 11/9**.
 
 **Example 86.37 (growth).** $1,500 at 4% compounded yearly: A = 1500(1.04)ᵗ. Doubling: 1.04ᵗ = 2 → t = ln 2/ln 1.04 ≈ 17.67 years.
 
-**Example 86.38 (continuous growth).** $2,000 at 5% compounded continuously, A = 2000e^(0.05t). It triples when e^(0.05t) = 3, so t = ln 3/0.05 ≈ **21.97 years**.
+**Example 86.38 (continuous growth).** $2,000 at 5% compounded continuously, A = 2000e^(0.05t).
 
-**Example 86.39 (half-life).** Carbon-14 has half-life 5730 years: N = N₀(½)^(t/5730). A bone retains 30% of its C-14. Then (½)^(t/5730) = 0.3 → t = 5730·ln 0.3/ln 0.5 ≈ **9,953 years**.
+- Solve for tripling: e^(0.05t) = 3, so t = ln 3/0.05 ≈ **21.97 years**.
+
+**Example 86.39 (half-life).** Carbon-14 has half-life 5730 years: N = N₀(½)^(t/5730). A bone retains 30% of its C-14.
+
+- Solve: (½)^(t/5730) = 0.3 → t = 5730·ln 0.3/ln 0.5 ≈ **9,953 years**.
 
 **Example 86.40 (decibels).** Sound level L = 10 log(I/I₀) dB. Doubling the intensity adds 10 log 2 ≈ **3.01 dB**.
 

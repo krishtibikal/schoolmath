@@ -45,7 +45,10 @@ P(event) = (measure of the favorable region) ÷ (measure of the whole region)
 ### By length
 ![Length](assets/ch067-length.svg)
 
-**Example 67.2.** A number x is chosen at random in [0, 10]. P(4 ≤ x ≤ 7) = 3/10 = 0.3. Single points have length 0, so P(x = 5) = 0.
+**Example 67.2.** A number x is chosen at random in [0, 10].
+
+- P(4 ≤ x ≤ 7) = 3/10 = 0.3.
+- Single points have length 0, so P(x = 5) = 0.
 
 ### By area
 ![Dartboard](assets/ch067-dartboard.svg)
@@ -59,14 +62,20 @@ The probabilities sum to 1 ✓.
 ### By angle
 ![Spinner](assets/ch067-spinner.svg)
 
-**Example 67.4.** A spinner has sectors A (120°), B (90°), C (120°), D (30°). Probability is the fraction of 360°: P(A) = 1/3, P(B) = 1/4, P(C) = 1/3, P(D) = 1/12. Sum: 4/12 + 3/12 + 4/12 + 1/12 = 1 ✓.
+**Example 67.4.** A spinner has sectors A (120°), B (90°), C (120°), D (30°).
+
+- Probability is the fraction of 360°: P(A) = 1/3, P(B) = 1/4, P(C) = 1/3, P(D) = 1/12.
+- Sum: 4/12 + 3/12 + 4/12 + 1/12 = 1 ✓.
 
 ### Shapes inside shapes
 ![Circle in square](assets/ch067-circle-in-square.svg)
 
 **Example 67.5.** A point is picked at random in a square of side 2. It lies inside the inscribed circle (r = 1) with probability π·1²/2² = π/4 ≈ 0.785.
 
-**Example 67.6 (coin on tiles).** A coin of radius 1 is tossed onto a floor of square tiles with side 6. The coin lies entirely inside one tile when its center is at least 1 from every edge, i.e. in a 4 × 4 square. P = 16/36 = **4/9**.
+**Example 67.6 (coin on tiles).** A coin of radius 1 is tossed onto a floor of square tiles with side 6.
+
+- The coin lies entirely inside one tile when its center is at least 1 from every edge, i.e. in a 4 × 4 square.
+- P = 16/36 = **4/9**.
 
 ---
 
@@ -173,16 +182,30 @@ A standard deck has 52 cards in 4 suits (♠ ♣ black, ♥ ♦ red), 13 ranks p
 
 ### Bags, spinners and number draws
 
-**Example 67.15.** A bag contains 5 red, 8 white and 4 green balls (17 in all). P(red) = 5/17. P(not red) = 1 − 5/17 = **12/17**. P(white or green) = 12/17 as well (they are the same event). P(yellow) = **0**.
+**Example 67.15.** A bag contains 5 red, 8 white and 4 green balls (17 in all).
+
+- P(red) = 5/17.
+- P(not red) = 1 − 5/17 = **12/17**.
+- P(white or green) = 12/17 as well (they are the same event).
+- P(yellow) = **0**.
 
 **Example 67.16 (finding an unknown).** A jar has 12 balls, of which x are red. If 6 more red balls are put in, the probability of drawing red becomes double what it was. Find x.
 Before: x/12. After: (x + 6)/18 = 2 · x/12 ⇒ 12(x + 6) = 36x ⇒ x + 6 = 3x ⇒ **x = 3**. (Check: 3/12 = 1/4 and 9/18 = 1/2 = 2 · 1/4.)
 
-**Example 67.17 (spinner).** A spinner is marked 1 to 8. P(prime) = {2, 3, 5, 7} ⇒ 4/8 = **1/2**. P(multiple of 3) = {3, 6} ⇒ **1/4**.
+**Example 67.17 (spinner).** A spinner is marked 1 to 8.
 
-**Example 67.18 (two-digit numbers).** There are 90 two-digit numbers (10–99). Multiples of 7: 14, 21, …, 98 give 13 ⇒ **13/90**. Perfect squares: 16, 25, 36, 49, 64, 81 give 6 ⇒ **1/15**. Multiples of 5: 18 ⇒ **1/5**.
+- P(prime) = {2, 3, 5, 7} ⇒ 4/8 = **1/2**.
+- P(multiple of 3) = {3, 6} ⇒ **1/4**.
 
-**Example 67.19 (quality control).** Of 144 ball pens, 20 are defective. A pen is chosen at random. P(good) = (144 − 20)/144 = 124/144 = **31/36**.
+**Example 67.18 (two-digit numbers).** There are 90 two-digit numbers (10–99).
+
+- Multiples of 7: 14, 21, …, 98 give 13 ⇒ **13/90**.
+- Perfect squares: 16, 25, 36, 49, 64, 81 give 6 ⇒ **1/15**.
+- Multiples of 5: 18 ⇒ **1/5**.
+
+**Example 67.19 (quality control).** Of 144 ball pens, 20 are defective. A pen is chosen at random.
+
+- Probability of a good pen: P(good) = (144 − 20)/144 = 124/144 = **31/36**.
 
 **Example 67.20 (letters).** A letter is chosen at random from the word MATHEMATICS (11 letters). P(M) = 2/11, P(vowel) = {A, E, A, I} = **4/11**, P(T) = 2/11.
 

@@ -27,11 +27,18 @@ By the end of this chapter you will be able to:
 ### The Multiplication Principle
 If a task has stages with m₁, m₂, …, mₖ choices, the whole task can be done in **m₁ · m₂ ⋯ mₖ** ways.
 
-**Example 108.1.** 3 shirts, 2 pants and 2 pairs of shoes make 3 × 2 × 2 = **12 outfits**. A tree diagram lists them: each branch multiplies the count.
+**Example 108.1.** 3 shirts, 2 pants and 2 pairs of shoes. How many outfits?
+
+- Multiply the choices: 3 × 2 × 2 = **12 outfits**
+- A tree diagram lists them: each branch multiplies the count
 
 ![Counting tree](assets/ch108-counting-tree.svg)
 
-**Example 108.2.** A plate has 3 different letters followed by 3 digits (digits may repeat). Letters: 26 · 25 · 24 = 15,600; digits: 10³ = 1,000. Total = **15,600,000**.
+**Example 108.2.** A plate has 3 different letters followed by 3 digits (digits may repeat).
+
+- Letters: 26 · 25 · 24 = 15,600
+- Digits: 10³ = 1,000
+- Total = **15,600,000**
 
 ### Factorials, permutations, combinations
 n! = n(n − 1)⋯2·1, with 0! = 1. There are n! ways to arrange n distinct objects in a row.
@@ -41,38 +48,73 @@ n! = n(n − 1)⋯2·1, with 0! = 1. There are n! ways to arrange n distinct obj
 
 **Why C(n, r) divides by r!:** each group of r objects can be ordered r! ways, and all of those orderings were counted in P(n, r).
 
-**Example 108.3.** Choose 3 of 10 students: for president, VP and secretary P(10, 3) = 10·9·8 = **720**. For a 3-person committee C(10, 3) = 720/6 = **120**.
+**Example 108.3.** Choose 3 of 10 students.
+
+- President, VP and secretary: P(10, 3) = 10·9·8 = **720**
+- 3-person committee: C(10, 3) = 720/6 = **120**
 
 **Example 108.4.** A poker hand: C(52, 5) = **2,598,960**.
 
-**Example 108.5 (mixed).** A committee of 4 is formed from 5 men and 6 women with exactly 2 women: C(5, 2)·C(6, 2) = 10 · 15 = **150**.
+**Example 108.5 (mixed).** A committee of 4 is formed from 5 men and 6 women with exactly 2 women.
+
+- Choose the men and women: C(5, 2)·C(6, 2)
+- Evaluate: 10 · 15 = **150**
 
 ### Circular Permutations
 Arrangements around a circle are the same if one is a rotation of the other. Fix one object to kill the rotations, then arrange the rest in a line: **n distinct objects can be arranged around a circle in (n − 1)! ways.**
 
 ![Circular arrangements](assets/ch108-circular.svg)
 
-**Example 108.5b.** 6 people around a round table: 5! = **120**. If two particular people must sit together: treat them as one block (5 units around the circle, 4! ways) and order the pair in 2 ways: 2·4! = **48**. 4 men and 4 women alternately around a table: fix a man, arrange the other 3 men (3! ways), place the women in the 4 gaps (4! ways): **144**. A necklace of 6 distinct beads can also be turned over, so the count halves: 5!/2 = **60**.
+**Example 108.5b.** Circular arrangements.
+
+- 6 people around a round table: 5! = **120**
+- If two particular people must sit together, treat them as one block (5 units around the circle, 4! ways)
+- Order the pair in 2 ways: 2·4! = **48**
+- 4 men and 4 women alternately around a table: fix a man, arrange the other 3 men (3! ways), place the women in the 4 gaps (4! ways): **144**
+- A necklace of 6 distinct beads can also be turned over, so the count halves: 5!/2 = **60**
 
 ### Restricted Arrangements
 Strategy: glue together what must be adjacent, count the gluing, then count the internal orders; for "never together," subtract from the total.
 
-**Example 108.5c (together).** Arrangements of TRIANGLE (8 distinct letters) with the 3 vowels I, A, E together: treat the vowels as one block (6 units: 6! ways) and order them inside (3! ways): 6!·3! = **4,320**. For EQUATION (all 5 vowels together): 4!·5! = **2,880** of the 8! = 40,320 arrangements.
+**Example 108.5c (together).** Arrangements of TRIANGLE (8 distinct letters) with the 3 vowels I, A, E together.
 
-**Example 108.5d (positions).** Even 4-digit numbers using distinct digits from {0, 1, 2, 3, 4, 5}: choose the last digit (0, 2, 4) first. Last digit 0: 5·4·3 = 60. Last digit 2 or 4: 4·4·3 = 48 each (first digit not 0 and not the last). Total 60 + 96 = **156**.
+- Treat the vowels as one block (6 units: 6! ways)
+- Order them inside (3! ways)
+- Multiply: 6!·3! = **4,320**
+- For EQUATION (all 5 vowels together): 4!·5! = **2,880** of the 8! = 40,320 arrangements
 
-**Example 108.5e (committees).** From 6 men and 5 women choose 3 men and 2 women: C(6,3)·C(5,2) = 20·10 = **200**. A committee of 4 from 7 men and 6 women with at least one woman: C(13,4) − C(7,4) = 715 − 35 = **680**. At least 3 boys when choosing 5 from 6 boys and 4 girls: C(6,3)C(4,2) + C(6,4)C(4,1) + C(6,5) = 120 + 60 + 6 = **186**.
+**Example 108.5d (positions).** Even 4-digit numbers using distinct digits from {0, 1, 2, 3, 4, 5}.
 
-**Example 108.5f (geometry).** Diagonals of a decagon: C(10, 2) − 10 = **35**. Triangles from 8 points of which exactly 3 are collinear: C(8,3) − C(3,3) = **55**.
+- Choose the last digit (0, 2, 4) first
+- Last digit 0: 5·4·3 = 60
+- Last digit 2 or 4: 4·4·3 = 48 each (first digit not 0 and not the last)
+- Total 60 + 96 = **156**
+
+**Example 108.5e (committees).** Three committee problems.
+
+- From 6 men and 5 women choose 3 men and 2 women: C(6,3)·C(5,2) = 20·10 = **200**
+- A committee of 4 from 7 men and 6 women with at least one woman: C(13,4) − C(7,4) = 715 − 35 = **680**
+- At least 3 boys when choosing 5 from 6 boys and 4 girls: C(6,3)C(4,2) + C(6,4)C(4,1) + C(6,5) = 120 + 60 + 6 = **186**
+
+**Example 108.5f (geometry).** Counting diagonals and triangles.
+
+- Diagonals of a decagon: C(10, 2) − 10 = **35**
+- Triangles from 8 points of which exactly 3 are collinear: C(8,3) − C(3,3) = **55**
 
 **Identities.** C(n, r) = C(n, n − r); C(n, r) + C(n, r − 1) = C(n + 1, r); P(n, r) = C(n, r)·r!.
 
 ### Arrangements with repeated items
 The number of distinct arrangements of n objects with n₁, n₂, … identical copies is n!/(n₁! n₂! ⋯).
 
-**Example 108.6b.** MATHEMATICS has 11 letters with M, A, T each twice: 11!/(2!·2!·2!) = **4,989,600**.
+**Example 108.6b.** MATHEMATICS has 11 letters with M, A, T each twice.
 
-**Example 108.6.** MISSISSIPPI has 11 letters: M×1, I×4, S×4, P×2. Arrangements = 11!/(1!·4!·4!·2!) = **34,650**.
+- Divide out repeats: 11!/(2!·2!·2!)
+- **= 4,989,600**
+
+**Example 108.6.** MISSISSIPPI has 11 letters: M×1, I×4, S×4, P×2.
+
+- Divide out repeats: 11!/(1!·4!·4!·2!)
+- **= 34,650**
 
 ### Pascal's triangle and the Binomial Theorem
 The entries C(n, k) form Pascal's triangle, and C(n, k) = C(n − 1, k − 1) + C(n − 1, k).
@@ -87,17 +129,32 @@ The entries C(n, k) form Pascal's triangle, and C(n, k) = C(n − 1, k − 1) + 
 
 ![Binomial coefficients, n = 10](assets/ch108-binomial-coeffs.svg)
 
-**Example 108.6c (specific term).** In (x² + 1/x)⁹, T_(r+1) = C(9, r)(x²)⁹⁻ʳ(1/x)ʳ = C(9, r)x^(18−3r). The term free of x has 18 − 3r = 0, r = 6: **C(9,6) = 84**. The coefficient of x⁶: 18 − 3r = 6, r = 4: **126**.
+**Example 108.6c (specific term).** In (x² + 1/x)⁹:
 
-**Example 108.6d (middle terms).** In (2x + 3)⁷ (n odd, two middle terms): T₄ = C(7,3)(2x)⁴(3)³ = **15,120x⁴** and T₅ = C(7,4)(2x)³(3)⁴ = **22,680x³**.
+- General term: T_(r+1) = C(9, r)(x²)⁹⁻ʳ(1/x)ʳ = C(9, r)x^(18−3r)
+- The term free of x has 18 − 3r = 0, r = 6: **C(9,6) = 84**
+- The coefficient of x⁶: 18 − 3r = 6, r = 4: **126**
+
+**Example 108.6d (middle terms).** In (2x + 3)⁷ (n odd, two middle terms):
+
+- T₄ = C(7,3)(2x)⁴(3)³ = **15,120x⁴**
+- T₅ = C(7,4)(2x)³(3)⁴ = **22,680x³**
 
 **Example 108.6e (expansion).** (2x − 1/x)⁶ = 64x⁶ − 192x⁴ + 240x² − 160 + 60/x² − 12/x⁴ + 1/x⁶.
 
-**Example 108.6f (approximation and divisibility).** 99⁴ = (100 − 1)⁴ = 10⁸ − 4·10⁶ + 6·10⁴ − 4·10² + 1 = **96,059,601**. (1.01)⁵ ≈ 1 + 0.05 + 0.001 + 0.00001 = 1.05101. Also 9ⁿ⁺¹ − 8n − 9 is divisible by 64: write 9ⁿ⁺¹ = (1 + 8)ⁿ⁺¹ = 1 + 8(n + 1) + 64(…).
+**Example 108.6f (approximation and divisibility).**
+
+- Expand: 99⁴ = (100 − 1)⁴ = 10⁸ − 4·10⁶ + 6·10⁴ − 4·10² + 1 = **96,059,601**
+- Approximate: (1.01)⁵ ≈ 1 + 0.05 + 0.001 + 0.00001 = 1.05101
+- Also 9ⁿ⁺¹ − 8n − 9 is divisible by 64: write 9ⁿ⁺¹ = (1 + 8)ⁿ⁺¹ = 1 + 8(n + 1) + 64(…)
 
 **Sum of even-indexed coefficients** of (1 + x)¹⁰ is 2⁹ = 512 (use x = 1 and x = −1).
 
-**Example 108.7.** (x + 2)⁴ = x⁴ + 4(2)x³ + 6(4)x² + 4(8)x + 16 = **x⁴ + 8x³ + 24x² + 32x + 16**.
+**Example 108.7.** Expand (x + 2)⁴.
+
+- Binomial terms: x⁴ + 4(2)x³ + 6(4)x² + 4(8)x + 16
+- **= x⁴ + 8x³ + 24x² + 32x + 16**
+
 Setting x = y = 1 shows that each row sums to 2ⁿ (the number of subsets of an n-set).
 
 ### Inclusion–Exclusion and Pigeonhole
@@ -105,7 +162,11 @@ Setting x = y = 1 shows that each row sums to 2ⁿ (the number of subsets of an 
 
 ![Inclusion–exclusion](assets/ch108-inclusion.svg)
 
-**Example 108.8.** How many integers from 1 to 200 are divisible by 3 or 5? ⌊200/3⌋ = 66, ⌊200/5⌋ = 40, ⌊200/15⌋ = 13. Total = 66 + 40 − 13 = **93**. So 200 − 93 = 107 are divisible by neither.
+**Example 108.8.** How many integers from 1 to 200 are divisible by 3 or 5?
+
+- Count multiples: ⌊200/3⌋ = 66, ⌊200/5⌋ = 40, ⌊200/15⌋ = 13
+- Inclusion–exclusion: Total = 66 + 40 − 13 = **93**
+- So 200 − 93 = 107 are divisible by neither
 
 **Pigeonhole Principle:** if more than k·m objects are placed into m boxes, some box has more than k objects. In particular, n + 1 objects in n boxes force a box with two.
 
@@ -121,21 +182,36 @@ Then P(n) holds for all n ≥ n₀, like dominoes: the first falls, and each fal
 
 ![Induction as dominoes](assets/ch108-induction.svg)
 
-**Example 108.7b.** Prove 1 + 2 + … + n = n(n + 1)/2. Base: n = 1 gives 1 = 1. Step: if the sum to k is k(k + 1)/2, then the sum to k + 1 is k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, which is the formula for k + 1. ∎
+**Example 108.7b.** Prove 1 + 2 + … + n = n(n + 1)/2.
 
-**Example 108.7c (divisibility).** Prove 6 | 7ⁿ − 1. Base: 7 − 1 = 6. Step: if 7ᵏ − 1 = 6m then 7ᵏ⁺¹ − 1 = 7(6m + 1) − 1 = 42m + 6 = 6(7m + 1). ∎
+- Base: n = 1 gives 1 = 1
+- Step: if the sum to k is k(k + 1)/2, then the sum to k + 1 is k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2
+- This is the formula for k + 1. ∎
 
-**Example 108.7d (inequality).** Prove n! > 2ⁿ for n ≥ 4. Base: 24 > 16. Step: (k + 1)! = (k + 1)k! > (k + 1)2ᵏ > 2·2ᵏ since k + 1 ≥ 5 > 2. ∎ (The claim fails for n = 1, 2, 3, which is why the base case is n = 4.)
+**Example 108.7c (divisibility).** Prove 6 | 7ⁿ − 1.
 
-**Example 108.7e.** Σ 1/(k(k + 1)) = n/(n + 1): base 1/2 = 1/2; step: k/(k + 1) + 1/((k + 1)(k + 2)) = (k² + 2k + 1)/((k + 1)(k + 2)) = (k + 1)/(k + 2). ∎ Also 1³ + … + n³ = (n(n + 1)/2)² and 1² + … + n² = n(n + 1)(2n + 1)/6.
+- Base: 7 − 1 = 6
+- Step: if 7ᵏ − 1 = 6m then 7ᵏ⁺¹ − 1 = 7(6m + 1) − 1 = 42m + 6 = 6(7m + 1). ∎
+
+**Example 108.7d (inequality).** Prove n! > 2ⁿ for n ≥ 4.
+
+- Base: 24 > 16
+- Step: (k + 1)! = (k + 1)k! > (k + 1)2ᵏ > 2·2ᵏ since k + 1 ≥ 5 > 2. ∎
+- (The claim fails for n = 1, 2, 3, which is why the base case is n = 4.)
+
+**Example 108.7e.** Prove Σ 1/(k(k + 1)) = n/(n + 1).
+
+- Base: 1/2 = 1/2
+- Step: k/(k + 1) + 1/((k + 1)(k + 2)) = (k² + 2k + 1)/((k + 1)(k + 2)) = (k + 1)/(k + 2). ∎
+- Also 1³ + … + n³ = (n(n + 1)/2)² and 1² + … + n² = n(n + 1)(2n + 1)/6
 
 ---
 
 ## 108.1c Relations and Equivalence Classes
 A **relation** R from A to B is a subset of A × B. If A has 3 elements, there are 2⁹ = 512 relations on A. A relation R on A is
-- **reflexive** if (a, a) ∈ R for all a (there are 2⁶ = 64 reflexive relations on a 3-set),
-- **symmetric** if (a, b) ∈ R ⇒ (b, a) ∈ R (also 2⁶ = 64),
-- **transitive** if (a, b), (b, c) ∈ R ⇒ (a, c) ∈ R.
+- **Reflexive** if (a, a) ∈ R for all a (there are 2⁶ = 64 reflexive relations on a 3-set).
+- **Symmetric** if (a, b) ∈ R ⇒ (b, a) ∈ R (also 2⁶ = 64).
+- **Transitive** if (a, b), (b, c) ∈ R ⇒ (a, c) ∈ R.
 An **equivalence relation** is all three. It splits A into disjoint **equivalence classes** that cover A.
 
 ![Equivalence classes mod 3](assets/ch108-equiv-classes.svg)
@@ -165,14 +241,20 @@ An **Euler circuit** uses every edge exactly once and returns to the start. A co
 
 ![Königsberg bridges graph](assets/ch108-konigsberg.svg)
 
-**Example 108.12.** K₅ (every pair of 5 vertices joined) has 5·4/2 = 10 edges, every vertex of degree 4, so it has an Euler circuit. In general Kₙ has C(n, 2) edges.
+**Example 108.12.** K₅ (every pair of 5 vertices joined):
+
+- Edges: 5·4/2 = 10
+- Every vertex has degree 4, so it has an Euler circuit
+- In general Kₙ has C(n, 2) edges
 
 ### Trees
 A **tree** is a connected graph with no circuits. A tree with n vertices has exactly **n − 1 edges**. A **spanning tree** of a connected graph uses all vertices and enough edges to stay connected without a circuit.
 
 ![A graph and a spanning tree](assets/ch108-graph-tree.svg)
 
-**Example 108.13.** The graph above has 5 vertices and 8 edges. A spanning tree keeps 4 edges, so 4 edges must be removed.
+**Example 108.13.** The graph above has 5 vertices and 8 edges. How many edges must be removed to leave a spanning tree?
+
+- Count: a spanning tree keeps 4 edges, so 4 edges must be removed
 
 ### Planar graphs
 A graph drawn in the plane with no crossing edges is **planar**. Euler's formula: **V − E + F = 2** (F counts the outer face too). For a cube, V = 8, E = 12, F = 6: 8 − 12 + 6 = 2 ✓.
@@ -198,9 +280,18 @@ Working backwards gives a **Bézout identity**: 18 = 54 − 36 = 54 − (198 −
 
 For positive integers, **HCF(a, b) × LCM(a, b) = a × b.**
 
-**Example 108.14b.** HCF(306, 657) = 9, so LCM = 306·657/9 = **22,338**. If HCF = 9, LCM = 360 and one number is 72, the other is 9·360/72 = **45**. (For three numbers this product rule does *not* hold: LCM(12, 15, 21) = 420 and HCF = 3.)
+**Example 108.14b.** HCF(306, 657) = 9. Find the LCM.
 
-**Example 108.14c (terminating decimals).** p/q in lowest terms has a terminating decimal expansion iff q = 2ᵐ5ⁿ. So 13/3125 = 0.00416 (3125 = 5⁵) and 17/8 = 2.125 terminate; 29/343 (7³) and 77/210 = 11/30 do not.
+- LCM = 306·657/9 = **22,338**
+- If HCF = 9, LCM = 360 and one number is 72, the other is 9·360/72 = **45**
+- (For three numbers this product rule does *not* hold: LCM(12, 15, 21) = 420 and HCF = 3.)
+
+**Example 108.14c (terminating decimals).** p/q in lowest terms has a terminating decimal expansion iff q = 2ᵐ5ⁿ.
+
+- 13/3125 = 0.00416 terminates (3125 = 5⁵)
+- 17/8 = 2.125 terminates
+- 29/343 (7³) does not terminate
+- 77/210 = 11/30 does not terminate
 
 ### Irrationality of √2
 Suppose √2 = a/b in lowest terms (gcd(a, b) = 1). Then a² = 2b², so a² is even, hence a is even, a = 2c. Then 4c² = 2b², b² = 2c², so b is even too. Both even contradicts lowest terms. Hence **√2 is irrational.** The same proof shows √p is irrational for every prime p, and that 3 + 2√5 is irrational (if it equaled a rational r, then √5 = (r − 3)/2 would be rational).
@@ -211,12 +302,20 @@ if a ≡ b and c ≡ d (mod m), then a + c ≡ b + d, ac ≡ bd.
 
 ![Clock arithmetic](assets/ch108-modular.svg)
 
-**Example 108.15.** Find 2¹⁰⁰ mod 7. Since 2³ = 8 ≡ 1, and 100 = 3·33 + 1, 2¹⁰⁰ = (2³)³³ · 2 ≡ 1³³ · 2 ≡ **2**.
+**Example 108.15.** Find 2¹⁰⁰ mod 7.
+
+- Since 2³ = 8 ≡ 1, and 100 = 3·33 + 1
+- Rewrite: 2¹⁰⁰ = (2³)³³ · 2
+- Reduce: ≡ 1³³ · 2 ≡ **2**
 
 **Modular inverse.** a has an inverse mod m exactly when gcd(a, m) = 1. **Example 108.16.** Solve 5x ≡ 3 (mod 17). Since 5 · 7 = 35 ≡ 1, the inverse of 5 is 7, so x ≡ 7 · 3 = 21 ≡ **4**. Check: 5 · 4 = 20 ≡ 3 ✓.
 
 **Fermat's Little Theorem.** If p is prime and p ∤ a, then aᵖ⁻¹ ≡ 1 (mod p).
-**Example 108.17.** 7¹⁰⁰ mod 13: 7¹² ≡ 1, and 100 = 12·8 + 4, so 7¹⁰⁰ ≡ 7⁴ = 2401 = 13·184 + 9 → **9**.
+**Example 108.17.** Find 7¹⁰⁰ mod 13.
+
+- 7¹² ≡ 1, and 100 = 12·8 + 4
+- Reduce: 7¹⁰⁰ ≡ 7⁴ = 2401 = 13·184 + 9
+- **→ 9**
 
 ### A toy RSA example
 Public-key encryption uses the difficulty of factoring. Choose primes p = 5, q = 11, so n = 55 and φ = (p − 1)(q − 1) = 40. Pick e = 3 (gcd(3, 40) = 1); then d = 27, because 3 · 27 = 81 ≡ 1 (mod 40).
@@ -307,8 +406,12 @@ Real RSA uses primes with hundreds of digits, so factoring n to find d is infeas
 3. 6!/(3!·2!) = 720/12 = **60**.
 4. **x⁴ + 8x³ + 24x² + 32x + 16**.
 5. Sum = 14 → **7 edges**.
-6. 462 = 1·330 + 132; 330 = 2·132 + 66; 132 = 2·66 → gcd = **66**; lcm = 462·330/66 = **2,310**.
-7. 2¹⁰⁰ ≡ **2**; 3⁴⁵: 3⁶ ≡ 1 and 45 = 6·7 + 3, so 3⁴⁵ ≡ 27 ≡ **6**.
+6. Euclidean algorithm:
+   - 462 = 1·330 + 132; 330 = 2·132 + 66; 132 = 2·66 → gcd = **66**
+   - lcm = 462·330/66 = **2,310**
+7. Powers mod n:
+   - 2¹⁰⁰ ≡ **2**
+   - 3⁴⁵: 3⁶ ≡ 1 and 45 = 6·7 + 3, so 3⁴⁵ ≡ 27 ≡ **6**
 8. **x ≡ 4 (mod 17)**.
 9. C(5,2)·C(6,2) = **150**.
 10. 26·25·24·1000 = **15,600,000**.
@@ -325,7 +428,10 @@ Real RSA uses primes with hundreds of digits, so factoring n to find d is infeas
 21. 6!·3! = **4,320**.
 22. Treat the pair as one block: 6!·2 = **1,440**.
 23. 3!·4! = **144**.
-24. Last digit 0: 5·4·3 = 60; last digit 2 or 4: 4·4·3 each → **156**.
+24. Even numbers by last digit:
+   - Last digit 0: 5·4·3 = 60
+   - Last digit 2 or 4: 4·4·3 each
+   - Total **156**
 25. r = 6 gives C(9,6) = **84**; r = 4 gives coefficient **126**.
 26. T₄ = **15,120x⁴**; T₅ = **22,680x³**.
 27. (100 − 1)⁴ = **96,059,601**.
@@ -335,7 +441,10 @@ Real RSA uses primes with hundreds of digits, so factoring n to find d is infeas
 31. Base 1/2; k/(k + 1) + 1/((k + 1)(k + 2)) = (k + 1)/(k + 2).
 32. Reflexive (a − a = 0), symmetric (3 | a − b ⇒ 3 | b − a), transitive (a − b and b − c divisible by 3 ⇒ a − c); classes {3, 6, 9}, {1, 4, 7, 10}, {2, 5, 8}.
 33. No: it is reflexive and transitive but not symmetric (2 | 4 but 4 ∤ 2).
-34. 12576 = 3·4052 + 420; 4052 = 9·420 + 272; 420 = 1·272 + 148; 272 = 1·148 + 124; 148 = 1·124 + 24; 124 = 5·24 + 4; 24 = 6·4 → gcd **4**.
+34. Euclidean algorithm:
+   - 12576 = 3·4052 + 420; 4052 = 9·420 + 272; 420 = 1·272 + 148
+   - 272 = 1·148 + 124; 148 = 1·124 + 24; 124 = 5·24 + 4; 24 = 6·4
+   - Result: gcd **4**
 35. LCM = 306·657/9 = **22,338**; other number = 9·360/72 = **45**.
 36. 13/3125 (5⁵) and 17/8 (2³) terminate; 29/343 (7³) and 77/210 = 11/30 (factor 3) do not.
 37. See the proof in 71.3 (a and b both even; and if 3 + 2√5 = r then √5 = (r − 3)/2 is rational, contradiction).

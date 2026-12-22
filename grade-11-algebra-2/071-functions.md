@@ -28,14 +28,20 @@ A **function** assigns to each input exactly one output. The set of allowed inpu
 
 ![Vertical line test](assets/ch071-vertical-line-test.svg)
 
-**Example 71.1 — Evaluating.** Let f(x) = 2x² − 3x + 1. Then f(4) = 2(16) − 12 + 1 = **21**, and f(−1) = 2 + 3 + 1 = **6**. Also f(a + 1) = 2(a+1)² − 3(a+1) + 1 = 2a² + 4a + 2 − 3a − 3 + 1 = **2a² + a**.
+**Example 71.1 — Evaluating.** Let f(x) = 2x² − 3x + 1.
+
+- Then f(4) = 2(16) − 12 + 1 = **21**, and f(−1) = 2 + 3 + 1 = **6**.
+- Also f(a + 1) = 2(a+1)² − 3(a+1) + 1 = 2a² + 4a + 2 − 3a − 3 + 1 = **2a² + a**.
 
 **Example 71.2 — Finding the domain.** Two restrictions cause trouble: *dividing by zero* and *even roots of negatives*.
 - g(x) = 1/(x − 5): x ≠ 5, domain all reals except 5.
 - h(x) = √(3x − 6): need 3x − 6 ≥ 0, so x ≥ 2, domain [2, ∞).
 - k(x) = √(9 − x²)/(x − 1): need −3 ≤ x ≤ 3 and x ≠ 1, domain [−3, 1) ∪ (1, 3].
 
-**Example 71.3 — Piecewise function.** f(x) = x + 2 if x < 1; x² if x ≥ 1. Then f(−4) = −2, f(1) = 1, f(3) = 9. Use the rule whose condition the input satisfies.
+**Example 71.3 — Piecewise function.** f(x) = x + 2 if x < 1; x² if x ≥ 1.
+
+- Then f(−4) = −2, f(1) = 1, f(3) = 9.
+- Use the rule whose condition the input satisfies.
 
 **Example 71.3b — Finding a range.** The range of f(x) = (x + 1)/(x − 3): set y = (x + 1)/(x − 3) and solve for x: x = (3y + 1)/(y − 1). A solution exists for every y ≠ 1, so the range is **all reals except 1**. (Compare the horizontal asymptote y = 1 in Chapter 73.)
 
@@ -136,7 +142,10 @@ Start with a parent y = f(x). Each change below moves every point of the graph.
 
 ![Reflection and stretch of y = x²](assets/ch071-reflect-stretch.svg)
 
-**Example 71.11.** Describe y = −2(x + 3)² + 5 from y = x². Order: shift left 3; stretch vertically by 2; reflect over the x-axis; shift up 5. Vertex **(−3, 5)**, opens down, maximum 5.
+**Example 71.11.** Describe y = −2(x + 3)² + 5 from y = x².
+
+- Order: shift left 3; stretch vertically by 2; reflect over the x-axis; shift up 5.
+- Vertex **(−3, 5)**, opens down, maximum 5.
 
 **Example 71.12.** Write y = |x| shifted right 4, reflected over the x-axis, and up 1: **y = −|x − 4| + 1**.
 
@@ -153,11 +162,21 @@ Functions can be added, subtracted, multiplied, divided: (f + g)(x) = f(x) + g(x
 
 **Domain of f ∘ g:** all x in the domain of g for which g(x) is in the domain of f.
 
-**Example 71.15.** Let f(x) = 2x + 3 and g(x) = x². Then (f ∘ g)(x) = 2x² + 3 and (g ∘ f)(x) = (2x + 3)². At x = 2: f(g(2)) = f(4) = 11, but g(f(2)) = g(7) = 49. **Order matters.**
+**Example 71.15.** Let f(x) = 2x + 3 and g(x) = x².
 
-**Example 71.16 — Modeling.** A store takes 20% off, then you pay 8% tax. With d(p) = 0.8p and t(p) = 1.08p, the cost is t(d(p)) = 0.864p. A $50 item costs $43.20.
+- Then (f ∘ g)(x) = 2x² + 3 and (g ∘ f)(x) = (2x + 3)².
+- At x = 2: f(g(2)) = f(4) = 11, but g(f(2)) = g(7) = 49.
+- **Order matters.**
 
-**Example 71.17 — Domain of a composition.** f(x) = √x, g(x) = x² − 9. f(g(x)) = √(x² − 9) needs x² ≥ 9: domain **(−∞, −3] ∪ [3, ∞)**. And g(f(x)) = x − 9 but only for x ≥ 0: domain **[0, ∞)**, even though the formula x − 9 alone looks defined everywhere.
+**Example 71.16 — Modeling.** A store takes 20% off, then you pay 8% tax.
+
+- With d(p) = 0.8p and t(p) = 1.08p, the cost is t(d(p)) = 0.864p.
+- A $50 item costs $43.20.
+
+**Example 71.17 — Domain of a composition.** f(x) = √x, g(x) = x² − 9.
+
+- f(g(x)) = √(x² − 9) needs x² ≥ 9: domain **(−∞, −3] ∪ [3, ∞)**.
+- And g(f(x)) = x − 9 but only for x ≥ 0: domain **[0, ∞)**, even though the formula x − 9 alone looks defined everywhere.
 
 **Example 71.18 — f ∘ g ≠ g ∘ f.** f(x) = x² + 1, g(x) = 2x − 3: (f ∘ g)(x) = (2x − 3)² + 1 = 4x² − 12x + 10, while (g ∘ f)(x) = 2(x² + 1) − 3 = 2x² − 1.
 
@@ -168,21 +187,33 @@ Composition **is associative**: (f ∘ g) ∘ h = f ∘ (g ∘ h), since both me
 ## 71.6 One-One, Onto, and Inverse Functions
 A function f is **one-one (injective)** if different inputs always give different outputs: f(a) = f(b) ⇒ a = b. Graphically: every **horizontal** line meets the graph at most once. It is **onto (surjective)** if its range is the whole codomain: every y in the codomain equals f(x) for some x.
 
-**Example 71.19.** f(x) = 3x + 2 is one-one: f(a) = f(b) → 3a + 2 = 3b + 2 → a = b. It is onto R: for any y, x = (y − 2)/3 gives f(x) = y. But g(x) = x² is **not** one-one on R, because g(2) = g(−2); and as a function R → R it is not onto, since no x gives −1.
+**Example 71.19.** f(x) = 3x + 2 is one-one: f(a) = f(b) → 3a + 2 = 3b + 2 → a = b.
+
+- It is onto R: for any y, x = (y − 2)/3 gives f(x) = y.
+- But g(x) = x² is **not** one-one on R, because g(2) = g(−2); and as a function R → R it is not onto, since no x gives −1.
 
 An **inverse** f⁻¹ undoes f: f⁻¹(f(x)) = x and f(f⁻¹(x)) = x. It exists (as a function) exactly when f is **one-one and onto** its codomain (one-one on its range, if we take the range as the codomain).
 
 **To find f⁻¹:** write y = f(x); swap x and y; solve for y.
 
-**Example 71.20.** f(x) = 2x − 1. Swap: x = 2y − 1, so y = (x + 1)/2. **f⁻¹(x) = (x + 1)/2.** Check: f(f⁻¹(x)) = 2·(x+1)/2 − 1 = x ✓.
+**Example 71.20.** f(x) = 2x − 1.
+
+- Swap: x = 2y − 1, so y = (x + 1)/2.
+- **f⁻¹(x) = (x + 1)/2.** Check: f(f⁻¹(x)) = 2·(x+1)/2 − 1 = x ✓.
 
 **Why it works:** Swapping x and y swaps the coordinates of every point, so the graphs are mirror images over the line y = x.
 
 ![Function and inverse](assets/ch071-inverse.svg)
 
-**Example 71.21 — Restricting the domain.** f(x) = (x − 2)² + 1 is not one-one, but on x ≥ 2 it is. Swap: x = (y − 2)² + 1 → y = 2 + √(x − 1). **f⁻¹(x) = 2 + √(x − 1), x ≥ 1.**
+**Example 71.21 — Restricting the domain.** f(x) = (x − 2)² + 1 is not one-one, but on x ≥ 2 it is.
 
-**Example 71.22 — Inverse as a model.** Taxi fare C = 2.5 + 1.8m. Solving for m gives m = (C − 2.5)/1.8, the miles you can ride for fare C. For C = 29.5, m = **15** miles.
+- Swap: x = (y − 2)² + 1 → y = 2 + √(x − 1).
+- **f⁻¹(x) = 2 + √(x − 1), x ≥ 1.**
+
+**Example 71.22 — Inverse as a model.** Taxi fare C = 2.5 + 1.8m.
+
+- Solving for m gives m = (C − 2.5)/1.8, the miles you can ride for fare C.
+- For C = 29.5, m = **15** miles.
 
 **Example 71.23 — Inverse of a composition.** (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹ ("socks and shoes": undo the last step first). With f(x) = x + 2 and g(x) = 3x: f ∘ g = 3x + 2 has inverse (x − 2)/3; and g⁻¹(f⁻¹(x)) = (x − 2)/3 ✓.
 

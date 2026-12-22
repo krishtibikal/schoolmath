@@ -178,7 +178,13 @@ If |A| = 0, A is **singular** and has no inverse. Thus **A is invertible ⇔ |A|
 4. For a 2×2 matrix, adj [a b; c d] = [d −b; −c a], so A⁻¹ = (1/(ad−bc))[d −b; −c a].
 
 **Example 92.14.** Find the inverse of A = [2 −1; 3 4].
-*Solution.* |A| = 11. adj A = [4 1; −3 2]. A⁻¹ = (1/11)[4 1; −3 2]. Check: row 1 of A, (2, −1), with the columns of adj A, (4, −3) and (1, 2), gives 8 + 3 = 11 and 2 − 2 = 0; row 2, (3, 4), gives 12 − 12 = 0 and 3 + 8 = 11. So A·adj A = 11I ✓.
+*Solution.*
+
+- |A| = 11.
+- adj A = [4 1; −3 2].
+- A⁻¹ = (1/11)[4 1; −3 2].
+- Check: row 1 of A, (2, −1), with the columns of adj A, (4, −3) and (1, 2), gives 8 + 3 = 11 and 2 − 2 = 0; row 2, (3, 4), gives 12 − 12 = 0 and 3 + 8 = 11.
+- So A·adj A = 11I ✓.
 
 **Example 92.15.** Find the inverse of A = [1 2 3; 0 1 4; 5 6 0].
 *Solution.* |A| = 1(0 − 24) − 2(0 − 20) + 3(0 − 5) = −24 + 40 − 15 = 1.
@@ -188,7 +194,12 @@ adj A = (cofactor matrix)ᵀ = [−24 18 5; 20 −15 −4; −5 4 1]. Since |A| 
 **A⁻¹ = [−24 18 5; 20 −15 −4; −5 4 1].**
 
 **Example 92.16.** A = [2 1 1; 1 3 2; 1 0 0]. Find A⁻¹.
-*Solution.* Expand along row 3: |A| = 1·|1 1; 3 2| = 2 − 3 = −1. Cofactors give adj A = [0 0 −1; 2 −1 −3; −3 1 5]. So A⁻¹ = −adj A = [0 0 1; −2 1 3; 3 −1 −5]. (Check the (1,3) entry: row 1 of A with column 3 of A⁻¹: 2·1 + 1·3 + 1·(−5) = 0, and the (1,1) entry: 0 − 2 + 3 = 1 ✓.)
+*Solution.*
+
+- Expand along row 3: |A| = 1·|1 1; 3 2| = 2 − 3 = −1.
+- Cofactors give adj A = [0 0 −1; 2 −1 −3; −3 1 5].
+- So A⁻¹ = −adj A = [0 0 1; −2 1 3; 3 −1 −5].
+- (Check the (1,3) entry: row 1 of A with column 3 of A⁻¹: 2·1 + 1·3 + 1·(−5) = 0, and the (1,1) entry: 0 − 2 + 3 = 1 ✓.)
 
 **Example 92.17 (|adj A|).** If A is 3×3 with |A| = 5, then |adj A| = 5² = **25**, |2A| = 2³·5 = **40**, |A⁻¹| = **1/5**, and |A³| = **125**.
 
@@ -236,7 +247,11 @@ where Dₓ is the determinant obtained from A by replacing the **x-column** by B
 **Example 92.22.** Solve 3x + y = 7, x + 2y = 4.
 *Solution.* D = 6 − 1 = 5, Dₓ = |7 1; 4 2| = 10, D_y = |3 7; 1 4| = 5. x = 2, y = 1.
 
-**Example 92.23.** Solve Example 92.20 by Cramer's rule: D = 7, Dₓ = |6 1 1; 3 −1 1; 2 2 −1| = 6(1 − 2) − 1(−3 − 2) + 1(6 + 2) = −6 + 5 + 8 = 7, so x = 1; D_y = |1 6 1; 2 3 1; 1 2 −1| = 14 and D_z = |1 1 6; 2 −1 3; 1 2 2| = 21, which give y = 2 and z = 3.
+**Example 92.23.** Solve Example 92.20 by Cramer's rule:
+
+- D = 7.
+- Dₓ = |6 1 1; 3 −1 1; 2 2 −1| = 6(1 − 2) − 1(−3 − 2) + 1(6 + 2) = −6 + 5 + 8 = 7, so x = 1.
+- D_y = |1 6 1; 2 3 1; 1 2 −1| = 14 and D_z = |1 1 6; 2 −1 3; 1 2 2| = 21, giving y = 2 and z = 3.
 
 ### The three cases for a 2×2 system
 ![Three cases for two lines](assets/ch092-lines.svg)

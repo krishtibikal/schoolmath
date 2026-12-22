@@ -46,7 +46,14 @@ If the limit exists (it does whenever f is continuous on R), f is *integrable* a
 
 **Example 112.1 (a Riemann sum).** Estimate ∬_R (x² + y²) dA, R = [0, 2] × [0, 2], with a 2 × 2 grid and midpoints as sample points. Compare with the exact value 32/3.
 
-*Solution.* Each square has side 1, so ΔA = 1. The midpoints are (0.5, 0.5), (0.5, 1.5), (1.5, 0.5), (1.5, 1.5). The function values are 0.5, 2.5, 2.5, 4.5, whose sum is 10. So the estimate is 10 × 1 = **10**. The exact value is ∫₀² ∫₀² (x² + y²) dx dy = 2 · (8/3) + 2 · (8/3) = 32/3 ≈ 10.67; the 2 × 2 midpoint estimate is about 6 % low (the surface is convex, so midpoint boxes undershoot).
+*Solution.*
+
+- Each square has side 1, so ΔA = 1
+- The midpoints are (0.5, 0.5), (0.5, 1.5), (1.5, 0.5), (1.5, 1.5)
+- The function values are 0.5, 2.5, 2.5, 4.5, whose sum is 10
+- Therefore: the estimate is 10 × 1 = **10**
+- The exact value is ∫₀² ∫₀² (x² + y²) dx dy = 2 · (8/3) + 2 · (8/3) = 32/3 ≈ 10.67
+- The 2 × 2 midpoint estimate is about 6 % low (the surface is convex, so midpoint boxes undershoot).
 
 ---
 
@@ -81,7 +88,11 @@ because h(y) is a constant while integrating in x, and then the x-integral is a 
 
 **Example 112.2.** Evaluate ∬_R x² y dA for R = [0, 3] × [1, 2].
 
-*Solution.* The integrand is a product: ∫₀³ x² dx = 9 and ∫₁² y dy = (4 − 1)/2 = 3/2. Hence the integral is 9 · 3/2 = **27/2**.
+*Solution.*
+
+- The integrand is a product: ∫₀³ x² dx = 9 and ∫₁² y dy = (4 − 1)/2 = 3/2
+- Therefore: the integral is 9 · 3/2 = **27/2**.
+
 *Check by iteration:* ∫₁² ∫₀³ x² y dx dy = ∫₁² 9y dy = 9 · 3/2 = 27/2. ✓
 
 **Example 112.3 (choose the easier order).** Evaluate ∬_R y sin(xy) dA, R = [1, 2] × [0, π].
@@ -118,7 +129,10 @@ Every vertical line x = const enters at the bottom curve g₁ and leaves at the 
 
 **Example 112.4.** Evaluate ∬_D xy dA where D is bounded by y = x and y = x².
 
-*Solution.* The curves meet where x = x², i.e. x = 0 and x = 1, and x² ≤ x on [0, 1]. As a Type I region: 0 ≤ x ≤ 1, x² ≤ y ≤ x.
+*Solution.*
+
+- The curves meet where x = x², i.e. x = 0 and x = 1, and x² ≤ x on [0, 1]
+- As a Type I region: 0 ≤ x ≤ 1, x² ≤ y ≤ x.
 
 ∫₀¹ ∫_{x²}^{x} xy dy dx = ∫₀¹ x · [y²/2]_{x²}^{x} dx = ∫₀¹ x (x² − x⁴)/2 dx = ½ ∫₀¹ (x³ − x⁵) dx = ½ (1/4 − 1/6) = **1/24**.
 
@@ -218,7 +232,10 @@ So x̄ = (4/3)/(4/3) = **1**, ȳ = (2/3)/(4/3) = **1/2**. The plate is heavier o
 
 **Example 112.11 (moment of inertia of a disk).** A uniform disk of radius a and mass M. Find I_z about its centre.
 
-*Solution.* ρ = M/(πa²). I_z = ∬ (x² + y²) ρ dA = ρ ∫₀^{2π} ∫₀^a r² · r dr dθ = ρ · 2π · a⁴/4 = (M/(πa²)) · (πa⁴/2) = **½ M a²**.
+*Solution.*
+
+- ρ = M/(πa²)
+- I_z = ∬ (x² + y²) ρ dA = ρ ∫₀^{2π} ∫₀^a r² · r dr dθ = ρ · 2π · a⁴/4 = (M/(πa²)) · (πa⁴/2) = **½ M a²**.
 
 **Example 112.12 (average value).** Find the average of f = x² + y² over the unit disk.
 
@@ -319,7 +336,11 @@ V = 2π ∫₀^{π/4} sin φ dφ · a³/3 = 2π (1 − √2/2) a³/3 = **(π a³
 
 **Example 112.19 (centroid of a hemisphere).** Solid upper hemisphere ρ ≤ a, z ≥ 0 (0 ≤ φ ≤ π/2). Find z̄.
 
-*Solution.* ∭ z dV = ∫₀^{2π} ∫₀^{π/2} ∫₀^a (ρ cos φ) ρ² sin φ dρ dφ dθ = 2π · (a⁴/4) · ½ = π a⁴/4. The volume is 2πa³/3. So z̄ = (π a⁴/4) / (2π a³/3) = **3a/8**.
+*Solution.*
+
+- ∭ z dV = ∫₀^{2π} ∫₀^{π/2} ∫₀^a (ρ cos φ) ρ² sin φ dρ dφ dθ = 2π · (a⁴/4) · ½ = π a⁴/4
+- The volume is 2πa³/3
+- Therefore: z̄ = (π a⁴/4) / (2π a³/3) = **3a/8**.
 
 **Which coordinates?** Rectangular for boxes/planes; cylindrical for an axis (x² + y² appears); spherical for spheres/cones centred at the origin (x² + y² + z² appears).
 
@@ -370,11 +391,19 @@ Expanding along the bottom row gives ρ² sin φ (sin²φ + cos²φ) = **ρ² si
 
 **Example 112.21 (ellipse).** Evaluate ∬_D x² dA over D: x²/4 + y²/9 ≤ 1.
 
-*Solution.* Let x = 2u, y = 3v; then D ↔ u² + v² ≤ 1 and |J| = 6. ∬_D x² dA = ∬_{u²+v²≤1} 4u² · 6 du dv = 24 ∫₀^{2π} ∫₀¹ r² cos²θ · r dr dθ = 24 · (1/4) · π = **6π**.
+*Solution.*
+
+- Let x = 2u, y = 3v, then D ↔ u² + v² ≤ 1 and |J| = 6
+- ∬_D x² dA = ∬_{u²+v²≤1} 4u² · 6 du dv = 24 ∫₀^{2π} ∫₀¹ r² cos²θ · r dr dθ = 24 · (1/4) · π = **6π**.
 
 **Example 112.22 (hyperbolic region).** Find the area of the region in the first quadrant bounded by xy = 1, xy = 2, y = x and y = 3x.
 
-*Solution.* Let u = xy, v = y/x, so 1 ≤ u ≤ 2, 1 ≤ v ≤ 3. It is easier to compute the *inverse* Jacobian: ∂(u, v)/∂(x, y) = | y x ; −y/x² 1/x | = y/x + y/x = 2v. Since ∂(x, y)/∂(u, v) = 1/(∂(u, v)/∂(x, y)) = 1/(2v),
+*Solution.*
+
+- Let u = xy, v = y/x, so 1 ≤ u ≤ 2, 1 ≤ v ≤ 3
+- It is easier to compute the *inverse* Jacobian: ∂(u, v)/∂(x, y) = | y x −y/x² 1/x | = y/x + y/x = 2v
+- Reciprocal: ∂(x, y)/∂(u, v) = 1/(∂(u, v)/∂(x, y)) = 1/(2v).
+
 Area = ∫₁² ∫₁³ 1/(2v) dv du = ½ ln 3 ≈ **0.549**.
 
 ---
@@ -448,7 +477,12 @@ Area = ∫₁² ∫₁³ 1/(2v) dv du = ½ ln 3 ≈ **0.549**.
 1. Split the sum: ∬ 3x² dA = (∫₀¹ 3x² dx)(∫₀² dy) = 1 · 2 = 2 and ∬ 2y dA = (∫₀¹ dx)(∫₀² 2y dy) = 4, total **6**.
 2. ∫₀¹ x e^(xy) dy = e^x − 1 (integrate in y), then ∫₀¹ (e^x − 1) dx = e − 2. **e − 2 ≈ 0.718**.
 3. (∫ sin x)(∫ cos y) = 1 · 1 = **1**.
-4. Midpoints (0.5, 0.5): 0.5 + 0.25 = 0.75; (0.5, 1.5): 0.5 + 2.25 = 2.75; (1.5, 0.5): 1.75; (1.5, 1.5): 3.75. Sum = 9, ΔA = 1, so estimate **9**. Exact: ∫₀² ∫₀² (x + y²) dx dy = ∫₀² (2 + 2y²) dy = 4 + 16/3 = **28/3 ≈ 9.33**.
+4. Midpoints (0.5, 0.5): 0.5 + 0.25 = 0.75
+   - (0.5, 1.5): 0.5 + 2.25 = 2.75
+   - (1.5, 0.5): 1.75
+   - (1.5, 1.5): 3.75
+   - Sum = 9, ΔA = 1, so estimate **9**
+   - Exact: ∫₀² ∫₀² (x + y²) dx dy = ∫₀² (2 + 2y²) dy = 4 + 16/3 = **28/3 ≈ 9.33**.
 5. ∫₀¹ [xy + y²/2]₀^x dx = ∫₀¹ (3/2) x² dx = **1/2**.
 6. ∫₀² x · (x⁴/2) dx = ∫₀² x⁵/2 dx = 64/12 = **16/3**.
 7. Region 0 ≤ y ≤ 1, 0 ≤ x ≤ 2y: ∫₀¹ 2y cos(y²) dy = [sin y²]₀¹ = **sin 1 ≈ 0.841**.
@@ -462,7 +496,11 @@ Area = ∫₁² ∫₁³ 1/(2v) dv du = ½ ln 3 ≈ **0.549**.
 13. Paraboloid meets plane at r = 2. V = ∫₀^{2π} ∫₀² (4 − r²) r dr dθ = **8π**.
 14. Triangle in xy: 2x + 3y ≤ 6. V = ∫₀³ ∫₀^{(6−2x)/3} (6 − 2x − 3y) dy dx = ∫₀³ (6 − 2x)²/6 dx = **6** (pyramid: ⅓ · 3 · 6 = 6 ✓).
 15. Outside the cylinder: 1 ≤ r ≤ 2 (sphere meets r = 2 at z = 0), z from −√(4 − r²) to √(4 − r²). V = 2π ∫₁² 2 √(4 − r²) r dr = 4π · ⅓ · 3^{3/2} = **4π√3 ≈ 21.77**.
-16. x̄ = 0 by symmetry. Area = πa²/2. ∬ y dA = ∫₀^π ∫₀^a r sin θ · r dr dθ = (a³/3)(2) = 2a³/3. ȳ = (2a³/3)/(πa²/2) = **4a/(3π)**. Centroid (0, 4a/(3π)).
+16. x̄ = 0 by symmetry
+   - Area = πa²/2
+   - ∬ y dA = ∫₀^π ∫₀^a r sin θ · r dr dθ = (a³/3)(2) = 2a³/3
+   - ȳ = (2a³/3)/(πa²/2) = **4a/(3π)**
+   - Centroid (0, 4a/(3π)).
 17. m = ∫₀^{2π} ∫₀¹ r · r dr dθ = **2π/3**.
 18. ∫₀^b ∫₀^a y² dx dy = a b³/3. **I_x = ab³/3**.
 19. ∬ xy dA = (∫₀² x dx)(∫₀³ y dy) = 2 · 9/2 = 9; area 6; average = **3/2**.
@@ -471,11 +509,20 @@ Area = ∫₁² ∫₁³ 1/(2v) dv du = ½ ln 3 ≈ **0.549**.
 22. ∫₀^{2π} ∫₀^π ∫₀^a ρ² · ρ² sin φ dρ dφ dθ = 2π · 2 · a⁵/5 = **4πa⁵/5**.
 
 **Level C**
-23. J = x_r y_θ − x_θ y_r = (cos θ)(r cos θ) − (−r sin θ)(sin θ) = r(cos² + sin²) = r > 0, so dA = r dr dθ. Polar-rectangle: ΔA = ½(r₂² − r₁²)Δθ = r̄ Δr Δθ; take the limit.
+23. J = x_r y_θ − x_θ y_r = (cos θ)(r cos θ) − (−r sin θ)(sin θ) = r(cos² + sin²) = r > 0, so dA = r dr dθ
+   - Polar-rectangle: ΔA = ½(r₂² − r₁²)Δθ = r̄ Δr Δθ
+   - Take the limit.
 24. By symmetry ∫₀^∞ = ½ ∫_{−∞}^∞ = √π/2 (also first-quadrant polar integral gives (π/2)(1/2) = π/4 = I₊²). For ∫ e^(−x²/2) dx put x = √2 t: dx = √2 dt, so the integral is √2 √π = **√(2π)**.
 25. Region 0 ≤ y ≤ 1, √y ≤ x ≤ 1 ⇔ 0 ≤ x ≤ 1, 0 ≤ y ≤ x². So ∫₀¹ x² √(x³ + 1) dx (u = x³ + 1) = (2/9)(2√2 − 1) ≈ **0.406**.
-26. u = y − x, v = y + x; x = (v − u)/2, y = (v + u)/2, |J| = ½. D: 0 ≤ v ≤ 1, −v ≤ u ≤ v. ∫₀¹ ∫_{−v}^{v} e^(u/v) · ½ du dv = ½ ∫₀¹ v (e − e⁻¹) dv = **(e − e⁻¹)/4 = sinh(1)/2 ≈ 0.588**.
+26. u = y − x, v = y + x
+   - x = (v − u)/2, y = (v + u)/2, |J| = ½
+   - D: 0 ≤ v ≤ 1, −v ≤ u ≤ v
+   - ∫₀¹ ∫_{−v}^{v} e^(u/v) · ½ du dv = ½ ∫₀¹ v (e − e⁻¹) dv = **(e − e⁻¹)/4 = sinh(1)/2 ≈ 0.588**.
 27. Put x = au, y = bv, z = cw: |J| = abc, region becomes the unit ball of volume 4π/3, so V = **(4/3)πabc**.
-28. By symmetry take the part with x, y, z ≥ 0 and multiply by 8. Over the quarter-disk in xy, 0 ≤ z ≤ √(1 − y²) (the tighter constraint). Volume = 8 ∫₀¹ ∫₀^{√(1−y²)} √(1 − y²) dx dy = 8 ∫₀¹ (1 − y²) dy = 8 · 2/3 = **16/3**.
+28. By symmetry take the part with x, y, z ≥ 0 and multiply by 8
+   - Over the quarter-disk in xy, 0 ≤ z ≤ √(1 − y²) (the tighter constraint)
+   - Volume = 8 ∫₀¹ ∫₀^{√(1−y²)} √(1 − y²) dx dy = 8 ∫₀¹ (1 − y²) dy = 8 · 2/3 = **16/3**.
 29. ρ_mass = 3M/(4πa³). I = ρ_mass ∭ (x² + y²) dV = ρ_mass ∭ ρ² sin²φ · ρ² sin φ dρ dφ dθ = ρ_mass · (a⁵/5) · 2π · (4/3) = (3M/(4πa³)) · 8πa⁵/15 = **2Ma²/5**.
-30. For a Type I region the *outer* variable ranges over a fixed interval, and the inner limits describe the slice for each fixed x, so they can depend only on x. Direct computation: ∫₀¹ (x² − y²)/(x² + y²)² dy = 1/(1 + x²) (since ∂/∂y [y/(x² + y²)] = (x² − y²)/(x² + y²)²), so the first iterated integral is ∫₀¹ dx/(1 + x²) = π/4; by antisymmetry the other is −π/4. Different values, because |f| is not integrable near the origin (∬ |f| dA = ∞) — Fubini's hypothesis fails.
+30. For a Type I region the *outer* variable ranges over a fixed interval, and the inner limits describe the slice for each fixed x, so they can depend only on x
+   - Direct computation: ∫₀¹ (x² − y²)/(x² + y²)² dy = 1/(1 + x²) (since ∂/∂y [y/(x² + y²)] = (x² − y²)/(x² + y²)²), so the first iterated integral is ∫₀¹ dx/(1 + x²) = π/4, by antisymmetry the other is −π/4
+   - Different values, because |f| is not integrable near the origin (∬ |f| dA = ∞) — Fubini's hypothesis fails.

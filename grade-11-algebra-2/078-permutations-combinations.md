@@ -26,7 +26,11 @@
 
 **Example 78.1.** An outfit uses 1 of 4 shirts, 1 of 3 pants and 1 of 2 pairs of shoes: 4 × 3 × 2 = **24** outfits.
 
-**Example 78.2.** How many 3-digit numbers are there? Hundreds digit: 9 choices (1–9); tens: 10; units: 10. Total 9·10·10 = **900**. With no repeated digit: 9 · 9 · 8 = **648**.
+**Example 78.2.** How many 3-digit numbers are there?
+
+- Hundreds digit: 9 choices (1–9); tens: 10; units: 10.
+- Total 9·10·10 = **900**.
+- With no repeated digit: 9 · 9 · 8 = **648**.
 
 **Example 78.3 (addition rule).** A menu offers 3 soups *or* 4 salads (not both). Choices: 3 + 4 = **7**.
 

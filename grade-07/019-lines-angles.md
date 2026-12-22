@@ -68,9 +68,12 @@ When two lines intersect, four angles are formed. The angles that are **not adja
 **Proof.** Lines AB and CD meet at O. Let the four angles be a, b, c, d in order around O, so a and c are opposite.
 - a + b = 180° (linear pair on line CD)
 - b + c = 180° (linear pair on line AB)
-- So a + b = b + c, hence **a = c**. In the same way **b = d**. ∎
+- Equate: a + b = b + c, hence **a = c**. In the same way **b = d**. ∎
 
-**Example 19.7.** One angle is 50°. Its vertically opposite angle is 50°; the two other angles (linear pairs) are each 180° − 50° = **130°**.
+**Example 19.7.** One angle is 50°.
+
+- Its vertically opposite angle is 50°
+- The two other angles (linear pairs) are each 180° − 50° = **130°**
 
 **Example 19.8.** (2x + 10)° and (3x − 20)° are vertically opposite. 2x + 10 = 3x − 20 → x = 30, so the angles are **70°** each.
 
@@ -119,9 +122,17 @@ Alternate **exterior** angles are equal too (∠1 = ∠8, ∠2 = ∠7): the proo
 
 **Summary when l ∥ m:** if one of the eight angles is θ, then four of them (its corresponding and vertically-opposite relatives) equal θ, and the other four equal 180° − θ.
 
-**Example 19.9.** l ∥ m and ∠1 = 115°. Then ∠4 = 115° (vertical), ∠5 = ∠8 = 115° (corresponding/vertical), and ∠2 = ∠3 = ∠6 = ∠7 = 180° − 115° = **65°**.
+**Example 19.9.** l ∥ m and ∠1 = 115°.
 
-**Example 19.10 (algebra, co-interior).** l ∥ m. ∠3 = (3x + 5)° and ∠5 = (2x + 25)°. Co-interior: 5x + 30 = 180, x = 30. Angles **95° and 85°**.
+- ∠4 = 115° (vertical)
+- ∠5 = ∠8 = 115° (corresponding/vertical)
+- ∠2 = ∠3 = ∠6 = ∠7 = 180° − 115° = **65°**
+
+**Example 19.10 (algebra, co-interior).** l ∥ m.
+
+- ∠3 = (3x + 5)° and ∠5 = (2x + 25)°
+- Co-interior: 5x + 30 = 180, x = 30
+- Angles **95° and 85°**
 
 **Example 19.11 (corresponding).** (5x − 10)° and (3x + 30)° are corresponding angles on parallel lines. 5x − 10 = 3x + 30 → x = 20, angle **90°**.
 
@@ -143,7 +154,10 @@ then the two lines are **parallel**.
 
 **Why the converse holds (outline).** If the lines were not parallel they would meet at some point, and the angles formed there would make a triangle with the given angles, contradicting the angle sum or the corresponding angle axiom. (Chapter 20 shows how triangles control this.)
 
-**Example 19.13.** Corresponding angles of 65° and 65°: **parallel**. Alternate interior angles of 70° and 75°: **not** parallel. Co-interior angles of 110° and 70°: sum 180°, **parallel**.
+**Example 19.13.** Corresponding angles of 65° and 65°: **parallel**.
+
+- Alternate interior angles of 70° and 75°: **not** parallel
+- Co-interior angles of 110° and 70°: sum 180°, **parallel**
 
 **Example 19.14.** A carpenter checks that a shelf is parallel to the floor by measuring that the angle both make with a vertical wall is 90°: the equal corresponding angles prove the shelf ∥ floor.
 
@@ -155,7 +169,12 @@ Many problems become simple when you add a line **parallel** to the given lines.
 
 ![Bent path](assets/ch019-zigzag.svg)
 
-**Example 19.15.** l ∥ m and P is a point between them with A on l and B on m. Through P draw n ∥ l (so n ∥ m too). The angle between PA and n equals the alternate angle x at A; the angle between PB and n equals y at B. Hence **∠APB = x + y**. If x = 40° and y = 35°, then ∠APB = **75°**.
+**Example 19.15.** l ∥ m and P is a point between them with A on l and B on m.
+
+- Through P draw n ∥ l (so n ∥ m too)
+- The angle between PA and n equals the alternate angle x at A; the angle between PB and n equals y at B
+- Add: **∠APB = x + y**
+- Substitute x = 40° and y = 35°: ∠APB = **75°**
 
 **Example 19.16 (ladder).** A transversal makes 58° with l on one side. The co-interior angle with m (parallel to l) is 180° − 58° = **122°**.
 

@@ -37,18 +37,28 @@ Common sources of bias:
 - **Voluntary response**: only people with strong opinions answer.
 - **Leading questions**: wording pushes a particular answer ("Don't you agree the cafeteria food is terrible?" → "How would you rate the cafeteria food?").
 
-**Example 25.2.** A principal wants to know the average time students spend on homework. She asks the 20 members of the math club. These students probably spend *more* time on math than most, so the estimate is likely **too high**.
+**Example 25.2.** A principal wants to know the average time students spend on homework.
+
+- She asks the 20 members of the math club
+- These students probably spend *more* time on math than most, so the estimate is likely **too high**
 
 ---
 
 ## 25.2 Using a Random Sample to Estimate
 When a sample is random, its statistics are good estimates of the population's.
 
-**Example 25.3 — Estimating a proportion.** In a random sample of 80 students at a school of 1,500, 56 say they like the new schedule. Sample proportion = 56 ÷ 80 = 0.70 = 70%. Prediction for the school: 0.70 × 1,500 = **about 1,050 students**.
+**Example 25.3 — Estimating a proportion.** In a random sample of 80 students at a school of 1,500, 56 say they like the new schedule.
+
+- Sample proportion = 56 ÷ 80 = 0.70 = 70%
+- Prediction for the school: 0.70 × 1,500 = **about 1,050 students**
 
 **Example 25.4 — Quality control.** An inspector tests 50 randomly chosen phones from 2,000; 3 are defective. 3 ÷ 50 = 6% → about 0.06 × 2,000 = **120 defective phones**.
 
-**Example 25.5 — Averaging several samples.** Five random samples of 20 beans from a jar have 12, 9, 11, 13 and 10 red beans. Proportions: 0.60, 0.45, 0.55, 0.65, 0.50, with mean 0.55. If the jar has 600 beans, expect **about 330 red beans**. One sample alone might say 270 (0.45) or 390 (0.65); combining samples reduces the luck of any one draw.
+**Example 25.5 — Averaging several samples.** Five random samples of 20 beans from a jar have 12, 9, 11, 13 and 10 red beans.
+
+- Proportions: 0.60, 0.45, 0.55, 0.65, 0.50, with mean 0.55
+- Scale up to a jar of 600 beans: expect **about 330 red beans**
+- One sample alone might say 270 (0.45) or 390 (0.65); combining samples reduces the luck of any one draw
 
 **Estimating a mean.** The sample mean estimates the population mean. A random sample of 10 families has these numbers of pets: 3, 5, 2, 6, 4, 5, 3, 7, 4, 1. Mean = 40 ÷ 10 = **4 pets per family**.
 
@@ -71,7 +81,10 @@ Larger random samples vary **less**: the estimates cluster more tightly around t
 
 A sample of 10 might be off by about 16 percentage points typically; a sample of 160 by only about 4. To cut the typical error in half you need about **four times** as many people.
 
-**Example 25.6 — Is the claim believable?** A candidate says 60% of voters support her. A random sample of 25 voters finds 13 support her (52%). The simulation shows samples of that size often land between 48% and 72% when the true value is 60%, so the poll **does not contradict** her claim.
+**Example 25.6 — Is the claim believable?** A candidate says 60% of voters support her.
+
+- A random sample of 25 voters finds 13 support her (52%)
+- The simulation shows samples of that size often land between 48% and 72% when the true value is 60%, so the poll **does not contradict** her claim
 
 ---
 
@@ -121,11 +134,22 @@ Mean = 40 ÷ 8 = **5**. Median: the 4th and 5th values are 5 and 6, so (5 + 6) �
 
 The **mean is the balance point**: the distances of the values below it (3 + 2 + 2 = 7) equal the distances above it (1 + 1 + 1 + 4 = 7).
 
-**Example 25.10 — Odd count.** Data 15, 3, 9, 7, 11. Ordered: 3, 7, 9, 11, 15; the median is the middle one, **9**. Mean = 45 ÷ 5 = 9.
+**Example 25.10 — Odd count.** Data 15, 3, 9, 7, 11.
 
-**Example 25.11 — Finding a missing value.** The mean of 5 numbers is 12. Four of them are 10, 14, 9 and 15. Total = 5 × 12 = 60; the four add to 48, so the fifth is **12**. Similarly, if test scores 70 and 80 are known and the mean of three tests must be 80, the third score must be 3 × 80 − 150 = **90**.
+- Ordered: 3, 7, 9, 11, 15; the median is the middle one, **9**
+- Mean = 45 ÷ 5 = 9
 
-**Example 25.12 — Effect of an outlier.** Weekly pocket money ($): 20, 22, 24, 26, 28 → mean 24, median 24. Add one rich friend's $100: the data become 20, 22, 24, 26, 28, 100. Mean = 220 ÷ 6 ≈ **36.7**, median = (24 + 26) ÷ 2 = **25**. One extreme value pulls the mean a lot but the median barely moves, so for skewed data the **median** is often a better "typical" value.
+**Example 25.11 — Finding a missing value.** The mean of 5 numbers is 12.
+
+- Four of them are 10, 14, 9 and 15
+- Total = 5 × 12 = 60; the four add to 48, so the fifth is **12**
+- Similarly, if test scores 70 and 80 are known and the mean of three tests must be 80, the third score must be 3 × 80 − 150 = **90**
+
+**Example 25.12 — Effect of an outlier.** Weekly pocket money ($): 20, 22, 24, 26, 28 → mean 24, median 24.
+
+- Add one rich friend's $100: the data become 20, 22, 24, 26, 28, 100
+- Mean = 220 ÷ 6 ≈ **36.7**, median = (24 + 26) ÷ 2 = **25**
+- One extreme value pulls the mean a lot but the median barely moves, so for skewed data the **median** is often a better "typical" value
 
 **Which measure?** Mean uses every value; median resists outliers; mode is the only one that works for categories (the most popular shirt size).
 
@@ -136,13 +160,24 @@ A **bar graph** shows data in categories with bars of equal width; the **height*
 
 ![Bar graph of favourite fruits](assets/ch025-bar.svg)
 
-**Example 25.13.** Reading the fruit graph (80 students): Apple 12, Banana 18, Mango 25, Orange 10, Grapes 15. Most popular: **Mango** (the mode, 25). Mango − Orange = **15** more students. Banana is 18 ÷ 80 = **22.5%** of the class. Total = 12 + 18 + 25 + 10 + 15 = 80 ✓.
+**Example 25.13.** Reading the fruit graph (80 students): Apple 12, Banana 18, Mango 25, Orange 10, Grapes 15.
+
+- Most popular: **Mango** (the mode, 25)
+- Mango − Orange = **15** more students
+- Banana is 18 ÷ 80 = **22.5%** of the class
+- Total = 12 + 18 + 25 + 10 + 15 = 80 ✓
 
 A **double bar graph** puts two bars side by side for each category so two sets of data can be compared directly.
 
 ![Double bar graph of marks](assets/ch025-double-bar.svg)
 
-**Example 25.14.** Marks of Rita and Sam in five subjects. Rita: English 72, Maths 85, Science 78, Social 66, Art 90. Sam: 65, 92, 70, 74, 82. Rita is higher in English, Science and Art; Sam in Maths and Social. Means: Rita 391 ÷ 5 = **78.2**, Sam 383 ÷ 5 = **76.6**. Rita's average is 1.6 marks higher; the biggest single gap is in Maths (Sam +7).
+**Example 25.14.** Marks of Rita and Sam in five subjects.
+
+- Rita: English 72, Maths 85, Science 78, Social 66, Art 90
+- Sam: 65, 92, 70, 74, 82
+- Rita is higher in English, Science and Art; Sam in Maths and Social
+- Means: Rita 391 ÷ 5 = **78.2**, Sam 383 ÷ 5 = **76.6**
+- Rita's average is 1.6 marks higher; the biggest single gap is in Maths (Sam +7)
 
 ### Misleading graphs
 A graph that starts its vertical axis above 0 (or has uneven scales) exaggerates differences.

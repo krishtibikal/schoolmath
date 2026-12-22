@@ -31,7 +31,10 @@ By the end of this chapter you will be able to:
 
 *Proof.* (2) b = ak, c = bm ⇒ c = a(km). (3) b = ap, c = aq ⇒ bx + cy = a(px + qy). (4) b = ak, a = bm ⇒ a = akm ⇒ km = 1 ⇒ k = ±1. (5) b = ak with k ≠ 0, so |b| = |a||k| ≥ |a|. ∎
 
-**Example 119.1.** *Show that if 6 | n and 4 | n then 12 | n.* From 4 | n, n = 4k. Since 6 | n = 4k and 6 | 6k, 6 divides 6k − 4k = 2k, so 2k = 6m, k = 3m, and n = 12m. ∎
+**Example 119.1.** *Show that if 6 | n and 4 | n then 12 | n.*
+
+- From 4 | n, n = 4k
+- Since 6 | n = 4k and 6 | 6k, 6 divides 6k − 4k = 2k, so 2k = 6m, k = 3m, and n = 12m. ∎
 
 ### The Division Algorithm (Euclid's division lemma)
 **Theorem 119.2.** For integers a and b > 0 there are **unique** integers q (quotient) and r (remainder) with
@@ -127,7 +130,10 @@ By induction: if p | a₁a₂⋯aₙ then p | aᵢ for some i. In particular if 
 
 **Remarks.** There are arbitrarily long gaps between primes (n! + 2, …, n! + n are all composite). The **Prime Number Theorem** says the number of primes ≤ x is about x/ln x. Unsolved: are there infinitely many **twin primes** (p, p + 2)?
 
-**Example 119.8.** *If 2ⁿ − 1 is prime then n is prime.* If n = ab with a, b > 1, then 2ⁿ − 1 = (2ᵃ)ᵇ − 1 = (2ᵃ − 1)(2^{a(b−1)} + ⋯ + 2ᵃ + 1), a proper factorization. (The converse fails: 2¹¹ − 1 = 2047 = 23·89.)
+**Example 119.8.** *If 2ⁿ − 1 is prime then n is prime.*
+
+- If n = ab with a, b > 1, then 2ⁿ − 1 = (2ᵃ)ᵇ − 1 = (2ᵃ − 1)(2^{a(b−1)} + ⋯ + 2ᵃ + 1), a proper factorization
+- (The converse fails: 2¹¹ − 1 = 2047 = 23·89.)
 
 ---
 
@@ -151,11 +157,22 @@ The **residue classes** mod m, [0], [1], …, [m − 1], form the set ℤₘ, wi
 
 **Example 119.9.** *Remainder of 2¹⁰⁰ mod 7.* 2³ = 8 ≡ 1 (mod 7), so 2¹⁰⁰ = 2^{3·33 + 1} = (2³)³³·2 ≡ 1·2 = 2.
 
-**Example 119.10 (digit-sum tests).** 10 ≡ 1 (mod 9), so 10ᵏ ≡ 1 and n = Σdₖ10ᵏ ≡ Σdₖ (mod 9). Hence **9 | n ⇔ 9 | (digit sum)**. 123456789 has digit sum 45, so it is divisible by 9. With 10 ≡ −1 (mod 11), 123456789: alternating sum from the right 9 − 8 + 7 − 6 + 5 − 4 + 3 − 2 + 1 = 5, so 123456789 ≡ 5 (mod 11).
+**Example 119.10 (digit-sum tests).** 10 ≡ 1 (mod 9), so 10ᵏ ≡ 1 and n = Σdₖ10ᵏ ≡ Σdₖ (mod 9).
 
-**Example 119.11 (last digits).** *Last digit of 7²²².* 7¹ = 7, 7² = 49 ≡ 9, 7³ ≡ 3, 7⁴ ≡ 1 (mod 10). 222 = 4·55 + 2, so 7²²² ≡ 7² ≡ 9. Last two digits: 7⁴ = 2401 ≡ 1 (mod 100), so 7²²² ≡ 7² = 49.
+- Therefore: **9 | n ⇔ 9 | (digit sum)**
+- 123456789 has digit sum 45, so it is divisible by 9
+- With 10 ≡ −1 (mod 11), 123456789: alternating sum from the right 9 − 8 + 7 − 6 + 5 − 4 + 3 − 2 + 1 = 5, so 123456789 ≡ 5 (mod 11).
 
-**Example 119.12 (proving no solutions).** *x² + y² = 4z + 3 has no integer solutions.* Squares are 0 or 1 (mod 4), so x² + y² ≡ 0, 1, 2 (mod 4), never 3. ∎ Also: no integer of the form 4k + 3 is a sum of two squares.
+**Example 119.11 (last digits).** *Last digit of 7²²².*
+
+- 7¹ = 7, 7² = 49 ≡ 9, 7³ ≡ 3, 7⁴ ≡ 1 (mod 10)
+- 222 = 4·55 + 2, so 7²²² ≡ 7² ≡ 9
+- Last two digits: 7⁴ = 2401 ≡ 1 (mod 100), so 7²²² ≡ 7² = 49.
+
+**Example 119.12 (proving no solutions).** *x² + y² = 4z + 3 has no integer solutions.*
+
+- Squares are 0 or 1 (mod 4), so x² + y² ≡ 0, 1, 2 (mod 4), never 3. ∎
+- Also: no integer of the form 4k + 3 is a sum of two squares.
 
 ### Modular inverses
 **Theorem 119.14.** a has an inverse mod m (an a′ with aa′ ≡ 1 mod m) ⇔ gcd(a, m) = 1. The inverse is unique mod m.
@@ -163,7 +180,10 @@ The **residue classes** mod m, [0], [1], …, [m − 1], form the set ℤₘ, wi
 
 **Example 119.13.** *Inverse of 12 mod 35.* 35 = 2·12 + 11; 12 = 1·11 + 1. So 1 = 12 − 11 = 12 − (35 − 2·12) = 3·12 − 35. Inverse = **3** (3·12 = 36 ≡ 1). ✔
 
-**Example 119.14.** *Inverse of 5 mod 17:* 5·7 = 35 = 2·17 + 1, so **7**. *Inverse of 13 mod 40:* 13·37 = 481 = 12·40 + 1, so **37**.
+**Example 119.14.** *Inverse of 5 mod 17:*
+
+- 5·7 = 35 = 2·17 + 1, so **7**
+- *Inverse of 13 mod 40:* 13·37 = 481 = 12·40 + 1, so **37**.
 
 In ℤₚ for prime p, every non-zero residue is invertible: ℤₚ is a **field**. (In ℤ₆, 2 has no inverse because gcd(2, 6) = 2.)
 
@@ -175,7 +195,12 @@ In ℤₚ for prime p, every non-zero residue is invertible: ℤₚ is a **field
 - φ(mn) = φ(m)φ(n) if gcd(m, n) = 1 (follows from CRT below).
 - In general φ(n) = n ∏_{p | n}(1 − 1/p).
 
-**Example 119.15.** φ(20) = 20(1 − 1/2)(1 − 1/5) = 8: {1, 3, 7, 9, 11, 13, 17, 19}. φ(100) = 100·(1/2)(4/5) = 40. φ(36) = 36·(1/2)(2/3) = 12. φ(55) = φ(5)φ(11) = 4·10 = 40.
+**Example 119.15.** φ(20) = 20(1 − 1/2)(1 − 1/5) = 8:
+
+- {1, 3, 7, 9, 11, 13, 17, 19}
+- φ(100) = 100·(1/2)(4/5) = 40
+- φ(36) = 36·(1/2)(2/3) = 12
+- φ(55) = φ(5)φ(11) = 4·10 = 40.
 
 ---
 
@@ -191,11 +216,18 @@ Solve **ax ≡ b (mod m)**.
 
 **Example 119.16.** *7x ≡ 15 (mod 50).* gcd(7, 50) = 1. Inverse of 7 mod 50: 7·43 = 301 = 6·50 + 1, so 43. x ≡ 15·43 = 645 ≡ **45** (mod 50). Check 7·45 = 315 = 6·50 + 15. ✔
 
-**Example 119.17.** *14x ≡ 30 (mod 100).* g = 2 | 30. Divide: 7x ≡ 15 (mod 50) ⇒ x ≡ 45 (mod 50). Solutions mod 100: **x ≡ 45 or 95**.
+**Example 119.17.** *14x ≡ 30 (mod 100).*
+
+- g = 2 | 30
+- Divide: 7x ≡ 15 (mod 50) ⇒ x ≡ 45 (mod 50)
+- Solutions mod 100: **x ≡ 45 or 95**.
 
 **Example 119.18.** *3x ≡ 4 (mod 12).* g = 3 ∤ 4. **No solution** (3x − 12k is always a multiple of 3).
 
-**Example 119.19.** *6x ≡ 9 (mod 15).* g = 3 | 9: 2x ≡ 3 (mod 5), inverse of 2 is 3, x ≡ 9 ≡ 4 (mod 5). Solutions mod 15: **4, 9, 14**.
+**Example 119.19.** *6x ≡ 9 (mod 15).*
+
+- g = 3 | 9: 2x ≡ 3 (mod 5), inverse of 2 is 3, x ≡ 9 ≡ 4 (mod 5)
+- Solutions mod 15: **4, 9, 14**.
 
 ---
 
@@ -211,15 +243,28 @@ Mod mⱼ every term with i ≠ j contains mⱼ in Mᵢ and vanishes; the j-th te
 
 ![CRT grid for moduli 3 and 5](assets/ch119-crt-grid.svg)
 
-**Example 119.20.** *x ≡ 2 (mod 3), x ≡ 3 (mod 5), x ≡ 2 (mod 7).* M = 105. M₁ = 35 ≡ 2 (mod 3), inverse 2. M₂ = 21 ≡ 1 (mod 5), inverse 1. M₃ = 15 ≡ 1 (mod 7), inverse 1.
+**Example 119.20.** *x ≡ 2 (mod 3), x ≡ 3 (mod 5), x ≡ 2 (mod 7).*
+
+- M = 105
+- M₁ = 35 ≡ 2 (mod 3), inverse 2
+- M₂ = 21 ≡ 1 (mod 5), inverse 1
+- M₃ = 15 ≡ 1 (mod 7), inverse 1.
+
 x = 2·35·2 + 3·21·1 + 2·15·1 = 140 + 63 + 30 = 233 ≡ 233 − 210 = **23** (mod 105).
 Check: 23 = 3·7 + 2; 23 = 4·5 + 3; 23 = 3·7 + 2. ✔ (This is the classical puzzle of Sun Zi, ~4th century.)
 
 **Example 119.21 (substitution method).** *x ≡ 2 (mod 5), x ≡ 3 (mod 7).* From the first, x = 2 + 5t. Then 2 + 5t ≡ 3 (mod 7) ⇒ 5t ≡ 1 ⇒ t ≡ 3 (5·3 = 15 ≡ 1). x = 2 + 15 = 17 (mod 35). Check 17 mod 5 = 2, 17 mod 7 = 3. ✔
 
-**Example 119.22 (non-coprime moduli).** *x ≡ 1 (mod 4), x ≡ 5 (mod 6).* gcd(4, 6) = 2 and 5 ≡ 1 (mod 2), consistent. x = 1 + 4t: 1 + 4t ≡ 5 (mod 6) ⇒ 4t ≡ 4 (mod 6) ⇒ 2t ≡ 2 (mod 3) ⇒ t ≡ 1 (mod 3), x ≡ 5 (mod 12). But *x ≡ 1 (mod 4), x ≡ 2 (mod 6)* has no solution: the first says x is odd, the second says x is even.
+**Example 119.22 (non-coprime moduli).** *x ≡ 1 (mod 4), x ≡ 5 (mod 6).*
 
-**Example 119.23.** *x ≡ 1 (mod 3), x ≡ 2 (mod 4), x ≡ 3 (mod 5).* Smallest positive solution: **58** (mod 60). (Notice x + 2 ≡ 0 modulo 3, 4, 5, so x + 2 = 60k: x ≡ −2 ≡ 58.)
+- gcd(4, 6) = 2 and 5 ≡ 1 (mod 2), consistent
+- x = 1 + 4t: 1 + 4t ≡ 5 (mod 6) ⇒ 4t ≡ 4 (mod 6) ⇒ 2t ≡ 2 (mod 3) ⇒ t ≡ 1 (mod 3), x ≡ 5 (mod 12)
+- However: *x ≡ 1 (mod 4), x ≡ 2 (mod 6)* has no solution: the first says x is odd, the second says x is even.
+
+**Example 119.23.** *x ≡ 1 (mod 3), x ≡ 2 (mod 4), x ≡ 3 (mod 5).*
+
+- Smallest positive solution: **58** (mod 60)
+- (Notice x + 2 ≡ 0 modulo 3, 4, 5, so x + 2 = 60k: x ≡ −2 ≡ 58.)
 
 **Consequence.** φ(mn) = φ(m)φ(n) for coprime m, n: CRT gives a bijection ℤ_{mn} ↔ ℤₘ × ℤₙ that matches the units.
 
@@ -233,20 +278,45 @@ Check: 23 = 3·7 + 2; 23 = 4·5 + 3; 23 = 3·7 + 2. ✔ (This is the classical p
 
 ![Powers of 3 mod 7](assets/ch119-power-cycle.svg)
 
-**Example 119.24.** *3¹⁰⁰ mod 7.* 3⁶ ≡ 1, 100 = 6·16 + 4, so 3¹⁰⁰ ≡ 3⁴ = 81 ≡ **4**. Also 2¹⁰⁰ mod 13: 2¹² ≡ 1, 100 = 12·8 + 4, so 2¹⁰⁰ ≡ 16 ≡ **3**.
+**Example 119.24.** *3¹⁰⁰ mod 7.*
 
-**Example 119.25.** *Show that n⁷ − n is divisible by 42 for all integers n.* 42 = 2·3·7, pairwise coprime. Mod 7: Fermat gives n⁷ ≡ n. Mod 3: n³ ≡ n, so n⁷ = (n³)²·n ≡ n²·n = n³ ≡ n. Mod 2: n² ≡ n, so n⁷ ≡ n. Hence 2, 3, 7 each divide n⁷ − n, and so does their product 42. ∎
+- 3⁶ ≡ 1, 100 = 6·16 + 4, so 3¹⁰⁰ ≡ 3⁴ = 81 ≡ **4**
+- Also 2¹⁰⁰ mod 13: 2¹² ≡ 1, 100 = 12·8 + 4, so 2¹⁰⁰ ≡ 16 ≡ **3**.
 
-**Example 119.26 (Wilson's theorem, a companion).** (p − 1)! ≡ −1 (mod p) for prime p. Pair each residue 2, …, p − 2 with its inverse (distinct from itself since x² ≡ 1 ⇒ x ≡ ±1); the product of each pair is 1, leaving 1·(p − 1) ≡ −1. Check p = 7: 720 = 7·102 + 6 ≡ −1. ✔ (Not used for computing, but a primality criterion.)
+**Example 119.25.** *Show that n⁷ − n is divisible by 42 for all integers n.*
+
+- 42 = 2·3·7, pairwise coprime
+- Mod 7: Fermat gives n⁷ ≡ n
+- Mod 3: n³ ≡ n, so n⁷ = (n³)²·n ≡ n²·n = n³ ≡ n
+- Mod 2: n² ≡ n, so n⁷ ≡ n
+- Therefore: 2, 3, 7 each divide n⁷ − n, and so does their product 42. ∎
+
+**Example 119.26 (Wilson's theorem, a companion).** (p − 1)! ≡ −1 (mod p) for prime p.
+
+- Pair each residue 2, …, p − 2 with its inverse (distinct from itself since x² ≡ 1 ⇒ x ≡ ±1)
+- The product of each pair is 1, leaving 1·(p − 1) ≡ −1
+- Check p = 7: 720 = 7·102 + 6 ≡ −1
+- ✔ (Not used for computing, but a primality criterion.)
 
 ### Euler's Theorem
 **Theorem 119.18 (Euler).** If gcd(a, n) = 1 then **a^{φ(n)} ≡ 1 (mod n)**.
 *Proof.* Same idea: let r₁, …, r_φ be the residues coprime to n. The numbers ar₁, …, ar_φ are again coprime to n and distinct mod n (cancel a, which is invertible), so they are a permutation of the rᵢ. Multiply: a^φ ∏rᵢ ≡ ∏rᵢ; cancel the invertible product. ∎
 (Fermat is the case n = p, φ = p − 1.)
 
-**Example 119.27.** *7²²² mod 10.* φ(10) = 4; 222 = 4·55 + 2; 7²²² ≡ 7² = 49 ≡ **9**. *Last two digits of 7²²²:* φ(100) = 40; 222 = 40·5 + 22; 7²² mod 100 = ... 7⁴ ≡ 1 (mod 100), 22 = 4·5 + 2 so 7²² ≡ 7² = **49**. ✔ (Agrees with Example 119.11.)
+**Example 119.27.** *7²²² mod 10.*
 
-**Example 119.28 (reducing exponents).** *Solve 4¹⁰⁰⁰ mod 7.* φ(7) = 6; or the cycle 4³ = 64 ≡ 1; 1000 = 3·333 + 1, so 4¹⁰⁰⁰ ≡ **4**.
+- φ(10) = 4
+- 222 = 4·55 + 2
+- 7²²² ≡ 7² = 49 ≡ **9**
+- *Last two digits of 7²²²:* φ(100) = 40
+- 222 = 40·5 + 22
+- 7²² mod 100 = ... 7⁴ ≡ 1 (mod 100), 22 = 4·5 + 2 so 7²² ≡ 7² = **49**
+- ✔ (Agrees with Example 119.11.)
+
+**Example 119.28 (reducing exponents).** *Solve 4¹⁰⁰⁰ mod 7.*
+
+- φ(7) = 6, or the cycle 4³ = 64 ≡ 1
+- 1000 = 3·333 + 1, so 4¹⁰⁰⁰ ≡ **4**.
 
 **Caution.** Reduce the **exponent** mod φ(n) (and only when gcd(a, n) = 1), reduce the **base** mod n. Never reduce the exponent mod n.
 
@@ -270,13 +340,22 @@ Check: 23 = 3·7 + 2; 23 = 4·5 + 3; 23 = 3·7 + 2. ✔ (This is the classical p
 **Theorem 119.19 (RSA works).** If ed ≡ 1 (mod φ(n)), n = pq, then (mᵉ)ᵈ ≡ m (mod n) for all m.
 *Proof.* ed = 1 + kφ(n) = 1 + k(p − 1)(q − 1). Modulo p: if p ∤ m, Fermat gives m^{p−1} ≡ 1, so m^{ed} = m·(m^{p−1})^{k(q−1)} ≡ m. If p | m both sides ≡ 0. So m^{ed} ≡ m (mod p), and similarly mod q. Since p, q are coprime, CRT gives m^{ed} ≡ m (mod pq). ∎
 
-**Example 119.29 (tiny numbers).** p = 5, q = 11: n = 55, φ = 40. Choose e = 3 (gcd(3, 40) = 1). Then d = 3⁻¹ mod 40 = 27 since 3·27 = 81 = 2·40 + 1.
+**Example 119.29 (tiny numbers).** p = 5, q = 11:
+
+- n = 55, φ = 40
+- Choose e = 3 (gcd(3, 40) = 1)
+- Next: d = 3⁻¹ mod 40 = 27 since 3·27 = 81 = 2·40 + 1.
+
 Encrypt m = 8: 8³ = 512 = 9·55 + 17 ⇒ **c = 17**.
 Decrypt: 17²⁷ mod 55 = 8 (via square-and-multiply: 17² = 289 ≡ 14, 17⁴ ≡ 196 ≡ 31, 17⁸ ≡ 961 ≡ 26, 17¹⁶ ≡ 676 ≡ 16; 27 = 16 + 8 + 2 + 1; 16·26·14·17 mod 55: 16·26 = 416 ≡ 31; 31·14 = 434 ≡ 49; 49·17 = 833 = 15·55 + 8 ⇒ **8**). ✔
 
 **Example 119.30 (the classic textbook example).** p = 61, q = 53, n = 3233, φ = 3120, e = 17, d = 2753 (17·2753 = 46801 = 15·3120 + 1). m = 65 encrypts to 65¹⁷ mod 3233 = **2790**, and 2790²⁷⁵³ mod 3233 = **65**.
 
-**Example 119.31.** p = 7, q = 11, n = 77, φ = 60, e = 7 (gcd(7, 60) = 1). d = 7⁻¹ mod 60: 7·43 = 301 = 5·60 + 1 ⇒ d = 43. Encrypt m = 5: 5⁷ = 78125 ≡ **47** (mod 77). Decrypt 47⁴³ ≡ **5**.
+**Example 119.31.** p = 7, q = 11, n = 77, φ = 60, e = 7 (gcd(7, 60) = 1).
+
+- d = 7⁻¹ mod 60: 7·43 = 301 = 5·60 + 1 ⇒ d = 43
+- Encrypt m = 5: 5⁷ = 78125 ≡ **47** (mod 77)
+- Decrypt 47⁴³ ≡ **5**.
 
 **Security notes.**
 - Real RSA uses primes of ~1000 bits; factoring n is infeasible, so φ(n), and hence d, cannot be found.
@@ -353,7 +432,12 @@ Decrypt: 17²⁷ mod 55 = 8 (via square-and-multiply: 17² = 289 ≡ 14, 17⁴ �
 ## Answer Key
 
 1. 84 = 2²·3·7, 126 = 2·3²·7: gcd = 42, lcm = 252. For 924, 630: gcd = 42, lcm = 13860.
-2. 1071 = 2·462 + 147; 462 = 3·147 + 21; 147 = 7·21: gcd = **21** = −3·1071 + 7·462. 391 = 1·299 + 92; 299 = 3·92 + 23; 92 = 4·23: gcd = **23** = 299 − 3·92 = 299 − 3(391 − 299) = **−3·391 + 4·299** (check: −1173 + 1196 = 23).
+2. 1071 = 2·462 + 147
+   - 462 = 3·147 + 21
+   - 147 = 7·21: gcd = **21** = −3·1071 + 7·462
+   - 391 = 1·299 + 92
+   - 299 = 3·92 + 23
+   - 92 = 4·23: gcd = **23** = 299 − 3·92 = 299 − 3(391 − 299) = **−3·391 + 4·299** (check: −1173 + 1196 = 23).
 3. 360 = 2³·3²·5; 2310 = 2·3·5·7·11; gcd = 30; lcm = 27720; divisors of 360: 4·3·2 = **24**.
 4. 211: primes ≤ 14 (2, 3, 5, 7, 11, 13) do not divide it, so **prime**. 391 = 17·23, **composite** (√391 ≈ 19.8; 17 divides it).
 5. 2¹⁰⁰ ≡ **3** (mod 13); 3²⁰²⁴: 3⁶ ≡ 1 (mod 7), 2024 = 6·337 + 2, so 3² = 9 ≡ **2**.
@@ -365,10 +449,16 @@ Decrypt: 17²⁷ mod 55 = 8 (via square-and-multiply: 17² = 289 ≡ 14, 17⁴ �
 11. x ≡ **17** (mod 35).
 12. a − b = mk, c − d = ml ⇒ (a − c) − (b − d) = m(k − l).
 13. Last digit **9**, last two digits **49**.
-14. Any common divisor of n and n + 1 divides (n + 1) − n = 1. Any common divisor of 2n + 1 and n divides (2n + 1) − 2n = 1. gcd(n + 5, n + 2) = gcd(n + 2, 3) = **3 if 3 | n + 2 (n ≡ 1 mod 3), otherwise 1**.
+14. Any common divisor of n and n + 1 divides (n + 1) − n = 1
+   - Any common divisor of 2n + 1 and n divides (2n + 1) − 2n = 1
+   - gcd(n + 5, n + 2) = gcd(n + 2, 3) = **3 if 3 | n + 2 (n ≡ 1 mod 3), otherwise 1**.
 15. Corollary 119.6: ax + by = 1 ⇒ c = acx + bcy; a divides acx and (bc)y.
 16. If √p = a/b lowest terms: a² = pb², p | a² ⇒ p | a (Euclid) ⇒ a = pc ⇒ b² = pc² ⇒ p | b. Contradicts gcd(a, b) = 1.
-17. n⁵ − n = n(n − 1)(n + 1)(n² + 1). Divisible by 2 and 3 (consecutive integers n−1, n, n+1). Mod 5: Fermat gives n⁵ ≡ n. Since 2, 3, 5 are pairwise coprime, 30 | n⁵ − n. (Check numerically: n = 2: 30 ✔.)
+17. n⁵ − n = n(n − 1)(n + 1)(n² + 1)
+   - Divisible by 2 and 3 (consecutive integers n−1, n, n+1)
+   - Mod 5: Fermat gives n⁵ ≡ n
+   - Since 2, 3, 5 are pairwise coprime, 30 | n⁵ − n
+   - (Check numerically: n = 2: 30 ✔.)
 18. 10 ≡ −1 (mod 11) ⇒ 10ᵏ ≡ (−1)ᵏ ⇒ n ≡ d₀ − d₁ + d₂ − ⋯ (mod 11). So 11 | n ⇔ 11 | that sum.
 19. **x ≡ 58 (mod 60).** (x + 2 ≡ 0 mod 3, 4, 5.)
 20. gcd(3, 12) = 3 ∤ 4: no solution. x ≡ 1 (mod 4) forces x odd; x ≡ 2 (mod 6) forces x even: no solution.
@@ -377,12 +467,34 @@ Decrypt: 17²⁷ mod 55 = 8 (via square-and-multiply: 17² = 289 ≡ 14, 17⁴ �
 23. 2¹¹ − 1 = 2047 = 23·89 (composite). Proof: if n = ab with a, b > 1, then 2ᵃ − 1 divides 2ⁿ − 1 with 1 < 2ᵃ − 1 < 2ⁿ − 1.
 24. (4k + 1)(4l + 1) = 4(4kl + k + l) + 1 ≡ 1. For a ≡ b ≡ 3: ab = (4k + 3)(4l + 3) = 4(…) + 9 ≡ 1 (mod 4).
 25. Suppose p₁, …, pₙ are all primes ≡ 3 (mod 4) (3 is one). N = 4p₁⋯pₙ − 1 ≡ 3 (mod 4) is odd. If all its prime factors were ≡ 1 (mod 4), N would be ≡ 1 (Problem 24); so some prime factor q ≡ 3 (mod 4). q divides N, and if q = pᵢ then q | 4p₁⋯pₙ − N = 1, impossible. Contradiction.
-26. 10! pairing: inverses mod 11: 2↔6, 3↔4, 5↔9, 7↔8; so 2·3·…·9·10 ≡ 1 (product of pairs) · 10 ≡ −1; with the 1: 10! ≡ −1 (mod 11). For composite n > 4: n = ab with 1 < a ≤ b < n. If a < b, both a and b are factors in (n − 1)!, so n | (n − 1)!. If a = b = p, n = p² with p ≥ 3, then p and 2p are both ≤ n − 1 (2p < p² for p ≥ 3), so p·2p = 2p² divides (n − 1)!; so n | (n − 1)!.
-27. If p | a both sides ≡ 0; otherwise Fermat. Then for 561: n⁵⁶¹ ≡ n mod 3, 11, 17 since 560 is divisible by 2, 10, 16 (p − 1 for p = 3, 11, 17): n⁵⁶¹ = n·(n^{p−1})^{560/(p−1)} ≡ n for p ∤ n; trivially for p | n. CRT (3, 11, 17 coprime) gives 561 | n⁵⁶¹ − n. (561 is the smallest Carmichael number.)
-28. If r_{i+1} ≤ r_i/2 then r_{i+2} < r_{i+1} ≤ r_i/2. Otherwise r_{i+1} > r_i/2, so r_i = 1·r_{i+1} + r_{i+2} (quotient 1), and r_{i+2} = r_i − r_{i+1} < r_i/2. So every two steps halve the remainder: at most 2·log₂(10⁶) ≈ 2·19.9 ≈ 40 steps.
-29. 4095 = 3²·5·7·13; 2¹⁸ − 1 = 262143 = 3³·7·19·73; gcd = 3²·7 = **63 = 2⁶ − 1**. General proof: apply the Euclidean algorithm: with a = bq + r, 2ᵃ − 1 = 2ʳ(2^{bq} − 1) + (2ʳ − 1), and 2ᵇ − 1 | 2^{bq} − 1, so gcd(2ᵃ − 1, 2ᵇ − 1) = gcd(2ᵇ − 1, 2ʳ − 1). The exponents run through the Euclidean algorithm for (a, b).
-30. gcd(4, 9) = 1. Payable amounts: 0, 4, 8, 9, 12, 13, 16, 17, 18, 20, 21, 22, 24, …. 23 is not payable: 23 − 9b for b = 0, 1, 2 gives 23, 14, 5, none a multiple of 4. For n ≥ 24: since 9 ≡ 1 (mod 4), 4a + 9b ≡ b (mod 4), so take b ∈ {0, 1, 2, 3} with b ≡ n (mod 4): if n ≡ 0, b = 0; n ≡ 1, b = 1 (n ≥ 9); n ≡ 2, b = 2 (n ≥ 18); n ≡ 3, b = 3 needs n ≥ 27, and n ≡ 3 (mod 4) with n ≥ 24 means n ≥ 27. ✔ In every case n − 9b ≥ 0 is a multiple of 4.
-31. Let p and q be distinct primes and n = pq. Show that if you know n and φ(n), you can find p and q (solve a quadratic). What does this say about RSA?
+26. 10! pairing: inverses mod 11: 2↔6, 3↔4, 5↔9, 7↔8
+   - Pair the inverses: 2·3·…·9·10 ≡ 1 (product of pairs) · 10 ≡ −1, so 10! ≡ −1 (mod 11)
+   - For composite n > 4: n = ab with 1 < a ≤ b < n
+   - If a < b, both a and b are factors in (n − 1)!, so n | (n − 1)!
+   - If a = b = p, n = p² with p ≥ 3, then p and 2p are both ≤ n − 1 (2p < p² for p ≥ 3), so p·2p = 2p² divides (n − 1)!, hence n | (n − 1)!.
+27. If p | a both sides ≡ 0; otherwise Fermat
+   - Claim: for 561, n⁵⁶¹ ≡ n mod 3, 11, 17 since 560 is divisible by 2, 10, 16 (p − 1 for p = 3, 11, 17): n⁵⁶¹ = n·(n^{p−1})^{560/(p−1)} ≡ n for p ∤ n (trivially true for p | n)
+   - CRT (3, 11, 17 coprime) gives 561 | n⁵⁶¹ − n
+   - (561 is the smallest Carmichael number.)
+28. If r_{i+1} ≤ r_i/2 then r_{i+2} < r_{i+1} ≤ r_i/2
+   - Otherwise r_{i+1} > r_i/2, so r_i = 1·r_{i+1} + r_{i+2} (quotient 1), and r_{i+2} = r_i − r_{i+1} < r_i/2
+   - Therefore: every two steps halve the remainder: at most 2·log₂(10⁶) ≈ 2·19.9 ≈ 40 steps.
+29. 4095 = 3²·5·7·13
+   - 2¹⁸ − 1 = 262143 = 3³·7·19·73
+   - gcd = 3²·7 = **63 = 2⁶ − 1**
+   - General proof: apply the Euclidean algorithm: with a = bq + r, 2ᵃ − 1 = 2ʳ(2^{bq} − 1) + (2ʳ − 1), and 2ᵇ − 1 | 2^{bq} − 1, so gcd(2ᵃ − 1, 2ᵇ − 1) = gcd(2ᵇ − 1, 2ʳ − 1)
+   - The exponents run through the Euclidean algorithm for (a, b).
+30. gcd(4, 9) = 1
+   - Payable amounts: 0, 4, 8, 9, 12, 13, 16, 17, 18, 20, 21, 22, 24, …
+   - 23 is not payable: 23 − 9b for b = 0, 1, 2 gives 23, 14, 5, none a multiple of 4
+   - For n ≥ 24: since 9 ≡ 1 (mod 4), 4a + 9b ≡ b (mod 4), so take b ∈ {0, 1, 2, 3} with b ≡ n (mod 4): if n ≡ 0, b = 0
+   - n ≡ 1, b = 1 (n ≥ 9)
+   - n ≡ 2, b = 2 (n ≥ 18)
+   - n ≡ 3, b = 3 needs n ≥ 27, and n ≡ 3 (mod 4) with n ≥ 24 means n ≥ 27
+   - ✔ In every case n − 9b ≥ 0 is a multiple of 4.
+31. Let p and q be distinct primes and n = pq
+   - Show that if you know n and φ(n), you can find p and q (solve a quadratic)
+   - What does this say about RSA?
 32. Prove that RSA decryption also works for messages m with gcd(m, n) ≠ 1 (cases p | m, q | m), and that d may be replaced by any d′ ≡ d (mod φ(n)).
 
 ---
@@ -401,7 +513,12 @@ Decrypt: 17²⁷ mod 55 = 8 (via square-and-multiply: 17² = 289 ≡ 14, 17⁴ �
 ## Answer Key
 
 1. 84 = 2²·3·7, 126 = 2·3²·7: gcd = 42, lcm = 252. For 924, 630: gcd = 42, lcm = 13860.
-2. 1071 = 2·462 + 147; 462 = 3·147 + 21; 147 = 7·21: gcd = **21** = −3·1071 + 7·462. 391 = 1·299 + 92; 299 = 3·92 + 23; 92 = 4·23: gcd = **23** = 299 − 3·92 = 299 − 3(391 − 299) = **−3·391 + 4·299** (check: −1173 + 1196 = 23).
+2. 1071 = 2·462 + 147
+   - 462 = 3·147 + 21
+   - 147 = 7·21: gcd = **21** = −3·1071 + 7·462
+   - 391 = 1·299 + 92
+   - 299 = 3·92 + 23
+   - 92 = 4·23: gcd = **23** = 299 − 3·92 = 299 − 3(391 − 299) = **−3·391 + 4·299** (check: −1173 + 1196 = 23).
 3. 360 = 2³·3²·5; 2310 = 2·3·5·7·11; gcd = 30; lcm = 27720; divisors of 360: 4·3·2 = **24**.
 4. 211: primes ≤ 14 (2, 3, 5, 7, 11, 13) do not divide it, so **prime**. 391 = 17·23, **composite** (√391 ≈ 19.8; 17 divides it).
 5. 2¹⁰⁰ ≡ **3** (mod 13); 3²⁰²⁴: 3⁶ ≡ 1 (mod 7), 2024 = 6·337 + 2, so 3² = 9 ≡ **2**.
@@ -413,10 +530,16 @@ Decrypt: 17²⁷ mod 55 = 8 (via square-and-multiply: 17² = 289 ≡ 14, 17⁴ �
 11. x ≡ **17** (mod 35).
 12. a − b = mk, c − d = ml ⇒ (a − c) − (b − d) = m(k − l).
 13. Last digit **9**, last two digits **49**.
-14. Any common divisor of n and n + 1 divides (n + 1) − n = 1. Any common divisor of 2n + 1 and n divides (2n + 1) − 2n = 1. gcd(n + 5, n + 2) = gcd(n + 2, 3) = **3 if 3 | n + 2 (n ≡ 1 mod 3), otherwise 1**.
+14. Any common divisor of n and n + 1 divides (n + 1) − n = 1
+   - Any common divisor of 2n + 1 and n divides (2n + 1) − 2n = 1
+   - gcd(n + 5, n + 2) = gcd(n + 2, 3) = **3 if 3 | n + 2 (n ≡ 1 mod 3), otherwise 1**.
 15. Corollary 119.6: ax + by = 1 ⇒ c = acx + bcy; a divides acx and (bc)y.
 16. If √p = a/b lowest terms: a² = pb², p | a² ⇒ p | a (Euclid) ⇒ a = pc ⇒ b² = pc² ⇒ p | b. Contradicts gcd(a, b) = 1.
-17. n⁵ − n = n(n − 1)(n + 1)(n² + 1). Divisible by 2 and 3 (consecutive integers n−1, n, n+1). Mod 5: Fermat gives n⁵ ≡ n. Since 2, 3, 5 are pairwise coprime, 30 | n⁵ − n. (Check numerically: n = 2: 30 ✔.)
+17. n⁵ − n = n(n − 1)(n + 1)(n² + 1)
+   - Divisible by 2 and 3 (consecutive integers n−1, n, n+1)
+   - Mod 5: Fermat gives n⁵ ≡ n
+   - Since 2, 3, 5 are pairwise coprime, 30 | n⁵ − n
+   - (Check numerically: n = 2: 30 ✔.)
 18. 10 ≡ −1 (mod 11) ⇒ 10ᵏ ≡ (−1)ᵏ ⇒ n ≡ d₀ − d₁ + d₂ − ⋯ (mod 11). So 11 | n ⇔ 11 | that sum.
 19. **x ≡ 58 (mod 60).** (x + 2 ≡ 0 mod 3, 4, 5.)
 20. gcd(3, 12) = 3 ∤ 4: no solution. x ≡ 1 (mod 4) forces x odd; x ≡ 2 (mod 6) forces x even: no solution.
@@ -425,10 +548,36 @@ Decrypt: 17²⁷ mod 55 = 8 (via square-and-multiply: 17² = 289 ≡ 14, 17⁴ �
 23. 2¹¹ − 1 = 2047 = 23·89 (composite). Proof: if n = ab with a, b > 1, then 2ᵃ − 1 divides 2ⁿ − 1 with 1 < 2ᵃ − 1 < 2ⁿ − 1.
 24. (4k + 1)(4l + 1) = 4(4kl + k + l) + 1 ≡ 1. For a ≡ b ≡ 3: ab = (4k + 3)(4l + 3) = 4(…) + 9 ≡ 1 (mod 4).
 25. Suppose p₁, …, pₙ are all primes ≡ 3 (mod 4) (3 is one). N = 4p₁⋯pₙ − 1 ≡ 3 (mod 4) is odd. If all its prime factors were ≡ 1 (mod 4), N would be ≡ 1 (Problem 24); so some prime factor q ≡ 3 (mod 4). q divides N, and if q = pᵢ then q | 4p₁⋯pₙ − N = 1, impossible. Contradiction.
-26. 10! pairing: inverses mod 11: 2↔6, 3↔4, 5↔9, 7↔8; so 2·3·…·9·10 ≡ 1 (product of pairs) · 10 ≡ −1; with the 1: 10! ≡ −1 (mod 11). For composite n > 4: n = ab with 1 < a ≤ b < n. If a < b, both a and b are factors in (n − 1)!, so n | (n − 1)!. If a = b = p, n = p² with p ≥ 3, then p and 2p are both ≤ n − 1 (2p < p² for p ≥ 3), so p·2p = 2p² divides (n − 1)!; so n | (n − 1)!.
-27. If p | a both sides ≡ 0; otherwise Fermat. Then for 561: n⁵⁶¹ ≡ n mod 3, 11, 17 since 560 is divisible by 2, 10, 16 (p − 1 for p = 3, 11, 17): n⁵⁶¹ = n·(n^{p−1})^{560/(p−1)} ≡ n for p ∤ n; trivially for p | n. CRT (3, 11, 17 coprime) gives 561 | n⁵⁶¹ − n. (561 is the smallest Carmichael number.)
-28. If r_{i+1} ≤ r_i/2 then r_{i+2} < r_{i+1} ≤ r_i/2. Otherwise r_{i+1} > r_i/2, so r_i = 1·r_{i+1} + r_{i+2} (quotient 1), and r_{i+2} = r_i − r_{i+1} < r_i/2. So every two steps halve the remainder: at most 2·log₂(10⁶) ≈ 2·19.9 ≈ 40 steps.
-29. 4095 = 3²·5·7·13; 2¹⁸ − 1 = 262143 = 3³·7·19·73; gcd = 3²·7 = **63 = 2⁶ − 1**. General proof: apply the Euclidean algorithm: with a = bq + r, 2ᵃ − 1 = 2ʳ(2^{bq} − 1) + (2ʳ − 1), and 2ᵇ − 1 | 2^{bq} − 1, so gcd(2ᵃ − 1, 2ᵇ − 1) = gcd(2ᵇ − 1, 2ʳ − 1). The exponents run through the Euclidean algorithm for (a, b).
-30. gcd(4, 9) = 1. Representable: 0, 4, 8, 9, 12, 13, 16, 17, 18, 20, 21, 22, 24, …. 23 = 4a + 9b has no solution (b = 0, 1, 2 give 23, 14, 5, none divisible by 4). Every n ≥ 24: n mod 4 = 0: use 4's. Otherwise use b = 1, 2, 3 nines (n − 9, n − 18, n − 27 ≥ 0 and ≡ 0 mod 4, since 9 ≡ 1: b ≡ n mod 4); n ≥ 24 ≥ 27 − 3... check n = 27 − ... : for n mod 4 = 3 need b = 3, n ≥ 27; n ≡ 3 (mod 4) and n ≥ 24 gives n ≥ 27. ✔ For n ≡ 2: b = 2, n ≥ 18 ✔; n ≡ 1: b = 1, n ≥ 9 ✔.
-31. n − φ(n) + 1 = p + q (since φ = pq − p − q + 1), so p and q are roots of t² − (n − φ + 1)t + n = 0. Example n = 55, φ = 40: p + q = 16, pq = 55 ⇒ 5, 11. So **keeping φ(n) secret is equivalent to factoring n**.
-32. If p | m (and p ∤ q): m^{ed} ≡ 0 ≡ m (mod p) and m^{ed} ≡ m (mod q) by Fermat (unless q | m too, then m ≡ 0 mod n). So m^{ed} ≡ m (mod n) by CRT. If d′ = d + kφ(n) then c^{d′} = c^d·(c^φ)^k ≡ c^d when gcd(c, n) = 1; in any case Theorem 119.19's argument only used ed′ ≡ 1 (mod p − 1) and (mod q − 1).
+26. 10! pairing: inverses mod 11: 2↔6, 3↔4, 5↔9, 7↔8
+   - Pair the inverses: 2·3·…·9·10 ≡ 1 (product of pairs) · 10 ≡ −1, so 10! ≡ −1 (mod 11)
+   - For composite n > 4: n = ab with 1 < a ≤ b < n
+   - If a < b, both a and b are factors in (n − 1)!, so n | (n − 1)!
+   - If a = b = p, n = p² with p ≥ 3, then p and 2p are both ≤ n − 1 (2p < p² for p ≥ 3), so p·2p = 2p² divides (n − 1)!, hence n | (n − 1)!.
+27. If p | a both sides ≡ 0; otherwise Fermat
+   - Claim: for 561, n⁵⁶¹ ≡ n mod 3, 11, 17 since 560 is divisible by 2, 10, 16 (p − 1 for p = 3, 11, 17): n⁵⁶¹ = n·(n^{p−1})^{560/(p−1)} ≡ n for p ∤ n (trivially true for p | n)
+   - CRT (3, 11, 17 coprime) gives 561 | n⁵⁶¹ − n
+   - (561 is the smallest Carmichael number.)
+28. If r_{i+1} ≤ r_i/2 then r_{i+2} < r_{i+1} ≤ r_i/2
+   - Otherwise r_{i+1} > r_i/2, so r_i = 1·r_{i+1} + r_{i+2} (quotient 1), and r_{i+2} = r_i − r_{i+1} < r_i/2
+   - Therefore: every two steps halve the remainder: at most 2·log₂(10⁶) ≈ 2·19.9 ≈ 40 steps.
+29. 4095 = 3²·5·7·13
+   - 2¹⁸ − 1 = 262143 = 3³·7·19·73
+   - gcd = 3²·7 = **63 = 2⁶ − 1**
+   - General proof: apply the Euclidean algorithm: with a = bq + r, 2ᵃ − 1 = 2ʳ(2^{bq} − 1) + (2ʳ − 1), and 2ᵇ − 1 | 2^{bq} − 1, so gcd(2ᵃ − 1, 2ᵇ − 1) = gcd(2ᵇ − 1, 2ʳ − 1)
+   - The exponents run through the Euclidean algorithm for (a, b).
+30. gcd(4, 9) = 1
+   - Representable: 0, 4, 8, 9, 12, 13, 16, 17, 18, 20, 21, 22, 24, …
+   - 23 = 4a + 9b has no solution (b = 0, 1, 2 give 23, 14, 5, none divisible by 4)
+   - Every n ≥ 24: n mod 4 = 0: use 4's
+   - Otherwise use b = 1, 2, 3 nines (n − 9, n − 18, n − 27 ≥ 0 and ≡ 0 mod 4, since 9 ≡ 1: b ≡ n mod 4)
+   - n ≥ 24 ≥ 27 − 3... check n = 27 − ... : for n mod 4 = 3 need b = 3, n ≥ 27
+   - n ≡ 3 (mod 4) and n ≥ 24 gives n ≥ 27
+   - ✔ For n ≡ 2: b = 2, n ≥ 18 ✔
+   - n ≡ 1: b = 1, n ≥ 9 ✔.
+31. n − φ(n) + 1 = p + q (since φ = pq − p − q + 1), so p and q are roots of t² − (n − φ + 1)t + n = 0
+   - Example n = 55, φ = 40: p + q = 16, pq = 55 ⇒ 5, 11
+   - Therefore: **keeping φ(n) secret is equivalent to factoring n**.
+32. If p | m (and p ∤ q): m^{ed} ≡ 0 ≡ m (mod p) and m^{ed} ≡ m (mod q) by Fermat (unless q | m too, then m ≡ 0 mod n)
+   - Therefore: m^{ed} ≡ m (mod n) by CRT
+   - If d′ = d + kφ(n) then c^{d′} = c^d·(c^φ)^k ≡ c^d when gcd(c, n) = 1
+   - In any case Theorem 119.19's argument only used ed′ ≡ 1 (mod p − 1) and (mod q − 1).

@@ -179,7 +179,10 @@ Once triangles are congruent, **CPCTC** says all their remaining matching parts 
 
 **Example 36.13 (isosceles base angles).** Given AB = AC, prove ∠B = ∠C. Draw the bisector AD of ∠A, meeting BC at D. In △ABD and △ACD: AB = AC (given), ∠BAD = ∠CAD (construction), AD = AD (common). So △ABD ≅ △ACD by SAS and ∠B = ∠C by CPCTC.
 
-**Example 36.14 (diagonals of a rectangle).** In rectangle ABCD, prove AC = BD. In △ABC and △DCB: AB = DC (opposite sides), ∠ABC = ∠DCB = 90°, BC = CB (common). SAS gives △ABC ≅ △DCB, so AC = DB.
+**Example 36.14 (diagonals of a rectangle).** In rectangle ABCD, prove AC = BD.
+
+- In △ABC and △DCB: AB = DC (opposite sides), ∠ABC = ∠DCB = 90°, BC = CB (common).
+- SAS gives △ABC ≅ △DCB, so AC = DB.
 
 ## 36.9 Composing Reflections
 
@@ -190,7 +193,10 @@ Reflecting twice in a row gives a rigid motion again.
 
 ![Two reflections make a translation or a rotation](assets/ch036-composition.svg)
 
-**Example 36.15.** Reflect (2, 3) over x = 1, then over x = 4. First: x → 2(1) − 2 = 0, giving (0, 3). Second: x → 2(4) − 0 = 8, giving (8, 3). The mirrors are 3 apart, so the translation is 2 × 3 = 6 to the right. ✓
+**Example 36.15.** Reflect (2, 3) over x = 1, then over x = 4. First: x → 2(1) − 2 = 0, giving (0, 3).
+
+- Second: x → 2(4) − 0 = 8, giving (8, 3).
+- The mirrors are 3 apart, so the translation is 2 × 3 = 6 to the right. ✓
 
 **Example 36.16.** Reflecting in the x-axis and then in the y-axis: (x, y) → (x, −y) → (−x, −y), a 180° rotation about O (the axes meet at 90°, and 2 × 90° = 180°).
 

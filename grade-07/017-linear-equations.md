@@ -28,7 +28,11 @@ An **expression** is built from numbers and variables using +, −, ×, ÷. The 
 
 **Like terms** have exactly the same variable parts (same variables with the same powers). Only the coefficients may differ. **Unlike terms** differ.
 
-**Example 17.2.** 3x² and −5x² are like. 4x and 4x² are unlike (powers differ). 2xy and 5yx are like (xy = yx). 7a and 7b are unlike.
+**Example 17.2.** 3x² and −5x² are like.
+
+- 4x and 4x² are unlike (powers differ)
+- 2xy and 5yx are like (xy = yx)
+- 7a and 7b are unlike
 
 ### Monomials, binomials, polynomials
 
@@ -55,9 +59,14 @@ An expression with **one or more** terms and whole-number powers is a polynomial
 
 **Example 17.5 (adding).** (3x² + 5x − 2) + (x² − 2x + 7). Group like terms: (3x² + x²) + (5x − 2x) + (−2 + 7) = **4x² + 3x + 5**.
 
-**Example 17.6 (subtracting).** (5a − 3b + 2) − (2a + b − 4). Subtracting changes the sign of **every** term in the second expression: 5a − 3b + 2 − 2a − b + 4 = **3a − 4b + 6**.
+**Example 17.6 (subtracting).** (5a − 3b + 2) − (2a + b − 4).
 
-**Example 17.7 (perimeter).** A triangle has sides 2a + 3, a + 5, 3a − 1. Perimeter = (2a + a + 3a) + (3 + 5 − 1) = **6a + 7**. If a = 2 the perimeter is 19.
+- Subtracting changes the sign of **every** term in the second expression: 5a − 3b + 2 − 2a − b + 4 = **3a − 4b + 6**
+
+**Example 17.7 (perimeter).** A triangle has sides 2a + 3, a + 5, 3a − 1.
+
+- Perimeter = (2a + a + 3a) + (3 + 5 − 1) = **6a + 7**
+- Substitute a = 2: the perimeter is 19
 
 ### The distributive property
 **a(b + c) = ab + ac**; it lets us expand and factor.
@@ -100,7 +109,10 @@ Patterns of figures or numbers lead to algebraic rules.
 
 **Example 17.14.** A row of n triangles of matchsticks uses 3, 5, 7, … sticks: the rule is **2n + 1**. For 20 triangles, 2(20) + 1 = 41.
 
-**Example 17.15 (digits).** A two-digit number with tens digit a and ones digit b is 10a + b. Reversing gives 10b + a. Their sum = 11a + 11b = 11(a + b): **always divisible by 11**.
+**Example 17.15 (digits).** A two-digit number with tens digit a and ones digit b is 10a + b.
+
+- Reversing gives 10b + a
+- Their sum = 11a + 11b = 11(a + b): **always divisible by 11**
 
 ---
 
@@ -172,7 +184,10 @@ Multiply both sides by the common denominator.
 
 **Example 17.28 (consecutive integers).** Sum of three consecutive integers is 63: n + (n + 1) + (n + 2) = 63 → 3n + 3 = 63 → n = 20; numbers **20, 21, 22**.
 
-**Example 17.29 (ages).** Ravi is 3 times as old as Sam. In 5 years their ages add to 34. With Sam s: (3s + 5) + (s + 5) = 34 → 4s = 24 → s = 6; Sam **6**, Ravi **18**.
+**Example 17.29 (ages).** Ravi is 3 times as old as Sam.
+
+- In 5 years their ages add to 34
+- With Sam s: (3s + 5) + (s + 5) = 34 → 4s = 24 → s = 6; Sam **6**, Ravi **18**
 
 **Example 17.30 (cab fare).** A cab charges $3 plus $2 per mile: c = 3 + 2m. For $27: 2m = 24, **m = 12 miles**.
 

@@ -65,7 +65,9 @@ Because sec y = 1/cos y: **sec⁻¹x = cos⁻¹(1/x)**, **csc⁻¹x = sin⁻¹(1
 ## 89.3 Evaluating Inverse Trig Functions
 **Procedure.** To evaluate f⁻¹(x): find the angle in the principal range whose function value is x.
 
-**Example 89.1.** sin⁻¹(√3/2) = **π/3** (sin π/3 = √3/2, and π/3 ∈ [−π/2, π/2]). sin⁻¹(−1/2) = **−π/6**. (Not 7π/6 or 11π/6: those are outside the range.)
+**Example 89.1.** sin⁻¹(√3/2) = **π/3** (sin π/3 = √3/2, and π/3 ∈ [−π/2, π/2]).
+
+- Check: sin⁻¹(−1/2) = **−π/6** (not 7π/6 or 11π/6: those are outside the range).
 
 **Example 89.2.** cos⁻¹(1/2) = π/3. cos⁻¹(−1/2) = **2π/3** (in [0, π], not −π/3). cos⁻¹(−√2/2) = 3π/4.
 
@@ -96,17 +98,27 @@ Two rules, one trap:
 
 **Example 89.11.** tan⁻¹(tan(3π/4)) = tan⁻¹(−1) = **−π/4**.
 
-**Example 89.12.** sin⁻¹(sin 4): 4 rad ≈ 229° is outside [−π/2, π/2]; sin 4 = sin(π − 4) and π − 4 ≈ −0.858 ∈ [−π/2, π/2], so the answer is **π − 4 ≈ −0.858**.
+**Example 89.12.** sin⁻¹(sin 4):
 
-**Example 89.13.** sin(sin⁻¹(3/5)) = 3/5. Also sin(cos⁻¹(3/5)): let θ = cos⁻¹(3/5), θ ∈ [0, π], cos θ = 3/5 so sin θ = +√(1 − 9/25) = **4/5** (positive since θ ∈ [0, π]).
+- Range: 4 rad ≈ 229° is outside [−π/2, π/2]; sin 4 = sin(π − 4) and π − 4 ≈ −0.858 ∈ [−π/2, π/2], so the answer is **π − 4 ≈ −0.858**.
 
-**Example 89.14 (triangle method).** tan(sin⁻¹(5/13)). Let θ = sin⁻¹(5/13): draw a right triangle with opposite 5, hypotenuse 13, adjacent 12. tan θ = **5/12**. For a negative argument remember the range: sin⁻¹(−5/13) lies in QIV, so cos is still positive and tan(sin⁻¹(−5/13)) = −5/12.
+**Example 89.13.** sin(sin⁻¹(3/5)) = 3/5.
+
+- Also sin(cos⁻¹(3/5)): let θ = cos⁻¹(3/5), θ ∈ [0, π], cos θ = 3/5 so sin θ = +√(1 − 9/25) = **4/5** (positive since θ ∈ [0, π]).
+
+**Example 89.14 (triangle method).** tan(sin⁻¹(5/13)).
+
+- Let θ = sin⁻¹(5/13): draw a right triangle with opposite 5, hypotenuse 13, adjacent 12.
+- tan θ = **5/12**.
+- Note: for a negative argument remember the range: sin⁻¹(−5/13) lies in QIV, so cos is still positive and tan(sin⁻¹(−5/13)) = −5/12.
 
 **Example 89.15.** cos(tan⁻¹(3/4)) = **4/5** (3-4-5 triangle). cos(2 tan⁻¹(3/4)) = (1 − 9/16)/(1 + 9/16) = **7/25**.
 
 **Example 89.16.** sin(2 sin⁻¹(3/5)) = 2 · (3/5)(4/5) = **24/25**.
 
-**Example 89.17.** sin(tan⁻¹3 + tan⁻¹2): tan⁻¹3 + tan⁻¹2 = 3π/4 (see 103.7), and sin(3π/4) = **√2/2**. (Check with the sum formula: sin(A + B) = (3/√10)(1/√5) + (1/√10)(2/√5) = 5/√50 = √2/2 ✓.)
+**Example 89.17.** sin(tan⁻¹3 + tan⁻¹2): tan⁻¹3 + tan⁻¹2 = 3π/4 (see 103.7), and sin(3π/4) = **√2/2**.
+
+- (Check with the sum formula: sin(A + B) = (3/√10)(1/√5) + (1/√10)(2/√5) = 5/√50 = √2/2 ✓.)
 
 **Example 89.18.** Find sin(tan⁻¹x + cot⁻¹x). Because tan⁻¹x + cot⁻¹x = π/2 (next section), sin(π/2) = **1**.
 
@@ -138,7 +150,11 @@ Similarly tan⁻¹x = sin⁻¹(x/√(1 + x²)) = cos⁻¹(1/√(1 + x²)) for x 
 
 **Example 89.20.** cos⁻¹(−1/2) = π − cos⁻¹(1/2) = π − π/3 = 2π/3 ✓.
 
-**Example 89.21.** Prove that sin⁻¹(3/5) + sin⁻¹(5/13) = sin⁻¹(56/65). Let A = sin⁻¹(3/5), B = sin⁻¹(5/13): cos A = 4/5, cos B = 12/13. sin(A + B) = (3/5)(12/13) + (4/5)(5/13) = 56/65, and A + B ≈ 36.87° + 22.62° = 59.49° ∈ [−90°, 90°], so A + B = sin⁻¹(56/65). The range check is essential.
+**Example 89.21.** Prove that sin⁻¹(3/5) + sin⁻¹(5/13) = sin⁻¹(56/65).
+
+- Let A = sin⁻¹(3/5), B = sin⁻¹(5/13): cos A = 4/5, cos B = 12/13.
+- sin(A + B) = (3/5)(12/13) + (4/5)(5/13) = 56/65, and A + B ≈ 36.87° + 22.62° = 59.49° ∈ [−90°, 90°], so A + B = sin⁻¹(56/65).
+- The range check is essential.
 
 ---
 
@@ -155,7 +171,9 @@ Therefore, **on the right ranges**:
 - **2 tan⁻¹x = tan⁻¹(2x/(1 − x²))** for |x| < 1.
 Outside these ranges the left side is out of the principal range of the right-hand function and a correction like π − (…) is needed (for x > 1: 2 tan⁻¹x = π − sin⁻¹(2x/(1 + x²)) = π + tan⁻¹(2x/(1 − x²))).
 
-**Example 89.22.** x = 0.3: 2 tan⁻¹0.3 = 0.5829 = sin⁻¹(0.6/1.09) = cos⁻¹(0.91/1.09) = tan⁻¹(0.6/0.91) ✓ (all 0.5829). For x = 2 (> 1): 2 tan⁻¹2 = 2.2143 = π − sin⁻¹(4/5) (not sin⁻¹(4/5) = 0.9273).
+**Example 89.22.** x = 0.3: 2 tan⁻¹0.3 = 0.5829 = sin⁻¹(0.6/1.09) = cos⁻¹(0.91/1.09) = tan⁻¹(0.6/0.91) ✓ (all 0.5829).
+
+- For x = 2 (> 1): 2 tan⁻¹2 = 2.2143 = π − sin⁻¹(4/5) (not sin⁻¹(4/5) = 0.9273).
 
 ### Formulas for 2 sin⁻¹ x
 With x = sin θ, 2θ has sin 2θ = 2x√(1 − x²), so **2 sin⁻¹x = sin⁻¹(2x√(1 − x²))** for |x| ≤ 1/√2 (then 2θ ∈ [−π/2, π/2]); for 1/√2 ≤ x ≤ 1 use π − sin⁻¹(2x√(1 − x²)). Similarly **3 sin⁻¹x = sin⁻¹(3x − 4x³)** for |x| ≤ 1/2 and **2 cos⁻¹x = cos⁻¹(2x² − 1)** for x ∈ [0, 1].
@@ -174,34 +192,62 @@ With x = sin θ, 2θ has sin 2θ = 2x√(1 − x²), so **2 sin⁻¹x = sin⁻¹
 
 **Example 89.24.** tan⁻¹(1/2) + tan⁻¹(1/3): xy = 1/6 < 1, so = tan⁻¹((5/6)/(5/6)) = tan⁻¹1 = **π/4**.
 
-**Example 89.25.** tan⁻¹2 + tan⁻¹3: xy = 6 > 1 with x, y > 0, so = π + tan⁻¹(5/(1 − 6)) = π + tan⁻¹(−1) = π − π/4 = **3π/4**. (Using the first formula blindly would give −π/4: wrong, since both angles are positive.)
+**Example 89.25.** tan⁻¹2 + tan⁻¹3: xy = 6 > 1 with x, y > 0, so = π + tan⁻¹(5/(1 − 6)) = π + tan⁻¹(−1) = π − π/4 = **3π/4**.
+
+- (Using the first formula blindly would give −π/4: wrong, since both angles are positive.)
 
 **Example 89.26.** tan⁻¹(1/4) + tan⁻¹(2/9) = tan⁻¹((1/4 + 2/9)/(1 − 2/36)) = tan⁻¹((17/36)/(34/36)) = tan⁻¹(1/2) ≈ 0.4636.
 
-**Example 89.27.** Prove 2 tan⁻¹(1/3) + tan⁻¹(1/7) = π/4. 2 tan⁻¹(1/3) = tan⁻¹((2/3)/(1 − 1/9)) = tan⁻¹(3/4); then tan⁻¹(3/4) + tan⁻¹(1/7) = tan⁻¹((3/4 + 1/7)/(1 − 3/28)) = tan⁻¹((25/28)/(25/28)) = tan⁻¹1 = π/4. ∎
+**Example 89.27.** Prove 2 tan⁻¹(1/3) + tan⁻¹(1/7) = π/4.
+
+- Double: 2 tan⁻¹(1/3) = tan⁻¹((2/3)/(1 − 1/9)) = tan⁻¹(3/4).
+- Add: tan⁻¹(3/4) + tan⁻¹(1/7) = tan⁻¹((3/4 + 1/7)/(1 − 3/28)) = tan⁻¹((25/28)/(25/28)) = tan⁻¹1 = π/4. ∎
 
 **Example 89.28 (Machin-type).** 4 tan⁻¹(1/5) − tan⁻¹(1/239) = π/4 (used historically to compute π; check numerically: 4(0.19740) − 0.0041841 = 0.785398 ✓).
 
-**Example 89.29.** tan⁻¹(1/2) + tan⁻¹(1/5) + tan⁻¹(1/8) = π/4: first tan⁻¹(1/2) + tan⁻¹(1/5) = tan⁻¹((7/10)/(9/10)) = tan⁻¹(7/9); then tan⁻¹(7/9) + tan⁻¹(1/8) = tan⁻¹((65/72)/(65/72)) = tan⁻¹1 = π/4 ✓.
+**Example 89.29.** tan⁻¹(1/2) + tan⁻¹(1/5) + tan⁻¹(1/8) = π/4:
+
+- Check: tan⁻¹(1/2) + tan⁻¹(1/5) = tan⁻¹((7/10)/(9/10)) = tan⁻¹(7/9).
+- Add: tan⁻¹(7/9) + tan⁻¹(1/8) = tan⁻¹((65/72)/(65/72)) = tan⁻¹1 = π/4 ✓.
 
 ---
 
 ## 89.7 Simplification Problems
 **The standard substitutions.** x = tan θ for √(1 + x²); x = sin θ for √(1 − x²); x = cos θ for √(1 − x²) when the cos⁻¹ form is natural; x = a tan θ for √(a² + x²); x = a sin θ for √(a² − x²); and x = cos 2θ for expressions like √((1 − x)/(1 + x)) or √(1 + x), √(1 − x). Always track the interval of θ so that the final inverse has the right branch.
 
-**Example 89.30.** Simplify tan⁻¹(x/√(a² − x²)), |x| < a. Put x = a sin θ, θ ∈ (−π/2, π/2): √(a² − x²) = a cos θ (positive), so the argument is tan θ and the expression equals θ = **sin⁻¹(x/a)**. (Numerically a = 2, x = 0.6: 0.3047 ✓.)
+**Example 89.30.** Simplify tan⁻¹(x/√(a² − x²)), |x| < a. Put x = a sin θ, θ ∈ (−π/2, π/2): √(a² − x²) = a cos θ (positive), so the argument is tan θ and the expression equals θ = **sin⁻¹(x/a)**.
 
-**Example 89.31.** Simplify tan⁻¹((√(1 + x²) − 1)/x), x ≠ 0. Put x = tan θ, θ ∈ (−π/2, π/2) − {0}: (sec θ − 1)/tan θ = (1 − cos θ)/sin θ = tan(θ/2). So the expression equals θ/2 = **½ tan⁻¹x**. (Check x = 0.7: 0.30536 = ½(0.61073) ✓.)
+- (Numerically a = 2, x = 0.6: 0.3047 ✓.)
 
-**Example 89.32.** Simplify cos⁻¹((1 − x²)/(1 + x²)). With x = tan θ, the argument is cos 2θ. For x ≥ 0, 2θ ∈ [0, π), so the result is **2 tan⁻¹x**. For x < 0, 2θ ∈ (−π, 0) is outside [0, π] and the result is **−2 tan⁻¹x**.
+**Example 89.31.** Simplify tan⁻¹((√(1 + x²) − 1)/x), x ≠ 0.
 
-**Example 89.33.** Simplify tan⁻¹(√(1 − cos x)/√(1 + cos x)), 0 < x < π. Since (1 − cos x)/(1 + cos x) = tan²(x/2) and tan(x/2) > 0, the expression is tan⁻¹(tan(x/2)) = **x/2** (since 0 < x/2 < π/2).
+- Put x = tan θ, θ ∈ (−π/2, π/2) − {0}: (sec θ − 1)/tan θ = (1 − cos θ)/sin θ = tan(θ/2).
+- So the expression equals θ/2 = **½ tan⁻¹x**.
+- (Check x = 0.7: 0.30536 = ½(0.61073) ✓.)
 
-**Example 89.34.** Simplify cot⁻¹[(√(1 + sin x) + √(1 − sin x))/(√(1 + sin x) − √(1 − sin x))], 0 < x < π/4. Write 1 ± sin x = (cos(x/2) ± sin(x/2))². For 0 < x < π/4 both cos(x/2) ± sin(x/2) are positive, so the fraction is [2 cos(x/2)]/[2 sin(x/2)] = cot(x/2). The result is cot⁻¹(cot(x/2)) = **x/2** (x/2 ∈ (0, π/2) ⊂ (0, π)).
+**Example 89.32.** Simplify cos⁻¹((1 − x²)/(1 + x²)).
 
-**Example 89.35.** Simplify tan⁻¹((cos x − sin x)/(cos x + sin x)), −π/4 < x < 3π/4: dividing top and bottom by cos x (when cos x ≠ 0) gives tan⁻¹((1 − tan x)/(1 + tan x)) = tan⁻¹(tan(π/4 − x)) = **π/4 − x** (valid because π/4 − x ∈ (−π/2, π/2) for −π/4 < x < 3π/4).
+- With x = tan θ, the argument is cos 2θ.
+- For x ≥ 0, 2θ ∈ [0, π), so the result is **2 tan⁻¹x**.
+- For x < 0, 2θ ∈ (−π, 0) is outside [0, π] and the result is **−2 tan⁻¹x**.
 
-**Example 89.36.** Simplify sin⁻¹(2x√(1 − x²)) for 1/√2 < x < 1. With x = sin θ, θ ∈ (π/4, π/2): 2θ ∈ (π/2, π) is outside the principal range, so sin⁻¹(sin 2θ) = π − 2θ: result **π − 2 sin⁻¹x**.
+**Example 89.33.** Simplify tan⁻¹(√(1 − cos x)/√(1 + cos x)), 0 < x < π.
+
+- Since (1 − cos x)/(1 + cos x) = tan²(x/2) and tan(x/2) > 0, the expression is tan⁻¹(tan(x/2)) = **x/2** (since 0 < x/2 < π/2).
+
+**Example 89.34.** Simplify cot⁻¹[(√(1 + sin x) + √(1 − sin x))/(√(1 + sin x) − √(1 − sin x))], 0 < x < π/4.
+
+- Write 1 ± sin x = (cos(x/2) ± sin(x/2))².
+- For 0 < x < π/4 both cos(x/2) ± sin(x/2) are positive, so the fraction is [2 cos(x/2)]/[2 sin(x/2)] = cot(x/2).
+- The result is cot⁻¹(cot(x/2)) = **x/2** (x/2 ∈ (0, π/2) ⊂ (0, π)).
+
+**Example 89.35.** Simplify tan⁻¹((cos x − sin x)/(cos x + sin x)), −π/4 < x < 3π/4:
+
+- Divide top and bottom by cos x (when cos x ≠ 0): tan⁻¹((1 − tan x)/(1 + tan x)) = tan⁻¹(tan(π/4 − x)) = **π/4 − x** (valid because π/4 − x ∈ (−π/2, π/2) for −π/4 < x < 3π/4).
+
+**Example 89.36.** Simplify sin⁻¹(2x√(1 − x²)) for 1/√2 < x < 1.
+
+- With x = sin θ, θ ∈ (π/4, π/2): 2θ ∈ (π/2, π) is outside the principal range, so sin⁻¹(sin 2θ) = π − 2θ: result **π − 2 sin⁻¹x**.
 
 **Example 89.37.** Show that tan⁻¹ x + tan⁻¹(1/x) = π/2 for x > 0 and −π/2 for x < 0. (For x > 0, tan⁻¹(1/x) = cot⁻¹x; add and use Property 3.)
 
@@ -212,17 +258,33 @@ With x = sin θ, 2θ has sin 2θ = 2x√(1 − x²), so **2 sin⁻¹x = sin⁻¹
 ## 89.8 Solving Inverse Trigonometric Equations
 Strategy: apply a trig function to both sides or combine inverses with the sum formulas, solve, and **check every solution** in the original equation (extraneous roots arise from range restrictions).
 
-**Example 89.39.** Solve tan⁻¹2x + tan⁻¹3x = π/4. Take tan: (2x + 3x)/(1 − 6x²) = 1 ⇒ 6x² + 5x − 1 = 0 ⇒ (6x − 1)(x + 1) = 0 ⇒ x = 1/6 or x = −1. For x = −1: 6x² = 6 > 1 and x < 0 so the sum is −π + tan⁻¹(1)... ≠ π/4 (it equals −3π/4). **Reject.** Answer: **x = 1/6** (check: tan⁻¹(1/3) + tan⁻¹(1/2) = π/4 ✓).
+**Example 89.39.** Solve tan⁻¹2x + tan⁻¹3x = π/4.
 
-**Example 89.40.** Solve sin⁻¹x + sin⁻¹(1 − x) = cos⁻¹x. Using cos⁻¹x = π/2 − sin⁻¹x, the equation becomes sin⁻¹(1 − x) = cos⁻¹x − sin⁻¹x = π/2 − 2 sin⁻¹x. Take sines: 1 − x = cos(2 sin⁻¹x) = 1 − 2x² ⇒ 2x² − x = 0 ⇒ x = 0 or x = 1/2. Check x = 0: 0 + π/2 = π/2 = cos⁻¹0 ✓. Check x = 1/2: π/6 + π/6 = π/3 = cos⁻¹(1/2) ✓. **x = 0 or 1/2.**
+- Take tan: (2x + 3x)/(1 − 6x²) = 1 ⇒ 6x² + 5x − 1 = 0 ⇒ (6x − 1)(x + 1) = 0 ⇒ x = 1/6 or x = −1.
+- Reject x = −1: 6x² = 6 > 1 and x < 0, so the sum is −π + tan⁻¹(1) = −3π/4, which is not π/4.
+- **Answer: x = 1/6** (check: tan⁻¹(1/3) + tan⁻¹(1/2) = π/4 ✓).
 
-**Example 89.41.** Solve tan⁻¹((x − 1)/(x − 2)) + tan⁻¹((x + 1)/(x + 2)) = π/4. By the sum formula (checking xy < 1): [(x−1)(x+2) + (x+1)(x−2)]/[(x−2)(x+2) − (x−1)(x+1)] = (2x² − 4)/(−3) = 1 ⇒ 2x² − 4 = −3 ⇒ x² = 1/2 ⇒ **x = ±1/√2**; both check numerically (sum = 0.7854).
+**Example 89.40.** Solve sin⁻¹x + sin⁻¹(1 − x) = cos⁻¹x.
 
-**Example 89.42.** Solve 2 tan⁻¹(cos x) = tan⁻¹(2 csc x). Using 2 tan⁻¹u = tan⁻¹(2u/(1 − u²)): 2cos x/(1 − cos²x) = 2/sin x ⇒ 2cos x/sin²x = 2/sin x ⇒ cos x = sin x ⇒ **x = π/4** (check: 2 tan⁻¹(0.7071) = 1.2310 = tan⁻¹(2.828) ✓, and 1.2310 < π/2).
+- Use cos⁻¹x = π/2 − sin⁻¹x: the equation becomes sin⁻¹(1 − x) = cos⁻¹x − sin⁻¹x = π/2 − 2 sin⁻¹x.
+- Take sines: 1 − x = cos(2 sin⁻¹x) = 1 − 2x² ⇒ 2x² − x = 0 ⇒ x = 0 or x = 1/2.
+- Check x = 0: 0 + π/2 = π/2 = cos⁻¹0 ✓.
+- Check x = 1/2: π/6 + π/6 = π/3 = cos⁻¹(1/2) ✓.
+- **x = 0 or 1/2.**
+
+**Example 89.41.** Solve tan⁻¹((x − 1)/(x − 2)) + tan⁻¹((x + 1)/(x + 2)) = π/4.
+
+- By the sum formula (checking xy < 1): [(x−1)(x+2) + (x+1)(x−2)]/[(x−2)(x+2) − (x−1)(x+1)] = (2x² − 4)/(−3) = 1 ⇒ 2x² − 4 = −3 ⇒ x² = 1/2 ⇒ **x = ±1/√2**; both check numerically (sum = 0.7854).
+
+**Example 89.42.** Solve 2 tan⁻¹(cos x) = tan⁻¹(2 csc x).
+
+- Using 2 tan⁻¹u = tan⁻¹(2u/(1 − u²)): 2cos x/(1 − cos²x) = 2/sin x ⇒ 2cos x/sin²x = 2/sin x ⇒ cos x = sin x ⇒ **x = π/4** (check: 2 tan⁻¹(0.7071) = 1.2310 = tan⁻¹(2.828) ✓, and 1.2310 < π/2).
 
 **Example 89.43.** Solve sin⁻¹x = 2 cos⁻¹x. Let c = cos⁻¹x, then sin⁻¹x = π/2 − c = 2c ⇒ c = π/6 ⇒ x = cos(π/6) = **√3/2**.
 
-**Example 89.44.** Solve 3 sin⁻¹((2x)/(1 + x²)) − 4 cos⁻¹((1 − x²)/(1 + x²)) + 2 tan⁻¹((2x)/(1 − x²)) = π/3 for 0 ≤ x < 1. For 0 ≤ x < 1 each term is a multiple of tan⁻¹x: 2 tan⁻¹x on all three (by 103.6): (3 − 4 + 2)(2 tan⁻¹x) = 2 tan⁻¹x = π/3 ⇒ tan⁻¹x = π/6 ⇒ **x = 1/√3**.
+**Example 89.44.** Solve 3 sin⁻¹((2x)/(1 + x²)) − 4 cos⁻¹((1 − x²)/(1 + x²)) + 2 tan⁻¹((2x)/(1 − x²)) = π/3 for 0 ≤ x < 1.
+
+- Simplify each term: 2 tan⁻¹x on all three (by 103.6), so (3 − 4 + 2)(2 tan⁻¹x) = 2 tan⁻¹x = π/3 ⇒ tan⁻¹x = π/6 ⇒ **x = 1/√3**.
 
 ---
 

@@ -64,7 +64,10 @@ For A(x₁,y₁,z₁), B(x₂,y₂,z₂): **(x − x₁)/(x₂ − x₁) = (y �
 
 **Example 95.6 (the axes).** The x-axis is r = λi, i.e. (x − 0)/1 = (y − 0)/0 = (z − 0)/0.
 
-**Example 95.7 (line as an intersection of planes).** The line (x − 5)/4 = (y − 1)/(−1) = z/(−3) is the intersection of the planes x + y + z = 6 and 2x − y + 3z = 9. Check: (5, 1, 0) and (9, 0, −3) both satisfy both equations, and the direction (4, −1, −3) is perpendicular to both normals (1,1,1) and (2,−1,3): 4 − 1 − 3 = 0 ✓ and 8 + 1 − 9 = 0 ✓. In general the direction of the line of intersection is **n₁ × n₂** = (4, −1, −3).
+**Example 95.7 (line as an intersection of planes).** The line (x − 5)/4 = (y − 1)/(−1) = z/(−3) is the intersection of the planes x + y + z = 6 and 2x − y + 3z = 9.
+
+- Check: (5, 1, 0) and (9, 0, −3) both satisfy both equations, and the direction (4, −1, −3) is perpendicular to both normals (1,1,1) and (2,−1,3): 4 − 1 − 3 = 0 ✓ and 8 + 1 − 9 = 0 ✓.
+- In general the direction of the line of intersection is **n₁ × n₂** = (4, −1, −3).
 
 ---
 
@@ -110,15 +113,30 @@ If both lines have the same direction **b**: r = a₁ + λb and r = a₂ + μb,
 (It is the height of the parallelogram with sides b and a₂ − a₁.)
 
 **Example 95.10.** Find the shortest distance between r = (i + j) + λ(2i − j + k) and r = (2i + j − k) + μ(3i − 5j + 2k).
-*Solution.* b₁ × b₂ = (−1·2 − 1·(−5), −(2·2 − 1·3), 2·(−5) − (−1)(3)) = (3, −1, −7); |b₁ × b₂| = √59. a₂ − a₁ = (1, 0, −1). (a₂ − a₁) · (b₁ × b₂) = 3 + 0 + 7 = 10. **d = 10/√59 ≈ 1.30**.
+*Solution.*
+
+- b₁ × b₂ = (−1·2 − 1·(−5), −(2·2 − 1·3), 2·(−5) − (−1)(3)) = (3, −1, −7); |b₁ × b₂| = √59.
+- a₂ − a₁ = (1, 0, −1).
+- (a₂ − a₁) · (b₁ × b₂) = 3 + 0 + 7 = 10.
+- **d = 10/√59 ≈ 1.30**.
 
 **Example 95.11.** Lines r = (1,2,3) + λ(1,2,2) and r = (4,0,−1) + μ(2,−1,2).
 *Solution.* b₁ × b₂ = (6, 2, −5), |b₁ × b₂| = √65; a₂ − a₁ = (3, −2, −4); dot = 18 − 4 + 20 = 34. **d = 34/√65 ≈ 4.22**.
 
 **Example 95.12.** Distance between the parallel lines r = (i + 2j − 4k) + λ(2i + 3j + 6k) and r = (3i + 3j − 5k) + μ(2i + 3j + 6k).
-*Solution.* b = (2,3,6), |b| = 7; a₂ − a₁ = (2, 1, −1). b × (a₂ − a₁) = (3·(−1) − 6·1, −(2·(−1) − 6·2), 2·1 − 3·2) = (−9, 14, −4); magnitude √(81 + 196 + 16) = √293. **d = √293/7 ≈ 2.45**.
+*Solution.*
 
-**Example 95.13 (coplanar lines).** l₁: r = (−1,−1,−1) + s(3,5,7) and l₂: r = (2,4,6) + t(1,2,3). b₁ × b₂ = (5·3 − 7·2, −(3·3 − 7·1), 3·2 − 5·1) = (1, −2, 1); a₂ − a₁ = (3, 5, 7); dot = 3 − 10 + 7 = 0. The lines are **coplanar**. They are not parallel, so they intersect: s = 1, t = 0 gives the point (2, 4, 6) on both.
+- b = (2,3,6), |b| = 7; a₂ − a₁ = (2, 1, −1).
+- b × (a₂ − a₁) = (3·(−1) − 6·1, −(2·(−1) − 6·2), 2·1 − 3·2) = (−9, 14, −4); magnitude √(81 + 196 + 16) = √293.
+- **d = √293/7 ≈ 2.45**.
+
+**Example 95.13 (coplanar lines).** l₁: r = (−1,−1,−1) + s(3,5,7) and l₂: r = (2,4,6) + t(1,2,3).
+
+- Cross product: b₁ × b₂ = (5·3 − 7·2, −(3·3 − 7·1), 3·2 − 5·1) = (1, −2, 1).
+- Difference: a₂ − a₁ = (3, 5, 7).
+- Dot product: 3 − 10 + 7 = 0.
+- Conclusion: the lines are **coplanar**.
+- They are not parallel, so they intersect: s = 1, t = 0 gives the point (2, 4, 6) on both.
 
 ---
 
@@ -152,18 +170,33 @@ For A, B, C: normal **n = AB × AC**, then (r − a) · n = 0. Equivalent determ
 The plane **(A₁x + B₁y + C₁z + D₁) + λ(A₂x + B₂y + C₂z + D₂) = 0** contains the whole line where the two planes meet. Choose λ to satisfy an extra condition.
 
 **Example 95.14.** Plane through (1, 2, 3) with normal 2i − j + 2k.
-*Solution.* 2(x − 1) − (y − 2) + 2(z − 3) = 0, i.e. **2x − y + 2z = 6**. Divide by |n| = 3: (2/3)x − (1/3)y + (2/3)z = 2. The plane is at distance **2** from the origin.
+*Solution.*
+
+- 2(x − 1) − (y − 2) + 2(z − 3) = 0, i.e. **2x − y + 2z = 6**.
+- Divide by |n| = 3: (2/3)x − (1/3)y + (2/3)z = 2.
+- The plane is at distance **2** from the origin.
 
 **Example 95.15.** Plane with intercepts 1, 2, 3.
 *Solution.* x/1 + y/2 + z/3 = 1, i.e. **6x + 3y + 2z = 6**.
 
 **Example 95.16.** Plane through A(1,1,0), B(1,2,1), C(−2,2,−1).
-*Solution.* AB = (0,1,1), AC = (−3,1,−1). n = AB × AC = (1·(−1) − 1·1, −(0·(−1) − 1·(−3)), 0·1 − 1·(−3)) = (−2, −3, 3). Plane: −2x − 3y + 3z = −5, i.e. **2x + 3y − 3z = 5**. Check C: −4 + 6 + 3 = 5 ✓.
+*Solution.*
+
+- AB = (0,1,1), AC = (−3,1,−1).
+- n = AB × AC = (1·(−1) − 1·1, −(0·(−1) − 1·(−3)), 0·1 − 1·(−3)) = (−2, −3, 3).
+- Plane: −2x − 3y + 3z = −5, i.e. **2x + 3y − 3z = 5**.
+- Check C: −4 + 6 + 3 = 5 ✓.
 
 **Example 95.17.** Plane through the intersection of x + y + z − 6 = 0 and 2x + 3y + 4z + 5 = 0 and through (1,1,1).
-*Solution.* (x + y + z − 6) + λ(2x + 3y + 4z + 5) = 0. At (1,1,1): (−3) + λ(14) = 0, so λ = 3/14. Multiply by 14: 14(x + y + z − 6) + 3(2x + 3y + 4z + 5) = **20x + 23y + 26z − 69 = 0**.
+*Solution.*
 
-**Example 95.18 (parallel and perpendicular planes).** Planes with normals n₁ and n₂ are **parallel** iff n₁ ∥ n₂ and **perpendicular** iff n₁ · n₂ = 0. The plane parallel to 2x − y + 2z = 6 through (3, 1, 1) is 2x − y + 2z = 7 (the same normal, with the constant from the point: 6 − 1 + 2 = 7).
+- (x + y + z − 6) + λ(2x + 3y + 4z + 5) = 0.
+- At (1,1,1): (−3) + λ(14) = 0, so λ = 3/14.
+- Multiply by 14: 14(x + y + z − 6) + 3(2x + 3y + 4z + 5) = **20x + 23y + 26z − 69 = 0**.
+
+**Example 95.18 (parallel and perpendicular planes).** Planes with normals n₁ and n₂ are **parallel** iff n₁ ∥ n₂ and **perpendicular** iff n₁ · n₂ = 0.
+
+- The plane parallel to 2x − y + 2z = 6 through (3, 1, 1) is 2x − y + 2z = 7 (the same normal, with the constant from the point: 6 − 1 + 2 = 7).
 
 ---
 
@@ -200,7 +233,12 @@ For the plane Ax + By + Cz + D = 0 and the point P(x₁, y₁, z₁),
 The perpendicular from P to the plane runs in the direction **n**: the foot is F = P − t·n with t = (Ax₁ + By₁ + Cz₁ + D)/|n|². The **image** (reflection) of P is P′ = P − 2t·n.
 
 **Example 95.22.** Foot and image of P(1,2,3) in x + y + z = 3.
-*Solution.* t = (6 − 3)/3 = 1. Foot = (1,2,3) − (1,1,1) = **(0, 1, 2)**; image = (1,2,3) − 2(1,1,1) = **(−1, 0, 1)**. Distance PF = √3.
+*Solution.*
+
+- t = (6 − 3)/3 = 1.
+- Foot: (1,2,3) − (1,1,1) = **(0, 1, 2)**.
+- Image: (1,2,3) − 2(1,1,1) = **(−1, 0, 1)**.
+- Distance PF = √3.
 
 ---
 

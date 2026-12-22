@@ -79,11 +79,20 @@ Notice how short "obvious" facts such as 1 > 0 are once you have the axioms; "ob
 
 **Example 120.1 (Inequality from axioms).** Prove that for all real a, b: ab ≤ (a² + b²)/2.
 
-*Solution.* (a − b)² ≥ 0 by Theorem 120.1(c). Expanding, a² − 2ab + b² ≥ 0, so 2ab ≤ a² + b², and dividing by 2 > 0 gives the claim. Equality holds iff a = b. ∎
+*Solution.*
+
+- (a − b)² ≥ 0 by Theorem 120.1(c)
+- Expanding, a² − 2ab + b² ≥ 0, so 2ab ≤ a² + b², and dividing by 2 > 0 gives the claim
+- Equality holds iff a = b. ∎
 
 **Example 120.2 (No smallest positive number).** Prove there is no smallest positive real number.
 
-*Solution.* Suppose x > 0. Then 2 = 1 + 1 > 0, so 2⁻¹ > 0 (if 2⁻¹ were negative, 1 = 2·2⁻¹ would be negative). Thus x/2 > 0, and x/2 < x because x − x/2 = x/2 > 0. So no positive x is smallest. ∎
+*Solution.*
+
+- Suppose x > 0
+- Next: 2 = 1 + 1 > 0, so 2⁻¹ > 0 (if 2⁻¹ were negative, 1 = 2·2⁻¹ would be negative)
+- Therefore: x/2 > 0, and x/2 < x because x − x/2 = x/2 > 0
+- Therefore: no positive x is smallest. ∎
 
 ---
 
@@ -123,12 +132,24 @@ This is what ℚ lacks. Let S = {q ∈ ℚ : q² < 2}. In ℚ, S is bounded abov
 
 **Example 120.3 (Finding sup and inf).** Find sup and inf of (a) A = {1 − 1/n : n ∈ ℕ}, (b) B = {x ∈ ℝ : x² < 2}.
 
-*Solution.* (a) Each element is 0, 1/2, 2/3, 3/4, … . Since 1 − 1/n < 1, 1 is an upper bound. Given ε > 0, choose n > 1/ε; then 1 − 1/n > 1 − ε. By the ε-characterization sup A = 1, which is not in A. The minimum is 0 (n = 1), so inf A = min A = 0.
+*Solution.*
+
+- (a) Each element is 0, 1/2, 2/3, 3/4, … 
+- Since 1 − 1/n < 1, 1 is an upper bound
+- Given ε > 0, choose n > 1/ε, then 1 − 1/n > 1 − ε
+- By the ε-characterization sup A = 1, which is not in A
+- The minimum is 0 (n = 1), so inf A = min A = 0.
+
 (b) B = (−√2, √2); sup B = √2 ∉ B and inf B = −√2 ∉ B. (To prove sup B = √2 directly from the axiom, show 2 has a square root in ℝ — see Problem 14.)
 
 **Example 120.4 (Sup of a sum).** If A, B are nonempty and bounded above, then sup(A + B) = sup A + sup B, where A + B = {a + b : a ∈ A, b ∈ B}.
 
-*Solution.* Let α = sup A, β = sup B. Every a + b ≤ α + β, so α + β is an upper bound. Given ε > 0, pick a > α − ε/2 and b > β − ε/2; then a + b > α + β − ε. By the ε-characterization sup(A + B) = α + β. ∎
+*Solution.*
+
+- Let α = sup A, β = sup B
+- Every a + b ≤ α + β, so α + β is an upper bound
+- Given ε > 0, pick a > α − ε/2 and b > β − ε/2, then a + b > α + β − ε
+- By the ε-characterization sup(A + B) = α + β. ∎
 
 ![Epsilon-N definition](assets/ch120-epsilon-N.svg)
 
@@ -167,11 +188,20 @@ Read as a game: an opponent picks a tolerance ε > 0, however tiny. You must res
 
 **Example 120.8 (Proving divergence).** Show aₙ = (−1)ⁿ diverges.
 
-*Solution.* Suppose aₙ → L. Take ε = 1. Then there is N with |(−1)ⁿ − L| < 1 for all n ≥ N. Take consecutive n, n + 1 ≥ N: 2 = |(−1)ⁿ − (−1)ⁿ⁺¹| ≤ |(−1)ⁿ − L| + |L − (−1)ⁿ⁺¹| < 1 + 1 = 2, a contradiction. ∎
+*Solution.*
+
+- Suppose aₙ → L
+- Take ε = 1
+- Next: there is N with |(−1)ⁿ − L| < 1 for all n ≥ N
+- Take consecutive n, n + 1 ≥ N: 2 = |(−1)ⁿ − (−1)ⁿ⁺¹| ≤ |(−1)ⁿ − L| + |L − (−1)ⁿ⁺¹| < 1 + 1 = 2, a contradiction. ∎
 
 **Example 120.9.** Show n^{1/n} → 1.
 
-*Solution.* Write n^{1/n} = 1 + hₙ, hₙ ≥ 0. By the binomial theorem n = (1 + hₙ)ⁿ ≥ 1 + [n(n − 1)/2] hₙ² (n ≥ 2), so hₙ² ≤ 2/(n − 1) and 0 ≤ hₙ ≤ √(2/(n − 1)) → 0. By the squeeze theorem (Theorem 120.8 below) n^{1/n} → 1. ∎
+*Solution.*
+
+- Write n^{1/n} = 1 + hₙ, hₙ ≥ 0
+- By the binomial theorem n = (1 + hₙ)ⁿ ≥ 1 + [n(n − 1)/2] hₙ² (n ≥ 2), so hₙ² ≤ 2/(n − 1) and 0 ≤ hₙ ≤ √(2/(n − 1)) → 0
+- By the squeeze theorem (Theorem 120.8 below) n^{1/n} → 1. ∎
 
 ---
 
@@ -204,13 +234,20 @@ Part (e) gives a warning: strict inequalities do *not* survive limits. aₙ = 0 
 
 **Example 120.10.** Evaluate lim (5n² + 3n)/(2n² − 1).
 
-*Solution.* Divide by n²: (5 + 3/n)/(2 − 1/n²). Since 1/n → 0 and by the product law 1/n² → 0, the limit laws give (5 + 0)/(2 − 0) = 5/2. Check: n = 1000 gives 5003000/1999999 ≈ 2.50150.
+*Solution.*
+
+- Divide by n²: (5 + 3/n)/(2 − 1/n²)
+- Since 1/n → 0 and by the product law 1/n² → 0, the limit laws give (5 + 0)/(2 − 0) = 5/2
+- Check: n = 1000 gives 5003000/1999999 ≈ 2.50150.
 
 **Example 120.11 (Squeeze).** Show sin(n)/n → 0.
 
 *Solution.* −1/n ≤ sin(n)/n ≤ 1/n and ±1/n → 0. ∎
 
-**Example 120.12.** If aₙ → a then |aₙ| → |a|. (Reverse triangle inequality: ||aₙ| − |a|| ≤ |aₙ − a|.) The converse holds only when a = 0.
+**Example 120.12.** If aₙ → a then |aₙ| → |a|.
+
+- (Reverse triangle inequality: ||aₙ| − |a|| ≤ |aₙ − a|.)
+- The converse holds only when a = 0.
 
 ---
 
@@ -232,7 +269,10 @@ This is the first place completeness is *used*. In ℚ the theorem is false: the
 *Claim 2: increasing.* aₙ₊₁² − aₙ² = 2 + aₙ − aₙ² = (2 − aₙ)(1 + aₙ) > 0 (using 0 < aₙ < 2), so aₙ₊₁ > aₙ.
 By MCT, aₙ → L. Pass to the limit in aₙ₊₁² = 2 + aₙ (limit laws): L² = 2 + L, so (L − 2)(L + 1) = 0. Since L ≥ 1, L = 2. (Numerically a₂₀ = 1.99999999…)
 
-**Example 120.14 (Euler's number).** Let aₙ = (1 + 1/n)ⁿ. It is increasing and bounded above by 3, so it converges; its limit is *defined* to be e ≈ 2.71828.
+**Example 120.14 (Euler's number).** Let aₙ = (1 + 1/n)ⁿ.
+
+- It is increasing and bounded above by 3, so it converges
+- Its limit is *defined* to be e ≈ 2.71828.
 
 *Sketch.* By the binomial theorem, aₙ = Σₖ C(n,k)/nᵏ = Σₖ (1/k!)(1)(1 − 1/n)…(1 − (k − 1)/n). Each term increases with n, and a new positive term is added, so aₙ ≤ aₙ₊₁. Also each term ≤ 1/k! ≤ 1/2^{k−1}, so aₙ < 1 + 1 + 1/2 + 1/4 + … = 3. ∎
 
@@ -266,7 +306,12 @@ For (−1)ⁿ the even terms → 1 and odd terms → −1, which re-proves diver
 
 **Example 120.16.** Find the limit points (subsequential limits) of aₙ = (−1)ⁿ(1 + 1/n).
 
-*Solution.* Even n: 1 + 1/n → 1. Odd n: −(1 + 1/n) → −1. The set of subsequential limits is {−1, 1}. The sequence is bounded, and Bolzano–Weierstrass is consistent with this.
+*Solution.*
+
+- Even n: 1 + 1/n → 1
+- Odd n: −(1 + 1/n) → −1
+- The set of subsequential limits is {−1, 1}
+- The sequence is bounded, and Bolzano–Weierstrass is consistent with this.
 
 **Example 120.17.** A bounded sequence in which *every* convergent subsequence has the same limit L converges to L.
 
@@ -293,13 +338,26 @@ Testing convergence with the definition requires knowing L in advance. Cauchy's 
 
 **Example 120.18.** Show aₙ = 1 + 1/2 + 1/4 + … + 1/2ⁿ is Cauchy and find its limit.
 
-*Solution.* For m > n, |aₘ − aₙ| = 1/2ⁿ⁺¹ + … + 1/2ᵐ < 1/2ⁿ. Given ε, choose N with 1/2ᴺ < ε. So (aₙ) is Cauchy, hence convergent. aₙ = 2 − 1/2ⁿ → 2.
+*Solution.*
+
+- For m > n, |aₘ − aₙ| = 1/2ⁿ⁺¹ + … + 1/2ᵐ < 1/2ⁿ
+- Given ε, choose N with 1/2ᴺ < ε
+- Therefore: (aₙ) is Cauchy, hence convergent
+- aₙ = 2 − 1/2ⁿ → 2.
 
 **Example 120.19 (A contractive sequence).** If |aₙ₊₂ − aₙ₊₁| ≤ r|aₙ₊₁ − aₙ| with 0 < r < 1, then (aₙ) is Cauchy.
 
-*Solution.* By induction |aₙ₊₁ − aₙ| ≤ rⁿ⁻¹|a₂ − a₁|. For m > n: |aₘ − aₙ| ≤ Σ_{k=n}^{m−1} rᵏ⁻¹|a₂ − a₁| < rⁿ⁻¹|a₂ − a₁|/(1 − r) → 0. This is the engine behind the Banach fixed-point theorem and Newton's method.
+*Solution.*
 
-**Example 120.20 (Harmonic partial sums are not Cauchy).** Hₙ = 1 + 1/2 + … + 1/n. Then H₂ₙ − Hₙ = 1/(n + 1) + … + 1/(2n) ≥ n · 1/(2n) = 1/2. So with ε = 1/2, for every N the choice m = 2N, n = N violates the Cauchy condition. Hence Hₙ diverges even though its terms → 0.
+- By induction |aₙ₊₁ − aₙ| ≤ rⁿ⁻¹|a₂ − a₁|
+- For m > n: |aₘ − aₙ| ≤ Σ_{k=n}^{m−1} rᵏ⁻¹|a₂ − a₁| < rⁿ⁻¹|a₂ − a₁|/(1 − r) → 0
+- This is the engine behind the Banach fixed-point theorem and Newton's method.
+
+**Example 120.20 (Harmonic partial sums are not Cauchy).** Hₙ = 1 + 1/2 + … + 1/n.
+
+- Next: H₂ₙ − Hₙ = 1/(n + 1) + … + 1/(2n) ≥ n · 1/(2n) = 1/2
+- Therefore: with ε = 1/2, for every N the choice m = 2N, n = N violates the Cauchy condition
+- Therefore: Hₙ diverges even though its terms → 0.
 
 ---
 
@@ -495,11 +553,19 @@ Testing convergence with the definition requires knowing L in advance. Cauchy's 
 
 **11.** bₙ = 1/√n ↓ 0, converges. Σ1/√n diverges (p = ½), so conditionally convergent.
 
-**12.** aₙ₊₁ = (aₙ + c/aₙ)/2 ≥ √(aₙ · c/aₙ) = √c (AM–GM, n ≥ 1 gives a₂ ≥ √c). For n ≥ 2: aₙ₊₁ − aₙ = (c − aₙ²)/(2aₙ) ≤ 0, decreasing and bounded below by √c, converges to L with L = (L + c/L)/2 ⇒ L² = c, L = √c. For c = 2, a₁ = 1: a₂ = 1.5, a₃ = 1.416667, a₄ = 1.414216.
+**12.** aₙ₊₁ = (aₙ + c/aₙ)/2 ≥ √(aₙ · c/aₙ) = √c (AM–GM, n ≥ 1 gives a₂ ≥ √c)
+   - For n ≥ 2: aₙ₊₁ − aₙ = (c − aₙ²)/(2aₙ) ≤ 0, decreasing and bounded below by √c, converges to L with L = (L + c/L)/2 ⇒ L² = c, L = √c
+   - For c = 2, a₁ = 1: a₂ = 1.5, a₃ = 1.416667, a₄ = 1.414216.
 
-**13.** Given ε, N₁ with |aₙ − a| < ε/2 for n ≥ N₁. |σₙ − a| ≤ (1/n)Σ_{k<N₁}|aₖ − a| + (n − N₁ + 1)/n · ε/2; the first term → 0, so for n large it is < ε/2.
+**13.** Given ε, N₁ with |aₙ − a| < ε/2 for n ≥ N₁
+   - |σₙ − a| ≤ (1/n)Σ_{k<N₁}|aₖ − a| + (n − N₁ + 1)/n · ε/2
+   - The first term → 0, so for n large it is < ε/2.
 
-**14.** 1 ∈ S; S bounded by 2 (x ≥ 2 ⇒ x² ≥ 4). If s² < 2, then (s + h)² = s² + 2sh + h² < 2 for h = min(1, (2 − s²)/(2s + 1)) > 0, so s + h ∈ S, contradiction. If s² > 2, take h = (s² − 2)/(2s) and show (s − h)² > 2 is an upper bound, contradiction. Hence s² = 2.
+**14.** 1 ∈ S
+   - S bounded by 2 (x ≥ 2 ⇒ x² ≥ 4)
+   - If s² < 2, then (s + h)² = s² + 2sh + h² < 2 for h = min(1, (2 − s²)/(2s + 1)) > 0, so s + h ∈ S, contradiction
+   - If s² > 2, take h = (s² − 2)/(2s) and show (s − h)² > 2 is an upper bound, contradiction
+   - Therefore: s² = 2.
 
 **15.** sup B is an upper bound of A, so sup A ≤ sup B (least upper bound).
 
@@ -523,9 +589,15 @@ Testing convergence with the definition requires knowing L in advance. Cauchy's 
 
 **25.** Tail Σ_{k>n} 1/k² ≤ ∫ₙ^∞ dx/x² = 1/n < 0.01 for n ≥ 100. So 100 terms suffice (actual tail ≈ 0.00995).
 
-**26.** Mₖ ≥ Mₖ₊₁ (sup over smaller set) and bounded below, so MCT. For (−1)ⁿ(1 + 1/n): Mₖ = 1 + 1/k′ where k′ is the least even index ≥ k, → 1. liminf = −1. If liminf = limsup = L then for large n, aₙ is squeezed between inf and sup of tails, both → L.
+**26.** Mₖ ≥ Mₖ₊₁ (sup over smaller set) and bounded below, so MCT
+   - For (−1)ⁿ(1 + 1/n): Mₖ = 1 + 1/k′ where k′ is the least even index ≥ k, → 1
+   - Liminf = −1
+   - If liminf = limsup = L then for large n, aₙ is squeezed between inf and sup of tails, both → L.
 
-**27.** Given ε pick N with |(aₙ₊₁ − aₙ) − L(bₙ₊₁ − bₙ)| < ε(bₙ₊₁ − bₙ) for n ≥ N. Summing (telescoping): |aₘ − a_N − L(bₘ − b_N)| < ε(bₘ − b_N). Divide by bₘ → ∞. With aₙ = Hₙ and bₙ = ln n: (1/(n + 1))/(ln(n + 1) − ln n) → 1, so the limit is 1.
+**27.** Given ε pick N with |(aₙ₊₁ − aₙ) − L(bₙ₊₁ − bₙ)| < ε(bₙ₊₁ − bₙ) for n ≥ N
+   - Summing (telescoping): |aₘ − a_N − L(bₘ − b_N)| < ε(bₘ − b_N)
+   - Divide by bₘ → ∞
+   - With aₙ = Hₙ and bₙ = ln n: (1/(n + 1))/(ln(n + 1) − ln n) → 1, so the limit is 1.
 
 **28.** aₙ = 1/n²: Σ aₙ and Σ aₙ² converge while Σ √aₙ = Σ1/n diverges. (Convergence of Σaₙ does not control Σ√aₙ.)
 
@@ -535,8 +607,14 @@ Testing convergence with the definition requires knowing L in advance. Cauchy's 
 
 **31.** In ℚ(x), ordering by sign of leading coefficient makes x > q for every rational q, so ℕ is bounded above by x: the Archimedean property fails, and since ℕ has no sup, completeness fails. (ℝ is Archimedean by Theorem 120.3.)
 
-**32.** Σ|cₙ| ≤ (Σ|aₖ|)(Σ|bₖ|) shows absolute convergence; the double sum of terms aⱼbₖ can be reorganized (Fubini for absolutely convergent double series). For the exponential: cₙ = Σ xᵏyⁿ⁻ᵏ/(k!(n − k)!) = (x + y)ⁿ/n! by the binomial theorem.
+**32.** Σ|cₙ| ≤ (Σ|aₖ|)(Σ|bₖ|) shows absolute convergence
+   - The double sum of terms aⱼbₖ can be reorganized (Fubini for absolutely convergent double series)
+   - For the exponential: cₙ = Σ xᵏyⁿ⁻ᵏ/(k!(n − k)!) = (x + y)ⁿ/n! by the binomial theorem.
 
 **33.** If √2 = p/q in lowest terms, p² = 2q² ⇒ p even, p = 2r ⇒ q² = 2r² ⇒ q even, contradicting lowest terms. Infinitely many rationals: between a and b take q₁, then between a and q₁ take q₂, and so on.
 
-**34.** a₁ = 1, a₂ = 2, a₃ = 3/2, a₄ = 5/3, a₅ = 8/5. aₙ₊₂ − aₙ₊₁ = 1/aₙ₊₁ − 1/aₙ = (aₙ − aₙ₊₁)/(aₙaₙ₊₁). For n ≥ 3 both aₙ, aₙ₊₁ ∈ [3/2, 2] (x ↦ 1 + 1/x maps [3/2, 2] into [3/2, 5/3]), so aₙaₙ₊₁ ≥ 9/4 and the ratio is ≤ 4/9 < ½. The sequence is contractive, hence Cauchy (Example 120.19); L = 1 + 1/L ⇒ L² − L − 1 = 0 ⇒ L = (1 + √5)/2 ≈ 1.618.
+**34.** a₁ = 1, a₂ = 2, a₃ = 3/2, a₄ = 5/3, a₅ = 8/5
+   - aₙ₊₂ − aₙ₊₁ = 1/aₙ₊₁ − 1/aₙ = (aₙ − aₙ₊₁)/(aₙaₙ₊₁)
+   - For n ≥ 3 both aₙ, aₙ₊₁ ∈ [3/2, 2] (x ↦ 1 + 1/x maps [3/2, 2] into [3/2, 5/3]), so aₙaₙ₊₁ ≥ 9/4 and the ratio is ≤ 4/9 < ½
+   - The sequence is contractive, hence Cauchy (Example 120.19)
+   - L = 1 + 1/L ⇒ L² − L − 1 = 0 ⇒ L = (1 + √5)/2 ≈ 1.618.

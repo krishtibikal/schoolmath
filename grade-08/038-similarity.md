@@ -32,7 +32,11 @@ A dilation with center O and scale factor k sends each point P to P′ on ray OP
 - Corresponding **sides are proportional**: each image side = k × the pre-image side.
 - The rigid motions (translate, reflect, rotate) may then move the enlarged figure anywhere — position and orientation do not matter for similarity.
 
-**Example 38.1.** △ABC has vertices (0, 0), (4, 0), (0, 3). Dilating about the origin with k = 2 gives (0, 0), (8, 0), (0, 6). Rotating this 90° counterclockwise gives (0, 0), (0, 8), (−6, 0). The final triangle is similar to △ABC: a dilation followed by a rotation.
+**Example 38.1.** △ABC has vertices (0, 0), (4, 0), (0, 3).
+
+- Dilating about the origin with k = 2 gives (0, 0), (8, 0), (0, 6).
+- Rotating this 90° counterclockwise gives (0, 0), (0, 8), (−6, 0).
+- The final triangle is similar to △ABC: a dilation followed by a rotation.
 
 **Congruent vs. similar:** congruent figures are similar with scale factor 1.
 
@@ -56,7 +60,10 @@ The triangle 3-4-5 and the triangle 6-8-10 are similar: 6/3 = 8/4 = 10/5 = 2.
 
 **Example 38.4 (a rectangle).** A 4 × 6 photo is enlarged so the short side is 10. The scale factor is 10/4 = 2.5, so the long side is 6 × 2.5 = **15**.
 
-**Example 38.5 (nested triangles).** In △ABC, DE ∥ BC with D on AB and E on AC. AD = 4, DB = 2, DE = 6. △ADE ~ △ABC (they share ∠A and have equal corresponding angles). AB = 4 + 2 = 6, so AD/AB = DE/BC → 4/6 = 6/BC → BC = **9**.
+**Example 38.5 (nested triangles).** In △ABC, DE ∥ BC with D on AB and E on AC.
+
+- AD = 4, DB = 2, DE = 6. △ADE ~ △ABC (they share ∠A and have equal corresponding angles).
+- AB = 4 + 2 = 6, so AD/AB = DE/BC → 4/6 = 6/BC → BC = **9**.
 
 ---
 
@@ -68,7 +75,10 @@ The triangle 3-4-5 and the triangle 6-8-10 are similar: 6/3 = 8/4 = 10/5 = 2.
 
 ![AA similarity](assets/ch038-aa.svg)
 
-**Example 38.6.** One triangle has angles 40° and 70°; another has 70° and 70°. Third angles: 180 − 40 − 70 = 70, and 180 − 70 − 70 = 40. Both are {40°, 70°, 70°} → **similar**.
+**Example 38.6.** One triangle has angles 40° and 70°; another has 70° and 70°.
+
+- Third angles: 180 − 40 − 70 = 70, and 180 − 70 − 70 = 40.
+- Both are {40°, 70°, 70°} → **similar**.
 
 **Example 38.7.** Angles 30°, 60°, 90° vs. 45°, 45°, 90° → only one pair (90°) matches → **not similar**.
 
@@ -130,7 +140,10 @@ A line (**transversal**) crossing two parallel lines makes eight angles. When �
 - ∠1 = 65° (vertical with ∠4); ∠5 = 65° (alternate interior with ∠4) and ∠8 = 65°.
 - ∠2 = 180 − 65 = **115°**, and so are ∠3, ∠6 and ∠7.
 
-**Example 38.14 (algebra).** Alternate interior angles are (3x + 10)° and (5x − 30)°. Set equal: 3x + 10 = 5x − 30 → 40 = 2x → x = 20. Each angle is 3(20) + 10 = **70°**.
+**Example 38.14 (algebra).** Alternate interior angles are (3x + 10)° and (5x − 30)°.
+
+- Set equal: 3x + 10 = 5x − 30 → 40 = 2x → x = 20.
+- Each angle is 3(20) + 10 = **70°**.
 
 **Converse:** if corresponding (or alternate interior) angles are equal, the lines are parallel.
 
@@ -165,9 +178,17 @@ Quadrilateral interior angles add to 360°. The family tree is below: each arrow
 
 ![A parallelogram and its diagonals](assets/ch038-parallelogram.svg)
 
-**Example 38.17 (proof).** In parallelogram ABCD, prove AB = CD and BC = DA. Draw diagonal AC. Since AB ∥ DC, ∠BAC = ∠DCA (alternate angles); since BC ∥ AD, ∠BCA = ∠DAC. AC is common. So △ABC ≅ △CDA by ASA, and AB = CD, BC = DA by CPCTC.
+**Example 38.17 (proof).** In parallelogram ABCD, prove AB = CD and BC = DA.
 
-**Example 38.18 (proof).** Diagonals of a parallelogram bisect each other. Let them meet at O. In △AOB and △COD: ∠OAB = ∠OCD, ∠OBA = ∠ODC (alternate angles) and AB = CD (Example 38.17). So △AOB ≅ △COD (ASA), giving AO = CO and BO = DO.
+- Draw diagonal AC.
+- Since AB ∥ DC, ∠BAC = ∠DCA (alternate angles); since BC ∥ AD, ∠BCA = ∠DAC.
+- AC is common.
+- Conclude: △ABC ≅ △CDA by ASA, and AB = CD, BC = DA by CPCTC. AB = CD, BC = DA by CPCTC.
+
+**Example 38.18 (proof).** Diagonals of a parallelogram bisect each other.
+
+- Let them meet at O. In △AOB and △COD: ∠OAB = ∠OCD, ∠OBA = ∠ODC (alternate angles) and AB = CD (Example 38.17).
+- Conclude: △AOB ≅ △COD (ASA), giving AO = CO and BO = DO.
 
 **Example 38.19.** Two adjacent angles of a parallelogram are in the ratio 2 : 3. They add to 180°, so they are 72° and 108°.
 

@@ -77,7 +77,11 @@ An experiment has **outcomes**; the set of all outcomes is the **sample space**.
 
 **Example 43.8 (two coins).** Sample space HH, HT, TH, TT. P(at least one head) = 3/4. Three coins: 8 outcomes, P(exactly two heads) = 3/8.
 
-**Example 43.9 (two dice).** 36 outcomes. P(sum 7) = 6/36 = 1/6. P(sum 8) = 5/36. P(doubles) = 6/36 = 1/6. Sums that are prime (2, 3, 5, 7, 11): 1 + 2 + 4 + 6 + 2 = 15 outcomes, P = 15/36 = 5/12. The number of ways to get sums 2 to 12 is 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1: sum 7 is the most likely.
+**Example 43.9 (two dice).** 36 outcomes.
+
+- P(sum 7) = 6/36 = 1/6. P(sum 8) = 5/36.
+- P(doubles) = 6/36 = 1/6. Sums that are prime (2, 3, 5, 7, 11): 1 + 2 + 4 + 6 + 2 = 15 outcomes, P = 15/36 = 5/12.
+- The number of ways to get sums 2 to 12 is 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1: sum 7 is the most likely.
 
 ![A spinner with 8 equal sectors](assets/ch043-spinner.svg)
 

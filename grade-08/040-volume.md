@@ -136,7 +136,12 @@ Volume has **three** dimensions, so scaling has bigger effects:
 
 **Example 40.16 (hollow pipe).** A pipe segment is 10 cm long with outer radius 5 cm and inner radius 4 cm. Volume of material = outer cylinder − inner cylinder = π(25)(10) − π(16)(10) = 250π − 160π = **90π ≈ 282.7 cm³**.
 
-**Example 40.17 (filling rate).** A cylindrical pool has radius 3 ft. Water enters at 20 ft³ per minute. Base area = π(9) ≈ 28.27 ft². The water level rises 20 ÷ 28.27 ≈ **0.71 ft per minute**. To reach a depth of 6 ft, the volume needed is 54π ≈ 169.6 ft³, which takes 169.6 ÷ 20 ≈ **8.5 minutes**.
+**Example 40.17 (filling rate).** A cylindrical pool has radius 3 ft.
+
+- Water enters at 20 ft³ per minute.
+- Base area = π(9) ≈ 28.27 ft².
+- The water level rises 20 ÷ 28.27 ≈ **0.71 ft per minute**.
+- To reach a depth of 6 ft, the volume needed is 54π ≈ 169.6 ft³, which takes 169.6 ÷ 20 ≈ **8.5 minutes**.
 
 **Example 40.18 (sand pile).** A conical pile of sand has radius 3 m and height 4 m. V = ⅓π(9)(4) = 12π ≈ **37.7 m³**. A truck that carries 5 m³ per load needs 37.7 ÷ 5 ≈ 7.5, so **8 loads**.
 
@@ -151,7 +156,10 @@ A **polyhedron** is a solid whose faces are flat polygons. A **face** is a flat 
 
 ![Euler's formula checked on seven polyhedra](assets/ch040-euler.svg)
 
-**Example 40.19.** A hexagonal prism has 6 + 2 = 8 faces and 12 vertices. Euler: 8 + 12 − E = 2 → E = 18. (Check: 6 edges on top + 6 on bottom + 6 vertical = 18 ✓.)
+**Example 40.19.** A hexagonal prism has 6 + 2 = 8 faces and 12 vertices.
+
+- Euler: 8 + 12 − E = 2 → E = 18.
+- (Check: 6 edges on top + 6 on bottom + 6 vertical = 18 ✓.)
 
 ### Nets
 A **net** is a flat pattern that folds into a solid. A cube's net is 6 squares (11 different arrangements exist). A cylinder's net is a rectangle (2πr × h) plus two circles. A cone's net is a sector (radius = slant height ℓ, arc = 2πr) plus a circle.

@@ -64,7 +64,11 @@ Group from the right: 189 | 47 | 23 | 5 → **5,23,47,189** = *five crore, twent
 
 **Example 1.3.** A cricket stadium holds 1,32,000 spectators (Indian system) = 132,000 (international) = *one hundred thirty-two thousand* = 1.32 lakh.
 
-**Example 1.4 — Numbers from words.** "Three crore seven lakh five thousand eight" → 3 crore + 7 lakh + 5 thousand + 8 = 3,07,05,008 = 30,705,008. Write each group with its full digits (zero place-holders!): 3 | 07 | 05 | 008. The lakh group is 07 because there are only 7 lakhs, and the last group needs three digits, 008.
+**Example 1.4 — Numbers from words.** "Three crore seven lakh five thousand eight" → 3 crore + 7 lakh + 5 thousand + 8 = 3,07,05,008 = 30,705,008.
+
+- Write each group with its full digits (zero place-holders!): 3 | 07 | 05 | 008
+- The lakh group is 07 because there are only 7 lakhs
+- The last group needs three digits, 008
 
 **Digits and size.** The largest 1-digit number is 9; the largest 2-digit is 99; the largest 5-digit is 99,999. In general the largest n-digit number is 10ⁿ − 1, and adding 1 gives the smallest (n + 1)-digit number: 99,999 + 1 = 1,00,000 (one lakh).
 
@@ -98,7 +102,10 @@ Round 7,486 to the nearest ten → 7,490.
 
 ![Rounding number line](assets/ch001-rounding.svg)
 
-**Example 1.7.** The population of a town is 7,45,328. To the nearest ten thousand: the ten-thousands digit is 4 and the next digit is 5, so round up → **7,50,000**. To the nearest lakh → **7,00,000** (next digit 4).
+**Example 1.7.** The population of a town is 7,45,328.
+
+- To the nearest ten thousand: the ten-thousands digit is 4 and the next digit is 5, so round up → **7,50,000**
+- To the nearest lakh → **7,00,000** (next digit 4)
 
 ### Estimation
 **Estimating** means finding an answer that is close enough, fast. It tells us whether an exact answer is *reasonable*. The simplest method is **rounding to the leading digit** (the greatest place value of each number) and then computing.
@@ -250,7 +257,11 @@ Also: **a × 0 = 0**, and **division by 0 is undefined**. Why? If 6 ÷ 0 = q, th
 - 837 × 99 = 837 × (100 − 1) = 83,700 − 837 = **82,863** (distributive).
 - 1,052 × 17 + 1,052 × 3 = 1,052 × (17 + 3) = 1,052 × 20 = **21,040**.
 
-**Example 1.20 — Proving closure fails.** Show subtraction is not closed on whole numbers: 4 − 9 would have to be a whole number, but there is no whole number n with 9 + n = 4. So the whole numbers are not closed under subtraction (this motivates negative integers, Chapter 7).
+**Example 1.20 — Proving closure fails.** Show subtraction is not closed on whole numbers.
+
+- Assume 4 − 9 is a whole number
+- Check: there is no whole number n with 9 + n = 4
+- Conclusion: the whole numbers are not closed under subtraction (this motivates negative integers, Chapter 7).
 
 ### Patterns in whole numbers
 Pictures often reveal why a pattern holds.
@@ -313,9 +324,15 @@ A **multiple** of n is the product of n and a whole number: multiples of 7 are 7
 
 **Example 1.22.** Is 3,168 divisible by 11? Alternating sum from the right: 8 − 6 + 1 − 3 = 0 → yes (3,168 = 11 × 288).
 
-**Example 1.23 (finding a missing digit).** For which digit A is 3,4A2 divisible by 9? The digit sum is 3 + 4 + A + 2 = 9 + A, which must be a multiple of 9, so A = 0 or 9.
+**Example 1.23 (finding a missing digit).** For which digit A is 3,4A2 divisible by 9?
 
-**Example 1.24 (a surprising divisor).** Any six-digit number made by repeating a three-digit block (e.g., 247,247) equals block × 1,001 and 1,001 = 7 × 11 × 13. So **every** such number is divisible by 7, 11 and 13. Check: 247,247 = 247 × 1,001 = 7 × 35,321.
+- Digit sum: 3 + 4 + A + 2 = 9 + A
+- This must be a multiple of 9, so **A = 0 or 9**
+
+**Example 1.24 (a surprising divisor).** Any six-digit number made by repeating a three-digit block (e.g., 247,247) equals block × 1,001 and 1,001 = 7 × 11 × 13.
+
+- Conclusion: **every** such number is divisible by 7, 11 and 13
+- Check: 247,247 = 247 × 1,001 = 7 × 35,321.
 
 ---
 
@@ -389,11 +406,22 @@ Both pairs have exactly the same common factors, so the same greatest one. Each 
 
 **Example 1.28.** GCF(455, 42): 455 = 10×42 + 35; 42 = 1×35 + 7; 35 = 5×7 + 0 → **7**.
 
-**Example 1.29 (large numbers).** GCF(4,052, 12,576): 12,576 = 3×4,052 + 420; 4,052 = 9×420 + 272; 420 = 1×272 + 148; 272 = 1×148 + 124; 148 = 1×124 + 24; 124 = 5×24 + 4; 24 = 6×4 + 0 → **4**.
+**Example 1.29 (large numbers).** GCF(4,052, 12,576):
+
+- 12,576 = 3×4,052 + 420
+- 4,052 = 9×420 + 272
+- 420 = 1×272 + 148
+- 272 = 1×148 + 124
+- 148 = 1×124 + 24
+- 124 = 5×24 + 4
+- 24 = 6×4 + 0 → **4**
 
 **Three numbers.** GCF(24, 36, 60) = GCF(GCF(24, 36), 60) = GCF(12, 60) = **12**.
 
-**Example 1.30 (application).** A florist has 48 roses and 72 tulips and wants identical bouquets with nothing left over. Largest number of bouquets? GCF(48, 72) = 24 → **24 bouquets**, each with 2 roses and 3 tulips.
+**Example 1.30 (application).** A florist has 48 roses and 72 tulips and wants identical bouquets with nothing left over. Largest number of bouquets?
+
+- Find the GCF: GCF(48, 72) = 24 → **24 bouquets**
+- Each bouquet has 2 roses and 3 tulips.
 
 ### Distributive Property with the GCF (6.NS.B.4)
 Factor out the GCF: **36 + 48 = 12(3 + 4)** = 12 × 7 = 84.
@@ -454,7 +482,11 @@ Subtract the remainder: 609 and 957 must be exactly divisible. Required number =
 If the *shortfall* is constant (a number leaves 8 when divided by 12 and 11 when divided by 15; each time 4 short): LCM(12, 15) − 4 = 60 − 4 = **56**.
 
 **Pattern C — tiles (largest square tile).**
-**Example 1.37.** A floor 8 m 50 cm by 6 m 75 cm is to be covered with the largest square tiles. In cm: 850 and 675. GCF(850, 675) = 25 cm. Tiles: (850 ÷ 25) × (675 ÷ 25) = 34 × 27 = **918 tiles**.
+**Example 1.37.** A floor 8 m 50 cm by 6 m 75 cm is to be covered with the largest square tiles.
+
+- Convert to cm: 850 and 675
+- Find the GCF: GCF(850, 675) = 25 cm
+- Count tiles: (850 ÷ 25) × (675 ÷ 25) = 34 × 27 = **918 tiles**
 
 **Pattern D — smallest 4-digit (or largest) multiple.**
 **Example 1.38.** Smallest 4-digit number divisible by 15, 24 and 36: LCM = 360; multiples 360, 720, 1,080 → **1,080**.
@@ -565,7 +597,8 @@ Largest 4-digit number divisible by 12, 18 and 21: LCM = 252; 9,999 ÷ 252 = 39 
 11. (a) 68,201 (b) 41,039 (c) 16,226 (d) 294.
 12. (a) 3,700 (b) 82,863 (c) 1,769,000 (d) 21,040.
 13. 48: 1,2,3,4,6,8,12,16,24,48. 100: 1,2,4,5,10,20,25,50,100.
-14. 7,920 is divisible by all of 2, 3, 4, 5, 6, 8, 9, 10, 11 (7,920 = 2⁴ × 3² × 5 × 11; alternating sum 0 − 2 + 9 − 7 = 0). 3,168: by 2 ✓, 3 ✓ (digit sum 18), 4 ✓ (68), 6 ✓, 8 ✓ (168), 9 ✓, 11 ✓ (8−6+1−3=0).
+14. 7,920 is divisible by all of 2, 3, 4, 5, 6, 8, 9, 10, 11 (7,920 = 2⁴ × 3² × 5 × 11; alternating sum 0 − 2 + 9 − 7 = 0).
+   - 3,168: by 2 ✓, 3 ✓ (digit sum 18), 4 ✓ (68), 6 ✓, 8 ✓ (168), 9 ✓, 11 ✓ (8−6+1−3=0).
 15. (a) digit sum 9 + A → A = 0 or 9 (b) alternating sum from right: 6 − A + 2 − 8 = −A → A = 0 (8,206 = 11 × 746).
 16. 210 = 2×3×5×7; 360 = 2³×3²×5; 504 = 2³×3²×7; 1,155 = 3×5×7×11.
 17. 97, 101, 103, 107, 109. Twin pairs: (101, 103) and (107, 109).
@@ -590,7 +623,10 @@ Largest 4-digit number divisible by 12, 18 and 21: LCM = 252; 9,999 ÷ 252 = 39 
 36. n(n + 1): one of n and n + 1 is even, so the product is even.
 37. 9 × 180 = 1,620 = 36 × x → x = 45.
 38. 360 = 2³×3²×5 → (3+1)(2+1)(1+1) = 24 factors.
-39. Let the numbers be 6x and 6y with x, y co-prime and 6xy = 72, so xy = 12. Co-prime pairs: (1, 12), (3, 4). Pairs: (6, 72) and (18, 24) (and their reverses). The pair (x, y) = (2, 6) is not allowed because 2 and 6 are not co-prime (their product 12 is right, but then the GCF would be 12, not 6).
+39. Let the numbers be 6x and 6y with x, y co-prime and 6xy = 72, so xy = 12.
+   - Co-prime pairs: (1, 12), (3, 4)
+   - Pairs: (6, 72) and (18, 24) (and their reverses)
+   - The pair (x, y) = (2, 6) is not allowed because 2 and 6 are not co-prime (their product 12 is right, but then the GCF would be 12, not 6).
 40. N = 1000a + 100b + 10c + d = (999a + 99b + 9c) + (a + b + c + d); the bracket is 9(111a + 11b + c), a multiple of 3. So 3 | N ⇔ 3 | (a + b + c + d).
 41. n + (n + 1) + (n + 2) = 3(n + 1). Product: among three consecutive numbers one is a multiple of 3 and at least one is even; as 2 and 3 are co-prime, the product is divisible by 6.
 42. A common factor of n and n + 1 divides (n + 1) − n = 1, so GCF = 1. The converse is false: 4 and 9 are co-prime but not consecutive.

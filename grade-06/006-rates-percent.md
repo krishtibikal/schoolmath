@@ -29,7 +29,11 @@ A **unit rate** is a rate in which the second quantity is **1**. To find it, div
 
 ![Unit rate double number line](assets/ch006-unit-rate-line.svg)
 
-**Example 6.3.** A typist types 90 words in 1.5 minutes. 90 ÷ 1.5 = **60 words per minute**. We may also compute the other unit rate: 1.5 ÷ 90 = 1/60 minute (1 second) per word. Both are correct; choose the one the question asks for.
+**Example 6.3.** A typist types 90 words in 1.5 minutes.
+
+- Divide: 90 ÷ 1.5 = **60 words per minute**
+- We may also compute the other unit rate: 1.5 ÷ 90 = 1/60 minute (1 second) per word
+- Both are correct; choose the one the question asks for.
 
 **Why it works:** If 5 pounds cost $7.50, then 1 pound is one-fifth of the cost. A unit rate tells the amount for *one* of something, making rates easy to compare and scale.
 
@@ -131,7 +135,11 @@ Every percent problem is **part = percent × whole** (as a decimal or fraction).
 
 **Example 6.20 (finding the whole).** 7 students are left-handed, which is 20% of the class. 7 ÷ 0.20 = **35 students**.
 
-**Example 6.21 (successive changes).** A price goes up 20% and then down 20%. Start with $100: after +20% it is $120; −20% of 120 is $24 → **$96**, not $100. The second percent applies to a *new*, larger whole.
+**Example 6.21 (successive changes).** A price goes up 20% and then down 20%.
+
+- Start with $100: after +20% it is $120
+- −20% of 120 is $24 → **$96**, not $100
+- The second percent applies to a *new*, larger whole.
 
 ---
 
@@ -178,11 +186,23 @@ Speed is a rate: **speed = distance ÷ time**, so **distance = speed × time** a
 - km/h → m/s: multiply by 5/18. 72 km/h = 72 × 5/18 = **20 m/s**.
 - m/s → km/h: multiply by 18/5. 15 m/s = 15 × 18/5 = **54 km/h**.
 
-**Example 6.30 (average speed).** A car goes from A to B at 60 km/h and returns at 40 km/h. The average speed is **not** (60 + 40)/2 = 50. Let the distance be d km each way: time = d/60 + d/40 = d(2 + 3)/120 = 5d/120 = d/24. Total distance = 2d. Average speed = 2d ÷ (d/24) = **48 km/h**.
+**Example 6.30 (average speed).** A car goes from A to B at 60 km/h and returns at 40 km/h.
 
-**Example 6.31 (train and pole/platform).** A 150 m long train travels at 15 m/s. To pass a pole it must cover its own length: 150 ÷ 15 = **10 s**. To cross a 250 m platform it must cover 150 + 250 = 400 m: 400 ÷ 15 = 26⅔ s ≈ **26.7 s**.
+- The average speed is **not** (60 + 40)/2 = 50
+- Let the distance be d km each way: time = d/60 + d/40 = d(2 + 3)/120 = 5d/120 = d/24
+- Total distance = 2d
+- Average speed = 2d ÷ (d/24) = **48 km/h**
 
-**Example 6.32 (work rate).** Pipe A fills a tank in 6 hours and pipe B in 3 hours. In one hour A fills 1/6 and B fills 1/3; together 1/6 + 1/3 = 1/2 of the tank per hour. Time = **2 hours**.
+**Example 6.31 (train and pole/platform).** A 150 m long train travels at 15 m/s.
+
+- To pass a pole it must cover its own length: 150 ÷ 15 = **10 s**
+- To cross a 250 m platform it must cover 150 + 250 = 400 m: 400 ÷ 15 = 26⅔ s ≈ **26.7 s**
+
+**Example 6.32 (work rate).** Pipe A fills a tank in 6 hours and pipe B in 3 hours.
+
+- In one hour A fills 1/6 and B fills 1/3
+- Together: 1/6 + 1/3 = 1/2 of the tank per hour
+- Time = **2 hours**
 
 ---
 
@@ -201,9 +221,17 @@ A **discount** is a reduction on the **marked price (MP)**: SP = MP − discount
 
 **Example 6.35 (discount).** A ₹500 shirt has a 12% discount. Discount = 0.12 × 500 = ₹60; SP = **₹440**.
 
-**Example 6.36 (two discounts).** A ₹1,000 item has 20% off and then a further 10% off the new price. After 20%: 800. After 10%: 720. Total discount = ₹280 = **28%**, not 30%, because the second 10% is of ₹800.
+**Example 6.36 (two discounts).** A ₹1,000 item has 20% off and then a further 10% off the new price.
 
-**Example 6.37 (mark-up and discount).** A shopkeeper marks goods 30% above cost and allows a 10% discount. Take CP = ₹100: MP = ₹130, SP = 0.9 × 130 = ₹117, so profit = **17%**.
+- After 20%: 800
+- After 10%: 720
+- Total discount = ₹280 = **28%**, not 30%, because the second 10% is of ₹800.
+
+**Example 6.37 (mark-up and discount).** A shopkeeper marks goods 30% above cost and allows a 10% discount.
+
+- Take CP = ₹100: MP = ₹130
+- SP = 0.9 × 130 = ₹117
+- Profit = **17%**
 
 **Simple interest.** If a sum P (principal) is lent at R % per year for T years, **SI = P × R × T ÷ 100** and **amount = P + SI**.
 

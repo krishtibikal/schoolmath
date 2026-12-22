@@ -210,7 +210,9 @@ To **factorise** is to reverse multiplication: write an expression as a product.
 21. 3x²y.
 22. 2x + 3.
 23. x + 5.
-24. (a + b)² − (a − b)² = (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab. With a = 50, b = 17: 4ab = 3 400, and indeed (a + b)² − (a − b)² = 67² − 33² = 3 400 ✓. (Here a + b = 67, a − b = 33.)
+24. (a + b)² − (a − b)² = (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab.
+   - With a = 50, b = 17: 4ab = 3 400, and indeed (a + b)² − (a − b)² = 67² − 33² = 3 400 ✓.
+   - (Here a + b = 67, a − b = 33.)
 25. 41.
 26. x² + 1/x² = (x + 1/x)² − 2 = 25 − 2 = 23.
 27. (3x − 4)².

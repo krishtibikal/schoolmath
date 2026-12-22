@@ -106,7 +106,10 @@ Side from (1, 0) to (2, 2): y = 2(x − 1). Side (2, 2) to (3, 1): y = 4 − x. 
 A = ∫₁² [2(x − 1) − (x − 1)/2] dx + ∫₂³ [(4 − x) − (x − 1)/2] dx = 3/4 + 3/4 = **3/2**.
 (Check with the shoelace formula: ½|1(2 − 1) + 2(1 − 0) + 3(0 − 2)| = 3/2 ✓.)
 
-**Example 103.10 — Region bounded by a modulus curve.** Area of {(x, y) : x² ≤ y ≤ |x|}. The parabola and V meet at x = −1, 0, 1. By symmetry A = 2∫₀¹ (x − x²) dx = 2(1/2 − 1/3) = **1/3**.
+**Example 103.10 — Region bounded by a modulus curve.** Find the area of {(x, y) : x² ≤ y ≤ |x|}.
+
+- Intersections: the parabola and the V meet at x = −1, 0, 1.
+- Symmetry: A = 2∫₀¹ (x − x²) dx = 2(1/2 − 1/3) = **1/3**.
 
 ---
 
@@ -140,7 +143,11 @@ The parabola y² = 4ax and its **latus rectum** x = a (the chord through the foc
 
 A = 2∫₀ᵃ 2√(a x) dx = 4√a · (2/3)a^(3/2) = **8a²/3.**
 
-**Example 103.13.** For y² = 8x we have a = 2; the region cut off by the latus rectum x = 2 has area 8·4/3 = **32/3**. (The figure shows y² = 4x cut by x = 4, which is a different chord: A = 2∫₀⁴ 2√x dx = 64/3.)
+**Example 103.13.** Find the area cut off from y² = 8x by its latus rectum.
+
+- For y² = 8x we have a = 2.
+- The region cut off by the latus rectum x = 2 has area 8·4/3 = **32/3**.
+- Note: the figure shows y² = 4x cut by x = 4, which is a different chord: A = 2∫₀⁴ 2√x dx = 64/3.
 
 ![Parabolic region](assets/ch103-parabola-area.svg)
 
@@ -222,11 +229,17 @@ Sometimes a solid is built over a base region, and every slice perpendicular to 
 
 Useful areas: square of side s: s²; semicircle with diameter s: πs²/8; equilateral triangle of side s: (√3/4)s²; isosceles right triangle with leg s: s²/2.
 
-**Example 103.24.** The base is the region under y = √x on [0, 4]. Cross sections perpendicular to the x-axis are squares. Side s = √x, so A(x) = x. V = ∫₀⁴ x dx = **8**.
+**Example 103.24.** The base is the region under y = √x on [0, 4].
+
+- Cross sections perpendicular to the x-axis are squares.
+- Side s = √x, so A(x) = x. V = ∫₀⁴ x dx = **8**.
 
 ![Square cross sections](assets/ch103-cross-sections.svg)
 
-**Example 103.25.** Base: the disk x² + y² ≤ 1; cross sections perpendicular to the x-axis are semicircles with diameter across the base. Diameter s = 2√(1 − x²), so A = (π/8)·4(1 − x²) = (π/2)(1 − x²). V = ∫₋₁¹ (π/2)(1 − x²) dx = **2π/3**.
+**Example 103.25.** The base is the disk x² + y² ≤ 1, and cross sections perpendicular to the x-axis are semicircles with diameter across the base.
+
+- Diameter s = 2√(1 − x²), so A = (π/8)·4(1 − x²) = (π/2)(1 − x²).
+- V = ∫₋₁¹ (π/2)(1 − x²) dx = **2π/3**.
 
 **Example 103.26.** Same base, equilateral-triangle cross sections: side s = 2√(1 − x²), A = (√3/4)·4(1 − x²) = √3(1 − x²), V = √3 · (4/3) = **4√3/3 ≈ 2.309**.
 
@@ -239,7 +252,10 @@ The **average value** of f on [a, b] is
 
 **Why it works:** The average of n numbers is their sum divided by n. Averaging f at n equally spaced points gives (Σ f(xᵢ))/n = (1/(b − a)) Σ f(xᵢ)Δx, which tends to the formula above.
 
-**Example 103.27.** f(x) = x² on [0, 3]: ∫₀³ x² dx = 9, so f_avg = 9/3 = **3**. The rectangle of height 3 over [0, 3] has the same area as the region under the curve.
+**Example 103.27.** f(x) = x² on [0, 3]:
+
+- ∫₀³ x² dx = 9, so f_avg = 9/3 = **3**.
+- The rectangle of height 3 over [0, 3] has the same area as the region under the curve.
 
 ![Average value](assets/ch103-average-value.svg)
 
@@ -262,7 +278,11 @@ If v(t) is velocity, then
 
 ![Velocity, displacement and distance](assets/ch103-velocity.svg)
 
-**Example 103.30 (rates in and out).** Water enters a tank at r(t) = 12 − 2t gallons per minute (0 ≤ t ≤ 10); the tank starts with 50 gallons. W(t) = 50 + 12t − t². At t = 10: **70 gallons**. The amount is largest when the rate is zero (t = 6): W(6) = **86 gallons**.
+**Example 103.30 (rates in and out).** Water enters a tank at r(t) = 12 − 2t gallons per minute (0 ≤ t ≤ 10), and the tank starts with 50 gallons.
+
+- Accumulate: W(t) = 50 + 12t − t².
+- At t = 10: **70 gallons**.
+- Maximum: the amount is largest when the rate is zero (t = 6): W(6) = **86 gallons**.
 
 ---
 

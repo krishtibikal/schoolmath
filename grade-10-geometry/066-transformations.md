@@ -49,10 +49,10 @@ A **reflection** in line m sends P to P′ so that **m is the perpendicular bise
 ![Reflection](assets/ch066-reflection.svg)
 
 **Coordinate rules**
-- in the x-axis: (x, y) → (x, −y)
-- in the y-axis: (x, y) → (−x, y)
-- in the line y = x: (x, y) → (y, x)
-- in the vertical line x = c: (x, y) → (2c − x, y); in y = c: (x, y) → (x, 2c − y)
+- In the x-axis: (x, y) → (x, −y)
+- In the y-axis: (x, y) → (−x, y)
+- In the line y = x: (x, y) → (y, x)
+- In the vertical line x = c: (x, y) → (2c − x, y); in y = c: (x, y) → (x, 2c − y)
 
 **Example 66.2.** P(3, −2).
 - x-axis: (3, 2). y-axis: (−3, −2). y = x: (−2, 3).
@@ -94,7 +94,12 @@ Reflect in the y-axis first, then translate: (2, 3) → (−2, 3) → (1, 3). Di
 
 ![Two reflections](assets/ch066-composition.svg)
 
-**Example 66.6.** Lines m: x = 3 and n: x = 6 are 3 apart. Reflecting F in m then in n translates it by 2 × 3 = 6 to the right: in the figure the letter F occupies x = 0 to 2. Reflecting in m (x → 6 − x) gives F′ at x = 4 to 6, the mirror image. Reflecting F′ in n (x → 12 − x) gives F″ at x = 6 to 8. Net effect x → x + 6: F″ is F translated 6 units right, twice the distance 3 between the mirrors.
+**Example 66.6.** Lines m: x = 3 and n: x = 6 are 3 apart.
+
+- Reflecting F in m then in n translates it by 2 × 3 = 6 to the right: in the figure the letter F occupies x = 0 to 2.
+- Reflecting in m (x → 6 − x) gives F′ at x = 4 to 6, the mirror image.
+- Reflecting F′ in n (x → 12 − x) gives F″ at x = 6 to 8.
+- Net effect x → x + 6: F″ is F translated 6 units right, twice the distance 3 between the mirrors.
 
 ---
 
@@ -213,6 +218,9 @@ A **dilation** with center C and scale factor k > 0 sends P to P′ on ray CP wi
 15. Translation, rotation and reflection are rigid; the dilation is not.
 16. Perimeter 36; area 20 · 9 = 180.
 17. Rotate 90° ccw about the origin: A(1, 1) → (−1, 1), B(1, 5) → (−5, 1), C(4, 1) → (−1, 4). Then translate by ⟨7, 1⟩: (6, 2), (2, 2), (6, 5) = D, E, F.
-18. Distance between the preimages is 2 and between the images is 6, so k = 3. Center (x₀, y₀): 5 = 3·2 − 2x₀ → x₀ = 0.5; 2 = 3·1 − 2y₀ → y₀ = 0.5. Check: 11 = 3·4 − 2(0.5) ✓. Center (0.5, 0.5), k = 3.
+18. Distance between the preimages is 2 and between the images is 6, so k = 3.
+   - Center (x₀, y₀): 5 = 3·2 − 2x₀ → x₀ = 0.5; 2 = 3·1 − 2y₀ → y₀ = 0.5.
+   - Check: 11 = 3·4 − 2(0.5) ✓.
+   - Center (0.5, 0.5), k = 3.
 19. (0, 0) → (0, 0) → (4, 0). (1, 2) → (1, −2) → (5, −2).
 20. 12 symmetries: 6 rotations (0°, 60°, …, 300°) and 6 reflections. For a regular n-gon the count is 2n.

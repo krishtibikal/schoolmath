@@ -87,7 +87,10 @@ Key facts:
 (b) r(t) = ⟨t, t⟩, r′ = ⟨1, 1⟩, F = ⟨t², t²⟩. F · r′ = 2t². ∫₀¹ = **2/3**.
 The two values differ (11/15 ≠ 10/15), so this field is *not* conservative.
 
-**Example 113.5 (circulation).** F = ⟨−y, x⟩ around the unit circle r = ⟨cos t, sin t⟩ (counter-clockwise): F · r′ = sin²t + cos²t = 1, so ∮ = **2π**. Along the circle the field is always tangent — it "pushes" the whole way round.
+**Example 113.5 (circulation).** F = ⟨−y, x⟩ around the unit circle r = ⟨cos t, sin t⟩ (counter-clockwise):
+
+- F · r′ = sin²t + cos²t = 1, so ∮ = **2π**
+- Along the circle the field is always tangent — it "pushes" the whole way round.
 
 ---
 
@@ -117,7 +120,14 @@ These conditions are *necessary*. They are also **sufficient when the domain is 
 
 **Example 113.6.** F = ⟨2xy, x² + z, y + 2z⟩. Show F is conservative, find f, and compute the work from (0, 0, 0) to (1, 2, 3).
 
-*Solution.* P_y = 2x = Q_x ✓, P_z = 0 = R_x ✓, Q_z = 1 = R_y ✓, so curl F = 0 on ℝ³ and F is conservative. From f_x = 2xy: f = x²y + g(y, z). Then f_y = x² + g_y = x² + z ⇒ g_y = z ⇒ g = yz + h(z). Then f_z = y + h′ = y + 2z ⇒ h = z². So **f = x²y + yz + z²**. Work = f(1, 2, 3) − f(0, 0, 0) = 2 + 6 + 9 = **17**.
+*Solution.*
+
+- P_y = 2x = Q_x ✓, P_z = 0 = R_x ✓, Q_z = 1 = R_y ✓, so curl F = 0 on ℝ³ and F is conservative
+- From f_x = 2xy: f = x²y + g(y, z)
+- Next: f_y = x² + g_y = x² + z ⇒ g_y = z ⇒ g = yz + h(z)
+- Next: f_z = y + h′ = y + 2z ⇒ h = z²
+- Therefore: **f = x²y + yz + z²**
+- Work = f(1, 2, 3) − f(0, 0, 0) = 2 + 6 + 9 = **17**.
 
 **Example 113.7 (a field with curl 0 that is *not* conservative).** F = ⟨−y, x⟩/(x² + y²) on ℝ² \ {(0, 0)}. Here P_y = (y² − x²)/(x² + y²)² = Q_x, so "curl = 0", but around the unit circle ∮ F · dr = ∫₀^{2π} (sin²t + cos²t) dt = **2π ≠ 0**. So F is not conservative: the domain has a hole at the origin, is not simply connected, and the test fails to be sufficient. (F = ∇θ, where θ is the polar angle — which is not single-valued around the origin.)
 
@@ -159,7 +169,10 @@ Adding (i) and (ii) gives the theorem. Regions that can be cut into such pieces 
 
   **Area(D) = ∮_C x dy = −∮_C y dx = ½ ∮_C (x dy − y dx).**
 
-**Example 113.10 (area of an ellipse).** r(t) = ⟨a cos t, b sin t⟩, 0 ≤ t ≤ 2π. x dy − y dx = (a cos t · b cos t + b sin t · a sin t) dt = ab dt. Area = ½ ∫₀^{2π} ab dt = **πab**.
+**Example 113.10 (area of an ellipse).** r(t) = ⟨a cos t, b sin t⟩, 0 ≤ t ≤ 2π.
+
+- x dy − y dx = (a cos t · b cos t + b sin t · a sin t) dt = ab dt
+- Area = ½ ∫₀^{2π} ab dt = **πab**.
 
 ---
 
@@ -221,7 +234,12 @@ A small parameter rectangle Δu × Δv maps to a near-parallelogram with sides r
 
 For a graph z = g(x, y): r_x × r_y = ⟨−g_x, −g_y, 1⟩ and dS = √(1 + g_x² + g_y²) dA.
 
-**Example 113.13 (cone).** The cone r(u, v) = ⟨u cos v, u sin v, u⟩, 0 ≤ u ≤ 1, 0 ≤ v ≤ 2π. r_u = ⟨cos v, sin v, 1⟩, r_v = ⟨−u sin v, u cos v, 0⟩, r_u × r_v = ⟨−u cos v, −u sin v, u⟩, |r_u × r_v| = u√2.
+**Example 113.13 (cone).** The cone r(u, v) = ⟨u cos v, u sin v, u⟩, 0 ≤ u ≤ 1, 0 ≤ v ≤ 2π.
+
+- r_u = ⟨cos v, sin v, 1⟩
+- r_v = ⟨−u sin v, u cos v, 0⟩
+- r_u × r_v = ⟨−u cos v, −u sin v, u⟩
+- |r_u × r_v| = u√2.
 
 ![Cone parametrisation](assets/ch113-cone.svg)
 
@@ -248,9 +266,17 @@ when r_u × r_v points in the chosen direction n (otherwise change the sign). Co
 **Graph formula.** For S: z = g(x, y), upward orientation, and F = ⟨P, Q, R⟩:
   ∬_S F · n dS = ∬_D (−P g_x − Q g_y + R) dA.
 
-**Example 113.16.** Flux of F = ⟨x, y, z⟩ outward through the sphere of radius a. On the sphere n = ⟨x, y, z⟩/a, so F · n = (x² + y² + z²)/a = a. Flux = a · 4πa² = **4πa³**. (For a = 1: 4π.)
+**Example 113.16.** Flux of F = ⟨x, y, z⟩ outward through the sphere of radius a.
 
-**Example 113.17 (paraboloid).** The flux of F = ⟨x, y, z⟩ through the paraboloid z = x² + y², z ≤ 1, with the **outward (downward)** normal. With r(u, v) = ⟨u cos v, u sin v, u²⟩: r_u × r_v = ⟨−2u² cos v, −2u² sin v, u⟩ (upward), F · (r_u × r_v) = −2u³ + u³ = −u³. The outward normal is the opposite, so flux = ∫₀^{2π} ∫₀¹ u³ du dv = **π/2**. (We confirm this by the Divergence theorem in Problem 21.)
+- On the sphere n = ⟨x, y, z⟩/a, so F · n = (x² + y² + z²)/a = a
+- Flux = a · 4πa² = **4πa³**
+- (For a = 1: 4π.)
+
+**Example 113.17 (paraboloid).** The flux of F = ⟨x, y, z⟩ through the paraboloid z = x² + y², z ≤ 1, with the **outward (downward)** normal.
+
+- With r(u, v) = ⟨u cos v, u sin v, u²⟩: r_u × r_v = ⟨−2u² cos v, −2u² sin v, u⟩ (upward), F · (r_u × r_v) = −2u³ + u³ = −u³
+- The outward normal is the opposite, so flux = ∫₀^{2π} ∫₀¹ u³ du dv = **π/2**
+- (We confirm this by the Divergence theorem in Problem 21.)
 
 ---
 
@@ -280,7 +306,12 @@ which is exactly ∬_D curl F · ⟨−g_x, −g_y, 1⟩ dA = ∬_S curl F · n 
 *Surface side:* z = 1 − x − y, g_x = g_y = −1, so ⟨−g_x, −g_y, 1⟩ = ⟨1, 1, 1⟩. curl F · ⟨1, 1, 1⟩ = 3. ∬_D 3 dA = 3 · (area of triangle 0 ≤ x, 0 ≤ y, x + y ≤ 1) = 3 · ½ = **3/2**.
 *Boundary side:* C goes (1,0,0) → (0,1,0) → (0,0,1) → (1,0,0) (counter-clockwise seen from above). On each edge ∫ F · dr: edge 1: r = ⟨1 − t, t, 0⟩, r′ = ⟨−1, 1, 0⟩, F = ⟨0, 1 − t, t⟩, F · r′ = 1 − t, integral ½. Edge 2: r = ⟨0, 1 − t, t⟩, r′ = ⟨0, −1, 1⟩, F = ⟨t, 0, 1 − t⟩, F · r′ = 1 − t, integral ½. Edge 3: r = ⟨t, 0, 1 − t⟩, r′ = ⟨1, 0, −1⟩, F = ⟨1 − t, t, 0⟩, F · r′ = 1 − t, integral ½. Total **3/2** ✓.
 
-**Example 113.19 (a hemisphere).** F = ⟨−y, x, z⟩, S = the upper unit hemisphere with outward normal, C the unit circle in the xy-plane counter-clockwise. curl F = ⟨0, 0, 2⟩. Surface side: curl F · n = 2 n_z, and ∬_S n_z dS = area of the projection onto the xy-plane = π, so the flux is **2π**. Boundary side: ∮ −y dx + x dy = ∫₀^{2π} (sin²t + cos²t) dt = **2π** ✓. (Note how any surface with this rim — the flat disk, say — gives the same answer, which is often a shortcut.)
+**Example 113.19 (a hemisphere).** F = ⟨−y, x, z⟩, S = the upper unit hemisphere with outward normal, C the unit circle in the xy-plane counter-clockwise.
+
+- curl F = ⟨0, 0, 2⟩
+- Surface side: curl F · n = 2 n_z, and ∬_S n_z dS = area of the projection onto the xy-plane = π, so the flux is **2π**
+- Boundary side: ∮ −y dx + x dy = ∫₀^{2π} (sin²t + cos²t) dt = **2π** ✓
+- (Note how any surface with this rim — the flat disk, say — gives the same answer, which is often a shortcut.)
 
 ---
 
@@ -297,9 +328,20 @@ which is exactly ∬_D curl F · ⟨−g_x, −g_y, 1⟩ dA = ∬_S curl F · n 
 ∭_E ∂R/∂z dV = ∬_D [R(x, y, u₂) − R(x, y, u₁)] dA (FTC in z).
 The surface integral ∬_S R n_z dS has contributions from the top (n_z dS = +dA), the bottom (n_z dS = −dA), and the vertical sides (n_z = 0), giving the same expression. The components P and Q are handled the same way for regions simple in x and y; general solids are sums of such pieces. ∎
 
-**Example 113.20 (verify).** F = ⟨x³, y³, z³⟩ on the unit ball. div F = 3(x² + y² + z²) = 3ρ². ∭ = ∫₀^{2π} ∫₀^π ∫₀¹ 3ρ² · ρ² sin φ dρ dφ dθ = 3 · (1/5) · 2 · 2π = **12π/5**. The surface integral: n = ⟨x, y, z⟩, F · n = x⁴ + y⁴ + z⁴; ∬ = 3 ∬ x⁴ dS (by symmetry) = 3 · (4π/5) = 12π/5 ✓.
+**Example 113.20 (verify).** F = ⟨x³, y³, z³⟩ on the unit ball.
 
-**Example 113.21 (closed cylinder).** F = ⟨x, y, z⟩ on x² + y² ≤ 1, 0 ≤ z ≤ 2: div F = 3, volume 2π, flux = **6π**. Directly: side F · n = x² + y² = 1 over area 4π ⇒ 4π; top z = 2: F · k = 2 over area π ⇒ 2π; bottom z = 0: F · (−k) = 0. Total 6π ✓.
+- div F = 3(x² + y² + z²) = 3ρ²
+- ∭ = ∫₀^{2π} ∫₀^π ∫₀¹ 3ρ² · ρ² sin φ dρ dφ dθ = 3 · (1/5) · 2 · 2π = **12π/5**
+- The surface integral: n = ⟨x, y, z⟩, F · n = x⁴ + y⁴ + z⁴
+- ∬ = 3 ∬ x⁴ dS (by symmetry) = 3 · (4π/5) = 12π/5 ✓.
+
+**Example 113.21 (closed cylinder).** F = ⟨x, y, z⟩ on x² + y² ≤ 1, 0 ≤ z ≤ 2:
+
+- div F = 3, volume 2π, flux = **6π**
+- Directly: side F · n = x² + y² = 1 over area 4π ⇒ 4π
+- Top z = 2: F · k = 2 over area π ⇒ 2π
+- Bottom z = 0: F · (−k) = 0
+- Total 6π ✓.
 
 **Volume formula.** With F = ⟨x, y, z⟩ (div = 3): Vol(E) = ⅓ ∬_S ⟨x, y, z⟩ · n dS. For a sphere: ⅓ · a · 4πa² = 4πa³/3 ✓.
 
@@ -399,7 +441,9 @@ All have the form **(integral of a derivative over a region) = (integral of the 
 8. ∇f = ⟨yz, xz, xy⟩; curl = ⟨x − x, y − y, z − z⟩ = **0**.
 9. div F = 3; ∭ 3 dV = 3 · (4/3)π · 8 = **32π** (also F · n = 2, area 16π ⇒ 32π).
 10. P_y = −eˣ sin y = Q_x ✓; f = eˣ cos y. f(1, π/2) − f(0, 0) = e · 0 − 1 = **−1**.
-11. Solve for z: z = (12 − 2x − 3y)/6, g_x = −1/3, g_y = −1/2, dS = √(1 + 1/9 + 1/4) dA = (7/6) dA. The projected triangle has legs 6 and 4, area 12. Area = (7/6)(12) = **14**.
+11. Solve for z: z = (12 − 2x − 3y)/6, g_x = −1/3, g_y = −1/2, dS = √(1 + 1/9 + 1/4) dA = (7/6) dA
+   - The projected triangle has legs 6 and 4, area 12
+   - Area = (7/6)(12) = **14**.
 12. r_u = ⟨cos v, sin v, 1⟩, r_v = ⟨−u sin v, u cos v, 0⟩; r_u × r_v = **⟨−u cos v, −u sin v, u⟩**, magnitude **u√2**.
 
 **Level B**
@@ -411,15 +455,40 @@ All have the form **(integral of a derivative over a region) = (integral of the 
 18. div F = 2(x + y + z); ∭ = 2 · 3 · ½ = **3**.
 19. div F = 3; volume 2π ⇒ **6π**.
 20. z = a cos φ, dS = a² sin φ dφ dθ: ∫₀^{2π} ∫₀^{π/2} a cos φ · a² sin φ dφ dθ = 2π a³ · ½ = **πa³**.
-21. ∭ div F dV = 3 · Vol; Vol = ∬_{r≤1} (1 − r²) dA = 2π (½ − ¼) = π/2; total flux 3π/2. Lid: z = 1, n = k, F · k = 1, area π ⇒ π. Paraboloid flux = 3π/2 − π = **π/2** (matches Example 113.17).
-22. curl: Q_x − P_y = 2x − 2y ≠ 0, so not conservative. Along y = x: r = ⟨t, t⟩, F = ⟨t², t²⟩, F · r′ = 2t² ⇒ 2/3. Along y = x²: r = ⟨t, t²⟩, F = ⟨t⁴, t²⟩, F · r′ = t⁴ + 2t³ ⇒ 1/5 + 1/2 = 7/10. The values **2/3 ≠ 7/10** differ.
-23. P_y = 1 = Q_x, P_z = 1 = R_x, Q_z = 1 = R_y. f = xy + yz + xz (check: f_x = y + z, f_y = x + z, f_z = y + x). Work = f(1, 2, 3) = 2 + 6 + 3 = **11**.
+21. ∭ div F dV = 3 · Vol
+   - Vol = ∬_{r≤1} (1 − r²) dA = 2π (½ − ¼) = π/2
+   - Total flux 3π/2
+   - Lid: z = 1, n = k, F · k = 1, area π ⇒ π
+   - Paraboloid flux = 3π/2 − π = **π/2** (matches Example 113.17).
+22. curl: Q_x − P_y = 2x − 2y ≠ 0, so not conservative
+   - Along y = x: r = ⟨t, t⟩, F = ⟨t², t²⟩, F · r′ = 2t² ⇒ 2/3
+   - Along y = x²: r = ⟨t, t²⟩, F = ⟨t⁴, t²⟩, F · r′ = t⁴ + 2t³ ⇒ 1/5 + 1/2 = 7/10
+   - The values **2/3 ≠ 7/10** differ.
+23. P_y = 1 = Q_x, P_z = 1 = R_x, Q_z = 1 = R_y
+   - f = xy + yz + xz (check: f_x = y + z, f_y = x + z, f_z = y + x)
+   - Work = f(1, 2, 3) = 2 + 6 + 3 = **11**.
 
 **Level C**
 24. div(curl F) = ∂/∂x(R_y − Q_z) + ∂/∂y(P_z − R_x) + ∂/∂z(Q_x − P_y) = R_yx − Q_zx + P_zy − R_xy + Q_xz − P_yz = 0, since the mixed partials are equal for C² functions (R_yx = R_xy, Q_zx = Q_xz, P_zy = P_yz).
-25. (⇒) For a closed curve C, split at two points A, B into C₁ (A→B) and C₂ (B→A); then ∮_C = ∫_{C₁} + ∫_{C₂} = ∫_{C₁} − ∫_{−C₂} = 0 by path independence (both C₁ and −C₂ go from A to B). (⇐) If C₁, C₂ both go from A to B then C₁ followed by −C₂ is closed, so ∫_{C₁} − ∫_{C₂} = 0.
-26. P_y = Q_x everywhere except the origin, so curl = 0 there, but ∮ = ∫ 1 dt = 2π. The field is undefined at the origin (inside the disk), so Green's hypothesis (continuous derivatives on all of D) fails. For the annulus 1 ≤ r ≤ R, apply Green with outer circle counter-clockwise and inner clockwise: 0 = ∮_outer − ∮_inner(ccw), so both circles give 2π: the circulation around any curve enclosing the origin once is 2π.
-27. With r = ⟨x, y, z⟩, ρ = |r|: ∂/∂x(x/ρ³) = 1/ρ³ − 3x²/ρ⁵; sum = 3/ρ³ − 3ρ²/ρ⁵ = 0. On the sphere |r| = a, E · n = q/a², flux = (q/a²)(4πa²) = **4πq**. If S encloses the origin, take a small sphere S_ε inside it; on the region between them div E = 0 so by the Divergence theorem (outer outward, inner inward) flux(S) − flux(S_ε) = 0, hence flux(S) = 4πq.
-28. dx = −3cos²t sin t dt, dy = 3 sin²t cos t dt. x dy − y dx = 3 cos⁴t sin²t + 3 sin⁴t cos²t = 3 sin²t cos²t (cos²t + sin²t) = 3 sin²t cos²t. A = ½ ∫₀^{2π} 3 sin²t cos²t dt = (3/2) ∫₀^{2π} (sin²2t)/4 dt = (3/8) · π = **3π/8**.
-29. curl F = ⟨0, 0, 2⟩. Flat disk (same boundary): ∬ 2 dA = 2π. Boundary: ∮ −y dx + x dy = 2π. Hemisphere: ∬ 2 n_z dS = 2 · (projected area π) = 2π. All three agree: **2π**.
-30. With F = ⟨x, y, z⟩, div F = 3, so ∭_E 3 dV = 3V = ∬_S F · n dS = ∬_S r · n dS ⇒ V = ⅓ ∬_S r · n dS. On the sphere of radius a, r · n = a and area 4πa², so V = ⅓ a · 4πa² = **4πa³/3**. The formula holds for any closed surface because the Divergence theorem holds for any such E.
+25. (⇒) For a closed curve C, split at two points A, B into C₁ (A→B) and C₂ (B→A)
+   - Then ∮_C = ∫_{C₁} + ∫_{C₂} = ∫_{C₁} − ∫_{−C₂} = 0 by path independence (both C₁ and −C₂ go from A to B)
+   - (⇐) If C₁, C₂ both go from A to B then C₁ followed by −C₂ is closed, so ∫_{C₁} − ∫_{C₂} = 0.
+26. P_y = Q_x everywhere except the origin, so curl = 0 there, but ∮ = ∫ 1 dt = 2π
+   - The field is undefined at the origin (inside the disk), so Green's hypothesis (continuous derivatives on all of D) fails
+   - For the annulus 1 ≤ r ≤ R, apply Green with outer circle counter-clockwise and inner clockwise: 0 = ∮_outer − ∮_inner(ccw), so both circles give 2π: the circulation around any curve enclosing the origin once is 2π.
+27. With r = ⟨x, y, z⟩, ρ = |r|: ∂/∂x(x/ρ³) = 1/ρ³ − 3x²/ρ⁵
+   - Sum = 3/ρ³ − 3ρ²/ρ⁵ = 0
+   - On the sphere |r| = a, E · n = q/a², flux = (q/a²)(4πa²) = **4πq**
+   - If S encloses the origin, take a small sphere S_ε inside it
+   - On the region between them div E = 0 so by the Divergence theorem (outer outward, inner inward) flux(S) − flux(S_ε) = 0, hence flux(S) = 4πq.
+28. dx = −3cos²t sin t dt, dy = 3 sin²t cos t dt
+   - x dy − y dx = 3 cos⁴t sin²t + 3 sin⁴t cos²t = 3 sin²t cos²t (cos²t + sin²t) = 3 sin²t cos²t
+   - A = ½ ∫₀^{2π} 3 sin²t cos²t dt = (3/2) ∫₀^{2π} (sin²2t)/4 dt = (3/8) · π = **3π/8**.
+29. curl F = ⟨0, 0, 2⟩
+   - Flat disk (same boundary): ∬ 2 dA = 2π
+   - Boundary: ∮ −y dx + x dy = 2π
+   - Hemisphere: ∬ 2 n_z dS = 2 · (projected area π) = 2π
+   - All three agree: **2π**.
+30. With F = ⟨x, y, z⟩, div F = 3, so ∭_E 3 dV = 3V = ∬_S F · n dS = ∬_S r · n dS ⇒ V = ⅓ ∬_S r · n dS
+   - On the sphere of radius a, r · n = a and area 4πa², so V = ⅓ a · 4πa² = **4πa³/3**
+   - The formula holds for any closed surface because the Divergence theorem holds for any such E.

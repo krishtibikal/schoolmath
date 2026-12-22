@@ -64,13 +64,23 @@ Notice δ depends on a — the larger |a| is, the smaller δ must be. This is th
 
 **Example 121.3 (Reciprocal).** f(x) = 1/x is continuous at every a ≠ 0.
 
-*Solution.* |1/x − 1/a| = |x − a|/(|x||a|). If |x − a| < |a|/2 then |x| > |a|/2, so |1/x − 1/a| < 2|x − a|/a². Take δ = min{|a|/2, εa²/2}. ∎
+*Solution.*
+
+- |1/x − 1/a| = |x − a|/(|x||a|)
+- If |x − a| < |a|/2 then |x| > |a|/2, so |1/x − 1/a| < 2|x − a|/a²
+- Take δ = min{|a|/2, εa²/2}. ∎
 
 **Example 121.4 (Discontinuity).** The Dirichlet function D(x) = 1 if x ∈ ℚ, 0 if x ∉ ℚ, is discontinuous at every point.
 
-*Solution.* Let a be any point and ε = 1/2. Every interval (a − δ, a + δ) contains both rationals and irrationals (density of ℚ and of the irrationals, Theorem 120.5 and Problem 17 of Chapter 120), so there is x with |D(x) − D(a)| = 1 ≥ ε. ∎
+*Solution.*
 
-**Example 121.5 (A function continuous at exactly one point).** g(x) = x·D(x) is continuous at 0 only: |g(x) − g(0)| = |g(x)| ≤ |x| < ε if |x| < δ = ε. At a ≠ 0 the values near a jump between ≈ a and 0, so g is not continuous there.
+- Let a be any point and ε = 1/2
+- Every interval (a − δ, a + δ) contains both rationals and irrationals (density of ℚ and of the irrationals, Theorem 120.5 and Problem 17 of Chapter 120), so there is x with |D(x) − D(a)| = 1 ≥ ε. ∎
+
+**Example 121.5 (A function continuous at exactly one point).** g(x) = x·D(x) is continuous at 0 only:
+
+- |g(x) − g(0)| = |g(x)| ≤ |x| < ε if |x| < δ = ε
+- At a ≠ 0 the values near a jump between ≈ a and 0, so g is not continuous there.
 
 **Types of discontinuity.** *Removable* (limit exists, value differs, e.g. (x² − 1)/(x − 1) at 1), *jump* (one-sided limits differ, e.g. ⌊x⌋), *essential/infinite* (e.g. 1/x at 0), *oscillating* (sin(1/x) at 0).
 
@@ -95,15 +105,33 @@ Where is completeness used? In ℚ the function f(x) = x² − 2 is continuous w
 
 **Example 121.6 (Roots).** Show x³ + x − 1 = 0 has a root in (0, 1) and locate it to two decimals.
 
-*Solution.* f(0) = −1 < 0 < 1 = f(1). By IVT a root exists. Bisect: f(0.5) = −0.375 < 0 ⇒ root in (0.5, 1); f(0.75) = 0.172 > 0 ⇒ (0.5, 0.75); f(0.625) = −0.131 ⇒ (0.625, 0.75); f(0.6875) = 0.012 ⇒ (0.625, 0.6875); f(0.65625) = −0.0611 ⇒ (0.65625, 0.6875)… converging to r ≈ 0.6823. It is the *unique* root since f is strictly increasing.
+*Solution.*
+
+- f(0) = −1 < 0 < 1 = f(1)
+- By IVT a root exists
+- Bisect: f(0.5) = −0.375 < 0 ⇒ root in (0.5, 1)
+- f(0.75) = 0.172 > 0 ⇒ (0.5, 0.75)
+- f(0.625) = −0.131 ⇒ (0.625, 0.75)
+- f(0.6875) = 0.012 ⇒ (0.625, 0.6875)
+- f(0.65625) = −0.0611 ⇒ (0.65625, 0.6875)… converging to r ≈ 0.6823
+- It is the *unique* root since f is strictly increasing.
 
 **Example 121.7 (Odd-degree polynomials).** Every polynomial p of odd degree has a real root.
 
-*Solution.* Let p have odd degree n and (dividing by the leading coefficient) leading coefficient 1; then p(x) = xⁿ(1 + a/x + …) and the bracket → 1. As x → +∞, p(x) → +∞; as x → −∞, p(x) → −∞. So p takes positive and negative values; by IVT it has a zero between them. ∎
+*Solution.*
+
+- Let p have odd degree n and (dividing by the leading coefficient) leading coefficient 1, then p(x) = xⁿ(1 + a/x + …) and the bracket → 1
+- As x → +∞, p(x) → +∞, as x → −∞, p(x) → −∞
+- Therefore: p takes positive and negative values, by IVT it has a zero between them. ∎
 
 **Example 121.8 (Fixed-point theorem).** If f : [0, 1] → [0, 1] is continuous, then f(c) = c for some c.
 
-*Solution.* Let g(x) = f(x) − x. g(0) = f(0) ≥ 0 and g(1) = f(1) − 1 ≤ 0. If either is 0 we are done; otherwise g(0) > 0 > g(1), and IVT gives c with g(c) = 0. ∎
+*Solution.*
+
+- Let g(x) = f(x) − x
+- g(0) = f(0) ≥ 0 and g(1) = f(1) − 1 ≤ 0
+- If either is 0 we are done
+- Otherwise g(0) > 0 > g(1), and IVT gives c with g(c) = 0. ∎
 
 **Corollary 121.3.** A continuous function maps an interval to an interval. (Image of an interval has no gaps.)
 
@@ -122,7 +150,10 @@ Where is completeness used? In ℚ the function f(x) = x² − 2 is continuous w
 
 **Example 121.9.** Show f(x) = x³ − 3x + 1 has exactly three real roots.
 
-*Solution.* f(−2) = −1, f(−1) = 3, f(1) = −1, f(2) = 3: three sign changes, so IVT gives a root in each of (−2, −1), (−1, 1), (1, 2). A cubic has at most three roots, so exactly three.
+*Solution.*
+
+- f(−2) = −1, f(−1) = 3, f(1) = −1, f(2) = 3: three sign changes, so IVT gives a root in each of (−2, −1), (−1, 1), (1, 2)
+- A cubic has at most three roots, so exactly three.
 
 ---
 
@@ -136,7 +167,10 @@ In the ε–δ definition δ may depend on the point a. When a single δ works f
 
 ![Uniform continuity fails for 1/x](assets/ch121-not-uniform.svg)
 
-**Example 121.10 (1/x on (0, 1]).** Not uniformly continuous. Take ε = 1. For any δ > 0 choose n with 1/n < δ, and x = 1/n, y = 1/(2n): |x − y| = 1/(2n) < δ but |f(x) − f(y)| = |n − 2n| = n ≥ 1. ∎
+**Example 121.10 (1/x on (0, 1]).** Not uniformly continuous.
+
+- Take ε = 1
+- For any δ > 0 choose n with 1/n < δ, and x = 1/n, y = 1/(2n): |x − y| = 1/(2n) < δ but |f(x) − f(y)| = |n − 2n| = n ≥ 1. ∎
 
 **Example 121.11 (x² on ℝ).** Not uniformly continuous: x = n + 1/n, y = n gives |x − y| = 1/n → 0 yet |x² − y²| = 2 + 1/n² > 2.
 On any bounded set such as [−M, M], however, |x² − y²| ≤ 2M|x − y| so δ = ε/(2M) works.
@@ -165,7 +199,11 @@ exists (finite). Geometrically f′(a) is the slope of the tangent line, the lim
 
 The converse fails: |x| is continuous at 0 but (|h| − 0)/h = ±1 has no limit.
 
-**Example 121.13 (From the definition).** (a) f(x) = x²: [(x + h)² − x²]/h = 2x + h → 2x. (b) f(x) = √x at x = 4: (√(4 + h) − 2)/h = 1/(√(4 + h) + 2) → 1/4. (c) f(x) = 1/x: [1/(x + h) − 1/x]/h = −1/(x(x + h)) → −1/x².
+**Example 121.13 (From the definition).** (a) f(x) = x²:
+
+- [(x + h)² − x²]/h = 2x + h → 2x
+- (b) f(x) = √x at x = 4: (√(4 + h) − 2)/h = 1/(√(4 + h) + 2) → 1/4
+- (c) f(x) = 1/x: [1/(x + h) − 1/x]/h = −1/(x(x + h)) → −1/x².
 
 **Theorem 121.8 (Rules).** If f, g are differentiable at a, then (f + g)′ = f′ + g′; (fg)′(a) = f′(a)g(a) + f(a)g′(a); (f/g)′ = (f′g − fg′)/g² if g(a) ≠ 0.
 
@@ -175,9 +213,15 @@ The converse fails: |x| is continuous at 0 but (|h| − 0)/h = ±1 has no limit.
 
 *Proof.* Define φ(y) = [f(y) − f(b)]/(y − b) for y ≠ b = g(a), and φ(b) = f′(b). Then φ is continuous at b and f(y) − f(b) = φ(y)(y − b) for all y (this handles y = b when g(x) = g(a)). So [f(g(x)) − f(g(a))]/(x − a) = φ(g(x)) · [g(x) − g(a)]/(x − a) → φ(b) g′(a) = f′(g(a))g′(a), since g is continuous at a. ∎
 
-**Example 121.14 (A differentiable function with a discontinuous derivative).** f(x) = x² sin(1/x), f(0) = 0. At 0: |f(h)/h| = |h sin(1/h)| ≤ |h| → 0, so f′(0) = 0. For x ≠ 0, f′(x) = 2x sin(1/x) − cos(1/x), which oscillates near 0 (the term cos(1/x) has no limit), so f′ is not continuous at 0.
+**Example 121.14 (A differentiable function with a discontinuous derivative).** f(x) = x² sin(1/x), f(0) = 0.
 
-**Example 121.15 (Nowhere trivial cases).** f(x) = |x| is not differentiable at 0; f(x) = x^{1/3} has a vertical tangent at 0 (difference quotient h^{−2/3} → ∞): not differentiable. A continuous function that is nowhere differentiable (Weierstrass's function Σ aⁿcos(bⁿπx), with 0 < a < 1, b an odd integer, ab > 1 + 3π/2) exists, a surprise to nineteenth-century mathematicians.
+- At 0: |f(h)/h| = |h sin(1/h)| ≤ |h| → 0, so f′(0) = 0
+- For x ≠ 0, f′(x) = 2x sin(1/x) − cos(1/x), which oscillates near 0 (the term cos(1/x) has no limit), so f′ is not continuous at 0.
+
+**Example 121.15 (Nowhere trivial cases).** f(x) = |x| is not differentiable at 0
+
+- f(x) = x^{1/3} has a vertical tangent at 0 (difference quotient h^{−2/3} → ∞): not differentiable
+- A continuous function that is nowhere differentiable (Weierstrass's function Σ aⁿcos(bⁿπx), with 0 < a < 1, b an odd integer, ab > 1 + 3π/2) exists, a surprise to nineteenth-century mathematicians.
 
 ---
 
@@ -210,9 +254,18 @@ The converse fails: |x| is continuous at 0 but (|h| − 0)/h = ±1 has no limit.
 
 **Example 121.16 (Rolle verification).** f(x) = x³ − 3x on [−√3, √3]: f(±√3) = 0, f′(x) = 3x² − 3 = 0 at x = ±1 ∈ (−√3, √3). ∎
 
-**Example 121.17 (MVT verification).** f(x) = x² on [1, 3]: slope (9 − 1)/2 = 4 = 2c ⇒ c = 2. For ln x on [1, e]: slope 1/(e − 1) = 1/c ⇒ c = e − 1 ≈ 1.718 ∈ (1, e).
+**Example 121.17 (MVT verification).** f(x) = x² on [1, 3]:
 
-**Example 121.18 (Inequalities from MVT).** (a) |sin a − sin b| ≤ |a − b|, since |cos c| ≤ 1. (b) For x > 0, x/(1 + x) < ln(1 + x) < x: apply MVT to ln on [1, 1 + x]: ln(1 + x) = x/c with 1 < c < 1 + x, so x/(1 + x) < ln(1 + x) < x. (c) eˣ ≥ 1 + x for all x: for x > 0, eˣ − 1 = eᶜx > x; for x < 0 similarly (eᶜ < 1 but x < 0, so eᶜx > x). (d) Speed trap: a car covers 150 km in 2 hours; at some instant its speed was exactly 75 km/h.
+- Slope (9 − 1)/2 = 4 = 2c ⇒ c = 2
+- For ln x on [1, e]: slope 1/(e − 1) = 1/c ⇒ c = e − 1 ≈ 1.718 ∈ (1, e).
+
+**Example 121.18 (Inequalities from MVT).** (a) |sin a − sin b| ≤ |a − b|, since |cos c| ≤ 1.
+
+- (b) For x > 0, x/(1 + x) < ln(1 + x) < x: apply MVT to ln on [1, 1 + x]: ln(1 + x) = x/c with 1 < c < 1 + x, so x/(1 + x) < ln(1 + x) < x
+- (c) eˣ ≥ 1 + x for all x: for x > 0, eˣ − 1 = eᶜx > x
+- For x < 0 similarly (eᶜ < 1 but x < 0, so eᶜx > x)
+- (d) Speed trap: a car covers 150 km in 2 hours
+- At some instant its speed was exactly 75 km/h.
 
 **Example 121.19.** If f′(x) = 2x and f(0) = 1, then f(x) = x² + 1: f − x² has zero derivative, so is constant (Corollary 1).
 
@@ -250,11 +303,17 @@ For n = 4: U₄ = 3.75, L₄ = 1.75 (the figure). Since U_n − L_n = 8/n → 0 
 
 *Proof.* Say f increasing; take n equal pieces of width Δ = (b − a)/n. Then U − L = Σ (f(xᵢ) − f(xᵢ₋₁))Δ = (f(b) − f(a))(b − a)/n → 0 (telescoping). ∎
 
-**Example 121.22 (Non-integrable).** On [0, 1], the Dirichlet function has Mᵢ = 1 and mᵢ = 0 on every subinterval (density), so U = 1 and L = 0 for every partition: L(f) ≠ U(f); not integrable. (Lebesgue integration, a more powerful theory, handles it: the integral is 0.)
+**Example 121.22 (Non-integrable).** On [0, 1], the Dirichlet function has Mᵢ = 1 and mᵢ = 0 on every subinterval (density), so U = 1 and L = 0 for every partition:
+
+- L(f) ≠ U(f)
+- Not integrable
+- (Lebesgue integration, a more powerful theory, handles it: the integral is 0.)
 
 **Theorem 121.17 (Properties).** For integrable f, g on [a, b]: (a) ∫(f + g) = ∫f + ∫g and ∫cf = c∫f; (b) f ≤ g ⇒ ∫f ≤ ∫g; (c) |∫f| ≤ ∫|f|; (d) for a < c < b, ∫ₐᵇ = ∫ₐᶜ + ∫ᶜᵇ; (e) if m ≤ f ≤ M, then m(b − a) ≤ ∫f ≤ M(b − a). (Each follows by comparing upper and lower sums.)
 
-**Example 121.23 (Mean value theorem for integrals).** If f is continuous on [a, b] there is c ∈ [a, b] with ∫ₐᵇ f = f(c)(b − a). *Proof.* By (e) with m = min f, M = max f, the average (1/(b − a))∫f lies in [m, M]; by IVT it is f(c) for some c. ∎
+**Example 121.23 (Mean value theorem for integrals).** If f is continuous on [a, b] there is c ∈ [a, b] with ∫ₐᵇ f = f(c)(b − a).
+
+- *Proof.* By (e) with m = min f, M = max f, the average (1/(b − a))∫f lies in [m, M], by IVT it is f(c) for some c. ∎
 
 ---
 
@@ -278,7 +337,10 @@ Given ε > 0, continuity at x gives δ with |f(t) − f(x)| < ε whenever |t −
 
 **Example 121.24.** ∫₀² x² dx = [x³/3]₀² = 8/3, matching Example 121.21 — the definition-based computation is painful; FTC makes it one line.
 
-**Example 121.25 (Derivative of an accumulation function).** (a) d/dx ∫₁ˣ √(1 + t⁴) dt = √(1 + x⁴). (b) d/dx ∫₁^{x²} t³ dt = (x²)³ · 2x = 2x⁷ (FTC + chain rule). (c) d/dx ∫ₓ^{0} sin t² dt = −sin x².
+**Example 121.25 (Derivative of an accumulation function).** (a) d/dx ∫₁ˣ √(1 + t⁴) dt = √(1 + x⁴).
+
+- (b) d/dx ∫₁^{x²} t³ dt = (x²)³ · 2x = 2x⁷ (FTC + chain rule)
+- (c) d/dx ∫ₓ^{0} sin t² dt = −sin x².
 
 **Example 121.26.** ∫₀^π sin x dx = [−cos x]₀^π = 2. And ∫₁⁴ (3√x) dx = [2x^{3/2}]₁⁴ = 16 − 2 = 14.
 
@@ -296,7 +358,13 @@ equivalently sup_{x∈D} |fₙ(x) − f(x)| → 0. Graphically, for large n the 
 
 ![Uniform convergence tube](assets/ch121-uniform-tube.svg)
 
-**Example 121.27 (Pointwise but not uniform).** fₙ(x) = xⁿ on [0, 1]. For x < 1, xⁿ → 0; at x = 1, 1ⁿ = 1. So fₙ → f with f(x) = 0 for x < 1, f(1) = 1 — a *discontinuous* limit of continuous functions. Not uniform: sup|fₙ − f| ≥ sup_{x<1} xⁿ = 1 for every n; concretely, take ε = ¼ and x = 2^{−1/n} < 1: then |fₙ(x) − f(x)| = xⁿ = ½ ≥ ε.
+**Example 121.27 (Pointwise but not uniform).** fₙ(x) = xⁿ on [0, 1].
+
+- For x < 1, xⁿ → 0
+- At x = 1, 1ⁿ = 1
+- Therefore: fₙ → f with f(x) = 0 for x < 1, f(1) = 1 — a *discontinuous* limit of continuous functions
+- Not uniform: sup|fₙ − f| ≥ sup_{x<1} xⁿ = 1 for every n
+- concretely, take ε = ¼ and x = 2^{−1/n} < 1: then |fₙ(x) − f(x)| = xⁿ = ½ ≥ ε.
 
 ![xⁿ on [0,1]](assets/ch121-x-power-n.svg)
 
@@ -446,7 +514,9 @@ Likewise Σ xⁿ/n! converges uniformly on every [−R, R] (Mₙ = Rⁿ/n!), so 
 
 **18.** Example 121.7.
 
-**19.** Example 121.8. Counterexamples: f(x) = x/2 + ... on (0, 1]: f(x) = x/2 maps (0, 1] to (0, ½] with no fixed point (domain not closed); on [0, 1] with a jump, f(x) = 1 for x ≤ ½, 0 for x > ½ has no fixed point.
+**19.** Example 121.8
+   - Counterexamples: f(x) = x/2 + ... on (0, 1]: f(x) = x/2 maps (0, 1] to (0, ½] with no fixed point (domain not closed)
+   - On [0, 1] with a jump, f(x) = 1 for x ≤ ½, 0 for x > ½ has no fixed point.
 
 **20.** (a) f(x) = 1/x on (0, 1] — continuous, unbounded (domain not closed). (b) f(x) = x on (0, 1) — bounded, no max. (c) Neither can happen for a continuous function on closed [0, 1] (EVT). Also a discontinuous function on [0, 1] can be unbounded: f(0) = 0, f(x) = 1/x otherwise.
 
@@ -472,26 +542,43 @@ Likewise Σ xⁿ/n! converges uniformly on every [−R, R] (Mₙ = Rⁿ/n!), so 
 
 **31.** −|f| ≤ f ≤ |f| ⇒ −∫|f| ≤ ∫f ≤ ∫|f|. Example 121.23.
 
-**32.** |xⁿ/n²| ≤ 1/n² on [−1, 1]; |cos(nx)/2ⁿ| ≤ 2⁻ⁿ (geometric). Yes, the second sum is continuous (Theorem 121.20); in fact Σ cos(nx)/2ⁿ = (2 cos x − 1)/(5 − 4 cos x).
+**32.** |xⁿ/n²| ≤ 1/n² on [−1, 1]
+   - |cos(nx)/2ⁿ| ≤ 2⁻ⁿ (geometric)
+   - Yes, the second sum is continuous (Theorem 121.20)
+   - In fact Σ cos(nx)/2ⁿ = (2 cos x − 1)/(5 − 4 cos x).
 
 **33.** At x = 2^{−1/n}, xⁿ = ½, fₙ = ¼. sup|fₙ − 0| ≥ ¼ for every n; in fact sup = ¼ (maximum of t(1 − t) with t = xⁿ ∈ [0, 1]). Not uniform.
 
 **34.** Theorem 121.20.
 
-**35.** ∫₀¹ n x (1 − x²)ⁿ dx = n/(2(n + 1)) (substituting u = 1 − x²) → ½. Pointwise limit is 0 (for x ∈ (0, 1), (1 − x²)ⁿ decays geometrically faster than n grows). So lim ∫fₙ ≠ ∫lim fₙ: pointwise convergence does not allow interchange.
+**35.** ∫₀¹ n x (1 − x²)ⁿ dx = n/(2(n + 1)) (substituting u = 1 − x²) → ½
+   - Pointwise limit is 0 (for x ∈ (0, 1), (1 − x²)ⁿ decays geometrically faster than n grows)
+   - Therefore: lim ∫fₙ ≠ ∫lim fₙ: pointwise convergence does not allow interchange.
 
 **36.** |sin(nx)/√n| ≤ 1/√n → 0. fₙ′(0) = √n → ∞.
 
 **37.** Theorem 121.6.
 
-**38.** f continuous on [a, b] attains a min at some c. f′(a) < 0 means f decreases right after a, so c ≠ a; f′(b) > 0 means f(x) < f(b) for x just left of b, so c ≠ b. So c is interior, and Fermat gives f′(c) = 0. For general values y between f′(a), f′(b) apply this to f(x) − yx.
+**38.** f continuous on [a, b] attains a min at some c
+   - f′(a) < 0 means f decreases right after a, so c ≠ a
+   - f′(b) > 0 means f(x) < f(b) for x just left of b, so c ≠ b
+   - Therefore: c is interior, and Fermat gives f′(c) = 0
+   - For general values y between f′(a), f′(b) apply this to f(x) − yx.
 
-**39.** By the Cauchy MVT, f(x)/g(x) = (f(x) − f(a))/(g(x) − g(a)) = f′(c)/g′(c), c between a and x; as x → a, c → a. For (1 − cos x)/x²: f′/g′ = sin x/(2x) → ½, so the limit is ½.
+**39.** By the Cauchy MVT, f(x)/g(x) = (f(x) − f(a))/(g(x) − g(a)) = f′(c)/g′(c), c between a and x
+   - As x → a, c → a
+   - For (1 − cos x)/x²: f′/g′ = sin x/(2x) → ½, so the limit is ½.
 
-**40.** Given ε, the set {x ∈ [0, 1] : T(x) ≥ ε} is finite (denominators ≤ 1/ε). At an irrational a, choose δ so that the δ-neighbourhood avoids all those finitely many points: then |T(x) − 0| < ε. At a rational p/q, T(a) = 1/q but irrationals arbitrarily near have T = 0: discontinuous. For integrability enclose the finitely many bad points in small subintervals (total length < ε); U < ε·1 + ε·1 and L = 0, so ∫T = 0.
+**40.** Given ε, the set {x ∈ [0, 1] : T(x) ≥ ε} is finite (denominators ≤ 1/ε)
+   - At an irrational a, choose δ so that the δ-neighbourhood avoids all those finitely many points: then |T(x) − 0| < ε
+   - At a rational p/q, T(a) = 1/q but irrationals arbitrarily near have T = 0: discontinuous
+   - For integrability enclose the finitely many bad points in small subintervals (total length < ε)
+   - U < ε·1 + ε·1 and L = 0, so ∫T = 0.
 
 **41.** If f(c) ≠ 0 then f² ≥ f(c)²/2 > 0 near c on an interval of positive length, so ∫f² > 0. Without continuity f = 1 at a single point is integrable with ∫f² = 0 but f ≢ 0.
 
 **42.** |f(x) − f(y)|/|x − y| ≤ |x − y| → 0, so f′ ≡ 0 and f is constant.
 
-**43.** fₙ′(x) = (1 − nx²)/(1 + nx²)², so critical points at x = ±1/√n, where fₙ = ±1/(2√n) → sup → 0: uniform convergence to 0. fₙ′(0) = 1 for all n but the limit function 0 has derivative 0: lim fₙ′(0) ≠ (lim fₙ)′(0). Uniform convergence of fₙ alone does not give convergence of the derivatives.
+**43.** fₙ′(x) = (1 − nx²)/(1 + nx²)², so critical points at x = ±1/√n, where fₙ = ±1/(2√n) → sup → 0: uniform convergence to 0
+   - fₙ′(0) = 1 for all n but the limit function 0 has derivative 0: lim fₙ′(0) ≠ (lim fₙ)′(0)
+   - Uniform convergence of fₙ alone does not give convergence of the derivatives.

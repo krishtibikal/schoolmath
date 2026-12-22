@@ -28,7 +28,10 @@ The **probability** of an event is a number between **0 and 1** that says how li
 
 A **sample space** is the set of all possible outcomes. An **event** is a collection of outcomes from the sample space.
 
-**Example 26.1.** Describe each event's likelihood: (a) roll a number less than 7 on a die: certain (1). (b) roll a 6: unlikely (1/6 ≈ 0.17). (c) roll an even number: 3 of 6 outcomes, 1/2 (even chance).
+**Example 26.1.** Describe each event's likelihood: (a) roll a number less than 7 on a die: certain (1).
+
+- (b) roll a 6: unlikely (1/6 ≈ 0.17)
+- (c) roll an even number: 3 of 6 outcomes, 1/2 (even chance)
 
 ---
 
@@ -44,7 +47,10 @@ When all outcomes are **equally likely**,
 
 **Complement rule.** The complement of an event is "the event does *not* happen." Since something must happen, **P(event) + P(complement) = 1**. If P(rain) = 0.35, then P(no rain) = 1 − 0.35 = **0.65**. In the bag: P(not green) = 1 − 2/10 = 4/5.
 
-**Example 26.3.** One die. P(prime) = P(2, 3 or 5) = 3/6 = **1/2**. P(multiple of 3) = P(3 or 6) = **1/3**.
+**Example 26.3.** One die.
+
+- P(prime) = P(2, 3 or 5) = 3/6 = **1/2**
+- P(multiple of 3) = P(3 or 6) = **1/3**
 
 ---
 
@@ -53,13 +59,21 @@ Sometimes we cannot count equally likely outcomes, so we *observe* what happens.
 
 **Experimental probability** (relative frequency) = (number of times the event occurred) ÷ (number of trials).
 
-**Example 26.4.** A coin is flipped 100 times and shows heads 48 times. Experimental P(H) = 48/100 = 0.48. In 500 flips we predict about 0.48 × 500 = **240 heads**.
+**Example 26.4.** A coin is flipped 100 times and shows heads 48 times.
+
+- Experimental P(H) = 48/100 = 0.48
+- In 500 flips we predict about 0.48 × 500 = **240 heads**
 
 The **Law of Large Numbers**: the more trials we run, the closer the experimental probability usually gets to the theoretical one. Short runs wander.
 
 ![120 die rolls](assets/ch026-experimental.svg)
 
-**Example 26.5.** A die was rolled 120 times, with the frequencies above (21, 25, 24, 18, 16, 16 for the faces 1 through 6). Relative frequency of a 2: 25/120 ≈ 0.208; of a 5: 16/120 ≈ 0.133. The theoretical value is 1/6 ≈ 0.167 for each face (expected 20 each). The data wobble above and below the expectation, but the sum 21 + 25 + 24 + 18 + 16 + 16 = 120 ✓. Nothing suggests the die is unfair.
+**Example 26.5.** A die was rolled 120 times, with the frequencies above (21, 25, 24, 18, 16, 16 for the faces 1 through 6).
+
+- Relative frequency of a 2: 25/120 ≈ 0.208; of a 5: 16/120 ≈ 0.133
+- The theoretical value is 1/6 ≈ 0.167 for each face (expected 20 each)
+- The data wobble above and below the expectation, but the sum 21 + 25 + 24 + 18 + 16 + 16 = 120 ✓
+- Nothing suggests the die is unfair
 
 **Not "due":** if a fair coin lands heads 5 times in a row, P(next flip is heads) is still **1/2**. The coin has no memory.
 
@@ -82,9 +96,15 @@ Check: 1/2 + 1/4 + 1/8 + 1/8 = 4/8 + 2/8 + 1/8 + 1/8 = 8/8 = 1 ✓.
 
 **Example 26.6.** In 160 spins, expect blue 80 times, green 40, yellow 20, and red 20.
 
-**Example 26.7 — A missing probability.** A model has P(A) = 0.40, P(B) = 0.25, P(C) = x, P(D) = 0.15. Since the total is 1: 0.40 + 0.25 + 0.15 + x = 1 → x = **0.20**. A model with P(A) = 0.3, P(B) = 0.45, P(C) = 0.3 is **not valid** because the total is 1.05.
+**Example 26.7 — A missing probability.** A model has P(A) = 0.40, P(B) = 0.25, P(C) = x, P(D) = 0.15.
 
-**Example 26.8 — Using experimental data to build a model.** A basketball player makes 36 of 50 free throws. Model: P(make) ≈ 36/50 = 0.72, P(miss) ≈ 0.28. Expect about 0.72 × 25 = **18 makes** in 25 shots.
+- Since the total is 1: 0.40 + 0.25 + 0.15 + x = 1 → x = **0.20**
+- A model with P(A) = 0.3, P(B) = 0.45, P(C) = 0.3 is **not valid** because the total is 1.05
+
+**Example 26.8 — Using experimental data to build a model.** A basketball player makes 36 of 50 free throws.
+
+- Model: P(make) ≈ 36/50 = 0.72, P(miss) ≈ 0.28
+- Expect about 0.72 × 25 = **18 makes** in 25 shots
 
 ---
 
@@ -120,7 +140,11 @@ Roll one die. What is P(even **or** greater than 4)? Even = {2, 4, 6}, greater t
 ### The counting principle
 If there are m outcomes for the first stage and n for the second, there are m × n outcomes altogether. A lunch with 3 sandwiches and 2 drinks has 3 × 2 = **6** combinations. A random choice gives each combination probability 1/6.
 
-**Example 26.9 — Three children.** Assume each child is equally likely to be a boy or girl. The 8 outcomes: BBB, BBG, BGB, GBB, BGG, GBG, GGB, GGG. P(exactly two girls) = **3/8**. P(at least one girl) = 1 − 1/8 = **7/8**.
+**Example 26.9 — Three children.** Assume each child is equally likely to be a boy or girl.
+
+- The 8 outcomes: BBB, BBG, BGB, GBB, BGG, GBG, GGB, GGG
+- P(exactly two girls) = **3/8**
+- P(at least one girl) = 1 − 1/8 = **7/8**
 
 ---
 
@@ -135,7 +159,12 @@ When a situation is hard to count or when we want to *test* it, we imitate it wi
 
 The exact answer (shots independent): 0.7 × 0.7 = **0.49**. A simulation should be near 0.49 but need not be exactly equal.
 
-**Example 26.11 — Fair or not?** Two players roll two dice. A wins if the *sum* is even; B wins if it is odd. Of 36 outcomes, 18 have an even sum and 18 odd, so the game is **fair**. If A wins when the *product* is even: a product is odd only if both numbers are odd, 3 × 3 = 9 outcomes, so P(even product) = 27/36 = **3/4**. Not fair.
+**Example 26.11 — Fair or not?** Two players roll two dice.
+
+- A wins if the *sum* is even; B wins if it is odd
+- Of 36 outcomes, 18 have an even sum and 18 odd, so the game is **fair**
+- Product game (A wins when the *product* is even): a product is odd only if both numbers are odd, 3 × 3 = 9 outcomes, so P(even product) = 27/36 = **3/4**
+- Not fair
 
 ---
 
@@ -173,9 +202,17 @@ When an item is not put back, the second probability changes.
 
 *With* replacement the same bag would give P(R, R) = 3/5 × 3/5 = **9/25**, a different answer, because the bag is the same on both draws.
 
-**Example 26.15 — Letters.** A letter is chosen at random from MATHEMATICS (11 letters). P(M) = 2/11; P(T) = 2/11; P(vowel) = P(A, E, A, I) = 4/11; P(not a vowel) = 7/11.
+**Example 26.15 — Letters.** A letter is chosen at random from MATHEMATICS (11 letters).
 
-**Example 26.16 — Lottery.** 100 tickets are sold and 5 win a prize. Your single ticket wins with probability 5/100 = **1/20**; with 4 tickets, 4 × 5/100 = **1/5** (all tickets differ, the events are mutually exclusive).
+- P(M) = 2/11
+- P(T) = 2/11
+- P(vowel) = P(A, E, A, I) = 4/11
+- P(not a vowel) = 7/11
+
+**Example 26.16 — Lottery.** 100 tickets are sold and 5 win a prize.
+
+- Your single ticket wins with probability 5/100 = **1/20**
+- With 4 tickets, 4 × 5/100 = **1/5** (all tickets differ, the events are mutually exclusive)
 
 **Example 26.17 — Why independent trials have no memory.** After five heads, the sample space for the sixth toss is still {H, T}; P(H) = **1/2**. Past tosses change nothing.
 

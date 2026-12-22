@@ -30,7 +30,10 @@ Squaring removes the absolute values, so the order of the points does not matter
 
 **Example 62.1.** Distance between (−3, 2) and (5, −4): Δx = 8, Δy = −6, d = √(64 + 36) = √100 = **10**.
 
-**Example 62.2 (classifying a triangle).** A(0, 0), B(6, 0), C(3, 4): AB = 6, AC = √(9 + 16) = 5, BC = √(9 + 16) = 5. Two equal sides → **isosceles**. Perimeter 6 + 5 + 5 = **16**.
+**Example 62.2 (classifying a triangle).** A(0, 0), B(6, 0), C(3, 4): AB = 6, AC = √(9 + 16) = 5, BC = √(9 + 16) = 5.
+
+- Two equal sides → **isosceles**.
+- Perimeter 6 + 5 + 5 = **16**.
 
 **Example 62.3 (right-triangle test).** A(1, 2), B(4, 6), C(8, 3): AB = 5, BC = √(16 + 9) = 5, AC = √(49 + 1) = √50. Since 5² + 5² = 50 = (√50)², the angle at B is a right angle: **an isosceles right triangle**.
 
@@ -55,7 +58,10 @@ If P divides AB in the ratio **m : n** (from A), then k = m/(m + n).
 
 ![Partitioning a segment](assets/ch062-partition.svg)
 
-**Example 62.5.** A(−3, −1), B(7, 4), ratio 2 : 3 → k = 2/5. P = (−3 + (2/5)(10), −1 + (2/5)(5)) = **(1, 1)**. Check: AP = (4, 2), PB = (6, 3), and 4 : 6 = 2 : 3 ✓.
+**Example 62.5.** A(−3, −1), B(7, 4), ratio 2 : 3 → k = 2/5.
+
+- P = (−3 + (2/5)(10), −1 + (2/5)(5)) = **(1, 1)**.
+- Check: AP = (4, 2), PB = (6, 3), and 4 : 6 = 2 : 3 ✓.
 
 **Example 62.6.** A(1, −2), B(9, 6), ratio 3 : 1 → k = 3/4. P = (1 + 6, −2 + 6) = **(7, 4)**.
 
@@ -120,7 +126,11 @@ To find center and radius of x² + y² + 8x − 6y + 9 = 0:
 2. Add (8/2)² = 16 and (−6/2)² = 9 to both sides: (x² + 8x + 16) + (y² − 6y + 9) = −9 + 25.
 3. (x + 4)² + (y − 3)² = 16 → center **(−4, 3)**, radius **4**.
 
-**Example 62.14.** Circle with diameter endpoints (−1, 2) and (7, 6). Center = midpoint (3, 4); r² = (7 − 3)² + (6 − 4)² = 20. **(x − 3)² + (y − 4)² = 20.**
+**Example 62.14.** Circle with diameter endpoints (−1, 2) and (7, 6).
+
+- Center = midpoint (3, 4)
+- r² = (7 − 3)² + (6 − 4)² = 20.
+- **(x − 3)² + (y − 4)² = 20.**
 
 **Example 62.15 (tangent line).** The tangent at (6, 3) to the circle above is perpendicular to the radius from (3, −1) to (6, 3). Radius slope = 4/3, tangent slope = −3/4: y − 3 = −¾(x − 6) → **y = −¾x + 7.5**.
 
@@ -152,7 +162,11 @@ A **coordinate proof** places a figure on axes with *general* coordinates and pr
 - Midpoint of diagonal AC: ((a + b)/2, c/2).
 Same point, so the diagonals bisect each other. ∎
 
-**Example 62.18 (Midsegment Theorem).** Triangle O(0, 0), A(2a, 0), B(2b, 2c). Midpoints of OB and AB: M(b, c) and N(a + b, c). Slope of MN = 0 = slope of OA, so MN ∥ OA. MN = a = ½(2a) = ½ OA. ∎
+**Example 62.18 (Midsegment Theorem).** Triangle O(0, 0), A(2a, 0), B(2b, 2c).
+
+- Midpoints of OB and AB: M(b, c) and N(a + b, c).
+- Slope of MN = 0 = slope of OA, so MN ∥ OA.
+- MN = a = ½(2a) = ½ OA. ∎
 
 **Example 62.19 (rhombus test).** Quadrilateral (0, 0), (4, 1), (5, 5), (1, 4): every side √17, so it is a rhombus. Diagonal slopes: (0,0)–(5,5) is 1; (4,1)–(1,4) is −1; product −1 → diagonals perpendicular ✓.
 
@@ -167,13 +181,23 @@ The point P that divides the segment joining A(x₁, y₁) and B(x₂, y₂) **i
 
 This is the same as the partition formula with k = m/(m + n). The midpoint is the case m = n.
 
-**Example 62.20.** Trisection points of the segment joining (2, −2) and (−7, 4). The first has ratio 1 : 2: ((−7 + 4)/3, (4 − 4)/3) = **(−1, 0)**. The second has ratio 2 : 1: ((−14 + 2)/3, (8 − 2)/3) = **(−4, 2)**.
+**Example 62.20.** Trisection points of the segment joining (2, −2) and (−7, 4).
 
-**Example 62.21 (finding the ratio).** In what ratio does the x-axis divide the segment joining A(−1, 3) and B(4, −2)? Let the ratio be m : n. The point on the x-axis has y = 0: (−2m + 3n)/(m + n) = 0 → 2m = 3n → **m : n = 3 : 2**. Then x = (4·3 + (−1)·2)/5 = 2, so the point is **P(2, 0)**.
+- The first has ratio 1 : 2: ((−7 + 4)/3, (4 − 4)/3) = **(−1, 0)**.
+- The second has ratio 2 : 1: ((−14 + 2)/3, (8 − 2)/3) = **(−4, 2)**.
+
+**Example 62.21 (finding the ratio).** In what ratio does the x-axis divide the segment joining A(−1, 3) and B(4, −2)?
+
+- Let the ratio be m : n.
+- The point on the x-axis has y = 0: (−2m + 3n)/(m + n) = 0 → 2m = 3n → **m : n = 3 : 2**.
+- Then x = (4·3 + (−1)·2)/5 = 2, so the point is **P(2, 0)**.
 
 ![The x-axis divides AB in the ratio 3 : 2](assets/ch062-ratio-axis.svg)
 
-**Example 62.22 (is the point on the segment?).** In what ratio does (−4, 6) divide the segment from A(−6, 10) to B(3, −8)? From the x-coordinates: (3m − 6n)/(m + n) = −4 → 7m = 2n → **m : n = 2 : 7**. Check y: (−8·2 + 10·7)/9 = 6 ✓.
+**Example 62.22 (is the point on the segment?).** In what ratio does (−4, 6) divide the segment from A(−6, 10) to B(3, −8)?
+
+- From the x-coordinates: (3m − 6n)/(m + n) = −4 → 7m = 2n → **m : n = 2 : 7**.
+- Check y: (−8·2 + 10·7)/9 = 6 ✓.
 
 ### External division
 A point P on line AB **outside** the segment with AP : PB = m : n (m ≠ n) is given by
@@ -219,7 +243,10 @@ The centroid G of △ABC divides each median in the ratio 2 : 1 from the vertex:
 
 **Example 62.29 (fourth vertex).** Three vertices of a parallelogram ABCD are A(1, 2), B(4, 3), C(6, 6). The diagonals AC and BD share a midpoint, so D = A + C − B = (1 + 6 − 4, 2 + 6 − 3) = **(3, 5)**.
 
-**Example 62.30 (lines and segments).** In what ratio does the line 2x + y − 4 = 0 divide the segment joining (2, −2) and (3, 7)? Let the point be ((3m + 2n)/(m + n), (7m − 2n)/(m + n)). Substitute: 2(3m + 2n) + (7m − 2n) − 4(m + n) = 0 → 9m − 2n = 0 → **m : n = 2 : 9**.
+**Example 62.30 (lines and segments).** In what ratio does the line 2x + y − 4 = 0 divide the segment joining (2, −2) and (3, 7)?
+
+- Let the point be ((3m + 2n)/(m + n), (7m − 2n)/(m + n)).
+- Substitute: 2(3m + 2n) + (7m − 2n) − 4(m + n) = 0 → 9m − 2n = 0 → **m : n = 2 : 9**.
 
 ---
 
@@ -310,7 +337,9 @@ The centroid G of △ABC divides each median in the ratio 2 : 1 from the vertex:
 15. y = −¾x + 7.5 (radius slope 4/3).
 16. Quadrilateral: 19. Trapezoid: 20.
 17. y = (x − 2)²/8 − 1.
-18. Sides: √17, √17, √17, √17 → rhombus. Slopes of adjacent sides: (0,0)–(4,1) is 1/4 and (4,1)–(5,5) is 4; product 1 ≠ −1, so not perpendicular; not a square. (Diagonal slopes 1 and −1 are perpendicular, as every rhombus requires.)
+18. Sides: √17, √17, √17, √17 → rhombus.
+   - Slopes of adjacent sides: (0,0)–(4,1) is 1/4 and (4,1)–(5,5) is 4; product 1 ≠ −1, so not perpendicular; not a square.
+   - (Diagonal slopes 1 and −1 are perpendicular, as every rhombus requires.)
 19. M = midpoint of OB = (b, c); N = midpoint of AB = (a + b, c). Slope MN = (c − c)/a = 0 = slope OA, so MN ∥ OA. MN = a and OA = 2a, so MN = ½ OA. ∎
 20. AB = 4; AC = √(4 + 12) = 4; BC = √(4 + 12) = 4 → equilateral. Area = ½(4)(2√3) = 4√3 ≈ 6.93. Centroid = ((0 + 4 + 2)/3, (0 + 0 + 2√3)/3) = (2, 2√3/3).
 21. (−1, 0) and (−4, 2).

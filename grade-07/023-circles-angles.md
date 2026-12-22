@@ -34,7 +34,10 @@ So **C = πd** and, since d = 2r, **C = 2πr**. We use π ≈ 3.14 or ≈ 22/7 f
 
 **Why π is the same for all circles:** every circle is a scaled copy of every other (Chapter 22). Scaling multiplies both C and d by the same factor, so C ÷ d does not change.
 
-**Example 23.1.** A circle has radius 7 cm. C = 2πr = 14π ≈ **43.98 cm** (≈ 44 cm). Using π ≈ 22/7: 2 × 22/7 × 7 = 44 cm.
+**Example 23.1.** A circle has radius 7 cm.
+
+- C = 2πr = 14π ≈ **43.98 cm** (≈ 44 cm)
+- Using π ≈ 22/7: 2 × 22/7 × 7 = 44 cm
 
 **Example 23.2.** A circle has circumference 37.68 m. Find d and r (π ≈ 3.14). d = C ÷ π = 37.68 ÷ 3.14 = **12 m**, so r = **6 m**.
 
@@ -47,9 +50,18 @@ Cut a circle into thin wedges and rearrange them alternately. The result is almo
 
 **Example 23.4.** A circle has area 28.26 cm². Then r² = 28.26 ÷ 3.14 = 9, so **r = 3 cm**.
 
-**Example 23.5 — Which is the better pizza?** A 12-in pizza costs $9 and an 8-in pizza costs $5. Areas: π(6²) ≈ 113.1 in² and π(4²) ≈ 50.3 in². Area per dollar: 113.1 ÷ 9 ≈ 12.6 vs. 50.3 ÷ 5 ≈ 10.1. The 12-inch pizza is the better value. Doubling the radius makes the area **four times** as large.
+**Example 23.5 — Which is the better pizza?** A 12-in pizza costs $9 and an 8-in pizza costs $5.
 
-**Example 23.6 — Bicycle wheel.** A wheel has diameter 26 in. One turn covers C = 26π ≈ 81.7 in. One mile = 63,360 in, so the wheel makes about 63,360 ÷ 81.7 ≈ **776 turns** per mile.
+- Areas: π(6²) ≈ 113.1 in² and π(4²) ≈ 50.3 in²
+- Area per dollar: 113.1 ÷ 9 ≈ 12.6 vs
+- 50.3 ÷ 5 ≈ 10.1
+- The 12-inch pizza is the better value
+- Doubling the radius makes the area **four times** as large
+
+**Example 23.6 — Bicycle wheel.** A wheel has diameter 26 in.
+
+- One turn covers C = 26π ≈ 81.7 in
+- One mile = 63,360 in, so the wheel makes about 63,360 ÷ 81.7 ≈ **776 turns** per mile
 
 ---
 
@@ -66,11 +78,21 @@ Cut a circle into thin wedges and rearrange them alternately. The result is almo
 
 **Why vertical angles are equal.** In the figure, a + b = 180° (straight line) and b + a′ = 180° (another straight line). So a = 180° − b = a′.
 
-**Example 23.7.** One of two supplementary angles is 118°. The other is 180° − 118° = **62°**. A complement of 37° is 90° − 37° = **53°**.
+**Example 23.7.** One of two supplementary angles is 118°.
 
-**Example 23.8 — Writing an equation.** Two adjacent angles on a straight line measure 3x° and (x + 20)°. Then 3x + x + 20 = 180 → 4x = 160 → x = 40. The angles are **120°** and **60°**.
+- The other is 180° − 118° = **62°**
+- A complement of 37° is 90° − 37° = **53°**
 
-**Example 23.9 — Vertical angles.** Two lines cross. One angle is (2x + 10)° and its vertical angle is (3x − 15)°. Set equal: 2x + 10 = 3x − 15 → x = 25. Each is **60°**, and each adjacent angle is 120°.
+**Example 23.8 — Writing an equation.** Two adjacent angles on a straight line measure 3x° and (x + 20)°.
+
+- Straight line: 3x + x + 20 = 180 → 4x = 160 → x = 40
+- The angles are **120°** and **60°**
+
+**Example 23.9 — Vertical angles.** Two lines cross.
+
+- One angle is (2x + 10)° and its vertical angle is (3x − 15)°
+- Set equal: 2x + 10 = 3x − 15 → x = 25
+- Each is **60°**, and each adjacent angle is 120°
 
 **Example 23.10.** Angles of 2x, 3x and 4x sit together on a straight line. 9x = 180 → x = 20, so the angles are **40°, 60°, 80°**.
 
@@ -90,7 +112,11 @@ A **net** is the prism unfolded into flat faces. **Surface area (SA)** is the to
 
 **Example 23.12 — Rectangular box.** A box is 8 × 5 × 3. SA = 2(8·5 + 8·3 + 5·3) = 2(40 + 24 + 15) = **158 square units**.
 
-**Example 23.13 — Triangular prism.** Triangle ends have legs 3 and 4 and hypotenuse 5; the prism is 10 long. Two ends: 2 × 6 = 12. Three rectangles: 10(3 + 4 + 5) = 120. **SA = 132**.
+**Example 23.13 — Triangular prism.** Triangle ends have legs 3 and 4 and hypotenuse 5; the prism is 10 long.
+
+- Two ends: 2 × 6 = 12
+- Three rectangles: 10(3 + 4 + 5) = 120
+- **SA = 132**
 
 ---
 
@@ -105,18 +131,28 @@ A **net** is the prism unfolded into flat faces. **Surface area (SA)** is the to
 
 **Example 23.15.** Triangular prism with base triangle b = 6, h = 4 and length 10: B = ½(6)(4) = 12, V = 12 × 10 = **120 units³**.
 
-**Example 23.16 — Fish tank.** A tank is 60 cm × 30 cm × 40 cm. V = 72,000 cm³ = 72 liters (1 L = 1,000 cm³). Filled ¾ of the way, it holds 0.75 × 72 = **54 L**.
+**Example 23.16 — Fish tank.** A tank is 60 cm × 30 cm × 40 cm.
+
+- V = 72,000 cm³ = 72 liters (1 L = 1,000 cm³)
+- Filled ¾ of the way, it holds 0.75 × 72 = **54 L**
 
 **Example 23.17 — Missing dimension.** A prism has volume 270 ft³ and base area 36 ft². Height = 270 ÷ 36 = **7.5 ft**.
 
-**Example 23.18 — Tent.** A tent is a triangular prism: triangle base 6 ft, height 4 ft, slanted sides 5 ft, length 8 ft. V = ½(6)(4)(8) = **96 ft³**. Fabric including the floor: ends 2(12) = 24, floor 6 × 8 = 48, two slanted sides 2(5 × 8) = 80; total **152 ft²** (that is 24 + 48 + 80).
+**Example 23.18 — Tent.** A tent is a triangular prism: triangle base 6 ft, height 4 ft, slanted sides 5 ft, length 8 ft.
+
+- V = ½(6)(4)(8) = **96 ft³**
+- Fabric including the floor: ends 2(12) = 24, floor 6 × 8 = 48, two slanted sides 2(5 × 8) = 80; total **152 ft²** (that is 24 + 48 + 80)
 
 ---
 
 ## 23.5 Composite Figures
 Split into simple pieces, find each, then add (or subtract a hole).
 
-**Example 23.19 — Window.** A rectangle 4 ft wide and 6 ft tall has a semicircle of diameter 4 ft on top. Rectangle: 24 ft². Semicircle: ½π(2²) = 2π ≈ 6.28 ft². Total ≈ **30.28 ft²**.
+**Example 23.19 — Window.** A rectangle 4 ft wide and 6 ft tall has a semicircle of diameter 4 ft on top.
+
+- Rectangle: 24 ft²
+- Semicircle: ½π(2²) = 2π ≈ 6.28 ft²
+- Total ≈ **30.28 ft²**
 
 **Example 23.20 — Ring.** Outer radius 10 cm, inner radius 6 cm. Area = π(10² − 6²) = 64π ≈ **201 cm²** (subtract the hole).
 
@@ -136,9 +172,16 @@ Cut off the triangle at one end along the height and slide it to the other end: 
 
 ![Parallelogram to rectangle](assets/ch023-parallelogram.svg)
 
-**Example 23.22.** A parallelogram ABCD has AB = 12 cm and the perpendicular distance between AB and DC is 5 cm. Area = 12 × 5 = **60 cm²**. If AD = 8 cm is taken as the base, the corresponding height is 60 ÷ 8 = **7.5 cm**. The same area can be computed from either pair of base and height: b₁h₁ = b₂h₂.
+**Example 23.22.** A parallelogram ABCD has AB = 12 cm and the perpendicular distance between AB and DC is 5 cm.
 
-**Example 23.23.** The area of a parallelogram is 144 cm² and its base is 18 cm. Height = 144 ÷ 18 = **8 cm**. If the adjacent side is 10 cm, the perimeter is 2(18 + 10) = **56 cm** (perimeter uses the *sloping* side; area uses the *height*).
+- Area = 12 × 5 = **60 cm²**
+- Take AD = 8 cm as the base: the corresponding height is 60 ÷ 8 = **7.5 cm**
+- The same area can be computed from either pair of base and height: b₁h₁ = b₂h₂
+
+**Example 23.23.** The area of a parallelogram is 144 cm² and its base is 18 cm.
+
+- Height = 144 ÷ 18 = **8 cm**
+- Adjacent side 10 cm: the perimeter is 2(18 + 10) = **56 cm** (perimeter uses the *sloping* side; area uses the *height*)
 
 **Prove it (parallelograms between the same parallels).** Two parallelograms on the same base and between the same two parallel lines have the same height, so both have area b × h: **they have equal areas**, no matter how slanted they are.
 
@@ -151,15 +194,28 @@ Two congruent triangles placed together (one turned 180° about the midpoint of 
 
 Any side may be the base; the height is the perpendicular from the opposite vertex to *that* side (or its extension, for an obtuse triangle).
 
-**Example 23.24 — Different bases, same area.** A triangle has a side of 14 cm with height 12 cm to that side, so A = ½(14)(12) = **84 cm²**. (Its other sides are 13 cm and 15 cm.) Taking 15 cm as the base: h = 2A ÷ b = 168 ÷ 15 = **11.2 cm**. Taking 13 cm: h = 168 ÷ 13 ≈ **12.9 cm**.
+**Example 23.24 — Different bases, same area.** A triangle has a side of 14 cm with height 12 cm to that side, so A = ½(14)(12) = **84 cm²**.
 
-**Example 23.25 — Right triangle.** Legs 6 and 8, hypotenuse 10. Using the legs as base and height: A = ½(6)(8) = **24**. Using the hypotenuse as base: ½(10)h = 24 → **h = 4.8**, the height from the right-angle vertex to the hypotenuse.
+- (Its other sides are 13 cm and 15 cm.) Taking 15 cm as the base: h = 2A ÷ b = 168 ÷ 15 = **11.2 cm**
+- Taking 13 cm: h = 168 ÷ 13 ≈ **12.9 cm**
 
-**Example 23.26 — A median halves the area.** In △ABC let M be the midpoint of BC and let h be the height from A to BC. Then △ABM has base BM and height h, and △ACM has base MC and the **same** height h. Since BM = MC, the areas ½·BM·h and ½·MC·h are equal. **A median divides a triangle into two triangles of equal area.** ∎
+**Example 23.25 — Right triangle.** Legs 6 and 8, hypotenuse 10.
+
+- Using the legs as base and height: A = ½(6)(8) = **24**
+- Using the hypotenuse as base: ½(10)h = 24 → **h = 4.8**, the height from the right-angle vertex to the hypotenuse
+
+**Example 23.26 — A median halves the area.** In △ABC let M be the midpoint of BC and let h be the height from A to BC.
+
+- Compare: △ABM has base BM and height h, and △ACM has base MC and the **same** height h
+- Since BM = MC, the areas ½·BM·h and ½·MC·h are equal
+- **A median divides a triangle into two triangles of equal area.** ∎
 
 **Example 23.27 — Triangles between parallels.** If vertex A slides along a line parallel to BC, the height from A to BC does not change, so the area of △ABC does not change. For BC = 10 and area 40 the height is always 8.
 
-**Example 23.28 — Rhombus.** A rhombus has diagonals 10 cm and 24 cm that cross at right angles and bisect each other, cutting it into four right triangles with legs 5 and 12. Each has area ½(5)(12) = 30, so the area is 4 × 30 = **120 cm²** = ½ × d₁ × d₂. The side is √(5² + 12²) = **13 cm**, so the perimeter is **52 cm**.
+**Example 23.28 — Rhombus.** A rhombus has diagonals 10 cm and 24 cm that cross at right angles and bisect each other, cutting it into four right triangles with legs 5 and 12.
+
+- Each has area ½(5)(12) = 30, so the area is 4 × 30 = **120 cm²** = ½ × d₁ × d₂
+- The side is √(5² + 12²) = **13 cm**, so the perimeter is **52 cm**
 
 ---
 
@@ -174,9 +230,16 @@ Always compute in one unit, then convert, **squaring** (or cubing) the length fa
 
 ![Why 1 m² is 10,000 cm²](assets/ch023-units.svg)
 
-**Example 23.29.** (a) 2.5 m² = 2.5 × 10,000 = **25,000 cm²**. (b) 3 ha = 3 × 10,000 = **30,000 m²**. (c) 450,000 cm² = 450,000 ÷ 10,000 = **45 m²**. (d) 1.2 km² = 1.2 × 100 = **120 ha**.
+**Example 23.29.** (a) 2.5 m² = 2.5 × 10,000 = **25,000 cm²**.
 
-**Example 23.30 — Mixed units.** A rectangle is 3 m by 40 cm. Convert first: 3 m = 300 cm, so A = 300 × 40 = **12,000 cm²** = 1.2 m². (Multiplying 3 × 40 = 120 and writing "120 m cm" is meaningless.)
+- (b) 3 ha = 3 × 10,000 = **30,000 m²**
+- (c) 450,000 cm² = 450,000 ÷ 10,000 = **45 m²**
+- (d) 1.2 km² = 1.2 × 100 = **120 ha**
+
+**Example 23.30 — Mixed units.** A rectangle is 3 m by 40 cm.
+
+- Convert first: 3 m = 300 cm, so A = 300 × 40 = **12,000 cm²** = 1.2 m²
+- (Multiplying 3 × 40 = 120 and writing "120 m cm" is meaningless.)
 
 ---
 
@@ -185,23 +248,40 @@ Always compute in one unit, then convert, **squaring** (or cubing) the length fa
 
 **Example 23.31 — Fencing.** A 50 m by 30 m field is fenced at $25 per meter. P = 2(50 + 30) = 160 m, so the cost is 160 × 25 = **$4,000**.
 
-**Example 23.32 — Tiles.** A 6 m by 4 m room is tiled with square tiles of side 50 cm. Room area = 24 m². Tile area = 0.5 × 0.5 = 0.25 m². Number of tiles = 24 ÷ 0.25 = **96**. At $3 each the tiles cost $288. (In centimeters: 600 × 400 ÷ (50 × 50) = 96 ✓.)
+**Example 23.32 — Tiles.** A 6 m by 4 m room is tiled with square tiles of side 50 cm.
+
+- Room area = 24 m²
+- Tile area = 0.5 × 0.5 = 0.25 m²
+- Number of tiles = 24 ÷ 0.25 = **96**
+- At $3 each the tiles cost $288
+- (In centimeters: 600 × 400 ÷ (50 × 50) = 96 ✓.)
 
 ### Path around (or inside) a rectangle
 Find the **outer rectangle** and the **inner rectangle**, then subtract.
 
 ![A path around a lawn](assets/ch023-path.svg)
 
-**Example 23.33 — Path outside.** A lawn 16 m × 10 m has a 2 m wide path around it. Outer rectangle: (16 + 2 + 2) × (10 + 2 + 2) = 20 × 14 = 280 m². Path area = 280 − 160 = **120 m²**. Paving at $15 per m² costs **$1,800**.
+**Example 23.33 — Path outside.** A lawn 16 m × 10 m has a 2 m wide path around it.
 
-**Example 23.34 — Path inside.** A 30 m × 20 m park has a 2 m wide path along the inside of its border. The inner rectangle is (30 − 4) × (20 − 4) = 26 × 16 = 416 m². Path = 600 − 416 = **184 m²**. (Take away the width on *both* sides.)
+- Outer rectangle: (16 + 2 + 2) × (10 + 2 + 2) = 20 × 14 = 280 m²
+- Path area = 280 − 160 = **120 m²**
+- Paving at $15 per m² costs **$1,800**
+
+**Example 23.34 — Path inside.** A 30 m × 20 m park has a 2 m wide path along the inside of its border.
+
+- The inner rectangle is (30 − 4) × (20 − 4) = 26 × 16 = 416 m²
+- Path = 600 − 416 = **184 m²**
+- (Take away the width on *both* sides.)
 
 ### Crossroads
 Two roads crossing at the middle, parallel to the sides.
 
 ![Crossroads](assets/ch023-crossroads.svg)
 
-**Example 23.35.** A 40 m × 30 m park has two roads, each 5 m wide, crossing in the middle. Horizontal road: 40 × 5 = 200; vertical road: 30 × 5 = 150; they share a 5 × 5 square counted twice, so area = 200 + 150 − 25 = **325 m²**. Gravel at $8 per m² costs **$2,600**.
+**Example 23.35.** A 40 m × 30 m park has two roads, each 5 m wide, crossing in the middle.
+
+- Horizontal road: 40 × 5 = 200; vertical road: 30 × 5 = 150; they share a 5 × 5 square counted twice, so area = 200 + 150 − 25 = **325 m²**
+- Gravel at $8 per m² costs **$2,600**
 
 ---
 
@@ -212,15 +292,32 @@ Two roads crossing at the middle, parallel to the sides.
 
 The two semicircles make one circle of radius 3. Perimeter = 2 × 14 + 2π(3) = 28 + 18.84 = **46.84 m**. Area = 14 × 6 + π(3²) = 84 + 28.26 = **112.26 m²**. (The ends where the rectangle meets the semicircles are *not* part of the boundary.)
 
-**Example 23.37 — Semicircular park (π = 22/7).** Radius 7 m. Perimeter = curved part + diameter = πr + 2r = 22 + 14 = **36 m**; area = ½πr² = ½ · (22/7) · 49 = **77 m²**.
+**Example 23.37 — Semicircular park (π = 22/7).** Radius 7 m.
 
-**Example 23.38 — Circle in a square.** A circle just fits inside a square of side 14 cm, so its diameter is 14 and r = 7. Square: 196; circle: 154 (using π = 22/7); the four corner pieces: 196 − 154 = **42 cm²**.
+- Perimeter = curved part + diameter = πr + 2r = 22 + 14 = **36 m**
+- Area = ½πr² = ½ · (22/7) · 49 = **77 m²**
 
-**Example 23.39 — Wheel.** A wheel has radius 35 cm. One turn: C = 2 · (22/7) · 35 = 220 cm. In 100 turns it moves 22,000 cm = **220 m**. To travel 1.1 km = 110,000 cm it needs 110,000 ÷ 220 = **500 turns**.
+**Example 23.38 — Circle in a square.** A circle just fits inside a square of side 14 cm, so its diameter is 14 and r = 7.
 
-**Example 23.40 — Circular path.** A circular garden of radius 21 m has a 3.5 m wide path around it. The outer radius is 24.5 m. Path area = π(24.5² − 21²) = (22/7)(600.25 − 441) = (22/7)(159.25) = **500.5 m²**.
+- Square: 196
+- Circle: 154 (using π = 22/7)
+- The four corner pieces: 196 − 154 = **42 cm²**
 
-**Example 23.41 — House shape.** A rectangle 6 m wide and 4 m high has a triangular roof on top with base 6 m and height 2 m. Area = 24 + ½(6)(2) = **30 m²**. Each sloping side is √(3² + 2²) = √13 ≈ 3.61 m, so the outline (without the roof's base) has length 6 + 4 + 4 + 2(3.61) ≈ **21.2 m**.
+**Example 23.39 — Wheel.** A wheel has radius 35 cm.
+
+- One turn: C = 2 · (22/7) · 35 = 220 cm
+- In 100 turns it moves 22,000 cm = **220 m**
+- To travel 1.1 km = 110,000 cm it needs 110,000 ÷ 220 = **500 turns**
+
+**Example 23.40 — Circular path.** A circular garden of radius 21 m has a 3.5 m wide path around it.
+
+- The outer radius is 24.5 m
+- Path area = π(24.5² − 21²) = (22/7)(600.25 − 441) = (22/7)(159.25) = **500.5 m²**
+
+**Example 23.41 — House shape.** A rectangle 6 m wide and 4 m high has a triangular roof on top with base 6 m and height 2 m.
+
+- Area = 24 + ½(6)(2) = **30 m²**
+- Each sloping side is √(3² + 2²) = √13 ≈ 3.61 m, so the outline (without the roof's base) has length 6 + 4 + 4 + 2(3.61) ≈ **21.2 m**
 
 **Example 23.42 — Equal wire.** A wire 44 cm long is bent into a circle (circumference 44 cm, so r = 7 and area 154 cm²) or into a square (side 11, area 121 cm²). The circle encloses **33 cm²** more: for a given perimeter, the circle has the greatest area.
 

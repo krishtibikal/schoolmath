@@ -42,7 +42,10 @@ Squaring a number finds the area of a square with that side. **Taking a square r
 
 **Common Mistake:** Writing √49 = ±7. The radical symbol means the *positive* root only; ±7 comes from solving x² = 49.
 
-**Example 28.6 (application).** A square garden has area 150 m². Side = √150. Since 12² = 144 and 13² = 169, the side is between 12 and 13; √150 ≈ 12.2 m. Fencing: 4 × 12.25 ≈ 49 m.
+**Example 28.6 (application).** A square garden has area 150 m².
+
+- Side = √150.
+- Since 12² = 144 and 13² = 169, the side is between 12 and 13; √150 ≈ 12.2 m. Fencing: 4 × 12.25 ≈ 49 m.
 
 ---
 
@@ -101,13 +104,19 @@ A number that is **not** rational is **irrational**: its decimal never ends and 
 
 ![Zooming in on √2](assets/ch028-zoom.svg)
 
-**Example 28.10.** Estimate √10 to the nearest tenth. 3² = 9, 4² = 16 → between 3 and 4. 3.1² = 9.61, 3.2² = 10.24 → √10 is between 3.1 and 3.2, closer to 3.2 (10.24 is only 0.24 above, 9.61 is 0.39 below). **√10 ≈ 3.2** (actually 3.1623…).
+**Example 28.10.** Estimate √10 to the nearest tenth.
+
+- 3² = 9, 4² = 16 → between 3 and 4. 3.1² = 9.61, 3.2² = 10.24 → √10 is between 3.1 and 3.2, closer to 3.2 (10.24 is only 0.24 above, 9.61 is 0.39 below).
+- **√10 ≈ 3.2** (actually 3.1623…).
 
 **Example 28.11 (cube root).** ∛20: 2³ = 8, 3³ = 27 → between 2 and 3. 2.7³ = 19.683, 2.8³ = 21.952 → **∛20 ≈ 2.7**.
 
 **Example 28.12 (comparing).** Which is larger, √60 or 7.7? 7.7² = 59.29 < 60, so √60 > 7.7.
 
-**Example 28.13 (ordering).** Order √7, 2.5, 7/3 and 2.6̅ from least to greatest. Decimals: √7 ≈ 2.646, 2.5, 7/3 ≈ 2.333, 2.6̅ ≈ 2.667. Order: **7/3 < 2.5 < √7 < 2.6̅**.
+**Example 28.13 (ordering).** Order √7, 2.5, 7/3 and 2.6̅ from least to greatest.
+
+- Decimals: √7 ≈ 2.646, 2.5, 7/3 ≈ 2.333, 2.6̅ ≈ 2.667.
+- Order: **7/3 < 2.5 < √7 < 2.6̅**.
 
 **Operations:** the sum of a rational and an irrational number is irrational (2 + √3), as is a nonzero rational times an irrational (3√2). But the sum or product of two irrationals can be rational: √2 · √2 = 2.
 
@@ -149,11 +158,18 @@ Factor the number and pair equal primes; one prime from each pair goes into the 
 2. Find the largest square ≤ the first group; subtract; bring down the next pair.
 3. Double the root so far, then find a digit d so that (20 × root + d) × d fits; repeat.
 
-**Example 28.13.** √4,489: pairs 44|89. Largest square ≤ 44 is 6² = 36, remainder 8; bring down 89 → 889. Double 6 → 12; find d with (120 + d) × d = 889: d = 7 (127 × 7 = 889). Root = **67**.
+**Example 28.13.** √4,489: pairs 44|89.
+
+- Largest square ≤ 44 is 6² = 36, remainder 8; bring down 89 → 889.
+- Double 6 → 12; find d with (120 + d) × d = 889: d = 7 (127 × 7 = 889).
+- Root = **67**.
 
 Likewise √15,129 = **123**, and √0.0169 = **0.13** (pair as 0.01|69). A number with n digits has a square root with ⌈n/2⌉ digits, so 4-digit squares have 2-digit roots.
 
-**Example 28.14.** Least 4-digit perfect square: 32² = 1,024. Greatest: 99² = 9,801. Least square divisible by 3, 4 and 5: LCM = 60, so 60² = **3,600**.
+**Example 28.14.** Least 4-digit perfect square: 32² = 1,024.
+
+- Greatest: 99² = 9,801.
+- Least square divisible by 3, 4 and 5: LCM = 60, so 60² = **3,600**.
 
 ---
 
@@ -166,14 +182,20 @@ Likewise √15,129 = **123**, and √0.0169 = **0.13** (pair as 0.01|69). A numb
 
 **Cube root by prime factorisation.** Group primes in triples. 
 
-**Example 28.15.** 9,261 = 3³ × 7³, so ∛9261 = 3 × 7 = **21**. Smallest multiplier to make a cube: 243 = 3⁵ needs one more 3 → 243 × 3 = 729 = 9³. 1,323 = 3³ × 7²: multiply by 7 → 9,261 = 21³.
+**Example 28.15.** 9,261 = 3³ × 7³, so ∛9261 = 3 × 7 = **21**.
+
+- Smallest multiplier to make a cube: 243 = 3⁵ needs one more 3 → 243 × 3 = 729 = 9³.
+- 1,323 = 3³ × 7²: multiply by 7 → 9,261 = 21³.
 
 **Cube root from the units digit (for a perfect cube up to 6 digits).**
 1. Group digits in threes from the right.
 2. The last group's units digit fixes the units digit of the root (1→1, 8→2, 7→3, 4→4, 5→5, 6→6, 3→7, 2→8, 9→9, 0→0).
 3. The first group tells you the tens digit: the largest n with n³ ≤ first group.
 
-**Example 28.16.** 17,576: groups 17|576. Units digit 6 → root ends in 6. 17 lies between 2³ = 8 and 3³ = 27, so tens digit 2. ∛17,576 = **26** (check 26³ = 17,576). Similarly 9,261: groups 9|261; units 1 → 1; 9 is between 8 and 27 → 2; root **21**.
+**Example 28.16.** 17,576: groups 17|576.
+
+- Units digit 6 → root ends in 6. 17 lies between 2³ = 8 and 3³ = 27, so tens digit 2. ∛17,576 = **26** (check 26³ = 17,576).
+- Similarly 9,261: groups 9|261; units 1 → 1; 9 is between 8 and 27 → 2; root **21**.
 
 ---
 
@@ -194,7 +216,10 @@ Subtraction and division are **not** commutative or associative: 1/2 − 1/3 ≠
 
 **Example 28.17 (suitable rearrangement).** Compute 2/5 × (−3/7) − 1/6 − 3/2 × 2/5 + 1/14 × 2/5. Group the terms containing 2/5: (2/5)(−3/7 − 3/2 + 1/14) − 1/6 = (2/5)(−6/14 − 21/14 + 1/14) − 1/6 = (2/5)(−26/14) − 1/6 = −26/35 − 1/6. Using the common denominator 210: −156/210 − 35/210 = **−191/210**.
 
-**Example 28.18 (density).** Between any two rationals there are infinitely many more: take the mean. Between 1/4 and 1/2: (1/4 + 1/2)/2 = **3/8**. Between 3/5 and 2/3: (9/15 + 10/15)/2 = **19/30**.
+**Example 28.18 (density).** Between any two rationals there are infinitely many more: take the mean.
+
+- Between 1/4 and 1/2: (1/4 + 1/2)/2 = **3/8**.
+- Between 3/5 and 2/3: (9/15 + 10/15)/2 = **19/30**.
 
 **Example 28.19 (inverses).** The additive inverse of −7/9 is 7/9; the multiplicative inverse of −7/9 is −9/7. The only rational with no multiplicative inverse is 0; the only numbers equal to their own multiplicative inverse are 1 and −1.
 

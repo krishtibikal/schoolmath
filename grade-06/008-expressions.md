@@ -172,7 +172,13 @@ Look at how each term differs from the one before.
 | 1, 3, 6, 10, 15, … | triangular numbers | n(n + 1) ÷ 2 |
 | 2, 4, 8, 16, … | double each time | 2ⁿ |
 
-**Example 8.15 (find the rule).** For 5, 8, 11, 14, …: the terms go up by 3, so the rule starts with 3n. For n = 1, 3n = 3, but the first term is 5, so we add 2: **3n + 2**. Check n = 4: 3(4) + 2 = 14 ✓. The 10th term is 3(10) + 2 = 32. Which term equals 98? Solve 3n + 2 = 98 → 3n = 96 → n = **32**.
+**Example 8.15 (find the rule).** For 5, 8, 11, 14, …:
+
+- The terms go up by 3, so the rule starts with 3n
+- For n = 1, 3n = 3, but the first term is 5, so we add 2: **3n + 2**
+- Check n = 4: 3(4) + 2 = 14 ✓
+- The 10th term is 3(10) + 2 = 32
+- Find which term equals 98: 3n + 2 = 98 → 3n = 96 → n = **32**
 
 **How to find the rule quickly:** the coefficient of n is the *common difference* (how much each term grows); the constant is the value you must add or subtract to match term 1.
 
@@ -187,7 +193,10 @@ Matchsticks (or toothpicks) are a classic way to see a pattern grow. Suppose squ
 
 **Why 3n + 1?** The first square needs 4 sticks. Each new square adds 3 sticks (top, bottom, right side). So the total is 4 + 3(n − 1) = 3n + 1. Another way to see it: n squares have n tops, n bottoms and n + 1 vertical sticks: n + n + (n + 1) = 3n + 1. Two different counting methods give the same rule: that is an equivalent-expression idea from Section 8.5.
 
-**Example 8.16.** How many sticks for 15 squares? 3(15) + 1 = **46**. How many squares can you make with 100 sticks? 3n + 1 = 100 → n = **33** (using 100 sticks exactly).
+**Example 8.16.**
+
+- How many sticks for 15 squares? 3(15) + 1 = **46**
+- How many squares can you make with 100 sticks? 3n + 1 = 100 → n = **33** (using 100 sticks exactly).
 
 Now triangles in a row (shared sides):
 
@@ -221,11 +230,24 @@ A variable lets us state a formula once for all sizes.
 ### Using variables to prove general statements
 Substitution can only test a few examples. A variable proves the statement for *all* numbers.
 
-**Example 8.18.** *Show that the sum of two consecutive whole numbers is always odd.* Let the numbers be n and n + 1. Their sum is n + (n + 1) = 2n + 1. Since 2n is even, 2n + 1 is one more than an even number, so it is **odd**. For n = 7: 7 + 8 = 15 = 2(7) + 1 ✓.
+**Example 8.18.** *Show that the sum of two consecutive whole numbers is always odd.*
 
-**Example 8.19 (pattern with a total).** Add the first n odd numbers: 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16. The totals are 1², 2², 3², 4²: the sum of the first n odd numbers is **n²**. Check n = 5: 1 + 3 + 5 + 7 + 9 = 25 = 5² ✓.
+- Let the numbers be n and n + 1
+- Their sum is n + (n + 1) = 2n + 1
+- Since 2n is even, 2n + 1 is one more than an even number, so it is **odd**
+- For n = 7: 7 + 8 = 15 = 2(7) + 1 ✓.
 
-**Example 8.20 (more than one rule).** A pattern of dots has 3 dots, then 5, then 7, then 9. The nth figure has 2n + 1 dots. The 20th has 2(20) + 1 = 41 dots. To have 61 dots, 2n + 1 = 61 gives n = **30**.
+**Example 8.19 (pattern with a total).** Add the first n odd numbers:
+
+- 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16
+- The totals are 1², 2², 3², 4²: the sum of the first n odd numbers is **n²**
+- Check n = 5: 1 + 3 + 5 + 7 + 9 = 25 = 5² ✓.
+
+**Example 8.20 (more than one rule).** A pattern of dots has 3 dots, then 5, then 7, then 9.
+
+- The nth figure has 2n + 1 dots
+- The 20th has 2(20) + 1 = 41 dots
+- To have 61 dots, 2n + 1 = 61 gives n = **30**.
 
 ---
 
@@ -313,9 +335,16 @@ Substitution can only test a few examples. A variable proves the statement for *
 20. 3(12) + 1 = 37 sticks. 3n + 1 = 76 → n = 25 squares.
 21. 3n. 3n = 51 → n = 17.
 22. (a) P = 4a = 28 cm (b) P = 6a = 42 cm (c) P = 2(l + b) = 2(20.5) = 41 cm.
-23. 2(20) + 1 = 41 sticks. 2n + 1 = 101 → n = 50. 2n + 1 is always odd, so 100 sticks (even) cannot be used exactly: 99 sticks make 49 triangles and one stick is left over.
+23.
+   - 2(20) + 1 = 41 sticks
+   - 2n + 1 = 101 → n = 50
+   - 2n + 1 is always odd, so 100 sticks (even) cannot be used exactly: 99 sticks make 49 triangles and one stick is left over.
 24. (a) 3, 7, 11, 15, 19 (b) 2, 5, 10, 17, 26 (c) 1, 3, 6, 10, 15.
 25. n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1). Two consecutive odd numbers: (2n + 1) + (2n + 3) = 4n + 4 = 4(n + 1).
-26. n = 1: 7 sticks; n = 2: 12; n = 3: 17. Each extra column of two squares adds 5 sticks: rule 5n + 2. For n = 10: 52 sticks. (Check: 3 rows of n horizontals = 3n, plus 2(n + 1) verticals = 2n + 2; total 5n + 2.)
+26.
+   - n = 1: 7 sticks; n = 2: 12; n = 3: 17
+   - Each extra column of two squares adds 5 sticks: rule 5n + 2
+   - For n = 10: 52 sticks
+   - (Check: 3 rows of n horizontals = 3n, plus 2(n + 1) verticals = 2n + 2; total 5n + 2.)
 27. Triangular numbers: each term adds one more than the last increase (2, 3, 4, 5, …). nth term n(n + 1) ÷ 2; 10th = 10 × 11 ÷ 2 = 55; 55 is the 10th term. Consecutive pair: 3 + 6 = 9 = 3², 6 + 10 = 16 = 4². In general n(n + 1)/2 + (n + 1)(n + 2)/2 = (n + 1)(2n + 2)/2 = (n + 1)².
 28. 5n − 2: terms 3, 8, 13, 18. For 48: 5n − 2 = 48 → n = 10, so 48 is the 10th term.

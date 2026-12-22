@@ -69,7 +69,10 @@ tan 60° = h/30 ⇒ h = 30√3 ≈ **51.96 m**.
 **Example 61.2.** From the top of a 20 m cliff the angle of depression of a boat is 30°. How far is the boat from the foot of the cliff, and how long is the line of sight?
 The angle in the right triangle at the boat is 30° (alternate angles). tan 30° = 20/d ⇒ d = 20√3 ≈ **34.64 m**. sin 30° = 20/L ⇒ L = **40 m**.
 
-**Example 61.3 (observer's height).** A student whose eye is 1.5 m above the ground stands 20 m from a flagpole and sees its top at 45°. The vertical gain is 20 tan 45° = 20 m. The pole's height = 20 + 1.5 = **21.5 m**.
+**Example 61.3 (observer's height).** A student whose eye is 1.5 m above the ground stands 20 m from a flagpole and sees its top at 45°.
+
+- The vertical gain is 20 tan 45° = 20 m.
+- The pole's height = 20 + 1.5 = **21.5 m**.
 
 **Example 61.4 (kite).** A kite is flying on a 100 m string held at ground level, making 60° with the ground (assume the string is straight). Height = 100 sin 60° = 50√3 ≈ **86.60 m**.
 
@@ -123,7 +126,11 @@ h = (√3/2)(40) = 20√3 ≈ **34.64 m**; x = d/2 = **20 m**. Check: tan 60° =
 **Example 61.11 (complementary angles).** The angles of elevation of the top of a tower from two points at distances 4 m and 9 m from its base, in the same straight line on the same side, are complementary. Find the height.
 Let the angles be θ and 90° − θ. tan θ = h/4 and tan(90° − θ) = cot θ = h/9. Multiply: tan θ cot θ = 1 = h²/36 ⇒ **h = 6 m**. (In general h = √(ab).)
 
-**Example 61.12 (walking away).** A girl stands 50 m from a tower and sees the top at 60°. She walks directly away until she sees it at 30°. How far did she walk? The height is 50√3. The new distance is h/tan 30° = 50√3 · √3 = 150 m. She walked 150 − 50 = **100 m**.
+**Example 61.12 (walking away).** A girl stands 50 m from a tower and sees the top at 60°. She walks directly away until she sees it at 30°. How far did she walk?
+
+- The height is 50√3.
+- The new distance is h/tan 30° = 50√3 · √3 = 150 m.
+- She walked 150 − 50 = **100 m**.
 
 ---
 
@@ -137,9 +144,17 @@ The horizontal distance to the tower is the same for both triangles (the buildin
 **Example 61.14 (flagstaff).** A flagstaff 5 m long stands on top of a tower. From a point on the ground the angles of elevation of the bottom and top of the flagstaff are 45° and 60°. Find the tower's height.
 Let the tower be h and the distance d. tan 45° = h/d ⇒ d = h. tan 60° = (h + 5)/d = (h + 5)/h = √3 ⇒ h + 5 = √3 h ⇒ h(√3 − 1) = 5 ⇒ h = 5/(√3 − 1) = 5(√3 + 1)/2 ≈ **6.83 m**.
 
-**Example 61.15 (two towers).** Two towers stand 60 m apart. From the top of the taller (80 m) the angle of depression of the top of the shorter is 30°. The drop = 60 tan 30° = 20√3 ≈ 34.64, so the shorter tower is 80 − 34.64 = **45.36 m**.
+**Example 61.15 (two towers).** Two towers stand 60 m apart.
 
-**Example 61.16 (two poles, a road between).** Two poles of equal height stand on opposite sides of an 80 m wide road. From a point between them the elevations are 60° and 30°. Let the height be h. Then h/tan 60° + h/tan 30° = 80 ⇒ h(1/√3 + √3) = 80 ⇒ h = 20√3 ≈ **34.64 m**. The point is h/√3 = 20 m from one pole and h√3 = 60 m from the other.
+- From the top of the taller (80 m) the angle of depression of the top of the shorter is 30°.
+- The drop = 60 tan 30° = 20√3 ≈ 34.64, so the shorter tower is 80 − 34.64 = **45.36 m**.
+
+**Example 61.16 (two poles, a road between).** Two poles of equal height stand on opposite sides of an 80 m wide road.
+
+- From a point between them the elevations are 60° and 30°.
+- Let the height be h.
+- Then h/tan 60° + h/tan 30° = 80 ⇒ h(1/√3 + √3) = 80 ⇒ h = 20√3 ≈ **34.64 m**.
+- The point is h/√3 = 20 m from one pole and h√3 = 60 m from the other.
 
 ---
 
@@ -156,11 +171,21 @@ In right triangle TAB (right angle at A): tan 30° = AT/AB ⇒ AT = 40√3 / √
 
 **Example 61.19 (bridge).** From a point on a bridge 20 m above the water, the angles of depression to the two banks (opposite sides) are 30° and 45°. The horizontal distances are 20/tan 30° = 20√3 and 20/tan 45° = 20, so the river is 20(√3 + 1) ≈ **54.64 m** wide.
 
-**Example 61.20 (moving boat).** From the top of a 100 m lighthouse a boat approaching the shore is seen at depression 30°, and 2 minutes later at 60°. First distance = 100√3 ≈ 173.21 m, second = 100/√3 ≈ 57.74 m. It moved 115.47 m in 2 minutes, i.e. 57.74 m/min. The remaining 57.74 m will take **1 more minute**.
+**Example 61.20 (moving boat).** From the top of a 100 m lighthouse a boat approaching the shore is seen at depression 30°, and 2 minutes later at 60°.
 
-**Example 61.21 (aeroplane).** An aeroplane flying horizontally at a height of 3000√3 m is seen at an elevation of 60° and, 15 seconds later, at 30° (moving away). Horizontal distances: h/tan 60° = 3000 m and h/tan 30° = 9000 m. It flew 6000 m in 15 s, a speed of 400 m/s = **1440 km/h**.
+- First distance = 100√3 ≈ 173.21 m, second = 100/√3 ≈ 57.74 m.
+- It moved 115.47 m in 2 minutes, i.e. 57.74 m/min.
+- The remaining 57.74 m will take **1 more minute**.
 
-**Example 61.22 (cliff and ship).** From a ship's deck, 10 m above water, the base of a cliff is seen at depression 30° and its top at elevation 60°. Horizontal distance = 10/tan 30° = 10√3 ≈ 17.32 m. Height above the deck = 10√3 · tan 60° = 30 m, so the cliff is 10 + 30 = **40 m** high.
+**Example 61.21 (aeroplane).** An aeroplane flying horizontally at a height of 3000√3 m is seen at an elevation of 60° and, 15 seconds later, at 30° (moving away).
+
+- Horizontal distances: h/tan 60° = 3000 m and h/tan 30° = 9000 m.
+- It flew 6000 m in 15 s, a speed of 400 m/s = **1440 km/h**.
+
+**Example 61.22 (cliff and ship).** From a ship's deck, 10 m above water, the base of a cliff is seen at depression 30° and its top at elevation 60°.
+
+- Horizontal distance = 10/tan 30° = 10√3 ≈ 17.32 m.
+- Height above the deck = 10√3 · tan 60° = 30 m, so the cliff is 10 + 30 = **40 m** high.
 
 ---
 

@@ -159,7 +159,12 @@ Since a⁻ⁿ = 1/aⁿ, **a⁻ⁿ is the multiplicative inverse (reciprocal) of 
 
 **Why:** (a/b)⁻ⁿ = 1/(a/b)ⁿ = 1/(aⁿ/bⁿ) = bⁿ/aⁿ = (b/a)ⁿ.
 
-**Example 27.17.** (a) (2/3)⁻² = (3/2)² = **9/4**. (b) (−2)⁻³ = 1/(−2)³ = **−1/8**. (c) (1/3)⁻¹ = **3**. (d) 10⁻² = 1/100 = 0.01.
+**Example 27.17.** Evaluate each.
+
+- (a) (2/3)⁻² = (3/2)² = **9/4**.
+- (b) (−2)⁻³ = 1/(−2)³ = **−1/8**.
+- (c) (1/3)⁻¹ = **3**.
+- (d) 10⁻² = 1/100 = 0.01.
 
 **Example 27.18 (sum of reciprocals).** Evaluate (3⁻¹ + 4⁻¹)⁻¹. First 3⁻¹ + 4⁻¹ = 1/3 + 1/4 = 7/12, then (7/12)⁻¹ = **12/7**. Warning: (3⁻¹ + 4⁻¹)⁻¹ is **not** 3 + 4 (you cannot apply the exponent to each term of a sum).
 
@@ -177,24 +182,44 @@ For nonzero rational a and b and integers m, n:
 
 **Proof that the product law holds for negative exponents.** Take m positive and n = −k with k positive: aᵐ × a⁻ᵏ = aᵐ/aᵏ = aᵐ⁻ᵏ (cancelling common factors, or using law 2) = aᵐ⁺⁽⁻ᵏ⁾ ✓. The other sign cases follow in the same way, so one rule works for all integers.
 
-**Example 27.20 (finding an unknown exponent).** Find x if (5/3)⁻⁴ × (5/3)⁻⁵ = (5/3)³ˣ. Add exponents on the left: (5/3)⁻⁹ = (5/3)³ˣ. Equal nonzero bases (not 1) have equal exponents: 3x = −9, so **x = −3**.
+**Example 27.20 (finding an unknown exponent).** Find x if (5/3)⁻⁴ × (5/3)⁻⁵ = (5/3)³ˣ.
+
+- Add exponents on the left: (5/3)⁻⁹ = (5/3)³ˣ.
+- Equal nonzero bases (not 1) have equal exponents: 3x = −9, so **x = −3**.
 
 **Example 27.21.** Find m if (−3)ᵐ⁺¹ × (−3)⁵ = (−3)⁷. m + 1 + 5 = 7, so **m = 1**.
 
 **Example 27.22 (simplifying a quotient).** Simplify (8⁻¹ × 5³)/2⁻⁴. Write 8⁻¹ = 1/8, so numerator = 125/8. Dividing by 2⁻⁴ = 1/16 is multiplying by 16: (125/8) × 16 = **250**.
 
-**Example 27.23 (with a variable).** Simplify 25t⁻⁴/(5⁻³ × 10 × t⁻⁸). Numbers: 25/(5⁻³ × 10) = 25 × 125/10 = 312.5. Powers of t: t⁻⁴/t⁻⁸ = t⁴. The answer is **312.5t⁴ = 625t⁴/2**.
+**Example 27.23 (with a variable).** Simplify 25t⁻⁴/(5⁻³ × 10 × t⁻⁸).
+
+- Numbers: 25/(5⁻³ × 10) = 25 × 125/10 = 312.5. Powers of t: t⁻⁴/t⁻⁸ = t⁴.
+- The answer is **312.5t⁴ = 625t⁴/2**.
 
 **Example 27.24 (a pattern in 2ⁿ).** Show that 2ⁿ + 2ⁿ = 2ⁿ⁺¹. Left side = 2 × 2ⁿ = 2¹ × 2ⁿ = 2ⁿ⁺¹ ✓. Similarly (3ⁿ⁺¹ − 3ⁿ)/(2 · 3ⁿ) = 3ⁿ(3 − 1)/(2 · 3ⁿ) = **1**.
 
 ### Standard form and "usual form"
 Indian books call scientific notation **standard form** and the ordinary numeral the **usual form**. Large numbers there are often named in lakhs and crores (1 lakh = 10⁵ = 100,000; 1 crore = 10⁷ = 10,000,000): 3.5 crore = 3.5 × 10⁷ = 35,000,000.
 
-**Example 27.25.** (a) 0.000000564 = 5.64 × 10⁻⁷. (b) 6,020,000,000,000,000 = 6.02 × 10¹⁵. (c) 0.0000000000085 = 8.5 × 10⁻¹². Usual form: 3.02 × 10⁻⁶ = 0.00000302; 1.0001 × 10⁹ = 1,000,100,000.
+**Example 27.25.** Convert each.
 
-**Example 27.26 (adding with different exponents).** The mass of Earth is 5.97 × 10²⁴ kg and the Moon's mass is 7.35 × 10²² kg. Write 7.35 × 10²² = 0.0735 × 10²⁴. Total = (5.97 + 0.0735) × 10²⁴ = **6.0435 × 10²⁴ kg**. Ratio Earth : Moon = (5.97/7.35) × 10² ≈ **81.2** (Earth is about 81 times as massive).
+- (a) 0.000000564 = 5.64 × 10⁻⁷.
+- (b) 6,020,000,000,000,000 = 6.02 × 10¹⁵.
+- (c) 0.0000000000085 = 8.5 × 10⁻¹².
+- Usual form: 3.02 × 10⁻⁶ = 0.00000302; 1.0001 × 10⁹ = 1,000,100,000.
 
-**Example 27.27 (repeated doubling).** Fold a paper 0.1 mm thick in half repeatedly. After n folds the thickness is 0.1 × 2ⁿ mm. After 10 folds: 0.1 × 1024 = 102.4 mm ≈ 10 cm. After 20 folds: 0.1 × 1,048,576 mm ≈ 104,858 mm ≈ **105 m**. (In practice real paper cannot be folded more than about 7–12 times, but the arithmetic shows how fast powers grow.)
+**Example 27.26 (adding with different exponents).** The mass of Earth is 5.97 × 10²⁴ kg and the Moon's mass is 7.35 × 10²² kg.
+
+- Write 7.35 × 10²² = 0.0735 × 10²⁴.
+- Total = (5.97 + 0.0735) × 10²⁴ = **6.0435 × 10²⁴ kg**.
+- Ratio Earth : Moon = (5.97/7.35) × 10² ≈ **81.2** (Earth is about 81 times as massive).
+
+**Example 27.27 (repeated doubling).** Fold a paper 0.1 mm thick in half repeatedly.
+
+- After n folds the thickness is 0.1 × 2ⁿ mm.
+- After 10 folds: 0.1 × 1024 = 102.4 mm ≈ 10 cm.
+- After 20 folds: 0.1 × 1,048,576 mm ≈ 104,858 mm ≈ **105 m**.
+- (In practice real paper cannot be folded more than about 7–12 times, but the arithmetic shows how fast powers grow.)
 
 ---
 

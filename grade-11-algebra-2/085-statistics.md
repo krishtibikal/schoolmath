@@ -97,14 +97,20 @@ In any normal distribution about **68%** of values lie within 1σ of μ, **95%**
 
 ![Empirical rule](assets/ch085-empirical.svg)
 
-**Example 85.2.** IQ scores are N(100, 15). The share between 85 and 115 (±1σ) is ≈ 68%. Above 130 (2σ above): half of the remaining 5% = **2.5%**.
+**Example 85.2.** IQ scores are N(100, 15).
+
+- The share between 85 and 115 (±1σ) is ≈ 68%.
+- Above 130 (2σ above): half of the remaining 5% = **2.5%**.
 
 ### z-scores
 The **z-score** z = (x − μ)/σ tells how many standard deviations x is from the mean. Converting to z lets us use one table (or calculator) for every normal distribution.
 
 ![z-score probability](assets/ch085-zscore.svg)
 
-**Example 85.3.** Exam scores are N(500, 100). A score of 650 has z = (650 − 500)/100 = 1.5. P(X < 650) = P(Z < 1.5) ≈ **0.933**, so the score is at about the 93rd percentile.
+**Example 85.3.** Exam scores are N(500, 100).
+
+- A score of 650 has z = (650 − 500)/100 = 1.5.
+- P(X < 650) = P(Z < 1.5) ≈ **0.933**, so the score is at about the 93rd percentile.
 
 **Example 85.4.** Heights are N(66, 3) inches. P(height > 72) = P(Z > 2) ≈ **0.0228**.
 
@@ -180,7 +186,10 @@ Is a difference between a treatment group and a control group real, or just the 
 
 ![Randomization distribution](assets/ch085-randomization.svg)
 
-**Example 85.11.** A new study method (n = 20 students) averaged 78; the usual method (n = 20) averaged 72, a difference of 6. In 1000 shuffles, only 12 gave a difference of at least 6. The share 12/1000 = 0.012 is below the common 0.05 cutoff, so the difference is **statistically significant** — unlikely to be chance alone. Because students were randomly assigned, we may also conclude the method *caused* the improvement.
+**Example 85.11.** A new study method (n = 20 students) averaged 78; the usual method (n = 20) averaged 72, a difference of 6. In 1000 shuffles, only 12 gave a difference of at least 6.
+
+- Compare the share: 12/1000 = 0.012 is below the common 0.05 cutoff, so the difference is **statistically significant** — unlikely to be chance alone.
+- Because students were randomly assigned, we may also conclude the method *caused* the improvement.
 
 **Evaluating reports.** Ask: Was the sample random? Was it an experiment? How large is the sample? What is the margin of error? Are the claims about association or cause?
 

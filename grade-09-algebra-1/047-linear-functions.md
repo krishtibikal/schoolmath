@@ -31,7 +31,10 @@ A **relation** pairs inputs (x-values) with outputs (y-values). A **function** i
 
 **Function notation.** f(x) is read "f of x": the output of f for input x. It does *not* mean f times x.
 
-**Example 47.2.** Let f(x) = 2x − 5. Then f(4) = 3, f(−1) = −7 and f(a + 1) = 2(a + 1) − 5 = 2a − 3. To solve f(x) = 9: 2x − 5 = 9 → x = 7.
+**Example 47.2.** Let f(x) = 2x − 5.
+
+- Then f(4) = 3, f(−1) = −7 and f(a + 1) = 2(a + 1) − 5 = 2a − 3
+- To solve f(x) = 9: 2x − 5 = 9 → x = 7
 
 **Domain.** The domain is all allowed inputs. For f(x) = 2x − 5 it is all real numbers. For g(x) = √(x − 2) we need x − 2 ≥ 0, so the domain is x ≥ 2. For h(x) = 1/(x − 4) we cannot divide by zero, so x ≠ 4. In a story, the context limits the domain: the number of tickets must be a whole number ≥ 0.
 
@@ -63,7 +66,12 @@ The slope is the same between *any* two points on a line — similar right trian
 
 **Example 47.5 (graph from slope-intercept).** y = −(2/3)x + 4. Plot (0, 4); from there go down 2 and right 3 to reach (3, 2); draw the line. It crosses the x-axis where 0 = −(2/3)x + 4 → x = 6.
 
-**Example 47.6 (intercepts).** Graph 3x + 2y = 6. Set y = 0: x = 2. Set x = 0: y = 3. Plot (2, 0) and (0, 3) and join them. The slope is −3/2.
+**Example 47.6 (intercepts).** Graph 3x + 2y = 6.
+
+- Set y = 0: x = 2
+- Set x = 0: y = 3
+- Plot (2, 0) and (0, 3) and join them
+- The slope is −3/2
 
 ![Intercept method](assets/ch047-intercepts.svg)
 
@@ -72,7 +80,11 @@ The slope is the same between *any* two points on a line — similar right trian
 ---
 
 ## 47.4 Writing Linear Equations
-**Example 47.8 (two points).** Through (−1, 5) and (2, −1). Slope m = (−1 − 5)/(2 − (−1)) = −6/3 = −2. Point-slope with (−1, 5): y − 5 = −2(x + 1) → **y = −2x + 3**. Check (2, −1): −2(2) + 3 = −1 ✓.
+**Example 47.8 (two points).** Through (−1, 5) and (2, −1).
+
+- Slope m = (−1 − 5)/(2 − (−1)) = −6/3 = −2
+- Point-slope with (−1, 5): y − 5 = −2(x + 1) → **y = −2x + 3**
+- Check (2, −1): −2(2) + 3 = −1 ✓
 
 **Parallel and perpendicular lines.** Parallel lines have equal slopes. Perpendicular lines have slopes that are **negative reciprocals** (product −1).
 
@@ -81,7 +93,10 @@ The slope is the same between *any* two points on a line — similar right trian
 **Example 47.9.** Line parallel to y = 2x + 1 through (3, 4): slope 2 → y − 4 = 2(x − 3) → **y = 2x − 2**.
 **Example 47.10.** Line perpendicular to y = 2x + 1 through (4, 1): slope −1/2 → y − 1 = −(1/2)(x − 4) → **y = −(1/2)x + 3**.
 
-**Example 47.11 (modeling).** A taxi charges $3.50 plus $2.25 per mile: C(m) = 2.25m + 3.5. The slope 2.25 is dollars per mile; the intercept 3.5 is the fixed starting fee. C(8) = 21.50.
+**Example 47.11 (modeling).** A taxi charges $3.50 plus $2.25 per mile: C(m) = 2.25m + 3.5.
+
+- The slope 2.25 is dollars per mile; the intercept 3.5 is the fixed starting fee
+- C(8) = 21.50
 
 ---
 
@@ -162,30 +177,55 @@ x = (2·4 + 3·(−1))/5 = 1, y = (2·(−3) + 3·7)/5 = 3, so P = **(1, 3)**.
 
 **Example 47.18 (trisection).** The points that divide A(2, −2) and B(−7, 4) into three equal parts divide AB in the ratios 1 : 2 and 2 : 1: P = (−1, 0) and Q = (−4, 2).
 
-**Example 47.19 (ratio in which an axis divides a segment).** In what ratio does the x-axis divide the segment from (2, −3) to (5, 6)? Let the ratio be k : 1. The y-coordinate of the division point is (6k − 3)/(k + 1) = 0 → k = 1/2, so the ratio is **1 : 2**, at the point (3, 0).
+**Example 47.19 (ratio in which an axis divides a segment).** In what ratio does the x-axis divide the segment from (2, −3) to (5, 6)?
+
+- Let the ratio be k : 1
+- The y-coordinate of the division point is (6k − 3)/(k + 1) = 0 → k = 1/2, so the ratio is **1 : 2**, at the point (3, 0)
 
 ### Centroid and area of a triangle
 The **centroid** (intersection of the medians) of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) is ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3). The area is
 
 **Area = ½ |x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|.**
 
-**Example 47.20.** The centroid of (1, 2), (5, 6), (3, −2) is (3, 2). The triangle (1, 1), (5, 1), (3, 5) has area ½|1(1 − 5) + 5(5 − 1) + 3(1 − 1)| = ½ |−4 + 20| = **8**, which agrees with ½ · base 4 · height 4.
+**Example 47.20.** The centroid of (1, 2), (5, 6), (3, −2) is (3, 2).
+
+- Area of the triangle (1, 1), (5, 1), (3, 5): ½|1(1 − 5) + 5(5 − 1) + 3(1 − 1)| = ½ |−4 + 20| = **8**
+- Check: this agrees with ½ · base 4 · height 4
 
 ### Collinearity
 Three points are **collinear** (on one line) if the slopes between pairs are equal, or equivalently if the "triangle" they form has area 0.
 
-**Example 47.21.** (1, −1), (2, 1), (4, 5): slope of the first pair 2/1 = 2, slope of the second pair 4/2 = 2 → collinear. Area check: ½|1(1 − 5) + 2(5 + 1) + 4(−1 − 1)| = ½|−4 + 12 − 8| = 0 ✓.
+**Example 47.21.** (1, −1), (2, 1), (4, 5).
+
+- Slope of the first pair 2/1 = 2, slope of the second pair 4/2 = 2 → collinear
+- Area check: ½|1(1 − 5) + 2(5 + 1) + 4(−1 − 1)| = ½|−4 + 12 − 8| = 0 ✓
 
 ### Identifying shapes
 Compute side lengths (and diagonals) and compare.
 
-**Example 47.22 (isosceles right triangle).** A(1, 1), B(4, 5), C(8, 2): AB = 5, BC = √(16 + 9) = 5, AC = √(49 + 1) = √50. Since AB = BC and AB² + BC² = 25 + 25 = 50 = AC², the triangle is an isosceles right triangle with the right angle at B.
+**Example 47.22 (isosceles right triangle).** A(1, 1), B(4, 5), C(8, 2).
 
-**Example 47.23 (a square).** Show that (0, −1), (2, 1), (0, 3), (−2, 1) are the vertices of a square. Each side is √(4 + 4) = √8 (four equal sides), and each diagonal is 4: from (0, −1) to (0, 3) and from (2, 1) to (−2, 1). A quadrilateral with four equal sides and equal diagonals is a square.
+- AB = 5
+- BC = √(16 + 9) = 5
+- AC = √(49 + 1) = √50
+- Since AB = BC and AB² + BC² = 25 + 25 = 50 = AC², the triangle is an isosceles right triangle with the right angle at B
 
-**Example 47.24 (equidistant point).** Find the point on the x-axis equidistant from (2, −5) and (−2, 9). Let P = (x, 0): (x − 2)² + 25 = (x + 2)² + 81 → −4x + 29 = 4x + 85 → x = −7. Check: both distances² are 81 + 25 = 106 and 25 + 81 = 106 ✓. P = **(−7, 0)**.
+**Example 47.23 (a square).** Show that (0, −1), (2, 1), (0, 3), (−2, 1) are the vertices of a square.
 
-**Example 47.25 (a proof with coordinates).** The diagonals of a parallelogram bisect each other. Put A(0, 0), B(a, 0), D(b, c); then C = (a + b, c). Midpoint of AC = ((a + b)/2, c/2); midpoint of BD = ((a + b)/2, c/2). They coincide. ∎
+- Each side is √(4 + 4) = √8 (four equal sides), and each diagonal is 4: from (0, −1) to (0, 3) and from (2, 1) to (−2, 1)
+- A quadrilateral with four equal sides and equal diagonals is a square
+
+**Example 47.24 (equidistant point).** Find the point on the x-axis equidistant from (2, −5) and (−2, 9).
+
+- Let P = (x, 0): (x − 2)² + 25 = (x + 2)² + 81 → −4x + 29 = 4x + 85 → x = −7
+- Check: both distances² are 81 + 25 = 106 and 25 + 81 = 106 ✓
+- P = **(−7, 0)**
+
+**Example 47.25 (a proof with coordinates).** The diagonals of a parallelogram bisect each other.
+
+- Put A(0, 0), B(a, 0), D(b, c); then C = (a + b, c)
+- Midpoint of AC = ((a + b)/2, c/2); midpoint of BD = ((a + b)/2, c/2)
+- They coincide. ∎
 
 ---
 

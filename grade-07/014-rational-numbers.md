@@ -46,11 +46,20 @@ Multiplying or dividing the numerator and denominator by the same non-zero integ
 ### Standard form
 A rational number is in **standard form** if its denominator is **positive** and the numerator and denominator have no common factor other than 1 (the fraction is in lowest terms).
 
-**Example 14.1.** Write −12/18 in standard form. The greatest common factor (GCF, also called HCF) of 12 and 18 is 6. Divide both by 6: −12/18 = **−2/3**.
+**Example 14.1.** Write −12/18 in standard form.
 
-**Example 14.2.** Write 15/(−35) in standard form. First make the denominator positive by multiplying top and bottom by −1: (−15)/35. GCF(15, 35) = 5, so the standard form is **−3/7**.
+- The greatest common factor (GCF, also called HCF) of 12 and 18 is 6
+- Divide both by 6: −12/18 = **−2/3**
 
-**Example 14.3.** Is −8/20 equivalent to 6/(−15)? Standard forms: −8/20 = −2/5, and 6/(−15) = −6/15 = −2/5. Both equal −2/5, so **yes**.
+**Example 14.2.** Write 15/(−35) in standard form.
+
+- First make the denominator positive by multiplying top and bottom by −1: (−15)/35
+- GCF(15, 35) = 5, so the standard form is **−3/7**
+
+**Example 14.3.** Is −8/20 equivalent to 6/(−15)?
+
+- Standard forms: −8/20 = −2/5, and 6/(−15) = −6/15 = −2/5
+- Both equal −2/5, so **yes**
 
 **Test for equality** (cross products): a/b = c/d exactly when ad = bc (with b, d > 0). Check −2/5 and −6/15: (−2)(15) = −30 and (5)(−6) = −30 ✓.
 
@@ -69,9 +78,16 @@ On the number line a number is **greater** than every number to its left.
 - Between two negatives, the one with the **smaller absolute value** is greater (−2 > −5).
 - To compare fractions, write them with **positive denominators** and a common denominator (or compare decimals).
 
-**Example 14.5.** Compare −3/5 and −2/3. Common denominator 15: −9/15 and −10/15. Since −9 > −10, **−3/5 > −2/3**. (Decimals: −0.6 > −0.666…)
+**Example 14.5.** Compare −3/5 and −2/3.
 
-**Example 14.6.** Order −2/3, 0.5, −0.7, 3/4, −1/2 from least to greatest. As decimals: −0.667, 0.5, −0.7, 0.75, −0.5. Ascending: **−0.7, −2/3, −1/2, 0.5, 3/4**.
+- Common denominator 15: −9/15 and −10/15
+- Since −9 > −10, **−3/5 > −2/3**
+- (Decimals: −0.6 > −0.666…)
+
+**Example 14.6.** Order −2/3, 0.5, −0.7, 3/4, −1/2 from least to greatest.
+
+- As decimals: −0.667, 0.5, −0.7, 0.75, −0.5
+- Ascending: **−0.7, −2/3, −1/2, 0.5, 3/4**
 
 ### Rational numbers between two rational numbers
 Between any two different rationals there are **infinitely many** more.
@@ -82,7 +98,11 @@ Between any two different rationals there are **infinitely many** more.
 
 **Method 2 – the mean.** The average (a + b)/2 is always exactly half-way between a and b. (1/4 + 1/2) ÷ 2 = (3/4) ÷ 2 = **3/8**. Repeat with the new number to get more.
 
-**Example 14.7.** Find three rationals between −2/3 and −1/2. Common denominator 6 gives −4/6 and −3/6, with nothing in between. Use 24: −16/24 and −12/24. Three rationals between them: **−15/24, −14/24, −13/24** (= −5/8, −7/12, −13/24).
+**Example 14.7.** Find three rationals between −2/3 and −1/2.
+
+- Common denominator 6 gives −4/6 and −3/6, with nothing in between
+- Use 24: −16/24 and −12/24
+- Three rationals between them: **−15/24, −14/24, −13/24** (= −5/8, −7/12, −13/24)
 
 **Why there is no "next" rational:** if someone names the rational just above a, the mean of a and that number is a rational strictly between them, so the claim was false. This is a major difference from the integers.
 
@@ -105,11 +125,18 @@ Let a yellow chip stand for +1 and a red chip for −1. One of each makes a **ze
 
 **Why it works:** −9 + 4 means 4 of the 9 negatives cancel with 4 positives (zero pairs), leaving 5 negatives.
 
-**Example 14.8.** Compute −3 + 5. Different signs; |5| − |−3| = 2; the larger absolute value belongs to +5, so the answer is **2**.
+**Example 14.8.** Compute −3 + 5.
+
+- Different signs
+- |5| − |−3| = 2
+- The larger absolute value belongs to +5, so the answer is **2**
 
 **Example 14.9.** Compute 2 + (−6). |−6| − |2| = 4, sign negative → **−4**.
 
-**Example 14.10 (decimals).** −7.25 + 4.5. Subtract 7.25 − 4.5 = 2.75; −7.25 is larger in absolute value → **−2.75**.
+**Example 14.10 (decimals).** −7.25 + 4.5.
+
+- Subtract 7.25 − 4.5 = 2.75
+- −7.25 is larger in absolute value → **−2.75**
 
 **Example 14.11 (fractions).** −2/3 + 1/4. Common denominator 12: −8/12 + 3/12 = **−5/12**.
 
@@ -226,7 +253,10 @@ The **reciprocal** (multiplicative inverse) of a/b is b/a, because (a/b)(b/a) = 
 
 **Example 14.32 (prove it).** *Prove that (−1) × a = −a.* We have a + (−1)a = 1·a + (−1)a = (1 + (−1))a = 0·a = 0. So (−1)a is the number which added to a gives 0, i.e. the opposite of a, which is −a. ∎
 
-**Example 14.33 (closure of Q).** *Show that the sum of two rationals is rational.* Let a/b and c/d be rationals (b, d ≠ 0). Then a/b + c/d = (ad + bc)/(bd), where ad + bc and bd are integers and bd ≠ 0. So the sum is rational. ∎
+**Example 14.33 (closure of Q).** *Show that the sum of two rationals is rational.* Let a/b and c/d be rationals (b, d ≠ 0).
+
+- Add: a/b + c/d = (ad + bc)/(bd), where ad + bc and bd are integers and bd ≠ 0
+- Conclude: the sum is rational. ∎
 
 ---
 
@@ -286,7 +316,10 @@ A **power** is repeated multiplication of the same number: **aⁿ = a × a × �
 
 **Example 14.40.** Find x if 5ˣ⁺¹ ÷ 5² = 125. Then 5ˣ⁻¹ = 5³, so x − 1 = 3 and **x = 4**.
 
-**Example 14.41 (compare large powers).** Which is bigger, 3⁴⁰ or 4³⁰? Write 3⁴⁰ = (3⁴)¹⁰ = 81¹⁰ and 4³⁰ = (4³)¹⁰ = 64¹⁰. Same exponent, bigger base: **3⁴⁰ > 4³⁰**.
+**Example 14.41 (compare large powers).** Which is bigger, 3⁴⁰ or 4³⁰?
+
+- Write 3⁴⁰ = (3⁴)¹⁰ = 81¹⁰ and 4³⁰ = (4³)¹⁰ = 64¹⁰
+- Same exponent, bigger base: **3⁴⁰ > 4³⁰**
 
 ### Standard (scientific) form
 A number is in **standard form** when written as **k × 10ⁿ** with 1 ≤ k < 10 and n an integer. This makes huge and tiny numbers easy to read and compare.
@@ -309,15 +342,28 @@ A number is in **standard form** when written as **k × 10ⁿ** with 1 ≤ k < 1
 
 Use the order of operations: parentheses, exponents, multiplication/division, then addition/subtraction. It often helps to convert all numbers to the same form (all fractions or all decimals) and to estimate first.
 
-**Example 14.47.** 12 − 3(−2 + 5)² ÷ (−9). Parentheses: −2 + 5 = 3. Exponent: 3² = 9. Then 3 × 9 = 27, 27 ÷ (−9) = −3. Finally 12 − (−3) = **15**.
+**Example 14.47.** 12 − 3(−2 + 5)² ÷ (−9).
 
-**Example 14.48 (temperature).** At 6 a.m. it is −8 °F. By noon it rises 15°, then by 8 p.m. it falls 11°. Temperature: −8 + 15 − 11 = **−4 °F**.
+- Parentheses: −2 + 5 = 3
+- Exponent: 3² = 9
+- Multiply and divide: 3 × 9 = 27, 27 ÷ (−9) = −3
+- Finally 12 − (−3) = **15**
 
-**Example 14.49 (bank account).** Balance $120.00. A purchase of $145.50 and a $20 deposit: 120 − 145.50 = −25.50 (overdrawn); −25.50 + 20 = **−$5.50**.
+**Example 14.48 (temperature).** At 6 a.m. it is −8 °F.
+
+- By noon it rises 15°, then by 8 p.m. it falls 11°
+- Temperature: −8 + 15 − 11 = **−4 °F**
+
+**Example 14.49 (bank account).** Balance $120.00.
+
+- A purchase of $145.50 and a $20 deposit: 120 − 145.50 = −25.50 (overdrawn)
+- −25.50 + 20 = **−$5.50**
 
 **Example 14.50 (mean).** Daily temperature changes: −3, +5, −8, +2, −1. Total = −5; mean = −5 ÷ 5 = **−1** degree per day.
 
-**Example 14.51 (tank).** A 120 L tank is 3/8 full. Then 2/5 of its capacity is poured in. Fraction full: 3/8 + 2/5 = 15/40 + 16/40 = 31/40, so volume = 31/40 × 120 = **93 L**.
+**Example 14.51 (tank).** A 120 L tank is 3/8 full. Then 2/5 of its capacity is poured in.
+
+- Fraction full: 3/8 + 2/5 = 15/40 + 16/40 = 31/40, so volume = 31/40 × 120 = **93 L**
 
 ---
 

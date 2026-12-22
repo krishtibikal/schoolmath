@@ -51,7 +51,11 @@ A **lattice path** from (0, 0) to (a, b) uses unit steps **R** (right) and **U**
 
 ![Lattice paths](assets/ch124-lattice-paths.svg)
 
-**Example 124.1.** Paths from (0, 0) to (5, 3): C(8, 3) = **56**. Paths passing through (2, 1): to (2, 1): C(3, 1) = 3; from (2, 1) to (5, 3): C(5, 2) = 10; total 3 × 10 = **30**.
+**Example 124.1.** Paths from (0, 0) to (5, 3): C(8, 3) = **56**.
+
+- Paths passing through (2, 1): to (2, 1): C(3, 1) = 3
+- From (2, 1) to (5, 3): C(5, 2) = 10
+- Total 3 × 10 = **30**.
 
 **Example 124.2 (Vandermonde's identity).** *Prove C(m + n, r) = Σ_{k} C(m, k)·C(n, r − k).*
 Choose r people from a group of m men and n women. Count by the number k of men chosen: C(m, k) ways to pick the men, C(n, r − k) to pick the women. Summing over k gives all r-subsets. Check: C(8, 3) = 56 = C(5,0)C(3,3) + C(5,1)C(3,2) + C(5,2)C(3,1) + C(5,3)C(3,0) = 1 + 15 + 30 + 10. ✔ ∎
@@ -68,13 +72,18 @@ Apply Vandermonde with m = n, r = n and C(n, n − k) = C(n, k). Or directly: ch
 
 **Example 124.6 (compositions).** *The number of ways to write n as an ordered sum of positive integers is 2ⁿ⁻¹.* Place n dots in a row; there are n − 1 gaps; choose any subset of gaps to cut. (Bijection: compositions ↔ subsets of {1, …, n − 1}.) For n = 4: 8 compositions: 4, 3+1, 1+3, 2+2, 2+1+1, 1+2+1, 1+1+2, 1+1+1+1. ✔
 
-**Example 124.7 (stars and bars).** *The number of non-negative integer solutions of x₁ + ⋯ + x_k = n is C(n + k − 1, k − 1).* Arrange n stars and k − 1 bars in a row. For x + y + z = 10: C(12, 2) = **66**.
+**Example 124.7 (stars and bars).** *The number of non-negative integer solutions of x₁ + ⋯ + x_k = n is C(n + k − 1, k − 1).*
+
+- Arrange n stars and k − 1 bars in a row
+- For x + y + z = 10: C(12, 2) = **66**.
 
 ---
 
 ## 124.3 Double Counting
 
-**Example 124.8 (Handshake lemma).** In a graph with edge set E, Σ_v deg(v) = 2|E|. *Count pairs (vertex, incident edge): each vertex v contributes deg(v); each edge contributes 2.* Hence the number of odd-degree vertices is even (Chapter 108).
+**Example 124.8 (Handshake lemma).** In a graph with edge set E, Σ_v deg(v) = 2|E|.
+
+- *Count pairs (vertex, incident edge):* each vertex v contributes deg(v) and each edge contributes 2, so the sum is 2|E|. Hence the number of odd-degree vertices is even (Chapter 108).
 
 **Example 124.9 (a bipartite count).** In a class, every student likes exactly 3 of the 5 clubs, and every club is liked by exactly 18 students. How many students? *Count pairs (student, liked club):* 3s = 5 × 18 ⇒ s = **30**.
 
@@ -96,15 +105,35 @@ Apply Vandermonde with m = n, r = n and C(n, n − k) = C(n, k). Or directly: ch
 
 **Example 124.13.** Among 27 students two have names starting with the same letter (26 letters). Among 100 people at least ⌈100/12⌉ = **9** share a birth month.
 
-**Example 124.14 (difference divisible by n).** *Among any n + 1 integers two have a difference divisible by n.* The n + 1 remainders mod n lie in {0, …, n − 1}: n boxes. Two integers share a remainder; their difference is divisible by n.
+**Example 124.14 (difference divisible by n).** *Among any n + 1 integers two have a difference divisible by n.*
 
-**Example 124.15 (a subset with sum divisible by n).** *Among any n integers a₁, …, aₙ some block of consecutive terms has a sum divisible by n.* Let S₀ = 0, S₁ = a₁, S₂ = a₁ + a₂, …, Sₙ = a₁ + ⋯ + aₙ: n + 1 partial sums. By Example 124.14 two are congruent mod n, say Sᵢ ≡ Sⱼ with i < j. Then a_{i+1} + ⋯ + aⱼ = Sⱼ − Sᵢ is divisible by n. ∎
+- The n + 1 remainders mod n lie in {0, …, n − 1}: n boxes
+- Two integers share a remainder
+- Their difference is divisible by n.
 
-**Example 124.16 (geometry).** *Five points are in a 2 × 2 square. Two are within distance √2.* Cut into four unit squares; two of the five points share a unit square, and the diagonal of a unit square is √2. ∎
+**Example 124.15 (a subset with sum divisible by n).** *Among any n integers a₁, …, aₙ some block of consecutive terms has a sum divisible by n.*
 
-**Example 124.17 (n + 1 numbers from {1, …, 2n}).** *Choosing n + 1 numbers from {1, 2, …, 2n}, two are consecutive.* Boxes: {1,2}, {3,4}, …, {2n − 1, 2n}: n boxes; two chosen numbers share a box, so they are consecutive. ∎ (Also: one divides another. Write each chosen number as 2ᵃ·m with m odd; there are only n odd m ≤ 2n − 1; two share m, so the smaller divides the larger.)
+- Let S₀ = 0, S₁ = a₁, S₂ = a₁ + a₂, …, Sₙ = a₁ + ⋯ + aₙ: n + 1 partial sums
+- By Example 124.14 two are congruent mod n, say Sᵢ ≡ Sⱼ with i < j
+- Next: a_{i+1} + ⋯ + aⱼ = Sⱼ − Sᵢ is divisible by n. ∎
 
-**Example 124.18 (Erdős–Szekeres).** *Any sequence of n² + 1 distinct reals contains an increasing or a decreasing subsequence of length n + 1.* For each term xᵢ let (aᵢ, bᵢ) be the lengths of the longest increasing and decreasing subsequences ending at xᵢ. If all aᵢ, bᵢ ≤ n there are at most n² pairs, so two terms xᵢ, xⱼ (i < j) have the same pair. But if xᵢ < xⱼ then aⱼ ≥ aᵢ + 1; if xᵢ > xⱼ then bⱼ ≥ bᵢ + 1: contradiction. ∎ The bound is sharp: 3, 2, 1, 6, 5, 4, 9, 8, 7 has 9 = 3² terms and longest monotone run 3.
+**Example 124.16 (geometry).** *Five points are in a 2 × 2 square. Two are within distance √2.*
+
+- Cut into four unit squares
+- Two of the five points share a unit square, and the diagonal of a unit square is √2. ∎
+
+**Example 124.17 (n + 1 numbers from {1, …, 2n}).** *Choosing n + 1 numbers from {1, 2, …, 2n}, two are consecutive.*
+
+- Boxes: {1,2}, {3,4}, …, {2n − 1, 2n}: n boxes
+- Two chosen numbers share a box, so they are consecutive. ∎
+- (Also: one divides another. Write each chosen number as 2ᵃ·m with m odd; there are only n odd m ≤ 2n − 1; two share m, so the smaller divides the larger.)
+
+**Example 124.18 (Erdős–Szekeres).** *Any sequence of n² + 1 distinct reals contains an increasing or a decreasing subsequence of length n + 1.*
+
+- For each term xᵢ let (aᵢ, bᵢ) be the lengths of the longest increasing and decreasing subsequences ending at xᵢ
+- If all aᵢ, bᵢ ≤ n there are at most n² pairs, so two terms xᵢ, xⱼ (i < j) have the same pair
+- However: if xᵢ < xⱼ then aⱼ ≥ aᵢ + 1, if xᵢ > xⱼ then bⱼ ≥ bᵢ + 1: contradiction. ∎
+- The bound is sharp: 3, 2, 1, 6, 5, 4, 9, 8, 7 has 9 = 3² terms and longest monotone run 3.
 
 ---
 
@@ -121,17 +150,40 @@ Apply Vandermonde with m = n, r = n and C(n, n − k) = C(n, k). Or directly: ch
 
 *Proof.* Take an element x lying in exactly m ≥ 1 of the sets. In the right-hand side it is counted C(m, 1) − C(m, 2) + C(m, 3) − ⋯ + (−1)^{m+1}C(m, m) times. Since Σ_{j=0}^{m}(−1)ʲ C(m, j) = (1 − 1)ᵐ = 0, this equals C(m, 0) = 1. So every element of the union is counted exactly once, and elements outside are never counted. ∎
 
-**Example 124.19.** How many integers 1–100 are divisible by 2, 3 or 5? |A₂| = 50, |A₃| = 33, |A₅| = 20, |A₆| = 16, |A₁₀| = 10, |A₁₅| = 6, |A₃₀| = 3. Union = 50 + 33 + 20 − 16 − 10 − 6 + 3 = **74**. So 100 − 74 = **26** integers in 1–100 are coprime to 30. (For 1–1000 the count of integers coprime to 30 is 266.)
+**Example 124.19.** How many integers 1–100 are divisible by 2, 3 or 5?
 
-**Example 124.20 (Euler's φ).** φ(30) = 30(1 − 1/2)(1 − 1/3)(1 − 1/5) = 8 comes from inclusion–exclusion on "divisible by 2, 3, 5": 30 − 15 − 10 − 6 + 5 + 3 + 2 − 1 = 8. In general φ(n) = n − Σ n/pᵢ + Σ n/(pᵢpⱼ) − ⋯ = n∏(1 − 1/pᵢ).
+- |A₂| = 50
+- |A₃| = 33
+- |A₅| = 20
+- |A₆| = 16
+- |A₁₀| = 10
+- |A₁₅| = 6
+- |A₃₀| = 3
+- Union = 50 + 33 + 20 − 16 − 10 − 6 + 3 = **74**
+- Therefore: 100 − 74 = **26** integers in 1–100 are coprime to 30
+- (For 1–1000 the count of integers coprime to 30 is 266.)
+
+**Example 124.20 (Euler's φ).** φ(30) = 30(1 − 1/2)(1 − 1/3)(1 − 1/5) = 8 comes from inclusion–exclusion on "divisible by 2, 3, 5":
+
+- 30 − 15 − 10 − 6 + 5 + 3 + 2 − 1 = 8
+- In general φ(n) = n − Σ n/pᵢ + Σ n/(pᵢpⱼ) − ⋯ = n∏(1 − 1/pᵢ).
 
 **Example 124.21 (derangements).** A **derangement** of {1, …, n} is a permutation with no fixed point. Let Aᵢ = permutations fixing i. |A_{i₁} ∩ ⋯ ∩ A_{iₖ}| = (n − k)!. So
 Dₙ = n! − C(n, 1)(n − 1)! + C(n, 2)(n − 2)! − ⋯ = n! Σ_{k=0}^{n} (−1)ᵏ/k!.
 D₁ = 0, D₂ = 1, D₃ = 2, **D₄ = 9**, **D₅ = 44**, D₆ = 265. Since Σ(−1)ᵏ/k! → 1/e, **Dₙ/n! → 1/e ≈ 0.368**: the chance that a random shuffle leaves nobody in their original place (the "hat-check problem") is about 37 %, almost regardless of n.
 
-**Example 124.22 (surjections).** The number of onto functions from an n-set to a k-set is Σ_{j=0}^{k} (−1)ʲ C(k, j)(k − j)ⁿ. For n = 5, k = 3: 3⁵ − 3·2⁵ + 3·1⁵ = 243 − 96 + 3 = **150**. For n = 6, k = 4: 4⁶ − 4·3⁶ + 6·2⁶ − 4 = 4096 − 2916 + 384 − 4 = **1560**.
+**Example 124.22 (surjections).** The number of onto functions from an n-set to a k-set is Σ_{j=0}^{k} (−1)ʲ C(k, j)(k − j)ⁿ.
 
-**Example 124.23 (bounded solutions).** *Number of solutions of x + y + z = 10 with 0 ≤ x, y, z ≤ 5.* Total: C(12, 2) = 66. Solutions with x ≥ 6: let x′ = x − 6: x′ + y + z = 4: C(6, 2) = 15; the same for y, z. Two variables ≥ 6 needs sum ≥ 12 > 10: none. So 66 − 3·15 = **21**.
+- For n = 5, k = 3: 3⁵ − 3·2⁵ + 3·1⁵ = 243 − 96 + 3 = **150**
+- For n = 6, k = 4: 4⁶ − 4·3⁶ + 6·2⁶ − 4 = 4096 − 2916 + 384 − 4 = **1560**.
+
+**Example 124.23 (bounded solutions).** *Number of solutions of x + y + z = 10 with 0 ≤ x, y, z ≤ 5.*
+
+- Total: C(12, 2) = 66
+- Solutions with x ≥ 6: let x′ = x − 6: x′ + y + z = 4: C(6, 2) = 15
+- The same for y, z
+- Two variables ≥ 6 needs sum ≥ 12 > 10: none
+- Therefore: 66 − 3·15 = **21**.
 
 ---
 
@@ -139,9 +191,16 @@ D₁ = 0, D₂ = 1, D₃ = 2, **D₄ = 9**, **D₅ = 44**, D₆ = 265. Since Σ(
 
 A **recurrence** defines aₙ from earlier terms. Setting one up is itself a combinatorial proof: count by looking at the last step.
 
-**Example 124.24 (Fibonacci tilings).** Let tₙ = number of ways to tile a 1 × n strip with squares (1 × 1) and dominoes (1 × 2). The last tile is a square (leaving 1 × (n − 1)) or a domino (leaving 1 × (n − 2)): **tₙ = tₙ₋₁ + tₙ₋₂**, t₁ = 1, t₂ = 2. So tₙ = F_{n+1}: 1, 2, 3, 5, 8, 13, …, **t₁₀ = 89**.
+**Example 124.24 (Fibonacci tilings).** Let tₙ = number of ways to tile a 1 × n strip with squares (1 × 1) and dominoes (1 × 2).
 
-**Example 124.25 (Tower of Hanoi).** To move n discs: move n − 1 discs aside, move the largest, move n − 1 back: **Tₙ = 2Tₙ₋₁ + 1**, T₁ = 1. Claim Tₙ = 2ⁿ − 1. *Induction:* T₁ = 1 = 2¹ − 1; if Tₖ = 2ᵏ − 1 then Tₖ₊₁ = 2(2ᵏ − 1) + 1 = 2ᵏ⁺¹ − 1. ∎ (64 discs need 2⁶⁴ − 1 moves.)
+- The last tile is a square (leaving 1 × (n − 1)) or a domino (leaving 1 × (n − 2)): **tₙ = tₙ₋₁ + tₙ₋₂**, t₁ = 1, t₂ = 2
+- Therefore: tₙ = F_{n+1}: 1, 2, 3, 5, 8, 13, …, **t₁₀ = 89**.
+
+**Example 124.25 (Tower of Hanoi).** To move n discs: move n − 1 discs aside, move the largest, move n − 1 back: **Tₙ = 2Tₙ₋₁ + 1**, T₁ = 1.
+
+- Claim Tₙ = 2ⁿ − 1
+- *Induction:* T₁ = 1 = 2¹ − 1, if Tₖ = 2ᵏ − 1 then Tₖ₊₁ = 2(2ᵏ − 1) + 1 = 2ᵏ⁺¹ − 1. ∎
+- (64 discs need 2⁶⁴ − 1 moves.)
 
 ### Linear homogeneous recurrences with constant coefficients
 For **aₙ = p·aₙ₋₁ + q·aₙ₋₂**, try aₙ = rⁿ: r² = pr + q (the **characteristic equation**).
@@ -153,11 +212,25 @@ For **aₙ = p·aₙ₋₁ + q·aₙ₋₂**, try aₙ = rⁿ: r² = pr + q (the
 
 **Example 124.27 (repeated root).** *aₙ = 4aₙ₋₁ − 4aₙ₋₂, a₀ = 1, a₁ = 3.* (r − 2)² = 0; aₙ = (A + Bn)2ⁿ; A = 1, 2(1 + B) = 3 ⇒ B = ½. **aₙ = (n + 2)·2ⁿ⁻¹.** Check: a₂ = 12 − 4 = 8 = 4·2. ✔
 
-**Example 124.28 (Binet's formula).** Fₙ = Fₙ₋₁ + Fₙ₋₂: r² = r + 1 ⇒ r = φ = (1 + √5)/2, ψ = (1 − √5)/2. With F₀ = 0, F₁ = 1: **Fₙ = (φⁿ − ψⁿ)/√5.** Because |ψ| < 1, Fₙ is the integer nearest φⁿ/√5. E.g. φ¹⁰/√5 ≈ 55.004, F₁₀ = 55.
+**Example 124.28 (Binet's formula).** Fₙ = Fₙ₋₁ + Fₙ₋₂:
 
-**Example 124.29.** *aₙ = aₙ₋₁ + 2aₙ₋₂, a₀ = 0, a₁ = 1.* r² = r + 2 ⇒ r = 2, −1; aₙ = A2ⁿ + B(−1)ⁿ; A + B = 0, 2A − B = 1 ⇒ A = ⅓, B = −⅓. **aₙ = (2ⁿ − (−1)ⁿ)/3:** 0, 1, 1, 3, 5, 11, 21, …. (This counts tilings of a 2 × (n − 1) board by dominoes and 2 × 2 squares.)
+- r² = r + 1 ⇒ r = φ = (1 + √5)/2, ψ = (1 − √5)/2
+- With F₀ = 0, F₁ = 1: **Fₙ = (φⁿ − ψⁿ)/√5.** Because |ψ| < 1, Fₙ is the integer nearest φⁿ/√5
+- E.g
+- φ¹⁰/√5 ≈ 55.004, F₁₀ = 55.
 
-**Example 124.30 (non-homogeneous, summing).** *aₙ = aₙ₋₁ + n, a₀ = 0* gives aₙ = n(n + 1)/2 (unrolling). For aₙ = 2aₙ₋₁ + 1 (Hanoi) use the shift bₙ = aₙ + 1, which satisfies bₙ = 2bₙ₋₁.
+**Example 124.29.** *aₙ = aₙ₋₁ + 2aₙ₋₂, a₀ = 0, a₁ = 1.*
+
+- r² = r + 2 ⇒ r = 2, −1
+- aₙ = A2ⁿ + B(−1)ⁿ
+- A + B = 0, 2A − B = 1 ⇒ A = ⅓, B = −⅓
+- **aₙ = (2ⁿ − (−1)ⁿ)/3:** 0, 1, 1, 3, 5, 11, 21, …
+- (This counts tilings of a 2 × (n − 1) board by dominoes and 2 × 2 squares.)
+
+**Example 124.30 (non-homogeneous, summing).** *aₙ = aₙ₋₁ + n, a₀ = 0*
+
+- Gives aₙ = n(n + 1)/2 (unrolling)
+- For aₙ = 2aₙ₋₁ + 1 (Hanoi) use the shift bₙ = aₙ + 1, which satisfies bₙ = 2bₙ₋₁.
 
 ---
 
@@ -173,7 +246,14 @@ Convergence is irrelevant for our purposes: x is a bookkeeping device. (Compare 
 - (1 + x)ⁿ = Σ C(n, k)xᵏ (Binomial Theorem).
 - **Product rule:** the coefficient of xⁿ in A(x)B(x) is Σ aᵢbₙ₋ᵢ: choose i objects from "type A", n − i from "type B".
 
-**Example 124.31 (counting with coins).** *In how many ways can 10 be paid using coins of 1, 2, 5 (order ignored)?* A coin of value 1 contributes (1 + x + x² + ⋯) = 1/(1 − x); value 2 contributes 1/(1 − x²); value 5 contributes 1/(1 − x⁵). The answer is the coefficient of x¹⁰ in 1/((1 − x)(1 − x²)(1 − x⁵)), which is **10**. (Check by hand: fives used 0, 1, 2 give 6 + 3 + 1 = 10 ways.)
+**Example 124.31 (counting with coins).** *In how many ways can 10 be paid using coins of 1, 2, 5 (order ignored)?*
+
+- A coin of value 1 contributes (1 + x + x² + ⋯) = 1/(1 − x)
+- Value 2 contributes 1/(1 − x²)
+- Value 5 contributes 1/(1 − x⁵)
+- The answer is the coefficient of x¹⁰ in 1/((1 − x)(1 − x²)(1 − x⁵)), which is **10**
+- (Check by hand: fives used 0, 1, 2 give 6 + 3 + 1 = 10 ways.)
+
 The coefficients of x⁰ … x¹⁰ are 1, 1, 2, 2, 3, 4, 5, 6, 7, 8, 10.
 
 **Example 124.32 (Fibonacci).** Let F(x) = Σ Fₙxⁿ with F₀ = 0, F₁ = 1. The recurrence gives F(x) − x = xF(x) + x²F(x), so
@@ -305,7 +385,9 @@ Ramsey theory is the study of order that is *forced* to appear in large enough s
 
 ## Answer Key
 
-1. The complement map A ↦ S∖A is a bijection from k-subsets to (n − k)-subsets. For even subsets: toggling element 1 (add it if absent, remove it if present) changes the size parity, so it is a bijection between even and odd subsets; each class has 2ⁿ/2 = 2ⁿ⁻¹ subsets.
+1. The complement map A ↦ S∖A is a bijection from k-subsets to (n − k)-subsets
+   - For even subsets: toggling element 1 (add it if absent, remove it if present) changes the size parity, so it is a bijection between even and odd subsets
+   - Each class has 2ⁿ/2 = 2ⁿ⁻¹ subsets.
 2. C(8, 3) = **56**; through (2, 1): 3 × 10 = **30**.
 3. ⌈27/26⌉ = **2**; ⌈100/12⌉ = **9**.
 4. 30 + 25 + 20 − 10 − 8 − 6 + 3 = **54**.
@@ -318,11 +400,18 @@ Ramsey theory is the study of order that is *forced* to appear in large enough s
 11. C₅ = C(10, 5)/6 = 252/6 = **42**. Pairings of 6 people around a circle without crossings: 5 (label the people 1–6: {12,34,56}, {12,36,45}, {14,23,56}, {16,23,45}, {16,25,34}).
 12. C(10, 3) = 120, C(10, 4) = 210, sum 330 = C(11, 4). ✔
 13. Pairs (committee of k, chair): C(n, k)·k = n·C(n − 1, k − 1). Σ_k k·C(n, k) = n·Σ_k C(n − 1, k − 1) = **n·2ⁿ⁻¹**.
-14. Choose n people out of n men and n women: by Vandermonde Σ C(n, k)C(n, n − k) = C(2n, n); and C(n, n − k) = C(n, k). n = 4: 1 + 16 + 36 + 16 + 1 = 70 = C(8, 4).
+14. Choose n people out of n men and n women: by Vandermonde Σ C(n, k)C(n, n − k) = C(2n, n), and C(n, n − k) = C(n, k)
+   - n = 4: 1 + 16 + 36 + 16 + 1 = 70 = C(8, 4).
 15. By the largest-element argument (Example 124.3). 1 + 3 + 6 + 10 + 15 + 21 = Σ_{i=2}^{7} C(i, 2) = C(8, 3) = **56**.
-16. Boxes {1,2}, {3,4}, …, {2n − 1, 2n}: n boxes, n + 1 numbers ⇒ two share a box ⇒ consecutive. Divisibility: write each number as 2ᵃm, m odd; there are n odd values m ≤ 2n − 1, so two of the n + 1 numbers share m; the smaller divides the larger.
+16. Boxes {1,2}, {3,4}, …, {2n − 1, 2n}: n boxes, n + 1 numbers ⇒ two share a box ⇒ consecutive
+   - Divisibility: write each number as 2ᵃm, m odd
+   - There are n odd values m ≤ 2n − 1, so two of the n + 1 numbers share m
+   - The smaller divides the larger.
 17. Split the square into four 1 × 1 squares; two points share a small square; the maximum distance in a unit square is its diagonal, √2.
-18. Partial sums for 4, 7, 11, 1, 3, 8: S₀ = 0, S₁ = 4, S₂ = 11, S₃ = 22, S₄ = 23, S₅ = 26, S₆ = 34. Mod 6: 0, 4, 5, 4, 5, 2, 4. S₁ ≡ S₃ ⇒ a₂ + a₃ = 7 + 11 = 18, divisible by 6 ✔. In general: 7 partial sums but only 6 remainders, so two coincide, and their difference is a consecutive block.
+18. Partial sums for 4, 7, 11, 1, 3, 8: S₀ = 0, S₁ = 4, S₂ = 11, S₃ = 22, S₄ = 23, S₅ = 26, S₆ = 34
+   - Mod 6: 0, 4, 5, 4, 5, 2, 4
+   - S₁ ≡ S₃ ⇒ a₂ + a₃ = 7 + 11 = 18, divisible by 6 ✔
+   - In general: 7 partial sums but only 6 remainders, so two coincide, and their difference is a consecutive block.
 19. 4⁶ − 4·3⁶ + 6·2⁶ − 4·1⁶ = 4096 − 2916 + 384 − 4 = **1560**.
 20. Sets A₂, A₃, A₅ in {1, …, 30}: 15, 10, 6; pairs: 5, 3, 2; triple: 1. Union = 15 + 10 + 6 − 5 − 3 − 2 + 1 = 22; so φ(30) = 30 − 22 = **8**.
 21. The last tile is a square (leaving tₙ₋₁ tilings) or a domino (leaving tₙ₋₂), exclusive cases. t₁ = 1, t₂ = 2, then 3, 5, 8, 13, 21, 34, 55, **t₁₀ = 89**.
@@ -330,8 +419,16 @@ Ramsey theory is the study of order that is *forced* to appear in large enough s
 23. F(x) − x = xF(x) + x²F(x) ⇒ F(x) = x/(1 − x − x²) = x + x² + 2x³ + 3x⁴ + **5x⁵** + ⋯: F₅ = **5**.
 24. Total C(12, 2) = 66; subtract 3·C(6, 2) = 45 (one variable ≥ 6); no two variables can be ≥ 6. Answer **21**.
 25. Reflection argument as in Theorem 124.5. C₄ = C₀C₃ + C₁C₂ + C₂C₁ + C₃C₀ = 5 + 2 + 2 + 5 = 14 = C(8, 4)/5 = 70/5 ✔.
-26. For a convex polygon with vertices labelled 0, …, n + 1, edge (0, n + 1) lies in exactly one triangle with third vertex i + 1 for some i ∈ {0, …, n}; the triangle splits the polygon into an (i + 2)-gon and an (n − i + 1)-gon, giving Tₙ₊₁ = Σ TᵢTₙ₋ᵢ with the same initial value as Catalan (T₀ = 1 for the 2-gon "edge"). Hence Tₙ = Cₙ.
+26. For a convex polygon with vertices labelled 0, …, n + 1, edge (0, n + 1) lies in exactly one triangle with third vertex i + 1 for some i ∈ {0, …, n}
+   - The triangle splits the polygon into an (i + 2)-gon and an (n − i + 1)-gon, giving Tₙ₊₁ = Σ TᵢTₙ₋ᵢ with the same initial value as Catalan (T₀ = 1 for the 2-gon "edge")
+   - Therefore: Tₙ = Cₙ.
 27. Proof: Example 124.18 with n = 3 (3² + 1 = 10). Sequence: 3, 2, 1, 6, 5, 4, 9, 8, 7 (longest increasing 3, longest decreasing 3).
 28. Pigeonhole proof as in Theorem 124.6. K₅ colouring: pentagon edges red, diagonals blue (each is a 5-cycle).
-29. Colour 1, 2, 5, 6 red and 3, 4, 7, 8 blue. A 3-term AP a, a + d, a + 2d inside {1, 2, 5, 6} would need d ∈ {1, …, 5}; checking all triples (1,2,5), (1,2,6), (1,5,6), (2,5,6): none is an AP (differences 1,3 / 1,4 / 4,1 / 3,1). The same check works for {3, 4, 7, 8}: (3,4,7), (3,4,8), (3,7,8), (4,7,8): none. So no monochromatic 3-AP.
-30. Consider where the element n goes: it goes to position i ≠ n (n − 1 choices), and element i goes either to position n (then the remaining n − 2 elements form a derangement: Dₙ₋₂) or elsewhere (then relabel so i behaves like "n": Dₙ₋₁). So Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂). D₅ = 4(D₄ + D₃) = 4(9 + 2) = **44** ✔.
+29. Colour 1, 2, 5, 6 red and 3, 4, 7, 8 blue
+   - A 3-term AP a, a + d, a + 2d inside {1, 2, 5, 6} would need d ∈ {1, …, 5}
+   - Checking all triples (1,2,5), (1,2,6), (1,5,6), (2,5,6): none is an AP (differences 1,3 / 1,4 / 4,1 / 3,1)
+   - The same check works for {3, 4, 7, 8}: (3,4,7), (3,4,8), (3,7,8), (4,7,8): none
+   - Therefore: no monochromatic 3-AP.
+30. Consider where the element n goes: it goes to position i ≠ n (n − 1 choices), and element i goes either to position n (then the remaining n − 2 elements form a derangement: Dₙ₋₂) or elsewhere (then relabel so i behaves like "n": Dₙ₋₁)
+   - Therefore: Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂)
+   - D₅ = 4(D₄ + D₃) = 4(9 + 2) = **44** ✔.

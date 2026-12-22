@@ -61,9 +61,15 @@ In each image AB = 3, AC = 4, BC = 5 — lengths are preserved, so each image is
 
 In the figure ∠A = 30°, AB = 180 and BC = 110 are consistent with *two* different triangles, ABC₁ and ABC₂. (The exception is HL: with a right angle, SSA is safe.)
 
-**Example 58.2.** Is there a congruence? In △ABC and △DEF: AB = DE = 7, ∠B = ∠E = 50°, BC = EF = 9. Angle B lies between AB and BC, angle E between DE and EF, so △ABC ≅ △DEF by **SAS**.
+**Example 58.2.** In △ABC and △DEF: AB = DE = 7, ∠B = ∠E = 50°, BC = EF = 9. Is there a congruence?
 
-**Example 58.3.** △ABC ≅ △DEF with AB = 3x − 4, DE = 11, m∠C = (2y + 6)°, m∠F = 50°. Corresponding parts are equal: 3x − 4 = 11 → x = 5; 2y + 6 = 50 → y = 22.
+- Locate the angles: angle B lies between AB and BC, and angle E between DE and EF
+- Conclude: △ABC ≅ △DEF by **SAS**.
+
+**Example 58.3.** △ABC ≅ △DEF with AB = 3x − 4, DE = 11, m∠C = (2y + 6)°, m∠F = 50°.
+
+- Corresponding parts are equal: 3x − 4 = 11 → x = 5
+- 2y + 6 = 50 → y = 22.
 
 ### CPCTC
 **C**orresponding **P**arts of **C**ongruent **T**riangles are **C**ongruent. Prove the triangles congruent *first*, then use CPCTC to conclude about sides or angles.
@@ -78,7 +84,11 @@ In the figure ∠A = 30°, AB = 180 and BC = 110 are consistent with *two* diffe
 | 4. △AMC ≅ △BMD | SAS (2, 3, 2) |
 | 5. AC ≅ BD | CPCTC |
 
-**Example 58.5 (paragraph proof: Perpendicular Bisector Theorem).** Let M be the midpoint of AB, PM ⊥ AB. Then AM = BM, ∠PMA = ∠PMB = 90°, and PM = PM (reflexive). So △PMA ≅ △PMB by SAS, and PA = PB by CPCTC. ∎ Conversely, if PA = PB then △PAM ≅ △PBM by SSS (with the same midpoint M), so ∠PMA ≅ ∠PMB; as a linear pair they are each 90°, so P lies on the perpendicular bisector.
+**Example 58.5 (paragraph proof: Perpendicular Bisector Theorem).** Let M be the midpoint of AB, PM ⊥ AB.
+
+- Then AM = BM, ∠PMA = ∠PMB = 90°, and PM = PM (reflexive).
+- So △PMA ≅ △PMB by SAS, and PA = PB by CPCTC. ∎
+- Conversely, if PA = PB then △PAM ≅ △PBM by SSS (with the same midpoint M), so ∠PMA ≅ ∠PMB; as a linear pair they are each 90°, so P lies on the perpendicular bisector.
 
 ---
 
@@ -94,7 +104,10 @@ In the figure ∠A = 30°, AB = 180 and BC = 110 are consistent with *two* diffe
 
 **Example 58.6.** Vertex angle 40° → base angles (180° − 40°)/2 = **70°**. Base angle 50° → vertex angle 180° − 100° = **80°**.
 
-**Example 58.7.** An isosceles triangle has sides 7 and 15. Which is the leg? If legs are 7, 7 and base 15: 7 + 7 = 14 < 15, impossible. So legs 15, 15, base 7, perimeter **37**.
+**Example 58.7.** An isosceles triangle has sides 7 and 15. Which is the leg?
+
+- Try legs 7, 7 and base 15: 7 + 7 = 14 < 15, impossible.
+- Use legs 15, 15 and base 7: perimeter **37**.
 
 ---
 
@@ -103,7 +116,11 @@ In the figure ∠A = 30°, AB = 180 and BC = 110 are consistent with *two* diffe
 ### Triangle Inequality
 **The sum of any two sides of a triangle is greater than the third.** So for sides a and b, the third side c satisfies |a − b| < c < a + b.
 
-**Example 58.8.** Can 5, 7, 13 be a triangle? 5 + 7 = 12 < 13, **no**. Sides 6 and 11: 5 < c < 17. With integer sides 4 and 9: 5 < c < 13, so c ∈ {6, 7, 8, 9, 10, 11, 12}, **7** possibilities.
+**Example 58.8.** Can 5, 7, 13 be a triangle?
+
+- 5 + 7 = 12 < 13, **no**.
+- Sides 6 and 11: 5 < c < 17.
+- With integer sides 4 and 9: 5 < c < 13, so c ∈ {6, 7, 8, 9, 10, 11, 12}, **7** possibilities.
 
 **Also:** the largest angle is opposite the longest side.
 
@@ -254,20 +271,54 @@ A **construction** uses only a compass and straightedge. Each step is justified 
 8. 3x + 1 = 4x − 7 → x = 8; diagonal 25.
 9. Side 17, perimeter 68, area 240.
 10. 18 from the vertex; 9 from the side.
-11. Draw AC. 1. AB ∥ CD (Given). 2. ∠BAC ≅ ∠DCA (alternate interior angles). 3. AB ≅ CD (Given). 4. AC ≅ AC (Reflexive). 5. △ABC ≅ △CDA (SAS). 6. ∠BCA ≅ ∠DAC (CPCTC). 7. BC ∥ AD (alternate interior angles congruent ⇒ parallel). 8. ABCD has two pairs of parallel sides, so it is a parallelogram.
-12. 1. M is the midpoint of AB (Given). 2. AM ≅ BM (definition of midpoint). 3. ∠CAM ≅ ∠DBM (Given). 4. ∠AMC ≅ ∠BMD (Vertical Angles Theorem). 5. △AMC ≅ △BMD (ASA: ∠CAM, AM, ∠AMC ↔ ∠DBM, BM, ∠BMD). 6. AC ≅ BD (CPCTC).
-13. Translation: (6, −1), (9, −1), (6, 3). Reflection in x-axis: (1, −1), (4, −1), (1, −5). 180° rotation (x, y) → (−x, −y): (−1, −1), (−4, −1), (−1, −5). BC: original √(3² + 4²) = 5; translated (6,3)–(9,−1): √(9 + 16) = 5 ✓.
+11. Draw AC.
+   - 1.
+   - AB ∥ CD (Given).
+   - 2.
+   - ∠BAC ≅ ∠DCA (alternate interior angles).
+   - 3.
+   - AB ≅ CD (Given).
+   - 4.
+   - AC ≅ AC (Reflexive).
+   - 5.
+   - △ABC ≅ △CDA (SAS).
+   - 6.
+   - ∠BCA ≅ ∠DAC (CPCTC).
+   - 7.
+   - BC ∥ AD (alternate interior angles congruent ⇒ parallel).
+   - 8.
+   - ABCD has two pairs of parallel sides, so it is a parallelogram.
+12. 1.
+   - M is the midpoint of AB (Given).
+   - 2.
+   - AM ≅ BM (definition of midpoint).
+   - 3.
+   - ∠CAM ≅ ∠DBM (Given).
+   - 4.
+   - ∠AMC ≅ ∠BMD (Vertical Angles Theorem).
+   - 5.
+   - △AMC ≅ △BMD (ASA: ∠CAM, AM, ∠AMC ↔ ∠DBM, BM, ∠BMD).
+   - 6.
+   - AC ≅ BD (CPCTC).
+13. Translation: (6, −1), (9, −1), (6, 3).
+   - Reflection in x-axis: (1, −1), (4, −1), (1, −5).
+   - 180° rotation (x, y) → (−x, −y): (−1, −1), (−4, −1), (−1, −5).
+   - BC: original √(3² + 4²) = 5; translated (6,3)–(9,−1): √(9 + 16) = 5 ✓.
 14. 7, 15, 15 → 37 (7, 7, 15 is impossible). Sides 9 and 4: 9, 9, 4 → 22 (4, 4, 9 fails: 8 < 9).
 15. 8 km < c < 32 km.
 16. Rectangle ABCD: AB = DC (opposite sides of a parallelogram), ∠ABC ≅ ∠DCB (both right), BC = BC. △ABC ≅ △DCB by SAS, so diagonals AC ≅ DB by CPCTC.
 17. In parallelogram ABCD with diagonals meeting at E, AB ∥ DC gives ∠BAE ≅ ∠DCE and ∠ABE ≅ ∠CDE (alternate interior). AB = CD (opposite sides). So △ABE ≅ △CDE by ASA, giving AE = CE and BE = DE. ∎
 18. Isosceles △ABC, AB = AC, medians BD (D midpoint of AC) and CE (E midpoint of AB). AE = ½AB = ½AC = AD; ∠A is shared; AB = AC. So △ABD ≅ △ACE by SAS (AB = AC, ∠A, AD = AE), hence BD = CE by CPCTC.
-19. Quadrilateral ABCD with midpoints P, Q, R, S of AB, BC, CD, DA. In △ABC, PQ ∥ AC and PQ = ½AC; in △ADC, SR ∥ AC and SR = ½AC. So PQ ∥ SR and PQ = SR, so PQRS is a parallelogram (one pair of sides parallel and congruent).
+19. Quadrilateral ABCD with midpoints P, Q, R, S of AB, BC, CD, DA.
+   - In △ABC, PQ ∥ AC and PQ = ½AC; in △ADC, SR ∥ AC and SR = ½AC.
+   - So PQ ∥ SR and PQ = SR, so PQRS is a parallelogram (one pair of sides parallel and congruent).
 20. 5 < c < 13 → c = 6, 7, 8, 9, 10, 11, 12: 7 values. Isosceles when c = 9 (4, 9, 9). (c = 4 is not allowed.) So just one: c = 9.
 21. ∠C = 50°, ∠A = 80°; the longest side is BC (opposite 80°).
 22. ∠R = 60°; PR (opp. 50°) < PQ (opp. 60°) < QR (opp. 70°).
 23. No: 3 + 4 = 7 < 8, so the triangle inequality fails.
-24. Right triangles ABC, DEF (right angles at B, E) with AC = DF, AB = DE. Place DE on AB so E falls on B and F on the opposite side of AB from C; then C, B, F are collinear (90° + 90° = 180°) and △ACF has AC = AF, so ∠C = ∠F. Then △ABC ≅ △DEF by AAS.
+24. Right triangles ABC, DEF (right angles at B, E) with AC = DF, AB = DE.
+   - Place DE on AB so E falls on B and F on the opposite side of AB from C; then C, B, F are collinear (90° + 90° = 180°) and △ACF has AC = AF, so ∠C = ∠F.
+   - Then △ABC ≅ △DEF by AAS.
 25. AB = AC gives ∠B = ∠C; BD = CE. So △ABD ≅ △ACE (SAS) and AD = AE.
 26. The right angle is the largest angle (the other two sum to 90°), so its opposite side, the hypotenuse, is longest.
 27. Extend BP to meet AC at D. In △ABD, AB + AD > BD = BP + PD. In △PDC, PD + DC > PC. Add: AB + AD + PD + DC > BP + PD + PC, so AB + AC > PB + PC. ∎

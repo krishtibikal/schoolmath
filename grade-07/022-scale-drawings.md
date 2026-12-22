@@ -24,15 +24,28 @@ A **scale drawing** is a picture of a real object in which every length is multi
 
 ![Scale drawing of a room](assets/ch022-room.svg)
 
-**Example 22.1 — From drawing to actual.** On a map, 1 inch = 40 miles. Two towns are 3.5 inches apart on the map. Actual distance = 3.5 × 40 = **140 miles**.
+**Example 22.1 — From drawing to actual.** On a map, 1 inch = 40 miles.
+
+- Two towns are 3.5 inches apart on the map
+- Actual distance = 3.5 × 40 = **140 miles**
 
 **Example 22.2 — From actual to drawing.** A living room is 12 m by 7 m. Using 1 cm = 2 m: 12 ÷ 2 = **6 cm** and 7 ÷ 2 = **3.5 cm**.
 
-**Example 22.3 — Unit conversion in the scale.** A model uses the ratio 1 : 50. A real door is 2.1 m = 210 cm tall. Model height = 210 ÷ 50 = **4.2 cm**. A rule of thumb: *convert both lengths to the same unit first*.
+**Example 22.3 — Unit conversion in the scale.** A model uses the ratio 1 : 50.
 
-**Example 22.4 — Finding the scale.** A 15-cm drawing of a bridge represents an actual length of 60 m = 6,000 cm. Scale factor = 15 ÷ 6,000 = 1/400. So the scale is **1 : 400** (1 cm = 4 m).
+- A real door is 2.1 m = 210 cm tall
+- Model height = 210 ÷ 50 = **4.2 cm**
+- A rule of thumb: *convert both lengths to the same unit first*
 
-**Example 22.5 — Redrawing at a new scale.** A 12 ft by 20 ft patio is drawn at 1 in = 4 ft: 3 in × 5 in. To redraw at 1 in = 6 ft: 12 ÷ 6 = 2 in and 20 ÷ 6 = 3⅓ in. A *smaller* drawing needs a *larger* number of feet per inch.
+**Example 22.4 — Finding the scale.** A 15-cm drawing of a bridge represents an actual length of 60 m = 6,000 cm.
+
+- Scale factor = 15 ÷ 6,000 = 1/400
+- Scale: **1 : 400** (1 cm = 4 m)
+
+**Example 22.5 — Redrawing at a new scale.** A 12 ft by 20 ft patio is drawn at 1 in = 4 ft: 3 in × 5 in.
+
+- To redraw at 1 in = 6 ft: 12 ÷ 6 = 2 in and 20 ÷ 6 = 3⅓ in
+- A *smaller* drawing needs a *larger* number of feet per inch
 
 ### Lengths versus areas
 Angle measures stay the same in a scale drawing. Lengths are multiplied by the scale factor k, but **areas are multiplied by k²**.
@@ -41,7 +54,10 @@ Angle measures stay the same in a scale drawing. Lengths are multiplied by the s
 
 **Why it works.** A rectangle with sides a and b has area ab. Scaled by k, the sides are ka and kb, so the area is (ka)(kb) = k²·ab.
 
-**Example 22.6.** In a drawing with scale 1 cm = 3 m, a garden is 24 cm². Each cm represents 3 m, so each cm² represents 3 × 3 = 9 m². Actual area = 24 × 9 = **216 m²**.
+**Example 22.6.** In a drawing with scale 1 cm = 3 m, a garden is 24 cm².
+
+- Each cm represents 3 m, so each cm² represents 3 × 3 = 9 m²
+- Actual area = 24 × 9 = **216 m²**
 
 **Example 22.7.** A 4 in × 6 in photo is enlarged by a scale factor of 2.5: 10 in × 15 in. Area goes from 24 to 150 in², which is 24 × 2.5² = 24 × 6.25 = 150 ✓.
 
@@ -52,7 +68,10 @@ We can draw with a **ruler** (lengths), **protractor** (angles) and **compass** 
 
 **Drawing an angle with a protractor.** Place the center at the vertex, line the baseline up with one ray, then mark the required degree measure on the correct scale (starting at 0 on your baseline).
 
-**Example 22.8 — Right triangle by SAS.** Draw a triangle with sides 6 cm and 8 cm and an included angle of 90°. Draw the 6 cm segment, make a 90° angle at one end, mark 8 cm along the new ray, and join. Measuring the third side gives **10 cm** (the 6-8-10 right triangle).
+**Example 22.8 — Right triangle by SAS.** Draw a triangle with sides 6 cm and 8 cm and an included angle of 90°.
+
+- Draw the 6 cm segment, make a 90° angle at one end, mark 8 cm along the new ray, and join
+- Measuring the third side gives **10 cm** (the 6-8-10 right triangle)
 
 **Example 22.9 — Triangle by SSS with a compass.** Construct a triangle with sides 5, 4, 3 (units).
 1. Draw AB = 5.
@@ -93,7 +112,10 @@ Some sets of conditions fix exactly one triangle shape and size.
 - **AAA** gives triangles of the same *shape* but any *size* — a scale drawing family, not a single triangle.
 - **Two sides and an angle that is *not* between them** can give no triangle, one, or two.
 
-**Example 22.12.** Draw triangle ABC with AB = 6 cm, ∠A = 40°, ∠B = 60°. The angle sum gives ∠C = 80°. Two angles and the side between them (ASA): the triangle is **unique**.
+**Example 22.12.** Draw triangle ABC with AB = 6 cm, ∠A = 40°, ∠B = 60°.
+
+- The angle sum gives ∠C = 80°
+- Two angles and the side between them (ASA): the triangle is **unique**
 
 **Example 22.13.** Is there a triangle with angles 90°, 90°, 30°? The sum is 210° > 180°, so **no**.
 
@@ -113,7 +135,10 @@ A **cross section** is the two-dimensional shape you see when a **plane** slices
 - Slice **parallel to the base** → a rectangle (smaller than the base).
 - Slice vertically through the apex → a **triangle**.
 
-**Example 22.14.** A prism is 6 × 4 × 3 cm. A slice parallel to the 6 × 4 base has area 6 × 4 = **24 cm²**; a slice parallel to the 4 × 3 face has area **12 cm²**.
+**Example 22.14.** A prism is 6 × 4 × 3 cm.
+
+- A slice parallel to the 6 × 4 base has area 6 × 4 = **24 cm²**
+- A slice parallel to the 4 × 3 face has area **12 cm²**
 
 **Example 22.15.** A cube sliced parallel to a face gives a **square**. The same cube sliced along a diagonal plane through two opposite edges gives a **rectangle**.
 
@@ -135,9 +160,17 @@ A line that crosses two other lines is a **transversal**. When it crosses two li
 
 The converse is also true, and it is the key to the construction: **if a transversal makes equal corresponding angles (or equal alternate interior angles) with two lines, the lines are parallel.**
 
-**Example 22.16 — Finding angles.** In the figure, l ∥ m and ∠3 = 115°. Then ∠6 = 115° (alternate interior), ∠5 = 180° − 115° = 65° (co-interior, or linear pair with ∠6), ∠1 = ∠5 = 65° (corresponding), and ∠2 = 115° (vertical to ∠3).
+**Example 22.16 — Finding angles.** In the figure, l ∥ m and ∠3 = 115°.
 
-**Example 22.17 — Are the lines parallel?** A transversal makes a pair of alternate interior angles of (3x + 10)° and (5x − 30)°. For l ∥ m they must be equal: 3x + 10 = 5x − 30 → x = 20, so each angle is 70°. The lines are parallel only when x = 20.
+- ∠6 = 115° (alternate interior)
+- ∠5 = 180° − 115° = 65° (co-interior, or linear pair with ∠6)
+- ∠1 = ∠5 = 65° (corresponding)
+- ∠2 = 115° (vertical to ∠3)
+
+**Example 22.17 — Are the lines parallel?** A transversal makes a pair of alternate interior angles of (3x + 10)° and (5x − 30)°.
+
+- For l ∥ m they must be equal: 3x + 10 = 5x − 30 → x = 20, so each angle is 70°
+- The lines are parallel only when x = 20
 
 ### Constructing a line through a point parallel to a given line
 **Task.** Given a line l and a point P not on l, construct the line m through P with m ∥ l.

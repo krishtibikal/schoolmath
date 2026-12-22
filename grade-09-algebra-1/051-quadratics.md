@@ -35,7 +35,11 @@ A **quadratic function** has the form **f(x) = ax² + bx + c** (a ≠ 0). Its gr
 
 ![Anatomy of a parabola](assets/ch051-anatomy.svg)
 
-**Example 51.2.** y = −2x² + 8x − 3: axis x = −8/(−4) = 2; y = −8 + 16 − 3 = 5 → vertex **(2, 5)**, opens down, y-intercept −3, maximum value 5. Domain: all reals; range y ≤ 5.
+**Example 51.2.** y = −2x² + 8x − 3.
+
+- Axis: x = −8/(−4) = 2
+- y = −8 + 16 − 3 = 5 → vertex **(2, 5)**, opens down, y-intercept −3, maximum value 5
+- Domain: all reals; range y ≤ 5
 
 ### The role of a
 Larger |a| makes the parabola narrower; smaller |a| makes it wider; negative a reflects it over the x-axis.
@@ -149,7 +153,11 @@ If b² − 4ac ≥ 0, take square roots: x + b/2a = ±√(b² − 4ac)/(2a), so 
 
 **Splitting the middle term.** To factor ax² + bx + c, find two numbers with sum b and product ac, and split bx into those two terms.
 
-**Example 51.21.** 6x² − x − 2 = 0. ac = −12; the numbers with sum −1 and product −12 are −4 and 3. 6x² − 4x + 3x − 2 = 2x(3x − 2) + 1(3x − 2) = (3x − 2)(2x + 1). **x = 2/3 or x = −1/2.**
+**Example 51.21.** 6x² − x − 2 = 0.
+
+- Find the pair: ac = −12, and the numbers with sum −1 and product −12 are −4 and 3
+- Split the middle term and group: 6x² − 4x + 3x − 2 = 2x(3x − 2) + 1(3x − 2) = (3x − 2)(2x + 1)
+- **x = 2/3 or x = −1/2.**
 
 **Example 51.22.** 100x² − 20x + 1 = 0 → (10x − 1)² = 0 → **x = 1/10** (a repeated root; D = 0).
 
@@ -175,9 +183,18 @@ For ax² + bx + c = 0 with D = b² − 4ac:
 
 ## 51.9 Equations Reducible to Quadratics
 
-**Example 51.27 (rational).** 1/x + 1/(x + 3) = 7/10. Multiply by 10x(x + 3): 10(2x + 3) = 7x(x + 3) → 7x² + x − 30 = 0 → (7x + 15)(x − 2) = 0 (check: 7x² − 14x + 15x − 30 ✓). **x = 2 or x = −15/7.** Both satisfy the original (neither makes a denominator 0).
+**Example 51.27 (rational).** 1/x + 1/(x + 3) = 7/10.
 
-**Example 51.28 (radical).** √(2x + 3) = x. Square: 2x + 3 = x² → x² − 2x − 3 = 0 → x = 3 or −1. Check: x = 3: √9 = 3 ✓; x = −1: √1 = 1 ≠ −1, so −1 is **extraneous**. **x = 3.**
+- Multiply by 10x(x + 3): 10(2x + 3) = 7x(x + 3)
+- 7x² + x − 30 = 0
+- (7x + 15)(x − 2) = 0 (check: 7x² − 14x + 15x − 30 ✓)
+- **x = 2 or x = −15/7.** Both satisfy the original (neither makes a denominator 0)
+
+**Example 51.28 (radical).** √(2x + 3) = x.
+
+- Square: 2x + 3 = x² → x² − 2x − 3 = 0 → x = 3 or −1
+- Check: x = 3: √9 = 3 ✓; x = −1: √1 = 1 ≠ −1, so −1 is **extraneous**
+- **x = 3.**
 
 **Example 51.29 (biquadratic).** x⁴ − 13x² + 36 = 0. Let u = x²: u² − 13u + 36 = 0 → u = 4 or 9 → **x = ±2, ±3.**
 
@@ -187,21 +204,41 @@ For ax² + bx + c = 0 with D = b² − 4ac:
 
 ![Park rectangle](assets/ch051-park-rectangle.svg)
 
-**Example 51.30 (numbers).** Two numbers have sum 27 and product 182. Let one be x: x(27 − x) = 182 → x² − 27x + 182 = 0 → (x − 13)(x − 14) = 0. **The numbers are 13 and 14.**
+**Example 51.30 (numbers).** Two numbers have sum 27 and product 182.
 
-**Example 51.31 (speed).** A train travels 240 km at a uniform speed. If it were 10 km/h faster, the journey would take 2 hours less. Speed x: 240/x − 240/(x + 10) = 2 → x² + 10x − 1200 = 0 → (x + 40)(x − 30) = 0. **x = 30 km/h** (−40 rejected).
+- Let one be x: x(27 − x) = 182 → x² − 27x + 182 = 0 → (x − 13)(x − 14) = 0
+- **The numbers are 13 and 14.**
 
-**Example 51.32 (stream).** A boat has speed 15 km/h in still water and goes 30 km upstream and 30 km back in 4½ hours. Stream speed v: 30/(15 − v) + 30/(15 + v) = 9/2 → v² = 25 → **v = 5 km/h**.
+**Example 51.31 (speed).** A train travels 240 km at a uniform speed. If it were 10 km/h faster, the journey would take 2 hours less.
 
-**Example 51.33 (ages).** The sum of two ages is 25; four years ago the product of their ages was 60. Ages a and 25 − a: (a − 4)(21 − a) = 60 → a² − 25a + 144 = 0 → a = 9 or 16. **The ages are 16 and 9.**
+- Let the speed be x: 240/x − 240/(x + 10) = 2 → x² + 10x − 1200 = 0 → (x + 40)(x − 30) = 0
+- **x = 30 km/h** (−40 rejected)
 
-**Example 51.34 (work).** Two taps fill a tank in 4 h together. The smaller takes 6 h longer than the larger alone. Larger tap x h: 1/x + 1/(x + 6) = 1/4 → x² − 2x − 24 = 0 → x = 6 (−4 rejected). **The taps take 6 h and 12 h.**
+**Example 51.32 (stream).** A boat has speed 15 km/h in still water and goes 30 km upstream and 30 km back in 4½ hours.
+
+- Stream speed v: 30/(15 − v) + 30/(15 + v) = 9/2 → v² = 25 → **v = 5 km/h**
+
+**Example 51.33 (ages).** The sum of two ages is 25; four years ago the product of their ages was 60.
+
+- Ages a and 25 − a: (a − 4)(21 − a) = 60 → a² − 25a + 144 = 0 → a = 9 or 16
+- **The ages are 16 and 9.**
+
+**Example 51.34 (work).** Two taps fill a tank in 4 h together. The smaller takes 6 h longer than the larger alone.
+
+- Let the larger tap take x h: 1/x + 1/(x + 6) = 1/4 → x² − 2x − 24 = 0 → x = 6 (−4 rejected)
+- **The taps take 6 h and 12 h.**
 
 ![Right triangle word problem](assets/ch051-right-triangle.svg)
 
-**Example 51.35 (geometry).** A right triangle has sides x, 2x + 4 and 2x + 6 (the longest is the hypotenuse): x² + (2x + 4)² = (2x + 6)² → x² − 8x − 20 = 0 → x = 10. **Sides 10, 24, 26.**
+**Example 51.35 (geometry).** A right triangle has sides x, 2x + 4 and 2x + 6 (the longest is the hypotenuse).
 
-**Example 51.36 (area).** The length of a rectangular park is 3 m more than twice its breadth and its area is 90 m². With breadth b: b(2b + 3) = 90 → 2b² + 3b − 90 = 0 → (2b + 15)(b − 6) = 0 → **b = 6 m, length 15 m.**
+- Pythagoras: x² + (2x + 4)² = (2x + 6)² → x² − 8x − 20 = 0 → x = 10
+- **Sides 10, 24, 26.**
+
+**Example 51.36 (area).** The length of a rectangular park is 3 m more than twice its breadth and its area is 90 m².
+
+- With breadth b: b(2b + 3) = 90 → 2b² + 3b − 90 = 0 → (2b + 15)(b − 6) = 0
+- **b = 6 m, length 15 m.**
 
 ---
 

@@ -31,7 +31,13 @@ An **equation** says two quantities are *equal*. An **inequality** says one quan
 
 A **solution** of an inequality is any number that makes it true. Unlike an equation, an inequality usually has *infinitely many* solutions.
 
-**Example 18.1 — Testing solutions.** Is 6 a solution of x + 2 > 7? Replace x with 6: 6 + 2 = 8, and 8 > 7 is true, so **yes**. Is 5 a solution? 5 + 2 = 7, and 7 > 7 is false, so **no**. Yet x = 5.1, 10, and 1,000 all work. The solution set is *every number greater than 5*.
+**Example 18.1 — Testing solutions.** Is 6 a solution of x + 2 > 7?
+
+- Replace x with 6: 6 + 2 = 8, and 8 > 7 is true, so **yes**
+- Is 5 a solution?
+- 5 + 2 = 7, and 7 > 7 is false, so **no**
+- Yet x = 5.1, 10, and 1,000 all work
+- The solution set is *every number greater than 5*
 
 ### Graphing on a Number Line
 - **Open circle** (○) means the endpoint is **not** included (< or >).
@@ -40,9 +46,14 @@ A **solution** of an inequality is any number that makes it true. Unlike an equa
 
 ![Graphing simple inequalities](assets/ch018-graph-simple.svg)
 
-**Example 18.2.** Write and graph "a rider must be **at least** 48 inches tall." Let h = height in inches. At least means 48 or more: **h ≥ 48**. Closed circle at 48, shade to the right.
+**Example 18.2.** Write and graph "a rider must be **at least** 48 inches tall." Let h = height in inches.
 
-**Example 18.3 — Context matters.** "A bus holds **at most** 40 people" gives p ≤ 40. If p counts people, p must also be a whole number, so the realistic solutions are 0, 1, 2, …, 40 even though the algebra allows any number ≤ 40.
+- At least means 48 or more: **h ≥ 48**
+- Closed circle at 48, shade to the right
+
+**Example 18.3 — Context matters.** "A bus holds **at most** 40 people" gives p ≤ 40.
+
+- Realistic solutions: p counts people, so p must also be a whole number, giving the realistic solutions are 0, 1, 2, …, 40 even though the algebra allows any number ≤ 40
 
 The same idea applies to 2n + 1 < 9 when n counts whole objects: 2n < 8, so n < 4, and the solutions are n = 0, 1, 2, 3 only.
 
@@ -63,7 +74,10 @@ Adding or subtracting the same number on both sides keeps the inequality true an
 **Example 18.4.** Solve x − 9 ≥ 4.
 Add 9 to both sides: x ≥ 13. Check: x = 13 gives 4 ≥ 4 ✓; x = 20 gives 11 ≥ 4 ✓; x = 10 gives 1 ≥ 4 ✗.
 
-**Example 18.5.** Solve y + 12 < 5. Subtract 12: **y < −7**. Graph: open circle at −7, shade left.
+**Example 18.5.** Solve y + 12 < 5.
+
+- Subtract 12: **y < −7**
+- Graph: open circle at −7, shade left
 
 ### Multiplying or dividing by a **positive** number
 The direction stays the same.
@@ -82,7 +96,10 @@ Here the sign **reverses**.
 **Example 18.8.** Solve −3x < 21. Divide both sides by −3 **and flip the sign**: x > −7.
 Check: x = 0 gives 0 < 21 ✓. x = −10 gives 30 < 21 ✗. So x > −7 is right.
 
-**Example 18.9.** Solve −x/4 ≥ 2. Multiply by −4 and flip: x ≤ −8. Check x = −12: −(−12)/4 = 3 ≥ 2 ✓.
+**Example 18.9.** Solve −x/4 ≥ 2.
+
+- Multiply by −4 and flip: x ≤ −8
+- Check x = −12: −(−12)/4 = 3 ≥ 2 ✓
 
 **Common Mistake:** flipping the sign when the negative number is only in the *constant* (for example, x − 3 > −5 → x > −2, no flip). The sign flips only when you multiply or divide **both sides by** a negative.
 
@@ -138,9 +155,16 @@ Two inequalities can be combined.
 
 ![Compound inequalities](assets/ch018-compound.svg)
 
-**Example 18.17.** Solve −7 < 2x + 1 ≤ 9. Do the same step to all three parts: subtract 1: −8 < 2x ≤ 8; divide by 2: **−4 < x ≤ 4**.
+**Example 18.17.** Solve −7 < 2x + 1 ≤ 9.
 
-**Example 18.18.** Solve x + 3 < 1 **or** 2x > 10. First: x < −2. Second: x > 5. Answer: **x < −2 or x > 5**.
+- Do the same step to all three parts: subtract 1: −8 < 2x ≤ 8
+- Divide by 2: **−4 < x ≤ 4**
+
+**Example 18.18.** Solve x + 3 < 1 **or** 2x > 10.
+
+- First: x < −2
+- Second: x > 5
+- Answer: **x < −2 or x > 5**
 
 **Example 18.19.** A thermostat holds the temperature T between 68°F and 72°F, inclusive: **68 ≤ T ≤ 72**.
 
@@ -151,7 +175,13 @@ Two inequalities can be combined.
 
 **Example 18.20.** Solve 3x − 7 > 2x + 5 by transposing. Move 2x to the left (it becomes −2x) and −7 to the right (it becomes +7): 3x − 2x > 5 + 7, so **x > 12**.
 
-**Example 18.21 (fractions).** Solve (x + 3)/4 < (2x − 1)/3. The smallest common multiple of 4 and 3 is 12; multiplying by 12 (positive, so no flip) clears the fractions: 3(x + 3) < 4(2x − 1). Expand: 3x + 9 < 8x − 4. Transpose: 9 + 4 < 8x − 3x, so 13 < 5x, giving **x > 13/5 = 2.6**. Check x = 3: 6/4 = 1.5 and 5/3 ≈ 1.67, and 1.5 < 1.67 ✓. Check x = 2: 5/4 = 1.25 and 3/3 = 1 — 1.25 < 1 is false ✓.
+**Example 18.21 (fractions).** Solve (x + 3)/4 < (2x − 1)/3.
+
+- The smallest common multiple of 4 and 3 is 12; multiplying by 12 (positive, so no flip) clears the fractions: 3(x + 3) < 4(2x − 1)
+- Expand: 3x + 9 < 8x − 4
+- Transpose: 9 + 4 < 8x − 3x, so 13 < 5x, giving **x > 13/5 = 2.6**
+- Check x = 3: 6/4 = 1.5 and 5/3 ≈ 1.67, and 1.5 < 1.67 ✓
+- Check x = 2: 5/4 = 1.25 and 3/3 = 1 — 1.25 < 1 is false ✓
 
 ### Set-builder and interval notation
 The **solution set** can be written three ways.
@@ -173,7 +203,10 @@ The same inequality has different solution sets depending on which numbers are a
 Solving: 3x < 12, so x < 4.
 (a) **x = 1, 2, 3**. (b) **…, −2, −1, 0, 1, 2, 3** (infinitely many to the left). (c) every real number less than 4.
 
-**Example 18.23.** List the integer solutions of −3 < 2x + 1 ≤ 7. Subtract 1: −4 < 2x ≤ 6; divide by 2: −2 < x ≤ 3. The integers are **−1, 0, 1, 2, 3**.
+**Example 18.23.** List the integer solutions of −3 < 2x + 1 ≤ 7.
+
+- Subtract 1: −4 < 2x ≤ 6; divide by 2: −2 < x ≤ 3
+- The integers are **−1, 0, 1, 2, 3**
 
 **Example 18.24 — Greatest and smallest.** The greatest integer x with 5x − 3 < 22: 5x < 25, so x < 5 (not 5 itself): the greatest is **4**. The smallest integer with 2x + 1 ≥ 9: x ≥ 4, so the smallest is **4**.
 
@@ -182,18 +215,33 @@ Solving: 3x < 12, so x < 4.
 ## 18.7 Number Puzzles and Reasoning
 **Example 18.25 — Number puzzle.** "Three times a number decreased by 5 is more than 16." Let the number be n: 3n − 5 > 16, so 3n > 21 and **n > 7**. (The smallest whole number that works is 8: 3 × 8 − 5 = 19 > 16 ✓, while 3 × 7 − 5 = 16 is not more than 16.)
 
-**Example 18.26 — Consecutive odd numbers.** Find all pairs of consecutive odd positive integers, both smaller than 10, whose sum is more than 11. Let the smaller be x; the pair is x and x + 2. Conditions: x + (x + 2) > 11 → 2x > 9 → x > 4.5; and x + 2 < 10 → x < 8. So 4.5 < x < 8 with x odd: x = 5 or 7. Pairs: **(5, 7)** (sum 12) and **(7, 9)** (sum 16).
+**Example 18.26 — Consecutive odd numbers.** Find all pairs of consecutive odd positive integers, both smaller than 10, whose sum is more than 11.
+
+- Let the smaller be x; the pair is x and x + 2
+- Conditions: x + (x + 2) > 11 → 2x > 9 → x > 4.5; and x + 2 < 10 → x < 8
+- Combine: 4.5 < x < 8 with x odd: x = 5 or 7
+- Pairs: **(5, 7)** (sum 12) and **(7, 9)** (sum 16)
 
 **Example 18.27 — Averages.** Sunita scored 87 and 92 in two tests and 80 in the third. What does she need in the fourth for an average of at least 85? (87 + 92 + 80 + x)/4 ≥ 85 → 259 + x ≥ 340 → **x ≥ 81**.
 
-**Example 18.28 — Geometry.** The length of a rectangle is 3 cm more than its width w, and the perimeter is at least 38 cm. Then 2(w + w + 3) ≥ 38 → 4w + 6 ≥ 38 → w ≥ 8, so the width is **at least 8 cm** (and the length at least 11 cm).
+**Example 18.28 — Geometry.** The length of a rectangle is 3 cm more than its width w, and the perimeter is at least 38 cm.
+
+- Perimeter condition: 2(w + w + 3) ≥ 38 → 4w + 6 ≥ 38 → w ≥ 8, so the width is **at least 8 cm** (and the length at least 11 cm)
 
 ### Proving order properties
 Statements about inequalities can be *proved*, just as in geometry.
 
-**Example 18.29 — Prove: if a < b, then a < (a + b)/2 < b** (the average lies between). Since a < b, b − a > 0. Then (a + b)/2 − a = (b − a)/2 > 0, so a < (a + b)/2. Also b − (a + b)/2 = (b − a)/2 > 0, so (a + b)/2 < b. ∎
+**Example 18.29 — Prove: if a < b, then a < (a + b)/2 < b** (the average lies between).
 
-**Example 18.30 — Squaring is not always order-preserving.** Is "a < b ⟹ a² < b²" always true? No: take a = −3 and b = 2. Then a < b but a² = 9 > 4 = b². It *is* true when 0 ≤ a < b: then b² − a² = (b − a)(b + a) > 0, a product of two positive numbers.
+- Since a < b, b − a > 0
+- Subtract: (a + b)/2 − a = (b − a)/2 > 0, so a < (a + b)/2
+- Also b − (a + b)/2 = (b − a)/2 > 0, so (a + b)/2 < b. ∎
+
+**Example 18.30 — Squaring is not always order-preserving.** Is "a < b ⟹ a² < b²" always true?
+
+- No: take a = −3 and b = 2
+- Check: a < b but a² = 9 > 4 = b²
+- It *is* true when 0 ≤ a < b: then b² − a² = (b − a)(b + a) > 0, a product of two positive numbers
 
 ---
 

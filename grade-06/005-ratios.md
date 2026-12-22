@@ -65,7 +65,10 @@ Two ways to read a ratio table:
 - **Across** (between columns): multiply both rows by the same factor.
 - **Down** (within a column): the relationship between the quantities is always the same, 2 red for every 5 blue.
 
-**Example 5.4.** Is 6 : 9 equivalent to 14 : 21? Simplify: 6 : 9 = 2 : 3 and 14 : 21 = 2 : 3 → **yes**. Is 5 : 8 equivalent to 15 : 20? 5 × 3 = 15 but 8 × 3 = 24 ≠ 20 → **no**.
+**Example 5.4.** Is 6 : 9 equivalent to 14 : 21?
+
+- Simplify: 6 : 9 = 2 : 3 and 14 : 21 = 2 : 3 → **yes**
+- Is 5 : 8 equivalent to 15 : 20? 5 × 3 = 15 but 8 × 3 = 24 ≠ 20 → **no**
 
 ### Double number lines
 A **double number line** has two lines, one for each quantity, so that matching marks form equivalent ratios.
@@ -97,11 +100,18 @@ Each pair in a ratio table is an **ordered pair** (first quantity, second quanti
 ### Part–part–whole with tape diagrams
 When the *total* is known, add the ratio parts, find the value of one part, and scale.
 
-**Example 5.8.** Red and blue paint are mixed 5 : 3 to make 40 liters. Parts: 5 + 3 = 8 → 1 part = 40 ÷ 8 = 5 L. Red = 5 × 5 = **25 L**, blue = 3 × 5 = **15 L**. Check: 25 + 15 = 40 ✓.
+**Example 5.8.** Red and blue paint are mixed 5 : 3 to make 40 liters.
+
+- Parts: 5 + 3 = 8 → 1 part = 40 ÷ 8 = 5 L
+- Red = 5 × 5 = **25 L**, blue = 3 × 5 = **15 L**
+- Check: 25 + 15 = 40 ✓.
 
 ![Part-part-whole](assets/ch005-part-part-whole.svg)
 
-**Example 5.9 (three parts).** The angles of a triangle are in the ratio 2 : 3 : 4. Angles sum to 180°, so 9 parts = 180° → 1 part = 20°. Angles: **40°, 60°, 80°**.
+**Example 5.9 (three parts).** The angles of a triangle are in the ratio 2 : 3 : 4.
+
+- Angles sum to 180°, so 9 parts = 180° → 1 part = 20°
+- Angles: **40°, 60°, 80°**
 
 **Example 5.10 (given one part).** Pencils to pens are 7 : 4 and there are 28 pens. 28 ÷ 4 = 7 per part, so pencils = 7 × 7 = **49**.
 
@@ -181,7 +191,10 @@ Product of extremes = product of means: 5 × 40 = 8 × x → 200 = 8x → x = **
 
 **Example 5.24.** Find x in 12 : x = 9 : 15. 12 × 15 = 9x → x = 180 ÷ 9 = **20**.
 
-**Example 5.25 (fourth proportional).** The number x in a : b :: c : x is the *fourth proportional* of a, b, c. Find the fourth proportional of 6, 9, 14: 6 × x = 9 × 14 → x = 126 ÷ 6 = **21**.
+**Example 5.25 (fourth proportional).** The number x in a : b :: c : x is the *fourth proportional* of a, b, c. Find the fourth proportional of 6, 9, 14.
+
+- Cross-multiply: 6 × x = 9 × 14
+- x = 126 ÷ 6 = **21**
 
 **Continued proportion.** If a : b = b : c, then a, b, c are in *continued proportion* and b is the **mean proportional**; then b² = a × c. Example: 4 : 6 = 6 : 9 and 6² = 36 = 4 × 9.
 
@@ -218,7 +231,10 @@ Cost of 1 pen = 90 ÷ 6 = ₹15. Cost of 4 pens = 4 × 15 = **₹60**.
 **Example 5.31.** Divide ₹2,100 between Asha and Bilal in the ratio 4 : 3.
 Parts = 4 + 3 = 7; one part = 2100 ÷ 7 = ₹300. Asha gets 4 × 300 = **₹1,200**, Bilal 3 × 300 = **₹900**. Check: 1200 + 900 = 2100 ✓. Asha's share is 4/7 of the total.
 
-**Example 5.32 (given the whole in a different way).** The ratio of boys to girls in a school is 7 : 5 and there are 840 students. Parts = 12 → 840 ÷ 12 = 70. Boys = **490**, girls = **350**.
+**Example 5.32 (given the whole in a different way).** The ratio of boys to girls in a school is 7 : 5 and there are 840 students.
+
+- Parts = 12 → 840 ÷ 12 = 70
+- Boys = **490**, girls = **350**
 
 **Example 5.33 (ages).** The ages of a father and his son are in the ratio 5 : 2. The father is 45. Then 5 parts = 45 → 1 part = 9, so the son is 2 × 9 = **18**.
 
@@ -237,7 +253,11 @@ The common term b appears as 3 in the first and 4 in the second. Make it the sam
 **Example 5.37 (adding terms).** If a : b = c : d, then (a + b) : b = (c + d) : d.
 Proof: a/b = c/d → a/b + 1 = c/d + 1 → (a + b)/b = (c + d)/d. Test: 2 : 3 = 4 : 6 → 5 : 3 = 10 : 6 ✓.
 
-**Example 5.38 (income and savings).** The ratio of income to expenditure is 7 : 6 and the income is ₹14,000. Then 7 parts = 14,000, so 1 part = 2,000. Expenditure = 6 × 2,000 = ₹12,000 and savings = ₹2,000, so savings : income = 2,000 : 14,000 = **1 : 7**.
+**Example 5.38 (income and savings).** The ratio of income to expenditure is 7 : 6 and the income is ₹14,000.
+
+- Find one part: 7 parts = 14,000, so 1 part = 2,000
+- Expenditure = 6 × 2,000 = ₹12,000 and savings = ₹2,000
+- Savings : income = 2,000 : 14,000 = **1 : 7**
 
 ---
 

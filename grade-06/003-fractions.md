@@ -53,7 +53,7 @@ When the divisor is a fraction, the first meaning is the most useful: **a ÷ b a
 How many ¼-cup scoops are in 3 cups? That is 3 ÷ ¼.
 - Each whole cup holds 4 fourths.
 - 3 cups hold 3 × 4 = 12 fourths.
-- So **3 ÷ ¼ = 12**.
+- Result: **3 ÷ ¼ = 12**.
 
 ![How many fourths in 3](assets/ch003-whole-by-unit-fraction.svg)
 
@@ -119,7 +119,10 @@ Two numbers are **reciprocals** if their product is 1.
 Meaning: sharing ⅔ equally among 4 people gives each 1/6.
 
 ### Sharing a fraction
-**Example 3.9.** Three friends share ½ of a pizza equally. Each gets ½ ÷ 3 = ½ × ⅓ = **1/6** of the pizza. In the picture, cut the whole into 2 × 3 = 6 equal parts; the shaded half contains 3 of them, one for each friend.
+**Example 3.9.** Three friends share ½ of a pizza equally.
+
+- Each gets ½ ÷ 3 = ½ × ⅓ = **1/6** of the pizza
+- In the picture, cut the whole into 2 × 3 = 6 equal parts; the shaded half contains 3 of them, one for each friend.
 
 ![Sharing half](assets/ch003-share-half.svg)
 
@@ -147,7 +150,11 @@ Meaning: sharing ⅔ equally among 4 people gives each 1/6.
 
 **Example 3.13.** A trail is 3½ miles long. A runner covers ⅞ mile each lap-section. How many sections? 7/2 ÷ 7/8 = 7/2 × 8/7 = 56/14 = **4 sections**.
 
-**Example 3.14 (unknown factor).** Area of a rectangle = length × width. A rectangle has area 2/3 square meter and width 1/4 meter. Its length is 2/3 ÷ 1/4 = 2/3 × 4 = 8/3 = **2⅔ m**.
+**Example 3.14 (unknown factor).** Area of a rectangle = length × width. A rectangle has area 2/3 square meter and width 1/4 meter.
+
+- Length = area ÷ width: 2/3 ÷ 1/4
+- Multiply by the reciprocal: 2/3 × 4 = 8/3
+- Convert: **2⅔ m**
 
 **Example 3.15 (writing a story).** Write a story for 3/4 ÷ 1/8. *"A baker has ¾ of a kilogram of flour and uses ⅛ kilogram for each tiny loaf. How many loaves?"* 3/4 × 8 = 6 → **6 loaves**.
 
@@ -161,9 +168,15 @@ Before you compute, predict whether the quotient will be bigger or smaller than 
 | equal to 1 | quotient **equals** the dividend | 6 ÷ 1 = 6 |
 | between 0 and 1 | quotient is **larger** than the dividend | 6 ÷ ½ = 12 |
 
-**Example 3.16 (rates preview).** A snail crawls ⅜ meter in ½ minute. Its speed is ⅜ ÷ ½ = ⅜ × 2 = ¾ meter per minute. In a full minute it travels ¾ m, twice the distance covered in half a minute ✓.
+**Example 3.16 (rates preview).** A snail crawls ⅜ meter in ½ minute.
 
-**Example 3.17 (two-step).** A board 9¾ feet long is cut into pieces 1¼ feet long. 39/4 ÷ 5/4 = 39/5 = 7⅘. So **7 full pieces** with ⅘ of a piece (⅘ × 1¼ = 1 foot) left over.
+- Speed: ⅜ ÷ ½ = ⅜ × 2 = ¾ meter per minute
+- In a full minute it travels ¾ m, twice the distance covered in half a minute ✓.
+
+**Example 3.17 (two-step).** A board 9¾ feet long is cut into pieces 1¼ feet long.
+
+- Divide: 39/4 ÷ 5/4 = 39/5 = 7⅘
+- Result: **7 full pieces** with ⅘ of a piece (⅘ × 1¼ = 1 foot) left over.
 
 **Example 3.18 (checking with the multiplication fact).** If 2/5 ÷ 3/10 = 4/3, then 4/3 × 3/10 should equal 2/5: 12/30 = 2/5 ✓. Always use this fact to catch flipped-fraction mistakes.
 
@@ -173,19 +186,26 @@ Before you compute, predict whether the quotient will be bigger or smaller than 
 
 **Example 3.19 (how many pieces?).** A rope 7½ m long is cut into pieces ¾ m long. 15/2 ÷ 3/4 = 15/2 × 4/3 = 60/6 = **10 pieces**.
 
-**Example 3.20 (fraction of a fraction).** A tank is ⅔ full. After ¼ of the water is used, what fraction of the tank is full? Water left is ¾ of ⅔ = ¾ × ⅔ = 6/12 = **½ the tank**.
+**Example 3.20 (fraction of a fraction).** A tank is ⅔ full. After ¼ of the water is used, what fraction of the tank is full?
+
+- Water left is ¾ of ⅔
+- Multiply: ¾ × ⅔ = 6/12 = **½ the tank**
 
 **Example 3.21 (working backwards).** Anita read ⅖ of a book on Monday and ⅓ of the *remaining* pages on Tuesday. 12 pages are left. How long is the book?
 - After Monday: 1 − ⅖ = ⅗ of the book remains.
 - Tuesday: ⅓ of ⅗ = ⅕ of the book.
 - Left: ⅗ − ⅕ = ⅖ of the book = 12 pages.
-- Then ⅕ = 6 pages and the book has 5 × 6 = **30 pages**.
+- Total: ⅕ = 6 pages, so the book has 5 × 6 = **30 pages**.
 
 **Example 3.22 (rate).** A car travels 45 km in ¾ hour. Speed = 45 ÷ ¾ = 45 × 4/3 = **60 km/h**.
 
 **Example 3.23 (cloth).** A tailor needs ⅜ m of cloth per cap. From 4½ m how many caps? 9/2 ÷ 3/8 = 9/2 × 8/3 = 72/6 = **12 caps**, with nothing left over.
 
-**Example 3.24 (division is not commutative).** ⅔ ÷ ⅘ = ⅔ × 5/4 = 5/6, but ⅘ ÷ ⅔ = ⅘ × 3/2 = 6/5. The two answers are reciprocals of each other, not equal.
+**Example 3.24 (division is not commutative).**
+
+- ⅔ ÷ ⅘ = ⅔ × 5/4 = 5/6
+- ⅘ ÷ ⅔ = ⅘ × 3/2 = 6/5
+- The two answers are reciprocals of each other, not equal.
 
 **Example 3.25 (division is not associative).** (½ ÷ ⅓) ÷ ¼ = (3/2) × 4 = 6, but ½ ÷ (⅓ ÷ ¼) = ½ ÷ 4/3 = ½ × ¾ = 3/8. So brackets matter.
 

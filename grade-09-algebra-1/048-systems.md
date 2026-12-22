@@ -53,7 +53,11 @@ Use substitution when one variable is already isolated (or easy to isolate): rep
 - Substitute: 3x + 2(2x − 1) = 12 → 3x + 4x − 2 = 12 → 7x = 14 → x = 2.
 - Back-substitute: y = 2(2) − 1 = 3. Solution **(2, 3)**.
 
-**Example 48.3 (isolate first).** x + y = 10 and 3x − y = 6. From the first, y = 10 − x. Then 3x − (10 − x) = 6 → 4x − 10 = 6 → x = 4, so y = 6. Solution **(4, 6)**.
+**Example 48.3 (isolate first).** x + y = 10 and 3x − y = 6.
+
+- From the first, y = 10 − x
+- Then 3x − (10 − x) = 6 → 4x − 10 = 6 → x = 4, so y = 6
+- Solution **(4, 6)**
 
 *Why it works:* if y *equals* 2x − 1, then 2x − 1 can stand in for y anywhere without changing the truth of an equation.
 
@@ -91,7 +95,11 @@ Define two variables, write two equations, solve, then answer the question in wo
 
 ![Tickets graph](assets/ch048-word-problem.svg)
 
-**Example 48.9 (mixture).** How much $6/lb and $9/lb coffee make 20 lb worth $7.50/lb? x + y = 20, 6x + 9y = 150. Then 6x + 9(20 − x) = 150 → 180 − 3x = 150 → x = 10, y = 10: **10 lb of each**.
+**Example 48.9 (mixture).** How much $6/lb and $9/lb coffee make 20 lb worth $7.50/lb?
+
+- Set up: x + y = 20, 6x + 9y = 150
+- Then 6x + 9(20 − x) = 150 → 180 − 3x = 150 → x = 10, y = 10
+- **10 lb of each**
 
 ---
 
@@ -131,7 +139,11 @@ The solution of a **system of inequalities** is the overlap of all the half-plan
 ## 48.7 A Linear and a Quadratic Equation (HSA-REI.C.7)
 Substitution also solves a line with a parabola.
 
-**Example 48.14.** y = x² and y = x + 2. Set equal: x² = x + 2 → x² − x − 2 = 0 → (x − 2)(x + 1) = 0 → x = 2 or −1. The points are **(2, 4) and (−1, 1)**. A line and a parabola meet in 0, 1 or 2 points, depending on the discriminant.
+**Example 48.14.** y = x² and y = x + 2.
+
+- Set equal: x² = x + 2 → x² − x − 2 = 0 → (x − 2)(x + 1) = 0 → x = 2 or −1
+- The points are **(2, 4) and (−1, 1)**
+- A line and a parabola meet in 0, 1 or 2 points, depending on the discriminant
 
 ---
 
@@ -165,9 +177,16 @@ In general form: kx + 3y − (k − 3) = 0 and 12x + ky − k = 0. Ratios: k/12,
 - k = −6: third ratio = (−9)/(−6) = 3/2 ≠ −1/2 → **no solution**.
 - Any other k (k ≠ ±6, k ≠ 0) → **unique solution**.
 
-**Example 48.17.** Find k so that 2x + 3y = 7 and (k − 1)x + (k + 2)y = 3k have infinitely many solutions. Need 2/(k − 1) = 3/(k + 2) = 7/(3k). From the first equality 2k + 4 = 3k − 3, so k = 7; check 3/9 = 1/3 and 7/21 = 1/3 and 2/6 = 1/3 ✓.
+**Example 48.17.** Find k so that 2x + 3y = 7 and (k − 1)x + (k + 2)y = 3k have infinitely many solutions.
 
-**Example 48.18 (writing a second equation).** Given 2x + 3y − 8 = 0, write a second equation so that the pair has (a) a unique solution, (b) no solution, (c) infinitely many solutions. (a) x − y − 1 = 0 (different ratios 2/1 ≠ 3/(−1)). (b) 4x + 6y − 20 = 0 (parallel: ratios 1/2, 1/2, but −8/−20 = 2/5). (c) 4x + 6y − 16 = 0 (the same line).
+- Need 2/(k − 1) = 3/(k + 2) = 7/(3k)
+- From the first equality 2k + 4 = 3k − 3, so k = 7; check 3/9 = 1/3 and 7/21 = 1/3 and 2/6 = 1/3 ✓
+
+**Example 48.18 (writing a second equation).** Given 2x + 3y − 8 = 0, write a second equation so that the pair has (a) a unique solution, (b) no solution, (c) infinitely many solutions.
+
+- (a) x − y − 1 = 0 (different ratios 2/1 ≠ 3/(−1))
+- (b) 4x + 6y − 20 = 0 (parallel: ratios 1/2, 1/2, but −8/−20 = 2/5)
+- (c) 4x + 6y − 16 = 0 (the same line)
 
 ---
 
@@ -205,7 +224,12 @@ x = (b₁c₂ − b₂c₁)/1 = (1)(−8) − (2)(−5) = −8 + 10 = 2.
 y = (c₁a₂ − c₂a₁)/1 = (−5)(3) − (−8)(2) = −15 + 16 = 1.
 **(2, 1)**. Check: 4 + 1 = 5 ✓ and 6 + 2 = 8 ✓.
 
-**Example 48.22.** Solve 3x + 2y = 11 and 2x + 3y = 9 → 3x + 2y − 11 = 0, 2x + 3y − 9 = 0. a₁b₂ − a₂b₁ = 9 − 4 = 5; x = (2(−9) − 3(−11))/5 = 15/5 = 3; y = ((−11)(2) − (−9)(3))/5 = 5/5 = 1. **(3, 1)**.
+**Example 48.22.** Solve 3x + 2y = 11 and 2x + 3y = 9 → 3x + 2y − 11 = 0, 2x + 3y − 9 = 0.
+
+- a₁b₂ − a₂b₁ = 9 − 4 = 5
+- x = (2(−9) − 3(−11))/5 = 15/5 = 3
+- y = ((−11)(2) − (−9)(3))/5 = 5/5 = 1
+- **(3, 1)**
 
 **Choosing a method.** Substitution suits a variable with coefficient ±1; elimination suits equations in standard form; cross-multiplication is a fast formula when the numbers are small; graphing shows the picture. Any correct method gives the same answer.
 
@@ -220,7 +244,14 @@ Let u = 1/x, v = 1/y: 2u + 3v = 13 and 5u − 4v = −2. Multiply the first by 4
 **Example 48.24.** Solve 10/(x + y) + 2/(x − y) = 4 and 15/(x + y) − 5/(x − y) = −2.
 Let p = 1/(x + y), q = 1/(x − y): 10p + 2q = 4 and 15p − 5q = −2. Multiply the first by 5 and the second by 2: 50p + 10q = 20 and 30p − 10q = −4. Add: 80p = 16 → p = 1/5; then 2q = 4 − 2 = 2 → q = 1. So x + y = 5 and x − y = 1, giving **x = 3, y = 2**. Check: 10/5 + 2/1 = 4 ✓ and 15/5 − 5/1 = −2 ✓.
 
-**Example 48.25.** Solve 6x + 3y = 7xy and 3x + 9y = 11xy. If x = 0 then y = 0 satisfies both (the trivial solution). Otherwise divide by xy: 6/y + 3/x = 7 and 3/y + 9/x = 11. With u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11. Multiply the second by 2: 18u + 6v = 22; subtract the first: 15u = 15 → u = 1, then v = (7 − 3)/6 = 2/3. So **x = 1, y = 3/2** (and the trivial solution (0, 0)). Check: 6 + 4.5 = 10.5 = 7(1)(1.5) ✓.
+**Example 48.25.** Solve 6x + 3y = 7xy and 3x + 9y = 11xy.
+
+- If x = 0 then y = 0 satisfies both (the trivial solution)
+- Otherwise divide by xy: 6/y + 3/x = 7 and 3/y + 9/x = 11
+- With u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11
+- Multiply the second by 2: 18u + 6v = 22; subtract the first: 15u = 15 → u = 1, then v = (7 − 3)/6 = 2/3
+- So **x = 1, y = 3/2** (and the trivial solution (0, 0))
+- Check: 6 + 4.5 = 10.5 = 7(1)(1.5) ✓
 
 ---
 
@@ -230,9 +261,19 @@ Steps: (1) name two unknowns with units, (2) translate *each* sentence to an equ
 **Example 48.26 (digits).** The sum of the digits of a two-digit number is 9. Reversing the digits gives a number 27 larger. Find the number.
 Let the tens digit be t and the units digit u, so the number is 10t + u. Then t + u = 9 and (10u + t) − (10t + u) = 27 → 9u − 9t = 27 → u − t = 3. Adding: 2u = 12 → u = 6, t = 3. The number is **36** (check: 63 − 36 = 27 ✓).
 
-**Example 48.27 (fraction).** A fraction becomes 1 when 1 is subtracted from its numerator, and 1/2 when 8 is added to its denominator. Let the fraction be x/y: (x − 1)/y = 1 → x − y = 1; x/(y + 8) = 1/2 → 2x = y + 8. Substituting y = x − 1: 2x = x + 7 → x = 7, y = 6. The fraction is **7/6**. Check: 6/6 = 1 and 7/14 = 1/2 ✓.
+**Example 48.27 (fraction).** A fraction becomes 1 when 1 is subtracted from its numerator, and 1/2 when 8 is added to its denominator.
 
-**Example 48.28 (ages).** Ten years ago a father was 12 times as old as his son. Ten years from now he will be twice as old. Let father = f, son = s: f − 10 = 12(s − 10) → f = 12s − 110; f + 10 = 2(s + 10) → f = 2s + 10. Equate: 12s − 110 = 2s + 10 → s = 12, f = 34. **Son 12, father 34.** Check: ten years ago 24 and 2 (24 = 12 · 2 ✓); in ten years 44 and 22 ✓.
+- Let the fraction be x/y: (x − 1)/y = 1 → x − y = 1; x/(y + 8) = 1/2 → 2x = y + 8
+- Substituting y = x − 1: 2x = x + 7 → x = 7, y = 6
+- The fraction is **7/6**
+- Check: 6/6 = 1 and 7/14 = 1/2 ✓
+
+**Example 48.28 (ages).** Ten years ago a father was 12 times as old as his son.
+
+- Ten years from now he will be twice as old
+- Let father = f, son = s: f − 10 = 12(s − 10) → f = 12s − 110; f + 10 = 2(s + 10) → f = 2s + 10
+- Equate: 12s − 110 = 2s + 10 → s = 12, f = 34
+- **Son 12, father 34.** Check: ten years ago 24 and 2 (24 = 12 · 2 ✓); in ten years 44 and 22 ✓
 
 **Example 48.29 (speed, distance, time).** A train covers a distance at a uniform speed. If it were 10 km/h faster it would take 2 hours less; if it were 10 km/h slower it would take 3 hours more. Find the distance. Let speed x km/h and time t hours, so distance = xt.
 (x + 10)(t − 2) = xt → −2x + 10t = 20 → x = 5t − 10.
@@ -244,7 +285,12 @@ Let boat x km/h, stream y km/h. Upstream speed x − y, downstream x + y. With p
 
 **Example 48.31 (geometry).** Two complementary angles differ by 18°. x + y = 90, x − y = 18 → **54° and 36°**.
 
-**Example 48.32 (cyclic quadrilateral).** In cyclic ABCD, ∠A = (2x + 4)°, ∠B = (y + 3)°, ∠C = (2y + 10)°, ∠D = (4x − 5)°. Opposite angles of a cyclic quadrilateral sum to 180°: (2x + 4) + (2y + 10) = 180 → x + y = 83; (y + 3) + (4x − 5) = 180 → 4x + y = 182. Subtract: 3x = 99 → x = 33, y = 50. The angles are **70°, 53°, 110°, 127°** (sum 360° ✓).
+**Example 48.32 (cyclic quadrilateral).** In cyclic ABCD, ∠A = (2x + 4)°, ∠B = (y + 3)°, ∠C = (2y + 10)°, ∠D = (4x − 5)°.
+
+- Opposite angles of a cyclic quadrilateral sum to 180°: (2x + 4) + (2y + 10) = 180 → x + y = 83
+- (y + 3) + (4x − 5) = 180 → 4x + y = 182
+- Subtract: 3x = 99 → x = 33, y = 50
+- The angles are **70°, 53°, 110°, 127°** (sum 360° ✓)
 
 ---
 
@@ -346,10 +392,16 @@ Let boat x km/h, stream y km/h. Upstream speed x − y, downstream x + y. With p
 21. (a) 2/4 = 3/6 = 9/18: infinitely many. (b) 3/2 ≠ 2/(−3): one solution. (c) 2/4 = (−1)/(−2) = 1/2 but (−4)/(−9) = 4/9 ≠ 1/2: none.
 22. x + y = 6 and x − y = 2 meet at (4, 2). Meeting the x-axis at (6, 0) and (2, 0): base 4, height 2 → area 4.
 23. a₁b₂ − a₂b₁ = 9 − 4 = 5; x = (2(−9) − 3(−11))/5 = 3; y = ((−11)(2) − (−9)(3))/5 = 1. (3, 1).
-24. u = 1/x, v = 1/y: 2u + 5v = 1, 60u + 40v = 19. Then u = (1 − 5v)/2 → 30 − 150v + 40v = 19 → v = 1/10, u = 1/4. x = 4, y = 10. Check: 1/2 + 1/2 = 1 ✓; 15 + 4 = 19 ✓.
+24. u = 1/x, v = 1/y: 2u + 5v = 1, 60u + 40v = 19
+   - Then u = (1 − 5v)/2 → 30 − 150v + 40v = 19 → v = 1/10, u = 1/4
+   - x = 4, y = 10
+   - Check: 1/2 + 1/2 = 1 ✓; 15 + 4 = 19 ✓.
 25. 10t + u = 4(t + u) → 2t = u; 10u + t = 10t + u + 18 → u − t = 2 → t = 2, u = 4. The number is 24 (4 × 6 = 24 ✓; 42 = 24 + 18 ✓).
 26. n − 5 = 3(s − 5) → n = 3s − 10; n + 10 = 2(s + 10) → n = 2s + 10. So s = 20, n = 50. Check: 45 = 3 × 15 ✓; 60 = 2 × 30 ✓.
-27. p = 1/(x − y), q = 1/(x + y): 12p + 40q = 8, 16p + 32q = 8. ×4 and ×3: 48p + 160q = 32, 48p + 96q = 24 → q = 1/8, x + y = 8; 12p = 8 − 5 = 3 → p = 1/4, x − y = 4. Boat 6 km/h, stream 2 km/h.
+27. p = 1/(x − y), q = 1/(x + y): 12p + 40q = 8, 16p + 32q = 8
+   - ×4 and ×3: 48p + 160q = 32, 48p + 96q = 24 → q = 1/8, x + y = 8
+   - 12p = 8 − 5 = 3 → p = 1/4, x − y = 4
+   - Boat 6 km/h, stream 2 km/h.
 28. x + y = 12, 2x = y + 3 → 3x = 15 → x = 5, y = 7: fraction 5/7 (5/10 = 1/2 ✓).
 29. 2/(k − 1) = 3/(k + 2) → k = 7; check 7/(3k) = 7/21 = 1/3 = 2/6 = 3/9 ✓.
 30. Add: 200(x + y) = 1000 → x + y = 5. Subtract (second − first): 2x − 2y = 2 → x − y = 1. x = 3, y = 2. Check: 297 + 202 = 499 ✓; 303 + 198 = 501 ✓.

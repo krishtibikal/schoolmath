@@ -45,7 +45,11 @@ Tick marks (| || |||) show equal sides and arcs show equal angles. Equal parts l
 
 **Example 21.2.** If △DEF ≅ △XYZ, then DE = XY, EF = YZ, FD = ZX, ∠D = ∠X, ∠E = ∠Y, ∠F = ∠Z. Writing △DEF ≅ △YXZ would mean something different (D↔Y, E↔X), so always keep the order.
 
-**Example 21.3 — Finding missing parts.** △ABC ≅ △FED with AB = 6 cm, ∠B = 70°, ∠C = 50°. Matching: A↔F, B↔E, C↔D. Then FE = AB = 6 cm, ∠E = ∠B = 70°, ∠D = ∠C = 50°. Since the angles of △FED add to 180°, ∠F = 180° − 70° − 50° = **60°**, so ∠A = 60° as well.
+**Example 21.3 — Finding missing parts.** △ABC ≅ △FED with AB = 6 cm, ∠B = 70°, ∠C = 50°.
+
+- Matching: A↔F, B↔E, C↔D
+- Corresponding parts: FE = AB = 6 cm, ∠E = ∠B = 70°, ∠D = ∠C = 50°
+- Since the angles of △FED add to 180°, ∠F = 180° − 70° − 50° = **60°**, so ∠A = 60° as well
 
 **Example 21.4 — Perimeter.** If △ABC ≅ △DEF, AB = 8, BC = 10 and the perimeter of △ABC is 30, then CA = 30 − 8 − 10 = 12, so DF = **12**, EF = **10**, DE = **8**. Congruent triangles have equal perimeters and equal areas.
 
@@ -61,7 +65,10 @@ Do we really need to compare all six pairs? No! Just as three well-chosen facts 
 
 Why it works: a triangle with three given side lengths can be built in only one way (up to flipping or turning), as you saw when constructing triangles in Chapter 22.
 
-**Example 21.5.** △ABC has AB = 5, BC = 6, CA = 7. △PQR has PQ = 5, QR = 6, RP = 7. All three sides match, so **△ABC ≅ △PQR (SSS)**, and therefore ∠A = ∠P, ∠B = ∠Q, ∠C = ∠R.
+**Example 21.5.** △ABC has AB = 5, BC = 6, CA = 7.
+
+- △PQR has PQ = 5, QR = 6, RP = 7
+- All three sides match, so **△ABC ≅ △PQR (SSS)**, and therefore ∠A = ∠P, ∠B = ∠Q, ∠C = ∠R
 
 **Why triangles are rigid.** A frame with three bars cannot change shape because by SSS its shape is fixed by its side lengths. A four-bar frame (a quadrilateral) can lean over. That is why bridges, roof trusses and bicycle frames use triangles.
 
@@ -74,9 +81,16 @@ Why it works: a triangle with three given side lengths can be built in only one 
 
 In the figure, AB = PQ, AC = PR and the angle between them, ∠A = ∠P. The angle must sit **between** the two equal sides.
 
-**Example 21.6.** △ABC: AB = 4, ∠B = 75°, BC = 6. △DEF: DE = 4, ∠E = 75°, EF = 6. The angle B is between AB and BC; the angle E is between DE and EF. So **△ABC ≅ △DEF (SAS)**, and AC = DF ≈ 6.29 (by construction or measurement).
+**Example 21.6.** △ABC: AB = 4, ∠B = 75°, BC = 6.
 
-**Example 21.7 — Spot the included angle.** In △ABC and △PQR, AB = PQ, BC = QR and ∠A = ∠P. Is this SAS? The equal angle ∠A is **not** between AB and BC (the angle between them is ∠B). So SAS does not apply; this is the SSA case (§77.7).
+- △DEF: DE = 4, ∠E = 75°, EF = 6
+- The angle B is between AB and BC; the angle E is between DE and EF
+- Conclusion: **△ABC ≅ △DEF (SAS)**, and AC = DF ≈ 6.29 (by construction or measurement)
+
+**Example 21.7 — Spot the included angle.** In △ABC and △PQR, AB = PQ, BC = QR and ∠A = ∠P. Is this SAS?
+
+- The equal angle ∠A is **not** between AB and BC (the angle between them is ∠B)
+- Conclusion: SAS does not apply; this is the SSA case (§77.7)
 
 ---
 
@@ -85,12 +99,20 @@ In the figure, AB = PQ, AC = PR and the angle between them, ∠A = ∠P. The ang
 
 ![ASA](assets/ch021-asa.svg)
 
-**Example 21.8.** △ABC: ∠A = 60°, AB = 5, ∠B = 45°. △PQR: ∠P = 60°, PQ = 5, ∠Q = 45°. The side AB lies between ∠A and ∠B, and PQ between ∠P and ∠Q, so **△ABC ≅ △PQR (ASA)**. Then ∠C = ∠R = 75°, and AC = PR ≈ 3.66, BC = QR ≈ 4.48.
+**Example 21.8.** △ABC: ∠A = 60°, AB = 5, ∠B = 45°.
+
+- △PQR: ∠P = 60°, PQ = 5, ∠Q = 45°
+- The side AB lies between ∠A and ∠B, and PQ between ∠P and ∠Q, so **△ABC ≅ △PQR (ASA)**
+- Remaining parts: ∠C = ∠R = 75°, and AC = PR ≈ 3.66, BC = QR ≈ 4.48
 
 ### AAS: a consequence of ASA
 If two angles and a **non-included** side are equal, the triangles are still congruent. Because the angles of a triangle sum to 180°, the third angles must also be equal, and the situation becomes ASA.
 
-**Example 21.9.** △ABC and △DEF have ∠A = ∠D, ∠B = ∠E and AC = DF. The side AC is opposite ∠B, and DF is opposite ∠E, so this is **AAS**. Third angles: ∠C = 180° − ∠A − ∠B = ∠F. Now the side AC lies between ∠A and ∠C, and DF between ∠D and ∠F, so ASA gives △ABC ≅ △DEF.
+**Example 21.9.** △ABC and △DEF have ∠A = ∠D, ∠B = ∠E and AC = DF.
+
+- The side AC is opposite ∠B, and DF is opposite ∠E, so this is **AAS**
+- Third angles: ∠C = 180° − ∠A − ∠B = ∠F
+- Now the side AC lies between ∠A and ∠C, and DF between ∠D and ∠F, so ASA gives △ABC ≅ △DEF
 
 ---
 
@@ -101,9 +123,15 @@ If two angles and a **non-included** side are equal, the triangles are still con
 
 The **hypotenuse** is the side opposite the right angle (the longest side). This criterion works only for right triangles. It is SSA, but with the extra information that the angle is 90° (and the equal side is opposite it), which removes the ambiguity.
 
-**Example 21.10.** Two right triangles have hypotenuse 13 cm and one leg 5 cm. By RHS they are congruent. By the Pythagorean theorem both other legs are √(13² − 5²) = √144 = **12 cm**, which confirms that they match.
+**Example 21.10.** Two right triangles have hypotenuse 13 cm and one leg 5 cm.
 
-**Example 21.11 — Ladders.** Two ladders of the same length 10 m lean against a vertical wall and reach the same height 8 m. The wall is perpendicular to the ground, so each ladder forms a right triangle with hypotenuse 10 and a leg 8. By RHS the triangles are congruent, so both ladders stand **6 m** from the wall.
+- By RHS they are congruent
+- By the Pythagorean theorem both other legs are √(13² − 5²) = √144 = **12 cm**, which confirms that they match
+
+**Example 21.11 — Ladders.** Two ladders of the same length 10 m lean against a vertical wall and reach the same height 8 m.
+
+- The wall is perpendicular to the ground, so each ladder forms a right triangle with hypotenuse 10 and a leg 8
+- By RHS the triangles are congruent, so both ladders stand **6 m** from the wall
 
 ---
 
@@ -174,7 +202,12 @@ Because ∠ACO = ∠BDO are alternate angles for lines AC and BD cut by CD, **AC
 In △ABD and △ACD: AB = AC (given), BD = CD (D is the midpoint), AD = AD (common). So △ABD ≅ △ACD (SSS), and ∠B = ∠C by CPCTC. ∎
 Also, ∠ADB = ∠ADC by CPCTC, and they add to 180° along a straight line, so each is **90°**: the median to the base is also the altitude (and, since ∠BAD = ∠CAD, the angle bisector).
 
-**Example 21.15 — The converse.** If ∠B = ∠C in △ABC, then AB = AC. Draw AD ⟂ BC. In △ABD and △ACD: ∠B = ∠C (given), ∠ADB = ∠ADC = 90° and AD is common. So △ABD ≅ △ACD (AAS) and AB = AC. ∎ A triangle with two equal angles is isosceles.
+**Example 21.15 — The converse.** If ∠B = ∠C in △ABC, then AB = AC.
+
+- Draw AD ⟂ BC
+- In △ABD and △ACD: ∠B = ∠C (given), ∠ADB = ∠ADC = 90° and AD is common
+- Conclude: △ABD ≅ △ACD (AAS), so AB = AC. ∎
+- A triangle with two equal angles is isosceles
 
 **Example 21.16 — Equilateral.** If all three sides are equal, then every pair of sides is equal, so by Example 21.14 all three angles are equal: each is 180° ÷ 3 = **60°**.
 
@@ -188,14 +221,24 @@ Also, ∠ADB = ∠ADC by CPCTC, and they add to 180° along a straight line, so 
 
 So △ABC ≅ △CDA (ASA). By CPCTC, **AB = CD and BC = DA**: the opposite sides of a parallelogram are equal, and its opposite angles are equal too (∠B = ∠D). ∎
 
-**Example 21.18 — The converse.** If a quadrilateral ABCD has AB = DC and BC = AD, then by SSS △ABC ≅ △CDA. Therefore ∠BAC = ∠DCA, which are alternate angles, so AB ∥ DC; similarly AD ∥ BC. The quadrilateral is a **parallelogram**.
+**Example 21.18 — The converse.** If a quadrilateral ABCD has AB = DC and BC = AD, then by SSS △ABC ≅ △CDA.
 
-**Example 21.19 — Diagonals bisect each other.** In parallelogram ABCD the diagonals meet at O. In △AOB and △COD: AB = CD (opposite sides), ∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate angles). So △AOB ≅ △COD (ASA), giving **AO = CO and BO = DO**. ∎
+- Therefore ∠BAC = ∠DCA, which are alternate angles, so AB ∥ DC; similarly AD ∥ BC
+- The quadrilateral is a **parallelogram**
+
+**Example 21.19 — Diagonals bisect each other.** In parallelogram ABCD the diagonals meet at O.
+
+- In △AOB and △COD: AB = CD (opposite sides), ∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate angles)
+- Conclude: △AOB ≅ △COD (ASA), giving **AO = CO and BO = DO**. ∎
 
 ### Perpendicular bisector and angle bisector
 **Example 21.20.** *Every point on the perpendicular bisector of AB is equally far from A and B.* Let M be the midpoint of AB, and P a point on the perpendicular bisector. In △PMA and △PMB: AM = BM, ∠PMA = ∠PMB = 90°, PM is common. SAS gives △PMA ≅ △PMB, so **PA = PB**. ∎
 
-**Example 21.21.** *Every point on the bisector of ∠AOB is equally far from the two arms.* Let P be on the bisector; PM ⟂ OA and PN ⟂ OB. In △POM and △PON: ∠POM = ∠PON (bisector), ∠PMO = ∠PNO = 90°, OP is common. AAS gives △POM ≅ △PON, so **PM = PN**. ∎ (This is why the compass-and-straightedge constructions of Chapter 22 work.)
+**Example 21.21.** *Every point on the bisector of ∠AOB is equally far from the two arms.* Let P be on the bisector; PM ⟂ OA and PN ⟂ OB.
+
+- In △POM and △PON: ∠POM = ∠PON (bisector), ∠PMO = ∠PNO = 90°, OP is common
+- AAS gives △POM ≅ △PON, so **PM = PN**. ∎
+- (This is why the compass-and-straightedge constructions of Chapter 22 work.)
 
 ### Altitudes
 **Example 21.22.** In △ABC the altitudes BE (to AC) and CF (to AB) are equal. Prove AB = AC. In the right triangles BEC and CFB: ∠BEC = ∠CFB = 90°, hypotenuse BC is common, and BE = CF. By RHS, △BEC ≅ △CFB, so ∠BCE = ∠CBF, i.e., ∠C = ∠B. By Example 21.15, **AB = AC**. ∎
@@ -205,7 +248,10 @@ So △ABC ≅ △CDA (ASA). By CPCTC, **AB = CD and BC = DA**: the opposite side
 
 In △ABT and △CBD: ∠A = ∠C = 90°, AB = CB, ∠ABT = ∠CBD (vertical angles). ASA gives △ABT ≅ △CBD, so **AT = CD**. Measuring CD on dry land gives the river width. If AB = BC = 20 m and CD = 35 m, the river is **35 m** wide.
 
-**Example 21.24 — Kite.** In kite ABCD, AB = AD and CB = CD. Diagonal AC is common to △ABC and △ADC, so △ABC ≅ △ADC (SSS) and ∠B = ∠D. Also ∠BAC = ∠DAC, so the diagonal AC bisects ∠A (and ∠C).
+**Example 21.24 — Kite.** In kite ABCD, AB = AD and CB = CD.
+
+- Diagonal AC is common to △ABC and △ADC, so △ABC ≅ △ADC (SSS) and ∠B = ∠D
+- Also ∠BAC = ∠DAC, so the diagonal AC bisects ∠A (and ∠C)
 
 ---
 

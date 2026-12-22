@@ -92,7 +92,11 @@ More generally, comparing c² with a² + b²:
 
 **Example 39.5.** Is a triangle with sides 9, 12, 15 a right triangle? 9² + 12² = 81 + 144 = 225 = 15² → **yes**.
 
-**Example 39.6.** Sides 4, 5, 6: 16 + 25 = 41 vs. 6² = 36. Since 36 < 41 → **acute**. Sides 2, 3, 4: 4 + 9 = 13 < 16 → **obtuse**.
+**Example 39.6.** Sides 4, 5, 6: 16 + 25 = 41 vs.
+
+- 6² = 36.
+- Since 36 < 41 → **acute**.
+- Sides 2, 3, 4: 4 + 9 = 13 < 16 → **obtuse**.
 
 ---
 
@@ -109,7 +113,10 @@ More generally, comparing c² with a² + b²:
 
 **Example 39.10 (diagonal of a square).** A square with side s has diagonal d with d² = s² + s² = 2s², so **d = s√2**. For s = 90 ft (baseball diamond) from home plate to second base: 90√2 ≈ **127.3 ft**.
 
-**Example 39.10b (height of an isosceles triangle).** An isosceles triangle has two sides of 10 and a base of 12. The height drops to the midpoint of the base, splitting it into 6 and 6. Height: h² = 10² − 6² = 64 → **h = 8**. Area = ½ · 12 · 8 = **48**.
+**Example 39.10b (height of an isosceles triangle).** An isosceles triangle has two sides of 10 and a base of 12.
+
+- The height drops to the midpoint of the base, splitting it into 6 and 6. Height: h² = 10² − 6² = 64 → **h = 8**.
+- Area = ½ · 12 · 8 = **48**.
 
 **Example 39.10c (equilateral triangle).** Side 10: the height splits the base into 5 and 5, so h = √(100 − 25) = √75 = 5√3 ≈ **8.66**, and the area is ½ · 10 · 8.66 ≈ **43.3**.
 
@@ -293,7 +300,9 @@ For any natural number m > 1, **(2m, m² − 1, m² + 1)** is a triplet, because
 24. Hypotenuse 10; x = 6²/10 = 3.6, y = 8²/10 = 6.4; h = √(3.6 × 6.4) = 4.8 (also 6 × 8 ÷ 10 = 4.8).
 25. Half-diagonals 15 and 8: side = √(225 + 64) = 17 cm; perimeter 68 cm.
 26. Cut-off piece = (30 − 14)/2 = 8; height = √(100 − 64) = 6; area = ½(14 + 30)(6) = 132.
-27. See the figure: trapezium (parallel sides a, b; height a + b) has area ½(a + b)² = ½a² + ab + ½b². It is also three triangles: ½ab + ½ab + ½c². Equate: ½a² + ½b² = ½c² ⇒ a² + b² = c².
+27. See the figure: trapezium (parallel sides a, b; height a + b) has area ½(a + b)² = ½a² + ab + ½b².
+   - It is also three triangles: ½ab + ½ab + ½c².
+   - Equate: ½a² + ½b² = ½c² ⇒ a² + b² = c².
 28. Given a² + b² = c² in △ABC. Draw right triangle PQR with legs a, b; its hypotenuse is √(a² + b²) = c. Then △ABC ≅ △PQR by SSS, so △ABC has a right angle opposite c.
 29. √5 = hypotenuse of a right triangle with legs 2 and 1. On the number line mark 2, draw a perpendicular of length 1 at that point, join 0 to its top, and swing an arc of that length onto the line.
 30. Short side 9; long side 9√3 ≈ 15.59.

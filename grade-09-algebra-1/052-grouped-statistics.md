@@ -47,9 +47,9 @@ Smallest 38, largest 53, so range = 15. For classes of width 5 starting at 35:
 **Which class does 40 belong to?** In an **exclusive** table, a class "40 – 45" includes its lower limit 40 but *not* its upper limit 45. So the two 40's go in 40–45 (the values 38 and 39 are the 2 observations in 35–40). A value equal to an upper limit is always moved to the *next* class. This convention is stated in the table title ("lower limit included, upper limit excluded").
 
 **Vocabulary for one class, 40 – 45:**
-- lower limit 40, upper limit 45;
-- **class width** (size) = 45 − 40 = **5**;
-- **class mark** (midpoint) = (40 + 45) ÷ 2 = **42.5**.
+- Limits: lower limit 40, upper limit 45
+- **Class width** (size) = 45 − 40 = **5**
+- **Class mark** (midpoint) = (40 + 45) ÷ 2 = **42.5**.
 
 ---
 
@@ -63,7 +63,12 @@ Subtract the adjustment from each lower limit and add it to each upper limit.
 
 ![Class boundaries](assets/ch052-class-boundaries.svg)
 
-**Example 52.2.** Inclusive classes 100–149, 150–199, 200–249 (daily wages in ₹). Gap = 150 − 149 = 1, adjustment = 0.5. True classes: **99.5–149.5, 149.5–199.5, 199.5–249.5**. Class width = 50; class marks 124.5, 174.5, 224.5. (If you use the inclusive limits, (100 + 149)/2 = 124.5 — the same class mark, so for *means* you can use either, but for *histograms* you need the true boundaries.)
+**Example 52.2.** Inclusive classes 100–149, 150–199, 200–249 (daily wages in ₹).
+
+- Gap = 150 − 149 = 1, adjustment = 0.5
+- True classes: **99.5–149.5, 149.5–199.5, 199.5–249.5**
+- Class width = 50; class marks 124.5, 174.5, 224.5
+- (If you use the inclusive limits, (100 + 149)/2 = 124.5 — the same class mark, so for *means* you can use either, but for *histograms* you need the true boundaries.)
 
 ---
 
@@ -100,8 +105,8 @@ To find the median from the graph, go up the vertical axis to **n/2 = 20**, acro
 ## 52.4 Histograms
 
 A **histogram** is a graph of a grouped frequency distribution made of adjacent rectangles:
-- the horizontal axis is the variable, marked with the *class boundaries* (so the bars touch);
-- the **area** of each bar is proportional to the frequency of its class.
+- The horizontal axis is the variable, marked with the *class boundaries* (so the bars touch).
+- The **area** of each bar is proportional to the frequency of its class.
 
 If all classes have the same width, area is proportional to height, so we simply make the **height equal to the frequency**.
 
@@ -233,7 +238,11 @@ mean = 35 + 10 × (−23/40) = 35 − 5.75 = **29.25** ✓.
 
 All three methods give the same value; the choice of *a* changes the arithmetic but never the answer.
 
-**Example 52.9 (inclusive classes).** Daily wages (₹) of 50 workers: 100–149: 6, 150–199: 10, 200–249: 16, 250–299: 12, 300–349: 6. Class marks 124.5, 174.5, 224.5, 274.5, 324.5 (class width h = 50). Take a = 224.5: u = −2, −1, 0, 1, 2. Σfu = −12 − 10 + 0 + 12 + 12 = 2. Mean = 224.5 + 50 × 2/50 = **226.5**.
+**Example 52.9 (inclusive classes).** Daily wages (₹) of 50 workers: 100–149: 6, 150–199: 10, 200–249: 16, 250–299: 12, 300–349: 6.
+
+- Class marks 124.5, 174.5, 224.5, 274.5, 324.5 (class width h = 50)
+- Take a = 224.5: u = −2, −1, 0, 1, 2. Σfu = −12 − 10 + 0 + 12 + 12 = 2
+- Mean = 224.5 + 50 × 2/50 = **226.5**
 
 **Example 52.10 (finding a missing frequency).** Classes 10–20, 20–30, 30–40, 40–50, 50–60 have frequencies 5, 8, x, 12, 5 and the mean is 36. Find x.
 Class marks 15, 25, 35, 45, 55. Σfx = 75 + 200 + 35x + 540 + 275 = 1090 + 35x. Σf = 30 + x.
@@ -343,14 +352,18 @@ mode = l + ((f₁ − f₀) ÷ (2f₁ − f₀ − f₂)) × h = 20 + (12 − 7)
 5. 2, 10, 19, 24.
 6. (a) n = 40 (b) heights 5, 9, 14, 8, 4 (c) (−10, 0), (10, 5), (30, 9), (50, 14), (70, 8), (90, 4), (110, 0).
 7. Marks 10, 30, 50, 70, 90: Σfx = 50 + 270 + 700 + 560 + 360 = 1940; mean = 1940/40 = **48.5**.
-8. d = −40, −20, 0, 20, 40; fd = −200, −180, 0, 160, 160 → Σfd = −60; mean = 50 − 60/40 = 48.5. u = −2, −1, 0, 1, 2; fu = −10, −9, 0, 8, 8 → −3; mean = 50 + 20(−3/40) = 48.5.
+8. d = −40, −20, 0, 20, 40; fd = −200, −180, 0, 160, 160 → Σfd = −60; mean = 50 − 60/40 = 48.5
+   - u = −2, −1, 0, 1, 2; fu = −10, −9, 0, 8, 8 → −3; mean = 50 + 20(−3/40) = 48.5.
 9. Heights: 10 ÷ 5 × 5 = 10; 15; 40 ÷ 10 × 5 = 20; 60 ÷ 20 × 5 = 15.
-10. Boundaries 0.5–10.5, 10.5–20.5, …, 40.5–50.5; class marks 5.5, 15.5, 25.5, 35.5, 45.5; Σfx = 22 + 139.5 + 382.5 + 248.5 + 227.5 = 1020; n = 40; mean **25.5**.
+10. Boundaries 0.5–10.5, 10.5–20.5, …, 40.5–50.5; class marks 5.5, 15.5, 25.5, 35.5, 45.5
+   - Σfx = 22 + 139.5 + 382.5 + 248.5 + 227.5 = 1020; n = 40; mean **25.5**.
 11. Σfx = 120 + 250 + 35x + 270 + 110 = 750 + 35x; Σf = 26 + x. 750 + 35x = 31(26 + x) = 806 + 31x → 4x = 56 → **x = 14** (n = 40).
 12. Cumulative: 5, 14, 28, 36, 40 (upper limits 20, 40, 60, 80, 100). n/2 = 20, median class 40–60: median = 40 + (20 − 14)/14 × 20 = 40 + 8.57 = **48.57**.
 13. (30·62 + 20·72)/50 = 3300/50 = **66**; larger than Section A's 62 (weighted toward the higher group).
 14. P's sales are generally lower and more days have lower sales; its distribution is shifted left, so Q usually sells more. The higher peak for P means more days are concentrated at the low-sales classes.
-15. Boundaries 117.5–126.5, 126.5–135.5, …, 171.5–180.5; class marks 122, 131, 140, 149, 158, 167, 176; u = −3, −2, −1, 0, 1, 2, 3; fu = −9, −10, −9, 0, 5, 8, 6 → Σfu = −9; mean = 149 + 9(−9/40) = 149 − 2.025 = **146.975 ≈ 147.0 mm**.
+15. Boundaries 117.5–126.5, 126.5–135.5, …, 171.5–180.5; class marks 122, 131, 140, 149, 158, 167, 176
+   - u = −3, −2, −1, 0, 1, 2, 3; fu = −9, −10, −9, 0, 5, 8, 6 → Σfu = −9
+   - mean = 149 + 9(−9/40) = 149 − 2.025 = **146.975 ≈ 147.0 mm**.
 16. Modal class 40–60 (f₁ = 14, f₀ = 9, f₂ = 8): mode = 40 + (14 − 9)/(28 − 9 − 8) × 20 = 40 + 100/11 ≈ **49.09**.
 17. Σfx = Σf(a + d) = aΣf + Σfd; divide by Σf. A different a′ changes every d by a constant (a − a′) so Σfd′ = Σfd + (a − a′)Σf, and a′ + Σfd′/Σf = a + Σfd/Σf.
 18. New mean = 3 × old mean + 4. For 2, 4, 6: mean 4 → 16; the new values 10, 16, 22 have mean 16 ✓.

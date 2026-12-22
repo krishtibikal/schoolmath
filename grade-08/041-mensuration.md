@@ -33,7 +33,10 @@ Two copies of a trapezium with parallel sides a and b and height h fit together 
 
 **Example 41.3 (finding h).** Area 360 m², parallel sides 20 m and 25 m: ½(45)h = 360, h = 16 m.
 
-**Example 41.4 (isosceles trapezium).** Parallel sides 10 and 24, legs 25. The overhang on each side is (24 − 10)/2 = 7. Height = √(25² − 7²) = √576 = 24. Area = ½(34)(24) = 408.
+**Example 41.4 (isosceles trapezium).** Parallel sides 10 and 24, legs 25.
+
+- The overhang on each side is (24 − 10)/2 = 7. Height = √(25² − 7²) = √576 = 24.
+- Area = ½(34)(24) = 408.
 
 **Example 41.5 (canal).** Cross-section is a trapezium with top width 10 m, bottom width 6 m, depth 2.5 m: area = ½(16)(2.5) = 20 m². A 100 m length holds 2 000 m³ of water.
 
@@ -93,9 +96,15 @@ The same formula holds for a kite (the axis diagonal and the other one are perpe
 
 **Example 41.14.** Cylinder r = 7, h = 15 (π = 22/7): CSA = 2 · 22/7 · 7 · 15 = 660; TSA = 660 + 2 · 22/7 · 49 = 660 + 308 = 968.
 
-**Example 41.15 (painting walls).** A room 6 m × 5 m × 3 m. Four walls: 2 · 3 · 11 = 66 m². Less a door (2 m²) and a window (3 m²): 61 m². At ₹12 per m²: ₹732.
+**Example 41.15 (painting walls).** A room 6 m × 5 m × 3 m. Four walls: 2 · 3 · 11 = 66 m².
 
-**Example 41.16 (roller).** A roller has diameter 84 cm and length 120 cm. In one revolution it covers CSA = 2 · 22/7 · 42 · 120 = 31 680 cm². In 500 revolutions: 15 840 000 cm² = 1 584 m².
+- Less a door (2 m²) and a window (3 m²): 61 m².
+- At ₹12 per m²: ₹732.
+
+**Example 41.16 (roller).** A roller has diameter 84 cm and length 120 cm.
+
+- In one revolution it covers CSA = 2 · 22/7 · 42 · 120 = 31 680 cm².
+- In 500 revolutions: 15 840 000 cm² = 1 584 m².
 
 **Example 41.17 (open tank).** 2 m × 1.5 m × 1 m without a lid: surface = lw + 2h(l + w) = 3 + 2(3.5) = 10 m².
 

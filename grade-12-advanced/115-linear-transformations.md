@@ -166,7 +166,7 @@ A one-one and onto linear map is a **bijection**; bijective linear maps are call
 ### Computing kernel and image of a matrix map T(x) = Ax
 - **ker T = Null(A)**: solve Ax = 0 by row reduction.
 - **im T = Col(A)**: the span of the columns; a basis is given by the pivot columns of A.
-- So rank T = rank A and nullity T = nullity A (Chapter 114).
+- Therefore: rank T = rank A and nullity T = nullity A (Chapter 114).
 
 ### Example 115.8 — Kernel and image of a map ℝ³ → ℝ²
 T(x, y, z) = (x − y, y − z). Matrix A = ⎡1 −1 0 / 0 1 −1⎤ (already echelon).
@@ -178,7 +178,7 @@ T(x, y, z) = (x − y, y − z). Matrix A = ⎡1 −1 0 / 0 1 −1⎤ (already e
 M = ⎡1 2 1 / 2 4 3 / 1 2 2⎤. Row-reduce: R₂ − 2R₁ = (0, 0, 1), R₃ − R₁ = (0, 0, 1), R₃ − R₂ = 0; R₁ − R₂ = (1, 2, 0). RREF = ⎡1 2 0 / 0 0 1 / 0 0 0⎤: pivots in columns 1 and 3.
 - ker: x + 2y = 0, z = 0: ker = span{(−2, 1, 0)}. Check M(−2, 1, 0)ᵀ = (−2 + 2, −4 + 4, −2 + 2) = 0 ✓. Nullity 1.
 - im: pivot columns of M: (1, 2, 1), (1, 3, 2): a plane in ℝ³ (rank 2). Its equation: the normal (1, 2, 1) × (1, 3, 2) = (1, −1, 1), so im M = {x − y + z = 0}. Check (1, 2, 1): 1 − 2 + 1 = 0 ✓.
-- So M is not one-one (kernel ≠ 0) and not onto (plane ≠ ℝ³).
+- Therefore: M is not one-one (kernel ≠ 0) and not onto (plane ≠ ℝ³).
 
 ### Example 115.10 — Kernel and image of differentiation
 D : P₃ → P₃. ker D = {constant polynomials} = span{1}, nullity 1. im D = P₂ (every polynomial of degree ≤ 2 is a derivative: integrate it), rank 3. 1 + 3 = 4 = dim P₃. D is neither one-one (D(x) = D(x + 5)) nor onto P₃ (x³ is not a derivative of a polynomial in P₃).
@@ -452,7 +452,9 @@ Which of the above maps are bijections of ℝ² (det ≠ 0)? Rotations, reflecti
 
 ## Answer Key
 
-**1.** T(u + v) and T(cu) computed in Example 115.1(a): linear. Matrix columns T(1,0) = (2,1), T(0,1) = (−1,3): ⎡2 −1 / 1 3⎤. T(2, −1) = (4 + 1, 2 − 3) = (5, −1).
+**1.** T(u + v) and T(cu) computed in Example 115.1(a): linear
+   - Matrix columns T(1,0) = (2,1), T(0,1) = (−1,3): ⎡2 −1 / 1 3⎤
+   - T(2, −1) = (4 + 1, 2 − 3) = (5, −1).
 
 **2.** (i) T(0, 0) = (1, 0) ≠ (0, 0), so T cannot be linear. (ii) T(2·(1,0)) = T(2, 0) = (3, 0), but 2T(1, 0) = 2(2, 0) = (4, 0): homogeneity fails.
 
@@ -460,7 +462,9 @@ Which of the above maps are bijections of ℝ² (det ≠ 0)? Rotations, reflecti
 
 **4.** ⎡−1 0 / 0 1⎤; image of (4, −2) = (−4, −2).
 
-**5.** AB = ⎡1 2 / 0 1⎤⎡0 1 / 1 0⎤ = ⎡2 1 / 1 0⎤ (first swap coordinates, then shear). BA = ⎡0 1 / 1 0⎤⎡1 2 / 0 1⎤ = ⎡0 1 / 1 2⎤ (first shear, then swap). AB ≠ BA.
+**5.** AB = ⎡1 2 / 0 1⎤⎡0 1 / 1 0⎤ = ⎡2 1 / 1 0⎤ (first swap coordinates, then shear)
+   - BA = ⎡0 1 / 1 0⎤⎡1 2 / 0 1⎤ = ⎡0 1 / 1 2⎤ (first shear, then swap)
+   - AB ≠ BA.
 
 **6.** det = 6 − 5 = 1; inverse = ⎡2 −1 / −5 3⎤. Check: ⎡3 1 / 5 2⎤⎡2 −1 / −5 3⎤ = ⎡6 − 5, −3 + 3 / 10 − 10, −5 + 6⎤ = I ✓.
 
@@ -476,9 +480,13 @@ Which of the above maps are bijections of ℝ² (det ≠ 0)? Rotations, reflecti
 
 **12.** D = ⎡0 1 0 0 / 0 0 2 0 / 0 0 0 3 / 0 0 0 0⎤. ker D = constants (dim 1); im D = P₂ (dim 3); 1 + 3 = 4 ✓.
 
-**13.** P = (1/5)⎡1 2 / 2 4⎤. P² = (1/25)⎡1 + 4, 2 + 8 / 2 + 8, 4 + 16⎤ = (1/25)⎡5 10 / 10 20⎤ = P ✓. ker P = span{(2, −1)} (x + 2y = 0), im P = span{(1, 2)}.
+**13.** P = (1/5)⎡1 2 / 2 4⎤
+   - P² = (1/25)⎡1 + 4, 2 + 8 / 2 + 8, 4 + 16⎤ = (1/25)⎡5 10 / 10 20⎤ = P ✓
+   - ker P = span{(2, −1)} (x + 2y = 0), im P = span{(1, 2)}.
 
-**14.** F = ⎡−½ √3/2 / √3/2 ½⎤. F(1, √3) = (−½ + 3/2, √3/2 + √3/2) = (1, √3) ✓. F(√3, −1) = (−√3/2 − √3/2, 3/2 − ½) = (−√3, 1) = −(√3, −1) ✓ (perpendicular to the mirror).
+**14.** F = ⎡−½ √3/2 / √3/2 ½⎤
+   - F(1, √3) = (−½ + 3/2, √3/2 + √3/2) = (1, √3) ✓
+   - F(√3, −1) = (−√3/2 − √3/2, 3/2 − ½) = (−√3, 1) = −(√3, −1) ✓ (perpendicular to the mirror).
 
 **15.** P = ⎡1 1 / 1 −2⎤, P⁻¹ = (1/3)⎡2 1 / 1 −1⎤. [T]_B = diag(5, 2). A³ = P diag(125, 8) P⁻¹ = ⎡86 39 / 78 47⎤ (Example 115.18).
 
@@ -492,30 +500,59 @@ Which of the above maps are bijections of ℝ² (det ≠ 0)? Rotations, reflecti
 
 **20.** (2, 1) after scaling, then (−1, 2). Composite matrix ⎡0 −½ / ½ 0⎤.
 
-**21.** Matrix ⎡1 1 / 2 2⎤ has det 0. ker T: x + y = 0 ⇒ the line spanned by (1, −1) (non-zero kernel ⇒ not one-one). im T = span{(1, 2)} — the line y = 2x, not all of ℝ² ⇒ not onto. (rank 1 + nullity 1 = 2.)
+**21.** Matrix ⎡1 1 / 2 2⎤ has det 0
+   - ker T: x + y = 0 ⇒ the line spanned by (1, −1) (non-zero kernel ⇒ not one-one)
+   - im T = span{(1, 2)} — the line y = 2x, not all of ℝ² ⇒ not onto
+   - (rank 1 + nullity 1 = 2.)
 
 **22.** (a) A = ⎡3 2 / 1 4⎤. (b) det = 12 − 2 = 10 ≠ 0: invertible. (c) A⁻¹ = (1/10)⎡4 −2 / −1 3⎤; (x, y) = A⁻¹(38, 26)ᵀ = (1/10)(152 − 52, −38 + 78) = (1/10)(100, 40) = (10, 4). Check: 3·10 + 2·4 = 38 ✓; 10 + 4·4 = 26 ✓. So 10 units of A and 4 units of B.
 
 **23.** Proved in Theorems 115.2–115.3 (text).
 
-**24.** Multiply: top-left cos α cos β − sin α sin β; bottom-left sin α cos β + cos α sin β. Since R_{α+β} has first column (cos(α + β), sin(α + β)), comparison gives cos(α + β) = cos α cos β − sin α sin β and sin(α + β) = sin α cos β + cos α sin β. Geometric meaning: rotate by β then α = rotate by α + β.
+**24.** Multiply: top-left cos α cos β − sin α sin β
+   - bottom-left sin α cos β + cos α sin β
+   - Since R_{α+β} has first column (cos(α + β), sin(α + β)), comparison gives cos(α + β) = cos α cos β − sin α sin β and sin(α + β) = sin α cos β + cos α sin β
+   - Geometric meaning: rotate by β then α = rotate by α + β.
 
-**25.** See Theorem 115.4. Spanning of the images {T(uⱼ)} uses that {vᵢ, uⱼ} *spans* V; independence of them uses that {vᵢ, uⱼ} is *independent*; the kernel's own basis part is where T kills the vᵢ.
+**25.** See Theorem 115.4
+   - Spanning of the images {T(uⱼ)} uses that {vᵢ, uⱼ} *spans* V
+   - Independence of them uses that {vᵢ, uⱼ} is *independent*
+   - The kernel's own basis part is where T kills the vᵢ.
 
 **26.** Theorems 115.6–115.7.
 
-**27.** For v ∈ V: v = (v − Pv) + Pv with P(v − Pv) = Pv − P²v = 0, so v − Pv ∈ ker P and Pv ∈ im P: V = ker P + im P. If w ∈ ker P ∩ im P then w = Pu and Pw = 0; but Pw = P²u = Pu = w, so w = 0. For Problem 13: ker P = span{(2, −1)}, im P = span{(1, 2)}; these perpendicular lines span ℝ² and meet only at 0 ✓.
+**27.** For v ∈ V: v = (v − Pv) + Pv with P(v − Pv) = Pv − P²v = 0, so v − Pv ∈ ker P and Pv ∈ im P: V = ker P + im P
+   - If w ∈ ker P ∩ im P then w = Pu and Pw = 0, but Pw = P²u = Pu = w, so w = 0
+   - For Problem 13: ker P = span{(2, −1)}, im P = span{(1, 2)}
+   - These perpendicular lines span ℝ² and meet only at 0 ✓.
 
-**28.** With X = ⎡a b / c d⎤: XN = ⎡a a + b / c c + d⎤ and NX = ⎡a + c b + d / c d⎤. Equal ⇒ c = 0 and a = d. So X = ⎡a b / 0 a⎤ = aI + bN (a two-dimensional family; b free).
+**28.** With X = ⎡a b / c d⎤: XN = ⎡a a + b / c c + d⎤ and NX = ⎡a + c b + d / c d⎤
+   - Equal ⇒ c = 0 and a = d
+   - Therefore: X = ⎡a b / 0 a⎤ = aI + bN (a two-dimensional family; b free).
 
-**29.** If w = T(v) ∈ im T then T(w) = T²(v) = 0, so w ∈ ker T. Therefore rank T = dim im T ≤ dim ker T = n − rank T (rank–nullity), so 2·rank T ≤ n. Example in ℝ²: T = ⎡0 1 / 0 0⎤ (T² = 0, rank 1 = n/2).
+**29.** If w = T(v) ∈ im T then T(w) = T²(v) = 0, so w ∈ ker T
+   - Therefore rank T = dim im T ≤ dim ker T = n − rank T (rank–nullity), so 2·rank T ≤ n
+   - Example in ℝ²: T = ⎡0 1 / 0 0⎤ (T² = 0, rank 1 = n/2).
 
-**30.** F_β F_α = ⎡cos 2β sin 2β / sin 2β −cos 2β⎤⎡cos 2α sin 2α / sin 2α −cos 2α⎤. Top-left: cos 2β cos 2α + sin 2β sin 2α = cos(2β − 2α). Bottom-left: sin 2β cos 2α − cos 2β sin 2α = sin(2β − 2α). Top-right: cos 2β sin 2α − sin 2β cos 2α = −sin(2β − 2α). Bottom-right: sin 2β sin 2α + cos 2β cos 2α = cos(2β − 2α). This is R_{2(β − α)} ✓.
+**30.** F_β F_α = ⎡cos 2β sin 2β / sin 2β −cos 2β⎤⎡cos 2α sin 2α / sin 2α −cos 2α⎤
+   - Top-left: cos 2β cos 2α + sin 2β sin 2α = cos(2β − 2α)
+   - Bottom-left: sin 2β cos 2α − cos 2β sin 2α = sin(2β − 2α)
+   - Top-right: cos 2β sin 2α − sin 2β cos 2α = −sin(2β − 2α)
+   - Bottom-right: sin 2β sin 2α + cos 2β cos 2α = cos(2β − 2α)
+   - This is R_{2(β − α)} ✓.
 
-**31.** F = ⅓⎡1 −2 −2 / −2 1 −2 / −2 −2 1⎤. F(1, −1, 0)ᵀ = ⅓(1 + 2, −2 − 1, −2 + 2) = ⅓(3, −3, 0) = (1, −1, 0) ✓ (it lies in the mirror). F² = I: for n a unit vector (I − 2nnᵀ)² = I − 4nnᵀ + 4n(nᵀn)nᵀ = I.
+**31.** F = ⅓⎡1 −2 −2 / −2 1 −2 / −2 −2 1⎤
+   - F(1, −1, 0)ᵀ = ⅓(1 + 2, −2 − 1, −2 + 2) = ⅓(3, −3, 0) = (1, −1, 0) ✓ (it lies in the mirror)
+   - F² = I: for n a unit vector (I − 2nnᵀ)² = I − 4nnᵀ + 4n(nᵀn)nᵀ = I.
 
-**32.** If Σcᵢvᵢ = 0 with some cᵢ ≠ 0 then ΣcᵢT(vᵢ) = T(0) = 0 with the same non-trivial coefficients: images are dependent. If T is one-one and ΣcᵢT(vᵢ) = 0 with independent vᵢ, then T(Σcᵢvᵢ) = 0 ⇒ Σcᵢvᵢ ∈ ker T = {0} ⇒ all cᵢ = 0. Without one-one: the zero map sends the independent set {e₁, e₂} to the dependent {0, 0}.
+**32.** If Σcᵢvᵢ = 0 with some cᵢ ≠ 0 then ΣcᵢT(vᵢ) = T(0) = 0 with the same non-trivial coefficients: images are dependent
+   - If T is one-one and ΣcᵢT(vᵢ) = 0 with independent vᵢ, then T(Σcᵢvᵢ) = 0 ⇒ Σcᵢvᵢ ∈ ker T = {0} ⇒ all cᵢ = 0
+   - Without one-one: the zero map sends the independent set {e₁, e₂} to the dependent {0, 0}.
 
 **33.** Rank 1 ⇒ A = uvᵀ (a column times a row). A² = u(vᵀu)vᵀ = (vᵀu)A, and tr A = Σuᵢvᵢ = vᵀu. So A² = (tr A)A.
 
-**34.** ker g = {(x, y) : x + y = 0} = span{(1, −1)}, nullity 1; im g = ℝ, rank 1; 1 + 1 = 2 ✓. g is onto but not one-one, so it has no inverse function ℝ → ℝ²: "one-one *and* onto ⇒ invertible" requires both, and g fails the first. (Dimensions differ: a map between spaces of different dimensions can never be a bijection that is linear.)
+**34.** ker g = {(x, y) : x + y = 0} = span{(1, −1)}, nullity 1
+   - im g = ℝ, rank 1
+   - 1 + 1 = 2 ✓
+   - g is onto but not one-one, so it has no inverse function ℝ → ℝ²: "one-one *and* onto ⇒ invertible" requires both, and g fails the first
+   - (Dimensions differ: a map between spaces of different dimensions can never be a bijection that is linear.)

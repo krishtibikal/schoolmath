@@ -100,9 +100,16 @@ Check how well it fits: at x = 3, y = 70 (actual 67); at x = 4.5, y = 79 (actual
 
 ![Interpolation and extrapolation](assets/ch042-extrapolate.svg)
 
-**Example 42.4.** The hot-chocolate trend line is y = −0.8x + 74, where x is the temperature in °F and y is cups sold. Slope: for each 1° warmer, about **0.8 fewer** cups are sold. At 55°F: −0.8(55) + 74 = **30 cups**.
+**Example 42.4.** The hot-chocolate trend line is y = −0.8x + 74, where x is the temperature in °F and y is cups sold.
 
-**Example 42.5 (comparing lines).** Points (1, 3), (2, 5), (3, 8), (4, 9). Line A: y = 2x + 1 gives 3, 5, 7, 9 — misses by 0, 0, 1, 0 (total 1). Line B: y = 3x gives 3, 6, 9, 12 — misses by 0, 1, 1, 3 (total 5). Line A fits better.
+- Slope: for each 1° warmer, about **0.8 fewer** cups are sold.
+- At 55°F: −0.8(55) + 74 = **30 cups**.
+
+**Example 42.5 (comparing lines).** Points (1, 3), (2, 5), (3, 8), (4, 9).
+
+- Line A: y = 2x + 1 gives 3, 5, 7, 9 — misses by 0, 0, 1, 0 (total 1).
+- Line B: y = 3x gives 3, 6, 9, 12 — misses by 0, 1, 1, 3 (total 5).
+- Line A fits better.
 
 ---
 
@@ -125,7 +132,10 @@ To compare groups of different sizes, convert counts to **relative frequencies**
 
 **Is there an association?** If the percentages are about the same in every row, the variables are **not associated**. If they differ noticeably (70% vs. 40%), there is an **association**: in this sample, eighth-graders are more likely to play daily.
 
-**Example 42.6.** Of 70 students, 30 have a part-time job and 40 do not. Enough sleep? Job: 10 yes, 20 no. No job: 28 yes, 12 no.
+**Example 42.6.** Of 70 students, 30 have a part-time job and 40 do not. Enough sleep?
+
+- Job: 10 yes, 20 no.
+- No job: 28 yes, 12 no.
 
 | | Enough sleep | Not enough | Total |
 |---|---|---|---|
@@ -135,7 +145,11 @@ To compare groups of different sizes, convert counts to **relative frequencies**
 
 Row relative frequencies: Job: 10/30 ≈ **33%** enough sleep. No job: 28/40 = **70%**. The gap suggests an association: students with jobs are less likely to get enough sleep.
 
-**Example 42.7 (no association).** Pets and sports: Pet: 24 play, 16 don't (40). No pet: 36 play, 24 don't (60). Percent who play: 24/40 = 60%; 36/60 = 60%. Equal → **no association**.
+**Example 42.7 (no association).** Pets and sports: Pet: 24 play, 16 don't (40).
+
+- No pet: 36 play, 24 don't (60).
+- Percent who play: 24/40 = 60%; 36/60 = 60%.
+- Equal → **no association**.
 
 ---
 
@@ -165,7 +179,10 @@ A **double bar graph** has two bars for each category so that two groups can be 
 
 ![Double bar graph of average marks in two sections](assets/ch042-double-bar.svg)
 
-**Example 42.10.** In the figure, Section A scores 78, 70, 64, 72, 60 and Section B 66, 74, 70, 58, 68. A leads in Maths by 78 − 66 = 12 marks, B leads in Science, English and Social. Means: A = 344 ÷ 5 = 68.8, B = 336 ÷ 5 = 67.2.
+**Example 42.10.** In the figure, Section A scores 78, 70, 64, 72, 60 and Section B 66, 74, 70, 58, 68.
+
+- A leads in Maths by 78 − 66 = 12 marks, B leads in Science, English and Social.
+- Means: A = 344 ÷ 5 = 68.8, B = 336 ÷ 5 = 67.2.
 
 Choose the display to fit the question; Chapter 43 adds histograms and pie charts.
 
@@ -248,13 +265,18 @@ Choose the display to fit the question; Chapter 43 adds histograms and pie chart
 1. (a) positive, roughly linear (b) negative, linear (c) none (d) non-linear (arch).
 2. Negative, linear (strong): as temperature rises, sales fall.
 3. (5, 2).
-4. Slope −0.8: each 1°F warmer is associated with about 0.8 fewer cups sold. Intercept 74: predicted sales at 0°F (outside the data range, so not very reliable). At 55: −0.8(55) + 74 = 30 cups.
+4. Slope −0.8: each 1°F warmer is associated with about 0.8 fewer cups sold.
+   - Intercept 74: predicted sales at 0°F (outside the data range, so not very reliable).
+   - At 55: −0.8(55) + 74 = 30 cups.
 5. m = 24/6 = 4; 10 = 4(2) + b → b = 2; y = 4x + 2; at x = 5: 22.
 6. Boys dislike 12; girls like 17; total like 35; total dislike 20 (check: 35 + 20 = 55).
 7. Boys: 18/30 = 60%; girls: 17/25 = 68%. The difference is small (8 points), so only a weak (if any) association.
 8. False. Association does not prove causation (there may be a third variable).
 9. m = (85 − 60)/5 = 5; 60 = 5(1) + b → b = 55; y = 5x + 55. Each extra hour ≈ 5 more points. At 4.5 hours: 5(4.5) + 55 = 77.5.
-10. Slope: the car loses about $1,200 of value per year. Intercept: the car was worth $18,000 when new (a = 0). At 5 years: $12,000. V = 0 at a = 15 years; this is extrapolation, and real cars keep some value, so it is not reliable.
+10. Slope: the car loses about $1,200 of value per year.
+   - Intercept: the car was worth $18,000 when new (a = 0).
+   - At 5 years: $12,000.
+   - V = 0 at a = 15 years; this is extrapolation, and real cars keep some value, so it is not reliable.
 11. 
 
 | | Phone | No phone | Total |

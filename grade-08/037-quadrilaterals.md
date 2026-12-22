@@ -68,7 +68,10 @@ Let the angles be 2k, 3k, 4k, 6k. Then 15k = 360°, so k = 24°. The angles are 
 
 **Example 37.4 (regular polygon).** Each interior angle of a regular n-gon equals (n − 2) × 180° / n. For a regular decagon: 8 × 180°/10 = **144°**; for a regular 12-gon: 10 × 180°/12 = **150°**; for a regular pentagon: 3 × 180°/5 = **108°**.
 
-**Example 37.5 (finding the number of sides).** The angle sum of a polygon is 1440°. Then (n − 2) × 180 = 1440, so n − 2 = 8 and **n = 10** (a decagon). Note that an angle sum must be a multiple of 180°: **1000° is impossible**, while 1260° gives n = 9.
+**Example 37.5 (finding the number of sides).** The angle sum of a polygon is 1440°.
+
+- Angle-sum formula: (n − 2) × 180 = 1440, so n − 2 = 8 and **n = 10** (a decagon).
+- Note that an angle sum must be a multiple of 180°: **1000° is impossible**, while 1260° gives n = 9.
 
 ---
 
@@ -97,7 +100,10 @@ For a **regular n-gon** all exterior angles are equal, so each one is **360°/n*
 
 **Example 37.6.** A regular polygon has exterior angle 24°. Number of sides = 360/24 = **15**.
 
-**Example 37.7.** Each interior angle of a regular polygon is 156°. Exterior angle = 180° − 156° = 24°, so n = 360/24 = **15** again. (Trying to solve "(n − 2)180/n = 156" also works but is slower.)
+**Example 37.7.** Each interior angle of a regular polygon is 156°.
+
+- Exterior angle = 180° − 156° = 24°, so n = 360/24 = **15** again.
+- (Trying to solve "(n − 2)180/n = 156" also works but is slower.)
 
 **Example 37.8 (an interior angle three times the exterior).** In a regular polygon let the exterior angle be e. Then 180 − e = 3e, so e = 45° and **n = 8** (a regular octagon).
 
@@ -171,7 +177,10 @@ A rectangle is a parallelogram with one right angle. Since adjacent angles of a 
 
 **Converse.** A parallelogram with equal diagonals is a rectangle. (In △ABC and △DCB we now know AB = DC, BC common and AC = DB, so SSS gives ∠B = ∠C; they are co-interior angles for AB ∥ DC, so each is 90°.)
 
-**Example 37.14.** A rectangle has a diagonal 26 cm and one side 24 cm. The other side is √(26² − 24²) = √100 = **10 cm**. Perimeter 68 cm, area 240 cm².
+**Example 37.14.** A rectangle has a diagonal 26 cm and one side 24 cm.
+
+- The other side is √(26² − 24²) = √100 = **10 cm**.
+- Perimeter 68 cm, area 240 cm².
 
 ### Rhombus
 A rhombus is a parallelogram with all four sides equal.
@@ -182,9 +191,17 @@ A rhombus is a parallelogram with all four sides equal.
 
 **Converse.** A parallelogram whose diagonals are perpendicular is a rhombus (the four right triangles at O are congruent by SAS, so all four sides are equal).
 
-**Example 37.15.** The diagonals of a rhombus are 16 cm and 12 cm. They bisect each other at right angles, so each side is the hypotenuse of a right triangle with legs 8 and 6: side = √(64 + 36) = **10 cm**. Perimeter 40 cm. Area = ½ × d₁ × d₂ = ½ × 16 × 12 = **96 cm²**. Height on a side = 96/10 = 9.6 cm.
+**Example 37.15.** The diagonals of a rhombus are 16 cm and 12 cm.
 
-**Example 37.16.** In rhombus ABCD, ∠A = 70°. Then ∠C = 70°, ∠B = ∠D = 110°. Diagonal AC bisects ∠A, so ∠BAC = 35°, and in right triangle AOB, ∠ABO = 90° − 35° = **55°** (half of ∠B = 110°, consistent).
+- They bisect each other at right angles, so each side is the hypotenuse of a right triangle with legs 8 and 6: side = √(64 + 36) = **10 cm**.
+- Perimeter 40 cm.
+- Area = ½ × d₁ × d₂ = ½ × 16 × 12 = **96 cm²**.
+- Height on a side = 96/10 = 9.6 cm.
+
+**Example 37.16.** In rhombus ABCD, ∠A = 70°.
+
+- Opposite and adjacent angles: ∠C = 70°, ∠B = ∠D = 110°.
+- Diagonal AC bisects ∠A, so ∠BAC = 35°, and in right triangle AOB, ∠ABO = 90° − 35° = **55°** (half of ∠B = 110°, consistent).
 
 **Why area = ½ d₁d₂.** The diagonals cut a rhombus into four congruent right triangles, each with legs d₁/2 and d₂/2. Area = 4 × ½ × (d₁/2)(d₂/2) = ½ d₁d₂. The same formula holds for any quadrilateral whose diagonals are perpendicular (a kite, for example).
 
@@ -209,7 +226,10 @@ So a kite has **perpendicular diagonals** and area ½ × d₁ × d₂, but only 
 
 **Example 37.18.** In kite ABCD, ∠A = 80° and ∠C = 60° (the angles between unequal sides are ∠B = ∠D). Then ∠B + ∠D = 360° − 140° = 220°, so ∠B = ∠D = **110°**.
 
-**Example 37.19 (area of a kite).** AB = AD = 10, CB = CD = 17 and BD = 16. The diagonal AC cuts BD at its midpoint O, so BO = 8. AO = √(100 − 64) = 6 and CO = √(289 − 64) = 15, so AC = 21. Area = ½ × 21 × 16 = **168**.
+**Example 37.19 (area of a kite).** AB = AD = 10, CB = CD = 17 and BD = 16.
+
+- The diagonal AC cuts BD at its midpoint O, so BO = 8. AO = √(100 − 64) = 6 and CO = √(289 − 64) = 15, so AC = 21.
+- Area = ½ × 21 × 16 = **168**.
 
 ### Trapezium
 In a trapezium with AB ∥ DC, the angles on each non-parallel side (the "legs") add to 180°: ∠A + ∠D = 180° and ∠B + ∠C = 180° (co-interior angles).
@@ -361,9 +381,14 @@ The usual sets of five are:
 22. Draw perpendicular diagonals bisecting each other (AC = 8, BD = 6). The side measures 5 cm; Pythagoras: √(4² + 3²) = 5 ✓.
 23. Join an interior point O to all n vertices: n triangles, total n × 180°. Remove the 360° around O: (n − 2) × 180°.
 24. Rhombus ABCD, diagonals meet at O. AB = CB and OA = OC and OB is common → △AOB ≅ △COB (SSS) → ∠ABO = ∠CBO. Same for the other vertices, so each diagonal bisects the vertex angles.
-25. Diagonals bisect each other → ABCD is a parallelogram. In △ABC and △DCB: AB = DC, BC common, AC = DB → congruent (SSS) → ∠B = ∠C. Co-interior angles ∠B + ∠C = 180° → each is 90°. A parallelogram with a right angle is a rectangle.
+25. Diagonals bisect each other → ABCD is a parallelogram.
+   - In △ABC and △DCB: AB = DC, BC common, AC = DB → congruent (SSS) → ∠B = ∠C. Co-interior angles ∠B + ∠C = 180° → each is 90°.
+   - A parallelogram with a right angle is a rectangle.
 26. Proof in Example 37.22: PQ ∥ AC ∥ SR and PQ = SR = ½AC. PQRS is a rectangle if AC ⊥ BD (since PQ ∥ AC, QR ∥ BD); a rhombus if AC = BD (since PQ = ½AC and QR = ½BD); a square if both.
 27. No: an angle sum must be a multiple of 180° and 1000 is not. n(n − 3)/2 = n → n − 3 = 2 → n = 5, the pentagon (5 diagonals).
 28. An acute interior angle gives an exterior angle greater than 90°. Four of them would give more than 360° of exterior angles, but the total is exactly 360°.
 29. Drop perpendiculars from A and B to DC. RHS gives the two triangles congruent, so ∠D = ∠C. Then △ADC ≅ △BCD (SAS: AD = BC, ∠D = ∠C, DC common), so AC = BD.
-30. Interior angle 120°. △ABC is isosceles (AB = BC) with ∠B = 120°, so ∠BAC = ∠BCA = 30°. By symmetry ∠DCE = 30°, so ∠ACE = 120° − 30° − 30° = 60°. By symmetry all three angles of △ACE are 60°, so it is equilateral. (Also AC = CE = EA by the rotational symmetry of the hexagon.)
+30. Interior angle 120°. △ABC is isosceles (AB = BC) with ∠B = 120°, so ∠BAC = ∠BCA = 30°.
+   - By symmetry ∠DCE = 30°, so ∠ACE = 120° − 30° − 30° = 60°.
+   - By symmetry all three angles of △ACE are 60°, so it is equilateral.
+   - (Also AC = CE = EA by the rotational symmetry of the hexagon.)

@@ -107,11 +107,23 @@ After simplifying, a linear equation falls into exactly one of three cases.
 
 ![Two plans: where the lines cross](assets/ch030-plans.svg)
 
-**Example 30.14 (consecutive integers).** Three consecutive integers sum to 72. Let them be n, n + 1, n + 2: 3n + 3 = 72 → n = 23. The numbers are **23, 24, 25**.
+**Example 30.14 (consecutive integers).** Three consecutive integers sum to 72.
 
-**Example 30.14b (rectangle).** The length of a rectangle is 5 more than its width and the perimeter is 54. Let w = width. Then 2(w + (w + 5)) = 54 → 4w + 10 = 54 → w = 11. Width **11**, length **16**. Check: 2(11 + 16) = 54 ✓.
+- Let them be n, n + 1, n + 2: 3n + 3 = 72 → n = 23.
+- The numbers are **23, 24, 25**.
 
-**Example 30.14c (ages).** Maria is 3 times as old as her brother. In 6 years she will be twice as old as he will be. Let b = brother's age: 3b + 6 = 2(b + 6) → 3b + 6 = 2b + 12 → b = 6. Brother **6**, Maria **18**. Check: in 6 years, 24 = 2 × 12 ✓.
+**Example 30.14b (rectangle).** The length of a rectangle is 5 more than its width and the perimeter is 54.
+
+- Let w = width.
+- Form the equation: 2(w + (w + 5)) = 54 → 4w + 10 = 54 → w = 11.
+- Width **11**, length **16**.
+- Check: 2(11 + 16) = 54 ✓.
+
+**Example 30.14c (ages).** Maria is 3 times as old as her brother.
+
+- In 6 years she will be twice as old as he will be.
+- Let b = brother's age: 3b + 6 = 2(b + 6) → 3b + 6 = 2b + 12 → b = 6. Brother **6**, Maria **18**.
+- Check: in 6 years, 24 = 2 × 12 ✓.
 
 **Why "check in the story" matters:** a solution such as v = 20/3 visits or a negative length may solve the equation yet not make sense as an answer. Always ask whether the number fits the situation (units, whole numbers, positive values).
 
@@ -131,7 +143,10 @@ Left: 5x − 4x + 14 = x + 14. Right: 6x − 2 + 7/2 = 6x + 3/2. So x + 14 = 6x 
 ### Equations reducible to linear form
 Some equations have the variable in a denominator on both sides but become linear after **cross-multiplication**: if a/b = c/d then ad = bc (b, d ≠ 0).
 
-**Example 30.12.** Solve (x + 1)/(2x + 3) = 3/8. Cross-multiply: 8(x + 1) = 3(2x + 3) → 8x + 8 = 6x + 9 → 2x = 1 → **x = 1/2**. Check: (3/2)/(4) = 3/8 ✓. Always check that no denominator becomes 0.
+**Example 30.12.** Solve (x + 1)/(2x + 3) = 3/8. Cross-multiply: 8(x + 1) = 3(2x + 3) → 8x + 8 = 6x + 9 → 2x = 1 → **x = 1/2**.
+
+- Check: (3/2)/(4) = 3/8 ✓.
+- Always check that no denominator becomes 0.
 
 **Example 30.13.** Solve (3x)/(x − 1) = 6 with x ≠ 1 → 3x = 6x − 6 → x = 2.
 
@@ -144,11 +159,17 @@ Some equations have the variable in a denominator on both sides but become linea
 
 **Example 30.15 (perimeter).** A rectangle's length is 2 less than three times its width; its perimeter is 40 cm. With width w: 2(w + 3w − 2) = 40 → 4w − 2 = 20 → w = 5.5, so **w = 5.5 cm, l = 14.5 cm**.
 
-**Example 30.16 (consecutive multiples).** Three consecutive multiples of 11 sum to 363. Let them be x − 11, x, x + 11: 3x = 363 → x = 121. They are **110, 121, 132**.
+**Example 30.16 (consecutive multiples).** Three consecutive multiples of 11 sum to 363.
+
+- Let them be x − 11, x, x + 11: 3x = 363 → x = 121.
+- They are **110, 121, 132**.
 
 **Example 30.17 (ratio and age).** Two people's ages are in the ratio 5 : 7 and their ages total 48. Let ages be 5k and 7k: 12k = 48 → k = 4, so **20 and 28**.
 
-**Example 30.18 (coins).** A bag holds ₹336 in ₹1, ₹2 and ₹5 coins. There are 160 one-rupee coins, and the numbers of ₹5 and ₹2 coins are in the ratio 1 : 3. Let there be x five-rupee coins and 3x two-rupee coins: 160 + 5x + 6x = 336 → 11x = 176 → x = 16. So **16 five-rupee and 48 two-rupee coins**.
+**Example 30.18 (coins).** A bag holds ₹336 in ₹1, ₹2 and ₹5 coins.
+
+- There are 160 one-rupee coins, and the numbers of ₹5 and ₹2 coins are in the ratio 1 : 3. Let there be x five-rupee coins and 3x two-rupee coins: 160 + 5x + 6x = 336 → 11x = 176 → x = 16.
+- Answer: **16 five-rupee and 48 two-rupee coins**.
 
 **Example 30.19 (distance, speed, time).** A person goes to a place at 60 km/h and returns at 40 km/h, with a total travel time of 5 hours. If the distance one way is d: d/60 + d/40 = 5 → 2d + 3d = 600 → **d = 120 km**.
 

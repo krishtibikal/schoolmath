@@ -35,14 +35,26 @@ The function on the right is the **linearization** L(x, y) of f at (a, b), and f
 
 ![Tangent plane to z = x² + y² at (1, 1, 2)](assets/ch111-tangent-plane.svg)
 
-**Example 111.1 — Tangent plane.** For z = x² + y² at (1, 1, 2): fₓ = 2x = 2, f_y = 2y = 2. So z − 2 = 2(x − 1) + 2(y − 1), i.e. **z = 2x + 2y − 2** (figure above).
+**Example 111.1 — Tangent plane.** For z = x² + y² at (1, 1, 2):
 
-**Example 111.2 — Linear approximation.** f(x, y) = √(x² + y²) at (3, 4): f = 5, fₓ = x/√(x² + y²) = 3/5, f_y = 4/5. L(x, y) = 5 + 0.6(x − 3) + 0.8(y − 4). Estimate f(3.05, 3.96): L = 5 + 0.6(0.05) + 0.8(−0.04) = 5 + 0.03 − 0.032 = **4.998**. The exact value is √24.9841 ≈ 4.99841 — an error of only 4 × 10⁻⁴.
+- fₓ = 2x = 2, f_y = 2y = 2
+- Therefore: z − 2 = 2(x − 1) + 2(y − 1), i.e. **z = 2x + 2y − 2** (figure above).
+
+**Example 111.2 — Linear approximation.** f(x, y) = √(x² + y²) at (3, 4):
+
+- f = 5, fₓ = x/√(x² + y²) = 3/5, f_y = 4/5
+- L(x, y) = 5 + 0.6(x − 3) + 0.8(y − 4)
+- Estimate f(3.05, 3.96): L = 5 + 0.6(0.05) + 0.8(−0.04) = 5 + 0.03 − 0.032 = **4.998**
+- The exact value is √24.9841 ≈ 4.99841 — an error of only 4 × 10⁻⁴.
 
 ### The total differential
 Let Δz be the true change in z and **dz = fₓ dx + f_y dy** the linear estimate (dx = Δx, dy = Δy). For small changes Δz ≈ dz. This is the tool for **error propagation**.
 
-**Example 111.3 — Error estimate.** A cylinder has radius r = 5 cm and height h = 12 cm, each measured with error at most 0.1 cm and 0.2 cm. V = πr²h. dV = 2πrh dr + πr² dh = 2π(60)(0.1) + π(25)(0.2) = 12π + 5π = 17π ≈ **53.4 cm³** maximum error out of V = 300π ≈ 942 cm³ (about 5.7 %). Notice that the error in r contributes more than the error in h, because V is more sensitive to r.
+**Example 111.3 — Error estimate.** A cylinder has radius r = 5 cm and height h = 12 cm, each measured with error at most 0.1 cm and 0.2 cm.
+
+- V = πr²h
+- dV = 2πrh dr + πr² dh = 2π(60)(0.1) + π(25)(0.2) = 12π + 5π = 17π ≈ **53.4 cm³** maximum error out of V = 300π ≈ 942 cm³ (about 5.7 %)
+- Notice that the error in r contributes more than the error in h, because V is more sensitive to r.
 
 ---
 
@@ -64,9 +76,19 @@ The partials fₓ, f_y measure the rate of change in the directions **i** and **
 
 If the given direction is not a unit vector, **normalize it first**: u = v/|v|.
 
-**Example 111.4.** f(x, y) = x²y + xy³ at (1, 2) in the direction of v = ⟨3, −4⟩. fₓ = 2xy + y³ = 4 + 8 = 12; f_y = x² + 3xy² = 1 + 12 = 13; ∇f(1,2) = ⟨12, 13⟩. u = ⟨3, −4⟩/5. D_u f = (36 − 52)/5 = **−16/5 = −3.2** (f is decreasing in that direction).
+**Example 111.4.** f(x, y) = x²y + xy³ at (1, 2) in the direction of v = ⟨3, −4⟩.
 
-**Example 111.5 — Three variables.** f = xyz at P(1, −1, 2) in the direction from P toward Q(3, 1, 1). ∇f = ⟨yz, xz, xy⟩ = ⟨−2, 2, −1⟩. PQ = ⟨2, 2, −1⟩, |PQ| = 3, u = ⟨2/3, 2/3, −1/3⟩. D_u f = (−4 + 4 + 1)/3 = **1/3**.
+- fₓ = 2xy + y³ = 4 + 8 = 12
+- f_y = x² + 3xy² = 1 + 12 = 13
+- ∇f(1,2) = ⟨12, 13⟩
+- u = ⟨3, −4⟩/5
+- D_u f = (36 − 52)/5 = **−16/5 = −3.2** (f is decreasing in that direction).
+
+**Example 111.5 — Three variables.** f = xyz at P(1, −1, 2) in the direction from P toward Q(3, 1, 1).
+
+- ∇f = ⟨yz, xz, xy⟩ = ⟨−2, 2, −1⟩
+- PQ = ⟨2, 2, −1⟩, |PQ| = 3, u = ⟨2/3, 2/3, −1/3⟩
+- D_u f = (−4 + 4 + 1)/3 = **1/3**.
 
 ![Directional derivative on a contour plot](assets/ch111-directional.svg)
 
@@ -83,9 +105,17 @@ Consequently:
 
 *Proof.* D_u f = ∇f · u = |∇f||u| cos φ = |∇f| cos φ, since |u| = 1. cos φ ranges over [−1, 1]. ∎
 
-**Example 111.6.** f(x, y) = x eʸ at P(2, 0). ∇f = ⟨eʸ, x eʸ⟩ = ⟨1, 2⟩. Maximum rate: |∇f| = **√5** in direction ⟨1, 2⟩/√5. Minimum rate: −√5 in direction ⟨−1, −2⟩/√5. Zero rate: directions ⟂ ∇f: ±⟨2, −1⟩/√5.
+**Example 111.6.** f(x, y) = x eʸ at P(2, 0).
 
-**Example 111.7 — A hill.** The height of a hill is h(x, y) = 1000 − 0.01x² − 0.02y² metres. At (60, 40): ∇h = ⟨−0.02x, −0.04y⟩ = ⟨−1.2, −1.6⟩. A hiker heads uphill most steeply in direction ⟨−3, −4⟩/5 (toward the summit at the origin) with slope |∇h| = **2** (a 200 % grade!, units: metres per metre).
+- ∇f = ⟨eʸ, x eʸ⟩ = ⟨1, 2⟩
+- Maximum rate: |∇f| = **√5** in direction ⟨1, 2⟩/√5
+- Minimum rate: −√5 in direction ⟨−1, −2⟩/√5
+- Zero rate: directions ⟂ ∇f: ±⟨2, −1⟩/√5.
+
+**Example 111.7 — A hill.** The height of a hill is h(x, y) = 1000 − 0.01x² − 0.02y² metres.
+
+- At (60, 40): ∇h = ⟨−0.02x, −0.04y⟩ = ⟨−1.2, −1.6⟩
+- A hiker heads uphill most steeply in direction ⟨−3, −4⟩/5 (toward the summit at the origin) with slope |∇h| = **2** (a 200 % grade!, units: metres per metre).
 
 ### The gradient is perpendicular to level curves
 
@@ -112,9 +142,16 @@ If S is the level surface F(x, y, z) = c and P(x₀, y₀, z₀) ∈ S with ∇F
 
 (The graph z = f(x, y) is the special case F = f(x, y) − z = 0, with ∇F = ⟨fₓ, f_y, −1⟩, consistent with Section 111.1.)
 
-**Example 111.8.** Ellipsoid x² + 2y² + 3z² = 21 at (1, 2, 2). ∇F = ⟨2x, 4y, 6z⟩ = ⟨2, 8, 12⟩. Tangent plane: 2(x − 1) + 8(y − 2) + 12(z − 2) = 0 ⇒ **x + 4y + 6z = 21**. Normal line: (1 + s, 2 + 4s, 2 + 6s).
+**Example 111.8.** Ellipsoid x² + 2y² + 3z² = 21 at (1, 2, 2).
 
-**Example 111.9 — A property of the cone.** Show that every tangent plane to the cone z² = x² + y² passes through the origin. With F = x² + y² − z², ∇F = ⟨2x₀, 2y₀, −2z₀⟩; the tangent plane at (x₀, y₀, z₀) is x₀x + y₀y − z₀z = x₀² + y₀² − z₀² = 0, and (0, 0, 0) satisfies it. ∎
+- ∇F = ⟨2x, 4y, 6z⟩ = ⟨2, 8, 12⟩
+- Tangent plane: 2(x − 1) + 8(y − 2) + 12(z − 2) = 0 ⇒ **x + 4y + 6z = 21**
+- Normal line: (1 + s, 2 + 4s, 2 + 6s).
+
+**Example 111.9 — A property of the cone.** Show that every tangent plane to the cone z² = x² + y² passes through the origin.
+
+- With F = x² + y² − z², ∇F = ⟨2x₀, 2y₀, −2z₀⟩
+- The tangent plane at (x₀, y₀, z₀) is x₀x + y₀y − z₀z = x₀² + y₀² − z₀² = 0, and (0, 0, 0) satisfies it. ∎
 
 ---
 
@@ -143,11 +180,22 @@ A point where ∇f = 0 (or where a partial does not exist) is a **critical point
 
 (D is the determinant of the **Hessian matrix** [[fₓₓ, fₓ_y],[f_yₓ, f_yy]].)
 
-**Example 111.10.** f = x³ + y³ − 3xy. fₓ = 3x² − 3y = 0 and f_y = 3y² − 3x = 0 ⇒ y = x² and x = y², so x = x⁴, x = 0 or 1: critical points (0, 0), (1, 1). fₓₓ = 6x, f_yy = 6y, fₓ_y = −3; D = 36xy − 9.
+**Example 111.10.** f = x³ + y³ − 3xy.
+
+- fₓ = 3x² − 3y = 0 and f_y = 3y² − 3x = 0 ⇒ y = x² and x = y², so x = x⁴, x = 0 or 1: critical points (0, 0), (1, 1)
+- fₓₓ = 6x, f_yy = 6y, fₓ_y = −3
+- D = 36xy − 9.
+
 - (0, 0): D = −9 < 0 ⇒ **saddle**.
 - (1, 1): D = 27 > 0, fₓₓ = 6 > 0 ⇒ **local minimum**, f(1, 1) = **−1**.
 
-**Example 111.11.** f = x⁴ + y⁴ − 4xy. fₓ = 4x³ − 4y = 0, f_y = 4y³ − 4x = 0 ⇒ y = x³, x = y³ = x⁹: x = 0, ±1; points (0,0), (1,1), (−1,−1). D = 144x²y² − 16. (0, 0): D = −16 ⇒ saddle. (±1, ±1): D = 128 > 0, fₓₓ = 12 > 0 ⇒ **local minima** with f = **−2**.
+**Example 111.11.** f = x⁴ + y⁴ − 4xy.
+
+- fₓ = 4x³ − 4y = 0, f_y = 4y³ − 4x = 0 ⇒ y = x³, x = y³ = x⁹: x = 0, ±1
+- Points (0,0), (1,1), (−1,−1)
+- D = 144x²y² − 16
+- (0, 0): D = −16 ⇒ saddle
+- (±1, ±1): D = 128 > 0, fₓₓ = 12 > 0 ⇒ **local minima** with f = **−2**.
 
 **When D = 0.** The test says nothing. At the origin, f = x² + y⁴, g = x² − y⁴ and h = x² + y³ all have D = 0 (since f_yy = 0 there). Direct inspection: f has a minimum (both terms ≥ 0); g has a saddle (g(x, 0) = x² ≥ 0 while g(0, y) = −y⁴ ≤ 0); h has a saddle (h(0, y) = y³ changes sign).
 
@@ -180,7 +228,11 @@ Interior critical point: fₓ = 2x − 3 = 0, f_y = 2y − 2 = 0 ⇒ (3/2, 1), f
 Edges: y = 0: f = x² − 3x, min at x = 3/2: −9/4; endpoints (0,0): 0, (4,0): 4. x = 0: f = y² − 2y, min at y = 1: −1; (0, 4): 8. Hypotenuse y = 4 − x: f = 2x² − 9x + 8; min at x = 9/4: f = −17/8 ≈ −2.125 at (9/4, 7/4).
 **Absolute min = −13/4 at (3/2, 1); absolute max = 8 at (0, 4).**
 
-**Example 111.15 — Disk.** f(x, y) = x² + 2y² on x² + y² ≤ 1. Interior: (0, 0), f = 0. Boundary: x² = 1 − y², f = 1 + y², y ∈ [−1, 1]: min 1 at (±1, 0), max 2 at (0, ±1). **Absolute min 0, absolute max 2.**
+**Example 111.15 — Disk.** f(x, y) = x² + 2y² on x² + y² ≤ 1.
+
+- Interior: (0, 0), f = 0
+- Boundary: x² = 1 − y², f = 1 + y², y ∈ [−1, 1]: min 1 at (±1, 0), max 2 at (0, ±1)
+- **Absolute min 0, absolute max 2.**
 
 ---
 
@@ -200,24 +252,65 @@ Problem: optimize f(x, y) (or f(x, y, z)) subject to a **constraint** g(x, y) = 
 
 **Method.** Solve the system ∇f = λ∇g and g = k (n + 1 equations, n + 1 unknowns x, y, (z,) λ); evaluate f at all solutions; compare. (On a closed bounded constraint set, the largest value is the maximum and the smallest the minimum.)
 
-**Example 111.16 — Rectangle (figure).** Maximize f = xy subject to x + 2y = 6. ∇f = ⟨y, x⟩, ∇g = ⟨1, 2⟩. y = λ, x = 2λ ⇒ x = 2y. Constraint: 2y + 2y = 6 ⇒ y = 3/2, x = 3, **f = 9/2**. (Check by substitution: f = (6 − 2y)y, maximal at y = 3/2 ✓.)
+**Example 111.16 — Rectangle (figure).** Maximize f = xy subject to x + 2y = 6.
+
+- ∇f = ⟨y, x⟩, ∇g = ⟨1, 2⟩
+- y = λ, x = 2λ ⇒ x = 2y
+- Constraint: 2y + 2y = 6 ⇒ y = 3/2, x = 3, **f = 9/2**
+- (Check by substitution: f = (6 − 2y)y, maximal at y = 3/2 ✓.)
 
 ![Maximize xy subject to x + 2y = 6](assets/ch111-lagrange-rectangle.svg)
 
-**Example 111.17 — Extremes on a circle.** f = x + y on x² + y² = 1: ⟨1, 1⟩ = λ⟨2x, 2y⟩ ⇒ x = y = 1/(2λ). Then 2x² = 1, so (x, y) = ±(1/√2, 1/√2); **max √2, min −√2** (figure above).
+**Example 111.17 — Extremes on a circle.** f = x + y on x² + y² = 1:
 
-**Example 111.18 — Closest point on a plane.** Minimize x² + y² + z² subject to x + 2y + 3z = 14. ⟨2x, 2y, 2z⟩ = λ⟨1, 2, 3⟩ ⇒ (x, y, z) = (λ/2)(1, 2, 3). Constraint: (λ/2)(1 + 4 + 9) = 14 ⇒ λ = 2, point **(1, 2, 3)**, squared distance 14, distance √14. (Compare with the distance formula |14|/√14 = √14 ✓.)
+- ⟨1, 1⟩ = λ⟨2x, 2y⟩ ⇒ x = y = 1/(2λ)
+- Next: 2x² = 1, so (x, y) = ±(1/√2, 1/√2)
+- **max √2, min −√2** (figure above).
 
-**Example 111.19 — The box.** Among rectangular boxes of surface area 24 find the largest volume. Maximize V = xyz subject to 2(xy + yz + zx) = 24. ∇V = ⟨yz, xz, xy⟩, ∇g = 2⟨y + z, x + z, x + y⟩. Multiply the equations by x, y, z respectively: xyz = 2λx(y + z) = 2λy(x + z) = 2λz(x + y). Hence x(y + z) = y(x + z) ⇒ xz = yz ⇒ x = y (as z ≠ 0); similarly y = z. So x = y = z: 6x² = 24, x = 2, **V = 8** (a cube).
+**Example 111.18 — Closest point on a plane.** Minimize x² + y² + z² subject to x + 2y + 3z = 14.
 
-**Example 111.20 — An open box.** Minimum surface area S = xy + 2xz + 2yz of an open-top box with volume xyz = 32. ∇S = ⟨y + 2z, x + 2z, 2x + 2y⟩ = λ⟨yz, xz, xy⟩. Multiply the first two by x and y: x(y + 2z) = λxyz = y(x + 2z) ⇒ x = y. Multiply 1st by x and 3rd by z: x(y + 2z) = z(2x + 2y) ⇒ xy + 2xz = 2xz + 2yz ⇒ x = 2z (with y = x). Then 2z·2z·z = 32 ⇒ z = 2, x = y = 4. **S = 16 + 16 + 16 = 48.**
+- ⟨2x, 2y, 2z⟩ = λ⟨1, 2, 3⟩ ⇒ (x, y, z) = (λ/2)(1, 2, 3)
+- Constraint: (λ/2)(1 + 4 + 9) = 14 ⇒ λ = 2, point **(1, 2, 3)**, squared distance 14, distance √14
+- (Compare with the distance formula |14|/√14 = √14 ✓.)
 
-**Example 111.21 — Economics (Cobb–Douglas).** Production P(x, y) = x^(1/2) y^(1/2) with labor x and capital y costing 2 and 4 per unit, budget 2x + 4y = 40. ∇P = λ⟨2, 4⟩: ½√(y/x) = 2λ and ½√(x/y) = 4λ. Dividing, y/x = 1/2, so y = x/2; the budget gives 2x + 2x = 40 ⇒ x = 10, y = 5; **P = √50 ≈ 7.07**. (General fact: with P = xᵃy^(1−a) the optimal spend on x is the fraction a of the budget.) For P = x^0.6 y^0.4 with budget 3x + 5y = 120: x = 0.6(120)/3 = 24, y = 0.4(120)/5 = 9.6, P ≈ 16.64.
+**Example 111.19 — The box.** Among rectangular boxes of surface area 24 find the largest volume.
+
+- Maximize V = xyz subject to 2(xy + yz + zx) = 24
+- ∇V = ⟨yz, xz, xy⟩, ∇g = 2⟨y + z, x + z, x + y⟩
+- Multiply the equations by x, y, z respectively: xyz = 2λx(y + z) = 2λy(x + z) = 2λz(x + y)
+- Therefore: x(y + z) = y(x + z) ⇒ xz = yz ⇒ x = y (as z ≠ 0)
+- Similarly y = z
+- Therefore: x = y = z: 6x² = 24, x = 2, **V = 8** (a cube).
+
+**Example 111.20 — An open box.** Minimum surface area S = xy + 2xz + 2yz of an open-top box with volume xyz = 32.
+
+- ∇S = ⟨y + 2z, x + 2z, 2x + 2y⟩ = λ⟨yz, xz, xy⟩
+- Multiply the first two by x and y: x(y + 2z) = λxyz = y(x + 2z) ⇒ x = y
+- Multiply 1st by x and 3rd by z: x(y + 2z) = z(2x + 2y) ⇒ xy + 2xz = 2xz + 2yz ⇒ x = 2z (with y = x)
+- Next: 2z·2z·z = 32 ⇒ z = 2, x = y = 4
+- **S = 16 + 16 + 16 = 48.**
+
+**Example 111.21 — Economics (Cobb–Douglas).** Production P(x, y) = x^(1/2) y^(1/2) with labor x and capital y costing 2 and 4 per unit, budget 2x + 4y = 40.
+
+- ∇P = λ⟨2, 4⟩: ½√(y/x) = 2λ and ½√(x/y) = 4λ
+- Dividing, y/x = 1/2, so y = x/2
+- The budget gives 2x + 2x = 40 ⇒ x = 10, y = 5
+- **P = √50 ≈ 7.07**
+- (General fact: with P = xᵃy^(1−a) the optimal spend on x is the fraction a of the budget.)
+- For P = x^0.6 y^0.4 with budget 3x + 5y = 120: x = 0.6(120)/3 = 24, y = 0.4(120)/5 = 9.6, P ≈ 16.64.
 
 ### Two constraints
 To optimize f(x, y, z) subject to g(x, y, z) = k and h(x, y, z) = m, solve **∇f = λ∇g + μ∇h** together with both constraints.
 
-**Example 111.22.** Extremes of f = x + y + z on the cylinder x² + y² = 2 and the plane x + z = 1. ⟨1, 1, 1⟩ = λ⟨2x, 2y, 0⟩ + μ⟨1, 0, 1⟩. Third component: 1 = μ. First: 1 = 2λx + 1 ⇒ λx = 0. Second: 1 = 2λy ⇒ λ ≠ 0 ⇒ x = 0. Then y² = 2, y = ±√2, z = 1 − x = 1. Values: f(0, √2, 1) = **1 + √2** (max) and f(0, −√2, 1) = **1 − √2** (min). (Check: on the constraint set f = x + y + 1 − x = 1 + y.)
+**Example 111.22.** Extremes of f = x + y + z on the cylinder x² + y² = 2 and the plane x + z = 1.
+
+- ⟨1, 1, 1⟩ = λ⟨2x, 2y, 0⟩ + μ⟨1, 0, 1⟩
+- Third component: 1 = μ
+- First: 1 = 2λx + 1 ⇒ λx = 0
+- Second: 1 = 2λy ⇒ λ ≠ 0 ⇒ x = 0
+- Next: y² = 2, y = ±√2, z = 1 − x = 1
+- Values: f(0, √2, 1) = **1 + √2** (max) and f(0, −√2, 1) = **1 − √2** (min)
+- (Check: on the constraint set f = x + y + 1 − x = 1 + y.)
 
 ---
 
@@ -229,7 +322,12 @@ Given data (x₁, y₁), …, (xₙ, yₙ), find the line y = mx + b minimizing 
 
 (S is a quadratic bowl in (m, b); D = 4[nΣx² − (Σx)²] > 0 by the Cauchy–Schwarz inequality, so the critical point is a minimum.)
 
-**Example 111.23.** Data (0, 1), (1, 2), (2, 2), (3, 4). n = 4, Σx = 6, Σy = 9, Σx² = 14, Σxy = 0 + 2 + 4 + 12 = 18. Equations: 14m + 6b = 18, 6m + 4b = 9. Solve: m = 0.9, b = 0.9. **Best-fit line y = 0.9x + 0.9.**
+**Example 111.23.** Data (0, 1), (1, 2), (2, 2), (3, 4).
+
+- n = 4, Σx = 6, Σy = 9, Σx² = 14, Σxy = 0 + 2 + 4 + 12 = 18
+- Equations: 14m + 6b = 18, 6m + 4b = 9
+- Solve: m = 0.9, b = 0.9
+- **Best-fit line y = 0.9x + 0.9.**
 
 ---
 
@@ -309,30 +407,59 @@ Given data (x₁, y₁), …, (xₙ, yₙ), find the line y = mx + b minimizing 
 7. f = 1, fₓ = eʸ = 1, f_y = x eʸ = 1: L = 1 + (x − 1) + y. L(1.1, −0.05) = 1 + 0.1 − 0.05 = **1.05**; exact 1.1e^(−0.05) ≈ **1.0463**.
 8. fₓ = 2x − 4 = 0, f_y = 2y + 6 = 0 ⇒ (2, −3); D = 4 > 0, fₓₓ = 2 > 0 ⇒ **local (and absolute) minimum f = −13**.
 9. fₓₓ = 2, f_yy = 2, fₓ_y = −4; D = 4 − 16 = −12 < 0 ⇒ **saddle**.
-10. fₓ = 3x² − 12 = 0 ⇒ x = ±2; f_y = 2y = 0 ⇒ y = 0. D = 6x · 2 = 12x. (2, 0): D = 24 > 0, fₓₓ = 12 > 0 ⇒ **local min** f = −16. (−2, 0): D = −24 ⇒ **saddle**.
+10. fₓ = 3x² − 12 = 0 ⇒ x = ±2
+   - f_y = 2y = 0 ⇒ y = 0
+   - D = 6x · 2 = 12x
+   - (2, 0): D = 24 > 0, fₓₓ = 12 > 0 ⇒ **local min** f = −16
+   - (−2, 0): D = −24 ⇒ **saddle**.
 11. ⟨2, 3⟩ = λ⟨2x, 2y⟩ ⇒ (x, y) = (1/λ)(1, 3/2); x² + y² = 13 ⇒ (2, 3) or (−2, −3). **max 13 at (2, 3), min −13 at (−2, −3)**.
-12. Interior: fₓ = 2x − 2 = 0, f_y = 2y = 0 ⇒ (1, 0), f = −1. Boundary x² + y² = 4: f = 4 − 2x, x ∈ [−2, 2]: 0 at x = 2 and 8 at x = −2. **Absolute min −1 at (1, 0); absolute max 8 at (−2, 0).**
+12. Interior: fₓ = 2x − 2 = 0, f_y = 2y = 0 ⇒ (1, 0), f = −1
+   - Boundary x² + y² = 4: f = 4 − 2x, x ∈ [−2, 2]: 0 at x = 2 and 8 at x = −2
+   - **Absolute min −1 at (1, 0); absolute max 8 at (−2, 0).**
 
 **Level B**
-13. ∇h = ⟨−1.2, −1.6⟩; steepest climb direction ⟨−3, −4⟩/5 (toward the summit); slope |∇h| = **2**. Constant height: direction ⟂ ∇h: ±⟨4, −3⟩/5 (a tangent to the contour).
+13. ∇h = ⟨−1.2, −1.6⟩
+   - Steepest climb direction ⟨−3, −4⟩/5 (toward the summit)
+   - Slope |∇h| = **2**
+   - Constant height: direction ⟂ ∇h: ±⟨4, −3⟩/5 (a tangent to the contour).
 14. ∇f = ⟨2x, 8y⟩ = ⟨4, 8⟩ ⇒ 4(x − 2) + 8(y − 1) = 0 ⇒ **x + 2y = 4**.
 15. ∇(x² + y² − z) = ⟨2x, 2y, −1⟩ ∥ ⟨2, 4, −1⟩ ⇒ x = 1, y = 2, z = 5. Point **(1, 2, 5)**.
 16. See Example 111.9: plane x₀x + y₀y − z₀z = 0 passes through (0, 0, 0).
-17. Minimize x² + y² s.t. xy = 1: ⟨2x, 2y⟩ = λ⟨y, x⟩ ⇒ 2x² = λxy = λ = 2y² ⇒ x² = y²; with xy = 1, (1, 1) and (−1, −1). Minimum squared distance **2** (distance √2).
+17. Minimize x² + y² s.t. xy = 1: ⟨2x, 2y⟩ = λ⟨y, x⟩ ⇒ 2x² = λxy = λ = 2y² ⇒ x² = y²
+   - With xy = 1, (1, 1) and (−1, −1)
+   - Minimum squared distance **2** (distance √2).
 18. Result: **x = y = 4 m, height z = 2 m; minimal area 48 m²** (Example 111.20).
 19. Maximize A = 4xy s.t. x²/a² + y²/b² = 1: x = a/√2, y = b/√2 gives **dimensions √2·a by √2·b, area 2ab**. (Lagrange: ⟨4y, 4x⟩ = λ⟨2x/a², 2y/b²⟩ ⇒ y²/b² = x²/a² = ½.)
-20. Interior: fₓ = 2x − y = 0, f_y = −x + 2y = 0 ⇒ (0, 0), f = 0. Boundary x = cos θ, y = sin θ: f = 1 − ½ sin 2θ ∈ [½, 3/2]. **Absolute min 0 at (0,0); absolute max 3/2** at ±(1/√2, −1/√2).
+20. Interior: fₓ = 2x − y = 0, f_y = −x + 2y = 0 ⇒ (0, 0), f = 0
+   - Boundary x = cos θ, y = sin θ: f = 1 − ½ sin 2θ ∈ [½, 3/2]
+   - **Absolute min 0 at (0,0); absolute max 3/2** at ±(1/√2, −1/√2).
 21. Σx = 10, Σy = 16, Σx² = 30, Σxy = 47; 30m + 10b = 47, 10m + 4b = 16 ⇒ m = 1.4, b = 0.5: **y = 1.4x + 0.5**.
 22. ∇P = λ⟨3, 5⟩ ⇒ the optimal spend on x is 60 % of the budget: 3x = 72 ⇒ **x = 24, y = 9.6**; P = 24^0.6 · 9.6^0.4 ≈ **16.64**.
 23. ⟨yz, xz, xy⟩ = λ⟨1, 1, 1⟩ ⇒ x = y = z = 4, **max 64** (boundary values where a variable is 0 give 0). It illustrates AM–GM: (x + y + z)/3 ≥ (xyz)^(1/3), so xyz ≤ 4³ = 64.
-24. fₓ = cos x + cos(x + y) = 0, f_y = cos y + cos(x + y) = 0 ⇒ cos x = cos y ⇒ x = y ⇒ cos x = −cos 2x = 1 − 2cos²x, i.e. 2c² + c − 1 = 0 with c = cos x ⇒ c = ½, x = π/3. Point (π/3, π/3): fₓₓ = −sin x − sin(x + y) = −√3, f_yy = −√3, fₓ_y = −sin(x + y) = −√3/2. D = 3 − 3/4 = 9/4 > 0, fₓₓ < 0 ⇒ **local (indeed absolute) maximum**, f = 3√3/2 ≈ 2.598.
+24. fₓ = cos x + cos(x + y) = 0, f_y = cos y + cos(x + y) = 0 ⇒ cos x = cos y ⇒ x = y ⇒ cos x = −cos 2x = 1 − 2cos²x, i.e. 2c² + c − 1 = 0 with c = cos x ⇒ c = ½, x = π/3
+   - Point (π/3, π/3): fₓₓ = −sin x − sin(x + y) = −√3, f_yy = −√3, fₓ_y = −sin(x + y) = −√3/2
+   - D = 3 − 3/4 = 9/4 > 0, fₓₓ < 0 ⇒ **local (indeed absolute) maximum**, f = 3√3/2 ≈ 2.598.
 
 **Level C**
 25. If r(t) lies in f = c with r(t₀) = P, then d/dt f(r(t)) = ∇f · r′ = 0 at t₀: ∇f ⟂ every tangent vector of the level curve.
 26. D_u f = |∇f| cos φ ≤ |∇f|, with equality iff φ = 0, i.e. u = ∇f/|∇f|. (Alternatively Cauchy–Schwarz: ∇f · u ≤ |∇f||u|.)
-27. fₓₓh² + 2fₓ_yhk + f_yyk² = fₓₓ(h + (fₓ_y/fₓₓ)k)² + ((fₓₓf_yy − fₓ_y²)/fₓₓ)k². If D > 0 both terms have the sign of fₓₓ (positive definite or negative definite). If D < 0 they have opposite signs ⇒ the form takes both signs ⇒ saddle. (Then use Taylor's formula with remainder to pass from the quadratic form to f.)
-28. All have fₓ = 2x, so x = 0, plus f_y = 4y³ (f, g up to sign) ⇒ y = 0; for h: 3y² = 0. **f = x² + y⁴: minimum (≥ 0 = f(0,0)); g = x² − y⁴: saddle (g > 0 on the x-axis, g < 0 on the y-axis); h = x² + y³: saddle (h(0, y) = y³ changes sign).**
-29. fₓ = 3 − 3x² = 0 ⇒ x = ±1; f_y = −4y + 4y³ = 0 ⇒ y = 0, ±1. D = (−6x)(−4 + 12y²). Points: (1, 0): D = 24 > 0, fₓₓ = −6 ⇒ **local max f = 2**; (−1, 0): D = −24 ⇒ **saddle**; (1, ±1): D = (−6)(8) = −48 ⇒ **saddles** (f = 1); (−1, ±1): D = 48 > 0, fₓₓ = 6 ⇒ **local minima f = −3**.
+27. fₓₓh² + 2fₓ_yhk + f_yyk² = fₓₓ(h + (fₓ_y/fₓₓ)k)² + ((fₓₓf_yy − fₓ_y²)/fₓₓ)k²
+   - If D > 0 both terms have the sign of fₓₓ (positive definite or negative definite)
+   - If D < 0 they have opposite signs ⇒ the form takes both signs ⇒ saddle
+   - (Then use Taylor's formula with remainder to pass from the quadratic form to f.)
+28. All have fₓ = 2x, so x = 0, plus f_y = 4y³ (f, g up to sign) ⇒ y = 0
+   - For h: 3y² = 0
+   - **f = x² + y⁴: minimum (≥ 0 = f(0,0)); g = x² − y⁴: saddle (g > 0 on the x-axis, g < 0 on the y-axis); h = x² + y³: saddle (h(0, y) = y³ changes sign).**
+29. fₓ = 3 − 3x² = 0 ⇒ x = ±1
+   - f_y = −4y + 4y³ = 0 ⇒ y = 0, ±1
+   - D = (−6x)(−4 + 12y²)
+   - Points: (1, 0): D = 24 > 0, fₓₓ = −6 ⇒ **local max f = 2**
+   - (−1, 0): D = −24 ⇒ **saddle**
+   - (1, ±1): D = (−6)(8) = −48 ⇒ **saddles** (f = 1)
+   - (−1, ±1): D = 48 > 0, fₓₓ = 6 ⇒ **local minima f = −3**.
 30. Solved in Example 111.22: **max 1 + √2 at (0, √2, 1); min 1 − √2 at (0, −√2, 1)**.
-31. Let the sides be a, b, c with a + b + c = 2s and put x = s − a, y = s − b, z = s − c; then x + y + z = s and Area² = s·xyz. Maximize xyz s.t. x + y + z = s (Lagrange or AM–GM): x = y = z = s/3 ⇒ a = b = c = 2s/3, equilateral; Area² = s · s³/27 ⇒ Area = s²/(3√3).
+31. Let the sides be a, b, c with a + b + c = 2s and put x = s − a, y = s − b, z = s − c
+   - Then x + y + z = s and Area² = s·xyz
+   - Maximize xyz s.t. x + y + z = s (Lagrange or AM–GM): x = y = z = s/3 ⇒ a = b = c = 2s/3, equilateral
+   - Area² = s · s³/27 ⇒ Area = s²/(3√3).
 32. Computation in Example 111.12: the unique critical point is (1, 0) (local max, D = 27, fₓₓ = −6), but f(−10, 0) = 969 > 1 = f(1, 0), so it is not an absolute maximum.

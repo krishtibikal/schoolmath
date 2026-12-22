@@ -23,7 +23,10 @@ Two quantities are in **direct proportion** if y = kx, so y/x = k is constant. T
 
 ![Direct proportion: cost vs kilograms of sugar](assets/ch035-direct.svg)
 
-**Example 35.1.** Sugar costs ₹45 per kg. Then cost = 45 × kg, so 12 kg costs ₹540. If 12 notebooks cost ₹180, one costs ₹15 and 20 cost ₹300.
+**Example 35.1.** Sugar costs ₹45 per kg.
+
+- Cost formula: cost = 45 × kg, so 12 kg costs ₹540.
+- Unitary method: 12 notebooks cost ₹180, so one costs ₹15 and 20 cost ₹300.
 
 **Unitary method / ratio method.** If x₁/y₁ = x₂/y₂, then cross-multiply.
 
@@ -37,7 +40,10 @@ Two quantities are in **inverse proportion** if x · y = k is constant. The grap
 
 **Example 35.3.** A car at 60 km/h covers 240 km in 4 h. At 80 km/h: 60 × 4 = 80 × t, t = 3 h.
 
-**Example 35.4.** 6 workers build a wall in 10 days. Total work = 6 × 10 = 60 worker-days. With 15 workers: 60 ÷ 15 = 4 days.
+**Example 35.4.** 6 workers build a wall in 10 days.
+
+- Total work = 6 × 10 = 60 worker-days.
+- With 15 workers: 60 ÷ 15 = 4 days.
 
 ![How to tell direct from inverse proportion](assets/ch035-compare.svg)
 
@@ -62,7 +68,10 @@ If a job takes a person t hours, the person does 1/t of the job per hour. Rates 
 
 ![Relating MP, SP and CP](assets/ch035-profit.svg)
 
-**Example 35.8.** CP = ₹800, MP = ₹1 000, SP = ₹900. Discount = ₹100, which is 10% of MP. Profit = ₹100, which is 12.5% of CP.
+**Example 35.8.** CP = ₹800, MP = ₹1 000, SP = ₹900.
+
+- Discount = ₹100, which is 10% of MP.
+- Profit = ₹100, which is 12.5% of CP.
 
 **Example 35.9.** A coat with MP ₹1 200 is sold at 15% discount: SP = 1 200 × 0.85 = ₹1 020.
 

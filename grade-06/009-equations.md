@@ -149,7 +149,12 @@ Try values of n, compare LHS with RHS, and adjust.
 
 ![Trial table for 4n + 3 = 27](assets/ch009-trial-table.svg)
 
-**Example 9.16.** Solve 4n + 3 = 27. Try n = 4: 19 (too small). n = 5: 23 (too small). n = 6: 27 ✓. So **n = 6**. Because the LHS grows steadily as n grows, you know to move up or down depending on the comparison. Trial works well for small whole-number answers but is slow in general.
+**Example 9.16.** Solve 4n + 3 = 27.
+
+- Try n = 4: 19 (too small)
+- Try n = 5: 23 (too small)
+- Try n = 6: 27 ✓. Result: **n = 6**
+- Note: the LHS grows steadily as n grows, so you know to move up or down depending on the comparison. Trial works well for small whole-number answers but is slow in general.
 
 ### Method 2: The balance method
 An equation is like a balanced scale. **Whatever you do to one side, do to the other**, and the scale stays level.
@@ -165,13 +170,21 @@ An equation is like a balanced scale. **Whatever you do to one side, do to the o
 **Transposing.** The balance steps are often shortened: a term moving to the other side changes its operation (+ becomes −, × becomes ÷). So 2x + 3 = 11 becomes 2x = 11 − 3.
 
 ### From a statement to an equation to an answer
-**Example 9.20.** *Six more than twice a number is 20. Find the number.* Let the number be n. Twice n is 2n, six more is 2n + 6. Equation: 2n + 6 = 20 → 2n = 14 → **n = 7**. Check: 2(7) + 6 = 20 ✓.
+**Example 9.20.** *Six more than twice a number is 20. Find the number.*
+
+- Let the number be n
+- Twice n is 2n, six more is 2n + 6
+- Equation: 2n + 6 = 20 → 2n = 14 → **n = 7**
+- Check: 2(7) + 6 = 20 ✓.
 
 **Example 9.21.** *Raju's age is 5 years more than 3 times his sister's age. Raju is 20.* If the sister is s years old: 3s + 5 = 20 → 3s = 15 → **s = 5**.
 
 **Example 9.22 (matchsticks).** Squares in a row use 3n + 1 sticks (Chapter 8). How many squares use 58 sticks? 3n + 1 = 58 → 3n = 57 → n = **19**.
 
-**Example 9.23 (perimeter).** A regular pentagon has perimeter 65 cm. With side a: 5a = 65 → **a = 13 cm**. A rectangle has length 3b and perimeter 56 cm with breadth b: 2(3b + b) = 56 → 8b = 56 → **b = 7 cm**, length 21 cm.
+**Example 9.23 (perimeter).**
+
+- A regular pentagon has perimeter 65 cm. With side a: 5a = 65 → **a = 13 cm**
+- A rectangle has length 3b and perimeter 56 cm with breadth b: 2(3b + b) = 56 → 8b = 56 → **b = 7 cm**, length 21 cm.
 
 ---
 
@@ -256,6 +269,8 @@ An equation is like a balanced scale. **Whatever you do to one side, do to the o
 22. 3r + 15 = 57 → 3r = 42 → r = ₹14 per kg.
 23. 6b + 4 = 52 → 6b = 48 → b = 8 pencils.
 24. 6a = 90 → a = 15 cm.
-25. 3n + 1 = 100 → n = 33, using all sticks. 3n + 1 = 102 → 3n = 101 → n = 33.67…, not whole: only 33 complete squares (3(33) + 1 = 100 sticks) can be built and 2 sticks are left.
+25.
+   - 3n + 1 = 100 → n = 33, using all sticks
+   - 3n + 1 = 102 → 3n = 101 → n = 33.67…, not whole: only 33 complete squares (3(33) + 1 = 100 sticks) can be built and 2 sticks are left.
 26. Error: subtracting 6 from both sides gives 3x = 21 − 6 = 15, so x = 5. Check: 3(5) + 6 = 21 ✓.
 27. 2x + 3 = 11 → x = 4. 2(x + 3) = 11 → x + 3 = 5.5 → x = 2.5. Different, so Meena is wrong.

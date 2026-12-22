@@ -35,7 +35,11 @@ By the end of this chapter you will be able to:
 
 Meaning: somewhere the instantaneous rate equals the average rate. If you drive 150 miles in 2 hours, at some moment your speedometer read exactly 75 mph.
 
-**Example 101.1.** f(x) = x²/2 + 0.5 on [0, 3]. Average rate: (5 − 0.5)/3 = 1.5. Since f′(x) = x, f′(c) = 1.5 gives **c = 1.5**. The tangent at c is parallel to the secant.
+**Example 101.1.** f(x) = x²/2 + 0.5 on [0, 3].
+
+- Average rate: (5 − 0.5)/3 = 1.5.
+- Since f′(x) = x, f′(c) = 1.5 gives **c = 1.5**.
+- The tangent at c is parallel to the secant.
 
 ![Mean Value Theorem](assets/ch101-mvt.svg)
 
@@ -48,7 +52,10 @@ Meaning: somewhere the instantaneous rate equals the average rate. If you drive 
 (b) *If f′(x) > 0 on an interval, then f is strictly increasing;* f′(x) < 0 gives strictly decreasing. (Same formula: the sign of f(x₂) − f(x₁) is the sign of f′(c).)
 Part (a) shows two antiderivatives of the same function differ by a constant (Chapter 102).
 
-**Example 101.5 — A root-counting argument.** Show x³ − 3x + k = 0 cannot have two roots in [0, 1], whatever k is. If it had two roots r₁ < r₂ in [0, 1], Rolle's Theorem on f(x) = x³ − 3x + k would give f′(c) = 3(c² − 1) = 0 for some c ∈ (r₁, r₂) ⊂ (0, 1). But 3(c² − 1) < 0 on (0, 1), a contradiction.
+**Example 101.5 — A root-counting argument.** Show x³ − 3x + k = 0 cannot have two roots in [0, 1], whatever k is.
+
+- If it had two roots r₁ < r₂ in [0, 1], Rolle's Theorem on f(x) = x³ − 3x + k would give f′(c) = 3(c² − 1) = 0 for some c ∈ (r₁, r₂) ⊂ (0, 1).
+- But 3(c² − 1) < 0 on (0, 1), a contradiction.
 
 ---
 
@@ -61,7 +68,11 @@ A **critical number** of f is a number c in the domain where f′(c) = 0 or f′
 
 **Example 101.6 — Strictly increasing.** Show f(x) = x³ − 3x² + 3x − 100 is strictly increasing on ℝ. f′(x) = 3x² − 6x + 3 = 3(x − 1)² ≥ 0, with equality only at x = 1, so f is strictly increasing everywhere.
 
-**Example 101.7 — Trig.** On [0, 2π], f(x) = sin x + cos x has f′ = cos x − sin x = √2 cos(x + π/4) > 0 when x + π/4 lies in (−π/2, π/2) (mod 2π): that is on [0, π/4) and (5π/4, 2π]. It is decreasing on (π/4, 5π/4).
+**Example 101.7 — Trig.** On [0, 2π], find where f(x) = sin x + cos x is increasing and decreasing.
+
+- Differentiate: f′ = cos x − sin x = √2 cos(x + π/4).
+- Increasing: f′ > 0 when x + π/4 lies in (−π/2, π/2) (mod 2π), that is on [0, π/4) and (5π/4, 2π].
+- Decreasing on (π/4, 5π/4).
 
 > **First Derivative Test.** At a critical number c: if f′ changes from + to −, f(c) is a **local max**; from − to +, a **local min**; no sign change, no extremum.
 
@@ -75,7 +86,11 @@ So f increases on (−∞, −1), decreases on (−1, 1), increases on (1, ∞):
 
 **Not every critical number is an extremum.** For f(x) = x³, f′(0) = 0 but f′ > 0 on both sides, so there is no extremum at 0.
 
-**Example 101.9.** f(x) = x e⁻ˣ. f′(x) = e⁻ˣ(1 − x), zero at x = 1; f′ > 0 for x < 1 and < 0 for x > 1. **Local (and absolute) maximum f(1) = 1/e ≈ 0.368.**
+**Example 101.9.** Find the extrema of f(x) = x e⁻ˣ.
+
+- Differentiate: f′(x) = e⁻ˣ(1 − x), zero at x = 1.
+- Sign of f′: positive for x < 1 and negative for x > 1.
+- **Local (and absolute) maximum f(1) = 1/e ≈ 0.368.**
 
 ---
 
@@ -87,12 +102,19 @@ So f increases on (−∞, −1), decreases on (−1, 1), increases on (1, ∞):
 > **Second Derivative Test.** If f′(c) = 0: f″(c) > 0 ⇒ local min; f″(c) < 0 ⇒ local max; f″(c) = 0 ⇒ inconclusive (use the first derivative test).
 
 **Example 101.10.** f(x) = x³ − 3x². f′ = 3x² − 6x = 3x(x − 2), f″ = 6x − 6.
+
 - Critical numbers 0 and 2. f″(0) = −6 < 0 → **local max f(0) = 0**; f″(2) = 6 > 0 → **local min f(2) = −4**.
 - f″ = 0 at x = 1 and changes sign → **inflection point (1, −2)**.
 
 ![Concavity and inflection](assets/ch101-concavity.svg)
 
-**Example 101.11 — Inconclusive.** f(x) = x⁴ − 4x³: f′ = 4x²(x − 3). Critical numbers 0 and 3. f″ = 12x² − 24x, f″(3) = 36 > 0 → local min f(3) = −27. f″(0) = 0 is inconclusive; but f′ < 0 on both sides of 0, so **no extremum** at 0.
+**Example 101.11 — Inconclusive.** f(x) = x⁴ − 4x³:
+
+- Differentiate: f′ = 4x²(x − 3), so the critical numbers are 0 and 3.
+- Second derivative: f″ = 12x² − 24x.
+- At x = 3: f″(3) = 36 > 0 → local min f(3) = −27.
+- At x = 0: f″(0) = 0 is inconclusive.
+- First-derivative test at 0: f′ < 0 on both sides of 0, so **no extremum** at 0.
 
 ### Curve-sketching checklist
 Domain and intercepts → asymptotes (limits, Ch. 62) → f′ (increase/decrease, extrema) → f″ (concavity, inflection) → plot key points → sketch. Remember: the graph of f′ shows the slope of f; the graph of f″ shows the slope of f′.
@@ -102,9 +124,15 @@ Domain and intercepts → asymptotes (limits, Ch. 62) → f′ (increase/decreas
 ## 101.4 Absolute Extrema on a Closed Interval — the Candidates Test
 1. Find all critical numbers in (a, b). 2. Evaluate f at those and at a and b. 3. Largest = absolute max; smallest = absolute min.
 
-**Example 101.12.** f(x) = x³ − 3x on [−3, 3]. Candidates: f(−3) = −18, f(−1) = 2, f(1) = −2, f(3) = 18. **Absolute max 18 at x = 3; absolute min −18 at x = −3.**
+**Example 101.12.** f(x) = x³ − 3x on [−3, 3].
 
-**Example 101.13 — A smaller interval.** The same function on [−2, 3]: candidates f(−2) = −2, f(−1) = 2, f(1) = −2, f(3) = 18. Absolute max 18 at x = 3; absolute min **−2, attained at both x = −2 and x = 1**.
+- Candidates: f(−3) = −18, f(−1) = 2, f(1) = −2, f(3) = 18.
+- **Absolute max 18 at x = 3; absolute min −18 at x = −3.**
+
+**Example 101.13 — A smaller interval.** The same function on [−2, 3]:
+
+- Candidates: f(−2) = −2, f(−1) = 2, f(1) = −2, f(3) = 18.
+- Absolute max 18 at x = 3; absolute min **−2, attained at both x = −2 and x = 1**.
 
 ![Absolute extrema on a closed interval](assets/ch101-absext.svg)
 
@@ -122,19 +150,48 @@ A(w) = w(100 − 2w), 0 < w < 50. A′(w) = 100 − 4w = 0 → w = 25. A″ = �
 
 ![Optimization of area](assets/ch101-optimization.svg)
 
-**Example 101.16 — Open box.** Cut squares of side x from the corners of a 12 cm by 12 cm sheet and fold up. V(x) = x(12 − 2x)², 0 < x < 6. V′(x) = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x). So x = 2 (x = 6 is an endpoint). V(2) = 2·8² = **128 cm³**, the maximum (V = 0 at both ends).
+**Example 101.16 — Open box.** Cut squares of side x from the corners of a 12 cm by 12 cm sheet and fold up.
 
-**Example 101.17 — Closest point.** Point on y = √x closest to (4, 0): minimize D = (x − 4)² + x (the square of the distance has the same minimizer). D′ = 2(x − 4) + 1 = 0 → x = 3.5, D = 0.25 + 3.5 = 3.75; the distance is √15/2 ≈ 1.94.
+- V(x) = x(12 − 2x)², 0 < x < 6.
+- V′(x) = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x).
+- So x = 2 (x = 6 is an endpoint).
+- V(2) = 2·8² = **128 cm³**, the maximum (V = 0 at both ends).
 
-**Example 101.18 — Rectangle in a circle.** Of all rectangles inscribed in a circle of radius R, the square has the largest area. Let the rectangle have half-width x; then half-height √(R² − x²) and A = 4x√(R² − x²). Maximize A² = 16x²(R² − x²): d/dx = 16(2xR² − 4x³) = 0 → x² = R²/2, so the half-sides are equal: a **square of side R√2 and area 2R²**.
+**Example 101.17 — Closest point.** Find the point on y = √x closest to (4, 0).
 
-**Example 101.19 — Cylinder of fixed volume (a can).** A closed cylindrical can must hold V = 1000 cm³; minimize the material. S = 2πr² + 2πrh with h = V/(πr²): S = 2πr² + 2V/r. S′ = 4πr − 2V/r² = 0 → r³ = V/(2π), r = (500/π)^(1/3) ≈ 5.42 cm. Then h = V/(πr²) = 2r ≈ 10.84 cm: **the minimum-area can has height equal to its diameter**. S″ = 4π + 4V/r³ > 0, a minimum; S ≈ 553.6 cm².
+- Minimize D = (x − 4)² + x (the square of the distance has the same minimizer).
+- Differentiate: D′ = 2(x − 4) + 1 = 0 → x = 3.5, D = 0.25 + 3.5 = 3.75.
+- Distance: √15/2 ≈ 1.94.
 
-**Example 101.20 — Cone in a sphere.** Find the cone of maximum volume inscribed in a sphere of radius R. Let the cone's height be H (vertex at the top of the sphere). Its base radius satisfies ρ² = R² − (H − R)² = 2RH − H², so V = (π/3)(2RH − H²)H = (π/3)(2RH² − H³). V′ = (π/3)(4RH − 3H²) = 0 → **H = 4R/3**. Then V = (π/3)(8R²/9)(4R/3) = 32πR³/81, which is **8/27** of the sphere's volume (4πR³/3).
+**Example 101.18 — Rectangle in a circle.** Of all rectangles inscribed in a circle of radius R, the square has the largest area.
 
-**Example 101.21 — Window.** A Norman window is a rectangle topped by a semicircle, with total perimeter 10 m. Let r be the radius and h the height of the rectangle: 2r + 2h + πr = 10, so h = (10 − (2 + π)r)/2. The area is A = 2rh + πr²/2 = 10r − (2 + π/2)r². A′ = 0 gives **r = 10/(4 + π) ≈ 1.40 m**, A_max = 50/(4 + π) ≈ **7.00 m²**.
+- Let the rectangle have half-width x: the half-height is √(R² − x²) and A = 4x√(R² − x²).
+- Maximize A² = 16x²(R² − x²): d/dx = 16(2xR² − 4x³) = 0 → x² = R²/2, so the half-sides are equal: a **square of side R√2 and area 2R²**.
 
-**Example 101.22 — Profit.** P(x) = −2x² + 120x − 500 (in dollars, x items). P′ = −4x + 120 = 0 → x = 30; P″ = −4 < 0. **Maximum profit P(30) = $1300.**
+**Example 101.19 — Cylinder of fixed volume (a can).** A closed cylindrical can must hold V = 1000 cm³. Minimize the material.
+
+- Surface area: S = 2πr² + 2πrh with h = V/(πr²): S = 2πr² + 2V/r.
+- S′ = 4πr − 2V/r² = 0 → r³ = V/(2π), r = (500/π)^(1/3) ≈ 5.42 cm.
+- Then h = V/(πr²) = 2r ≈ 10.84 cm: **the minimum-area can has height equal to its diameter**.
+- Check: S″ = 4π + 4V/r³ > 0, a minimum, with S ≈ 553.6 cm².
+
+**Example 101.20 — Cone in a sphere.** Find the cone of maximum volume inscribed in a sphere of radius R. Let the cone's height be H (vertex at the top of the sphere).
+
+- Its base radius satisfies ρ² = R² − (H − R)² = 2RH − H², so V = (π/3)(2RH − H²)H = (π/3)(2RH² − H³).
+- V′ = (π/3)(4RH − 3H²) = 0 → **H = 4R/3**.
+- Then V = (π/3)(8R²/9)(4R/3) = 32πR³/81, which is **8/27** of the sphere's volume (4πR³/3).
+
+**Example 101.21 — Window.** A Norman window is a rectangle topped by a semicircle, with total perimeter 10 m. Let r be the radius and h the height of the rectangle:
+
+- 2r + 2h + πr = 10, so h = (10 − (2 + π)r)/2.
+- The area is A = 2rh + πr²/2 = 10r − (2 + π/2)r².
+- A′ = 0 gives **r = 10/(4 + π) ≈ 1.40 m**, A_max = 50/(4 + π) ≈ **7.00 m²**.
+
+**Example 101.22 — Profit.** P(x) = −2x² + 120x − 500 (in dollars, x items).
+
+- Differentiate: P′ = −4x + 120 = 0 → x = 30.
+- Check: P″ = −4 < 0.
+- **Maximum profit P(30) = $1300.**
 
 ---
 
@@ -145,7 +202,10 @@ When several quantities change with time, they are linked by an equation. Differ
 
 **Steps:** draw, name variables, write the relation, differentiate in t, substitute, solve, include units. **Do not substitute changing values before differentiating.**
 
-**Example 101.23 — Circle.** The radius of a circular oil spill grows at 0.7 cm/s. How fast is the area growing when r = 10 cm? A = πr² → dA/dt = 2πr dr/dt = 2π(10)(0.7) = **14π ≈ 44 cm²/s**.
+**Example 101.23 — Circle.** The radius of a circular oil spill grows at 0.7 cm/s.
+
+- How fast is the area growing when r = 10 cm?
+- A = πr² → dA/dt = 2πr dr/dt = 2π(10)(0.7) = **14π ≈ 44 cm²/s**.
 
 **Example 101.24 — Sliding ladder.** A 13 ft ladder leans on a wall; its base slides away at dx/dt = 2 ft/s. How fast does the top slide down when x = 5?
 x² + y² = 169 → 2x x′ + 2y y′ = 0 → y′ = −(x/y)x′. At x = 5, y = 12: **y′ = −(5/12)(2) = −5/6 ft/s** (down).
@@ -155,7 +215,10 @@ x² + y² = 169 → 2x x′ + 2y y′ = 0 → y′ = −(x/y)x′. At x = 5, y =
 **Example 101.25 — Balloon.** A spherical balloon is inflated at dV/dt = 100 cm³/s. How fast is the radius growing at r = 10 cm?
 V = (4/3)πr³ → dV/dt = 4πr² dr/dt → dr/dt = 100/(4π·100) = **1/(4π) ≈ 0.080 cm/s**.
 
-**Example 101.26 — Conical tank.** Water pours into an inverted cone (height 12 cm, top radius 6 cm) at 3 cm³/s. How fast is the water level rising when the depth is 4 cm? At depth h the surface radius is h/2, so V = (1/3)π(h/2)²h = πh³/12. dV/dt = (πh²/4)dh/dt → dh/dt = 3/(π·16/4) = **3/(4π) ≈ 0.239 cm/s**.
+**Example 101.26 — Conical tank.** Water pours into an inverted cone (height 12 cm, top radius 6 cm) at 3 cm³/s.
+
+- How fast is the water level rising when the depth is 4 cm?
+- At depth h the surface radius is h/2, so V = (1/3)π(h/2)²h = πh³/12. dV/dt = (πh²/4)dh/dt → dh/dt = 3/(π·16/4) = **3/(4π) ≈ 0.239 cm/s**.
 
 ---
 
@@ -164,11 +227,21 @@ The tangent to y = f(x) at (x₀, y₀) has slope f′(x₀): **y − y₀ = f�
 
 ![Tangent and normal to y = x²](assets/ch101-tannorm.svg)
 
-**Example 101.27 — Tangent parallel to a given line.** Find the tangent to y = x² − 4x + 5 parallel to y = 2x + 7. Slope 2 ⇒ 2x − 4 = 2 ⇒ x = 3, y = 2. Tangent: y − 2 = 2(x − 3), i.e. **y = 2x − 4**.
+**Example 101.27 — Tangent parallel to a given line.** Find the tangent to y = x² − 4x + 5 parallel to y = 2x + 7.
 
-**Example 101.28 — Horizontal and vertical tangents.** For y = x³ − 3x, y′ = 0 at x = ±1: horizontal tangents y = −2 (at x = 1) and y = 2 (at x = −1). A vertical tangent occurs where dy/dx is infinite (dx/dy = 0), e.g. x² + y² = 25 at (±5, 0).
+- Slope 2 ⇒ 2x − 4 = 2 ⇒ x = 3, y = 2.
+- Tangent: y − 2 = 2(x − 3), i.e. **y = 2x − 4**.
 
-**Example 101.29 — Tangent from an outside point.** Tangent lines to y = x² through (1, −3): the tangent at x = a is y = a² + 2a(x − a). Substituting (1, −3): a² − 2a − 3 = 0, a = 3 or −1; lines y = 6x − 9 and y = −2x − 1.
+**Example 101.28 — Horizontal and vertical tangents.** For y = x³ − 3x, y′ = 0 at x = ±1:
+
+- Horizontal tangents: y = −2 (at x = 1) and y = 2 (at x = −1).
+- A vertical tangent occurs where dy/dx is infinite (dx/dy = 0), e.g. x² + y² = 25 at (±5, 0).
+
+**Example 101.29 — Tangent from an outside point.** Tangent lines to y = x² through (1, −3):
+
+- Tangent at x = a: y = a² + 2a(x − a).
+- Substitute (1, −3): a² − 2a − 3 = 0, so a = 3 or −1.
+- Lines: y = 6x − 9 and y = −2x − 1.
 
 ---
 
@@ -179,13 +252,19 @@ Near x = a, the tangent line approximates f: **L(x) = f(a) + f′(a)(x − a)**.
 
 ![Differential dy versus Δy](assets/ch101-differential.svg)
 
-**Example 101.30.** f(x) = √x at a = 4: L(x) = 2 + (x − 4)/4. So √4.1 ≈ 2 + 0.1/4 = **2.025** (true value 2.02485…).
+**Example 101.30.** f(x) = √x at a = 4:
+
+- L(x) = 2 + (x − 4)/4.
+- So √4.1 ≈ 2 + 0.1/4 = **2.025** (true value 2.02485…).
 
 ![Linearization](assets/ch101-linearization.svg)
 
 For concave-down f the tangent line lies *above* the graph, so the estimate is an over-estimate (here, 2.025 > 2.02485).
 
-**Example 101.31.** Approximate √25.3. Let f(x) = √x, x = 25, Δx = 0.3. dy = (1/(2√25))(0.3) = 0.03. So √25.3 ≈ 5 + 0.03 = **5.03** (true 5.0299).
+**Example 101.31.** Approximate √25.3.
+
+- Let f(x) = √x, x = 25, Δx = 0.3. dy = (1/(2√25))(0.3) = 0.03.
+- So √25.3 ≈ 5 + 0.03 = **5.03** (true 5.0299).
 
 **Example 101.32 — Cube root.** Approximate (26.57)^(1/3): take x = 27, Δx = −0.43, f′ = 1/(3·27^(2/3)) = 1/27. dy = −0.43/27 ≈ −0.0159, so ≈ 3 − 0.0159 = **2.984** (true 2.9840).
 
@@ -193,9 +272,15 @@ For concave-down f the tangent line lies *above* the graph, so the estimate is a
 If x is measured with an error Δx, the error in y = f(x) is approximately dy = f′(x)Δx.
 - **Absolute error** in y: Δy ≈ dy.  **Relative error:** Δy/y ≈ dy/y.  **Percentage error:** (Δy/y)·100%.
 
-**Example 101.33.** The edge of a cube is measured as 5 cm with an error of 0.02 cm. For V = x³, dV = 3x² dx = 3(25)(0.02) = **1.5 cm³**; relative error dV/V = 1.5/125 = 0.012 = **1.2%** (that is, 3 times the 0.4% error in the edge).
+**Example 101.33.** The edge of a cube is measured as 5 cm with an error of 0.02 cm.
 
-**Example 101.34.** The radius of a sphere is 9 cm with error 0.03 cm. For V = (4/3)πr³: dV = 4πr² dr = 4π(81)(0.03) ≈ **30.5 cm³**; relative error 3(dr/r) = 3(0.03/9) = 1%.
+- For V = x³: dV = 3x² dx = 3(25)(0.02) = **1.5 cm³**.
+- Relative error: dV/V = 1.5/125 = 0.012 = **1.2%** (that is, 3 times the 0.4% error in the edge).
+
+**Example 101.34.** The radius of a sphere is 9 cm with error 0.03 cm.
+
+- For V = (4/3)πr³: dV = 4πr² dr = 4π(81)(0.03) ≈ **30.5 cm³**.
+- Relative error: 3(dr/r) = 3(0.03/9) = 1%.
 
 ---
 
@@ -207,7 +292,10 @@ If lim f/g gives **0/0 or ∞/∞** and lim f′/g′ exists (or is ±∞), then
 **Example 101.37.** lim (x→∞) ln x / x → (1/x)/1 → **0**: logs grow slower than any power.
 For 0·∞ forms, rewrite as a fraction: lim (x→0⁺) x ln x = lim ln x/(1/x) = lim (1/x)/(−1/x²) = lim (−x) = **0**.
 **Example 101.38 — ∞ − ∞.** lim (x→0) (1/x − 1/sin x) = lim (sin x − x)/(x sin x) → (cos x − 1)/(sin x + x cos x) → (−sin x)/(2cos x − x sin x) → **0**.
-**Example 101.39 — 1^∞.** L = lim (x→∞) x^(1/x): ln L = lim (ln x)/x = 0, so **L = 1**. Similarly lim (x→0) (cos x)^(1/x²): ln = ln(cos x)/x² → (−tan x)/(2x) → −1/2, so the limit is **e^(−1/2)**.
+**Example 101.39 — 1^∞.** L = lim (x→∞) x^(1/x):
+
+- Take ln: ln L = lim (ln x)/x = 0, so **L = 1**.
+- Similarly lim (x→0) (cos x)^(1/x²): ln = ln(cos x)/x² → (−tan x)/(2x) → −1/2, so the limit is **e^(−1/2)**.
 
 ---
 
@@ -216,7 +304,11 @@ Position s(t), velocity v = s′, acceleration a = s″. **Speed = |v|.** The pa
 
 - **Displacement** = s(b) − s(a). **Total distance** = add up |movement| between turning points (v = 0).
 
-**Example 101.40.** s(t) = t³ − 6t² + 9t on [0, 4]. v = 3(t − 1)(t − 3). Turning points t = 1, 3. s(0) = 0, s(1) = 4, s(3) = 0, s(4) = 4. Displacement = 4; total distance = 4 + 4 + 4 = **12**.
+**Example 101.40.** s(t) = t³ − 6t² + 9t on [0, 4]. v = 3(t − 1)(t − 3).
+
+- Turning points t = 1, 3. s(0) = 0, s(1) = 4, s(3) = 0, s(4) = 4.
+- Displacement = 4.
+- Total distance = 4 + 4 + 4 = **12**.
 
 ---
 

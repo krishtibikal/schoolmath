@@ -115,7 +115,10 @@ Same symbols, different order, different meaning. To negate nested statements, f
 
 ¬(∀x ∃y P(x,y)) ≡ ∃x ∀y ¬P(x,y).
 
-**Example 118.6 (the ε–δ flavour).** "f is continuous at a" is: ∀ε > 0 ∃δ > 0 ∀x (|x − a| < δ ⇒ |f(x) − f(a)| < ε). Its negation: **∃ε > 0 ∀δ > 0 ∃x** with |x − a| < δ and |f(x) − f(a)| ≥ ε. This is the logic that powers Chapter 099 (limits) when you want to show a limit *fails*.
+**Example 118.6 (the ε–δ flavour).** "f is continuous at a" is: ∀ε > 0 ∃δ > 0 ∀x (|x − a| < δ ⇒ |f(x) − f(a)| < ε).
+
+- Its negation: **∃ε > 0 ∀δ > 0 ∃x** with |x − a| < δ and |f(x) − f(a)| ≥ ε
+- This is the logic that powers Chapter 099 (limits) when you want to show a limit *fails*.
 
 ### Statements with hidden quantifiers
 "If n is even then n² is even" really means **∀n ∈ ℤ (n even ⇒ n² even)**. Most theorems are universal implications. To prove one, we let n be an *arbitrary* element and argue; to disprove one, we find *one* counterexample.
@@ -196,9 +199,15 @@ Suppose not: let p₁, p₂, …, pₙ be **all** the primes. Define N = p₁p�
 **Example 118.16.** *Prove √2 is irrational.*
 Suppose √2 = a/b with integers a, b, b ≠ 0, and the fraction in lowest terms (gcd(a, b) = 1). Then a² = 2b², so a² is even, so a is even (Example 118.12). Write a = 2c. Then 4c² = 2b², so b² = 2c², so b is even too. Now 2 divides both a and b, contradicting gcd(a, b) = 1. ∎
 
-**Example 118.17.** *Prove √3 is irrational.* Same argument: a² = 3b² ⇒ 3 | a² ⇒ 3 | a (Example 118.14) ⇒ a = 3c ⇒ 9c² = 3b² ⇒ b² = 3c² ⇒ 3 | b. Contradiction with lowest terms. ∎
+**Example 118.17.** *Prove √3 is irrational.*
 
-**Example 118.18.** *Prove: 2 + √3 is irrational.* Suppose 2 + √3 = r is rational. Then √3 = r − 2 is rational (rational minus rational), contradicting Example 118.17. ∎
+- Same argument: a² = 3b² ⇒ 3 | a² ⇒ 3 | a (Example 118.14) ⇒ a = 3c ⇒ 9c² = 3b² ⇒ b² = 3c² ⇒ 3 | b
+- Contradiction with lowest terms. ∎
+
+**Example 118.18.** *Prove: 2 + √3 is irrational.*
+
+- Suppose 2 + √3 = r is rational
+- Next: √3 = r − 2 is rational (rational minus rational), contradicting Example 118.17. ∎
 
 **Example 118.19.** *Prove: there is no largest even integer.* Suppose n is the largest even integer. Then n + 2 is even and n + 2 > n. Contradiction. ∎
 
@@ -219,7 +228,11 @@ Split the hypothesis into exhaustive cases (they may overlap, but together they 
 
 **Example 118.22.** *Prove: |x| ≥ x for all real x.* If x ≥ 0 then |x| = x. If x < 0 then |x| = −x > 0 > x. ∎
 
-**Example 118.23.** *Prove: n³ − n is divisible by 3 for every integer n.* Use the remainder of n on division by 3: n = 3k, 3k + 1, or 3k + 2. Since n³ − n = (n − 1)n(n + 1) is a product of three consecutive integers, one is a multiple of 3. (Or check: n = 3k + 1: n − 1 = 3k; n = 3k + 2: n + 1 = 3(k + 1).) ∎
+**Example 118.23.** *Prove: n³ − n is divisible by 3 for every integer n.*
+
+- Use the remainder of n on division by 3: n = 3k, 3k + 1, or 3k + 2
+- Since n³ − n = (n − 1)n(n + 1) is a product of three consecutive integers, one is a multiple of 3
+- (Or check: n = 3k + 1: n − 1 = 3k; n = 3k + 2: n + 1 = 3(k + 1).) ∎
 
 **Example 118.24.** *Prove: there exist irrational x, y with xʸ rational.* (A classic non-constructive proof.)
 Consider √2^√2.
@@ -248,7 +261,10 @@ Existence: x = −b/a works. Uniqueness: if ax + b = 0 and ay + b = 0, subtracti
 ### Counterexamples
 To disprove a universal claim ∀x P(x), exhibit one x with ¬P(x). **Examples can never prove a universal claim; one counterexample disproves it.**
 
-**Example 118.27.** *Disprove: "n² + n + 41 is prime for all natural n."* n = 40: 40² + 40 + 41 = 1681 = 41². (It is prime for n = 0, …, 39, which is why one might be fooled.)
+**Example 118.27.** *Disprove: "n² + n + 41 is prime for all natural n."*
+
+- n = 40: 40² + 40 + 41 = 1681 = 41²
+- (It is prime for n = 0, …, 39, which is why one might be fooled.)
 
 **Example 118.28.** *Disprove: "If a² = b² then a = b."* a = 3, b = −3.
 
@@ -424,7 +440,10 @@ Base n = 1: 1 = F₃ − 1 = 2 − 1. ✔ Step: Σ_{i=1}^{k+1} Fᵢ = (F_{k+2} �
 ## Answer Key
 
 1. (a) Yes (true). (b) No (predicate). (c) No (command). (d) Yes (true).
-2. Converse: If a quadrilateral has four equal sides then it is a square (**false**: rhombus). Inverse: If a quadrilateral is not a square then it does not have four equal sides (**false**: rhombus). Contrapositive: If a quadrilateral does not have four equal sides then it is not a square (**true**). The original is true.
+2. Converse: If a quadrilateral has four equal sides then it is a square (**false**: rhombus)
+   - Inverse: If a quadrilateral is not a square then it does not have four equal sides (**false**: rhombus)
+   - Contrapositive: If a quadrilateral does not have four equal sides then it is not a square (**true**)
+   - The original is true.
 3. Columns (P,Q) = TT, TF, FT, FF: P ⇒ Q = T, F, T, T; ¬P ∨ Q = (F∨T)=T, (F∨F)=F, (T∨T)=T, (T∨F)=T. Identical.
 4. (a) Some bird cannot fly. (b) Every prime greater than 100 is odd. (c) There is ε > 0 such that for every n, 1/n ≥ ε. (d) x ≤ 3 and y > 2. (e) n is prime and n is even (e.g. n = 2).
 5. (a) True (y = −x). (b) False (the y would depend on x). (c) True (x = 0). (d) False in ℤ (x = 1, y = 2 has no integer between them).
@@ -436,20 +455,42 @@ Base n = 1: 1 = F₃ − 1 = 2 − 1. ✔ Step: Σ_{i=1}^{k+1} Fᵢ = (F_{k+2} �
 11. Base n = 1: 1 = 1·2/2. Step: k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2.
 12. Base: 2 = 1·2. Step: k(k + 1) + 2(k + 1) = (k + 1)(k + 2).
 13. Contrapositive: n odd ⇒ n² − 1 divisible by 8. n = 2k + 1: n² − 1 = 4k(k + 1), and k(k + 1) is even, so 8 | n² − 1.
-14. Suppose √5 = a/b in lowest terms; a² = 5b²; 5 | a² ⇒ 5 | a (if a = 5k ± 1 or 5k ± 2 then a² ≡ 1 or 4 mod 5), a = 5c, 25c² = 5b², b² = 5c², 5 | b: contradiction. If 3 − 2√5 = r is rational then √5 = (3 − r)/2 is rational: contradiction.
+14. Suppose √5 = a/b in lowest terms
+   - a² = 5b²
+   - 5 | a² ⇒ 5 | a (if a = 5k ± 1 or 5k ± 2 then a² ≡ 1 or 4 mod 5), a = 5c, 25c² = 5b², b² = 5c², 5 | b: contradiction
+   - If 3 − 2√5 = r is rational then √5 = (3 − r)/2 is rational: contradiction.
 15. x² − 4y = 2 ⇒ x² = 4y + 2 ≡ 2 (mod 4). Squares are ≡ 0 or 1 (mod 4) (Problem 10). Contradiction.
 16. Let r rational, s irrational, and suppose r + s = t is rational. Then s = t − r is rational: contradiction.
 17. Base n = 1: 3. Step: (k + 1)³ + 2(k + 1) = (k³ + 2k) + 3k² + 3k + 3, all multiples of 3.
 18. Base: 2 = 1·2·3/3. Step: k(k+1)(k+2)/3 + (k + 1)(k + 2) = (k + 1)(k + 2)(k + 3)/3.
-19. n = 1: 3 vs 7 ✘; n = 2: 9 vs 9 ✔ (equality); so n₀ = 2. Check n = 1 fails, n = 2 holds. Step: 3ᵏ⁺¹ = 3·3ᵏ ≥ 3(2ᵏ + 5) = 3·2ᵏ + 15 ≥ 2·2ᵏ + 5 = 2ᵏ⁺¹ + 5 since 2ᵏ + 10 ≥ 0. So n₀ = 2.
+19. n = 1: 3 vs 7 ✘
+   - n = 2: 9 vs 9 ✔ (equality), so n₀ = 2
+   - Check n = 1 fails, n = 2 holds
+   - Step: 3ᵏ⁺¹ = 3·3ᵏ ≥ 3(2ᵏ + 5) = 3·2ᵏ + 15 ≥ 2·2ᵏ + 5 = 2ᵏ⁺¹ + 5 since 2ᵏ + 10 ≥ 0
+   - Therefore: n₀ = 2.
 20. Existence: x = 2. Uniqueness: x³ = 8 ⇒ (x − 2)(x² + 2x + 4) = 0, and x² + 2x + 4 = (x + 1)² + 3 > 0, so x = 2.
 21. Base: 8 = 3 + 5, 9 = 3·3, 10 = 5·2. Step (k ≥ 10): k + 1 = (k − 2) + 3, and k − 2 ≥ 8 is representable; add one more 3.
-22. The horse argument: with k = 1 you have a group of 2 horses; removing one leaves two groups {A} and {B}; they do not overlap, so "all the same colour" cannot be transferred. The step P(1) ⇒ P(2) is false, so the chain of dominoes is broken at the first link. (Generic lesson: check the step for the smallest k.)
+22. The horse argument: with k = 1 you have a group of 2 horses
+   - Removing one leaves two groups {A} and {B}
+   - They do not overlap, so "all the same colour" cannot be transferred
+   - The step P(1) ⇒ P(2) is false, so the chain of dominoes is broken at the first link
+   - (Generic lesson: check the step for the smallest k.)
 23. x² − 4x + 5 = (x − 2)² + 1 ≥ 1 > 0.
 24. Suppose log₂ 3 = p/q with positive integers p, q. Then 2^{p/q} = 3, so 2ᵖ = 3ᵠ. The left side is even and the right side is odd. Contradiction.
-25. Base n = 0: ∅ has one subset = 2⁰. Step: a (k+1)-set S = T ∪ {x} with |T| = k. Subsets not containing x are the 2ᵏ subsets of T; subsets containing x are those with x added, also 2ᵏ. Total 2ᵏ + 2ᵏ = 2ᵏ⁺¹.
+25. Base n = 0: ∅ has one subset = 2⁰
+   - Step: a (k+1)-set S = T ∪ {x} with |T| = k
+   - Subsets not containing x are the 2ᵏ subsets of T
+   - Subsets containing x are those with x added, also 2ᵏ
+   - Total 2ᵏ + 2ᵏ = 2ᵏ⁺¹.
 26. Base n = 0: H(1) = 1. Step: H(2ᵏ⁺¹) = H(2ᵏ) + (1/(2ᵏ+1) + ⋯ + 1/2ᵏ⁺¹) ≥ H(2ᵏ) + 2ᵏ · 1/2ᵏ⁺¹ = H(2ᵏ) + 1/2 ≥ 1 + (k + 1)/2.
-27. Remainders mod 4 are in {0, 1, 2, 3}: 4 boxes, 5 integers, so two share a remainder (pigeonhole); their difference is divisible by 4. (Contradiction version: if all remainders were different, we would need ≥ 5 distinct remainders.)
+27. Remainders mod 4 are in {0, 1, 2, 3}: 4 boxes, 5 integers, so two share a remainder (pigeonhole)
+   - Their difference is divisible by 4
+   - (Contradiction version: if all remainders were different, we would need ≥ 5 distinct remainders.)
 28. n = 2: F₃F₁ − F₂² = 2 − 1 = 1 = (−1)². Step: F_{k+2}F_k − F_{k+1}² = (F_{k+1} + F_k)F_k − F_{k+1}² = F_{k+1}(F_k − F_{k+1}) + F_k² = −F_{k+1}F_{k−1} + F_k² = −(F_{k+1}F_{k−1} − F_k²) = −(−1)ᵏ = (−1)ᵏ⁺¹.
-29. Given ε, choose N ≥ 1/ε (Archimedean property). For n > N, 1/n < 1/N ≤ ε. Not converging to 1: ∃ε > 0 ∀N ∃n > N with |1/n − 1| ≥ ε. Take ε = 1/2: for n ≥ 2, |1/n − 1| = 1 − 1/n ≥ 1/2.
-30. 4ⁿ ≡ 1 (mod 3), so 4ⁿ − 1 is a multiple of 3: that is only a *necessary* condition (the area must be divisible by 3). It does not prove that a tiling exists; the induction of Example 118.34 builds one.
+29. Given ε, choose N ≥ 1/ε (Archimedean property)
+   - For n > N, 1/n < 1/N ≤ ε
+   - Not converging to 1: ∃ε > 0 ∀N ∃n > N with |1/n − 1| ≥ ε
+   - Take ε = 1/2: for n ≥ 2, |1/n − 1| = 1 − 1/n ≥ 1/2.
+30. 4ⁿ ≡ 1 (mod 3), so 4ⁿ − 1 is a multiple of 3: that is only a *necessary* condition (the area must be divisible by 3)
+   - It does not prove that a tiling exists
+   - The induction of Example 118.34 builds one.

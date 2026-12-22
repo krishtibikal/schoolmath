@@ -30,7 +30,10 @@ Key properties (HSG.SRT.A.1):
 
 **In coordinates**, a dilation with center at the origin sends (x, y) → (kx, ky). With center (h, k₀) use (x, y) → (h + k(x − h), k₀ + k(y − k₀)).
 
-**Example 60.1.** Dilate A(2, −1), B(4, 5) about the origin with k = 3: A′(6, −3), B′(12, 15). AB = √(2² + 6²) = √40; A′B′ = √(6² + 18²) = √360 = 3√40 ✓.
+**Example 60.1.** Dilate A(2, −1), B(4, 5) about the origin with k = 3: A′(6, −3), B′(12, 15).
+
+- AB = √(2² + 6²) = √40
+- A′B′ = √(6² + 18²) = √360 = 3√40 ✓.
 
 **Example 60.2.** Dilate P(5, 9) about center (1, 1) with k = ½: x = 1 + ½(4) = 3, y = 1 + ½(8) = 5 → **P′(3, 5)**.
 
@@ -53,7 +56,10 @@ Because similar triangles have equal angles and proportional sides, we don't nee
 
 **Why AA works:** Dilate △ABC so that AB becomes the same length as DE. The dilated triangle has the same angles as △DEF, and by ASA it is congruent to △DEF, so △ABC is similar to △DEF.
 
-**Example 60.3.** △ABC ∼ △DEF with AB = 6, DE = 9, BC = 8. Scale factor 9/6 = 3/2, so EF = 8 · 3/2 = **12**. If △ABC has sides 6, 8, 10 (perimeter 24), △DEF has perimeter 36 and its area is (3/2)² = **9/4** times larger.
+**Example 60.3.** △ABC ∼ △DEF with AB = 6, DE = 9, BC = 8.
+
+- Scale factor 9/6 = 3/2, so EF = 8 · 3/2 = **12**.
+- If △ABC has sides 6, 8, 10 (perimeter 24), △DEF has perimeter 36 and its area is (3/2)² = **9/4** times larger.
 
 **Example 60.4 (shadows).** A 1.7 m person casts a 2.5 m shadow while a tree casts 18 m. The sun's rays make equal angles, so the triangles are similar (AA): h/18 = 1.7/2.5 → h = **12.24 m**.
 
@@ -68,7 +74,10 @@ Because similar triangles have equal angles and proportional sides, we don't nee
 
 *Proof:* DE ∥ BC, so ∠ADE ≅ ∠ABC and ∠A is shared: △ADE ∼ △ABC (AA). Thus AD/AB = AE/AC. Taking reciprocals, AB/AD = AC/AE; subtracting 1 from each side gives (AB − AD)/AD = (AC − AE)/AE, i.e. DB/AD = EC/AE. ∎
 
-**Example 60.5.** DE ∥ BC with AD = 4, DB = 6, AE = 5. Then 4/6 = 5/EC → EC = **7.5**. If BC = 15 then DE = (AD/AB)·BC = (4/10)(15) = **6**.
+**Example 60.5.** DE ∥ BC with AD = 4, DB = 6, AE = 5.
+
+- Then 4/6 = 5/EC → EC = **7.5**.
+- If BC = 15 then DE = (AD/AB)·BC = (4/10)(15) = **6**.
 
 ### The Pythagorean Theorem by similar triangles
 ![Altitude to the hypotenuse](assets/ch060-altitude.svg)
@@ -80,7 +89,13 @@ In right △ABC with right angle at C, draw altitude CD to the hypotenuse. Then 
 
 Adding: AC² + BC² = AB(AD + DB) = AB². **That is the Pythagorean Theorem**, proved. ∎
 
-**Example 60.6.** AD = 4 and DB = 9. AB = 13. h = √(4 · 9) = **6**; AC = √(4 · 13) = **2√13**; BC = √(9 · 13) = **3√13**. Check: (2√13)² + (3√13)² = 52 + 117 = 169 = 13² ✓.
+**Example 60.6.** AD = 4 and DB = 9.
+
+- AB = 13.
+- h = √(4 · 9) = **6**
+- AC = √(4 · 13) = **2√13**
+- BC = √(9 · 13) = **3√13**.
+- Check: (2√13)² + (3√13)² = 52 + 117 = 169 = 13² ✓.
 
 ---
 
@@ -125,7 +140,11 @@ To **solve** a right triangle means finding all sides and angles. Use a calculat
 
 **Finding a side:** pick the ratio that links a known side and the unknown side.
 
-**Example 60.9.** Hypotenuse 20, angle 35°. Opposite = 20 sin 35° ≈ 20(0.5736) = **11.47**; adjacent = 20 cos 35° ≈ 20(0.8192) = **16.38**. The other angle is 55°.
+**Example 60.9.** Hypotenuse 20, angle 35°.
+
+- Opposite = 20 sin 35° ≈ 20(0.5736) = **11.47**
+- adjacent = 20 cos 35° ≈ 20(0.8192) = **16.38**.
+- The other angle is 55°.
 
 **Finding an angle:** use an **inverse** function: if tan θ = 0.7, then θ = tan⁻¹(0.7).
 
@@ -138,7 +157,10 @@ The **angle of elevation** is measured *up* from the horizontal to the line of s
 
 **Example 60.11.** From 40 m away the angle of elevation to the top of a tree is 35°. tan 35° = h/40 → h = 40(0.7002) ≈ **28.0 m**.
 
-**Example 60.12.** A 6 m ladder makes a 70° angle with the ground. Height reached: 6 sin 70° ≈ **5.64 m**. Distance from wall: 6 cos 70° ≈ **2.05 m**.
+**Example 60.12.** A 6 m ladder makes a 70° angle with the ground.
+
+- Height reached: 6 sin 70° ≈ **5.64 m**.
+- Distance from wall: 6 cos 70° ≈ **2.05 m**.
 
 ---
 
@@ -178,7 +200,10 @@ A useful extension: three parallel lines cut every transversal in proportional s
 
 ![Thales and its converse](assets/ch060-thales.svg)
 
-**Example 60.17.** In △ABC, D and E lie on AB and AC with AD = 1.5 cm, DB = 3 cm, AE = 1 cm, EC = 2 cm. Is DE ∥ BC? AD/DB = 1.5/3 = 1/2 and AE/EC = 1/2. The ratios are equal, so by the converse, **DE ∥ BC**.
+**Example 60.17.** In △ABC, D and E lie on AB and AC with AD = 1.5 cm, DB = 3 cm, AE = 1 cm, EC = 2 cm. Is DE ∥ BC?
+
+- AD/DB = 1.5/3 = 1/2 and AE/EC = 1/2.
+- The ratios are equal, so by the converse, **DE ∥ BC**.
 
 **Example 60.18.** DE ∥ BC with AD = x, DB = x − 2, AE = x + 2, EC = x − 1. Then x/(x − 2) = (x + 2)/(x − 1) → x² − x = x² − 4 → **x = 4**.
 
@@ -192,7 +217,9 @@ A useful extension: three parallel lines cut every transversal in proportional s
 
 **Example 60.19.** Two similar triangles have areas 64 cm² and 121 cm². If a side of the smaller is 8 cm, the corresponding side of the larger is 8 · √(121/64) = 8 · 11/8 = **11 cm**.
 
-**Example 60.20.** The areas of two similar triangles are 81 cm² and 49 cm². The altitude of the larger is 4.5 cm. The altitude of the smaller is 4.5 · 7/9 = **3.5 cm**.
+**Example 60.20.** The areas of two similar triangles are 81 cm² and 49 cm². The altitude of the larger is 4.5 cm.
+
+- Altitude of the smaller: 4.5 · 7/9 = **3.5 cm**.
 
 **Theorem (Pythagoras).** In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. (Proof by similar triangles in 41.3; a rearrangement proof below.)
 
@@ -203,7 +230,10 @@ A useful extension: three parallel lines cut every transversal in proportional s
 **Theorem (Converse of Pythagoras).** If in a triangle the square of one side equals the sum of the squares of the other two, the angle opposite the first side is a right angle.
 *Proof:* In △ABC suppose AC² = AB² + BC². Draw △PQR with PQ = AB, QR = BC and ∠Q = 90°. Then PR² = PQ² + QR² = AB² + BC² = AC², so PR = AC. △ABC ≅ △PQR (SSS), hence ∠B = ∠Q = 90°. ∎
 
-**Example 60.21.** Is a triangle with sides 7, 24, 25 right? 7² + 24² = 49 + 576 = 625 = 25². **Yes**, right angle opposite 25.
+**Example 60.21.** Is a triangle with sides 7, 24, 25 right?
+
+- 7² + 24² = 49 + 576 = 625 = 25².
+- **Yes**, right angle opposite 25.
 
 **Example 60.22.** A ladder 10 m long reaches a window 8 m high; its foot is √(100 − 64) = **6 m** from the wall.
 
@@ -341,7 +371,10 @@ LHS = (1/cos A)(1 − sin A)(1 + sin A)/cos A = (1 − sin²A)/cos²A = cos²A/c
 14. h/18 = 1.7/2.5 → h = 12.24 m.
 15. C = 75°. b = 12 sin 65°/sin 40° ≈ 16.92; c = 12 sin 75°/sin 40° ≈ 18.03.
 16. c² = 64 + 121 − 88 = 97, c ≈ 9.85. For 5, 6, 7 the largest angle is opposite 7: cos C = 0.2, C ≈ 78.5°.
-17. Right angle at C, altitude CD. △ACD ∼ △ABC (shared ∠A, right angles) gives AC/AB = AD/AC → AC² = AD·AB. △CBD ∼ △ABC (shared ∠B) gives BC/AB = DB/BC → BC² = DB·AB. Add: AC² + BC² = AB(AD + DB) = AB².
+17. Right angle at C, altitude CD.
+   - △ACD ∼ △ABC (shared ∠A, right angles) gives AC/AB = AD/AC → AC² = AD·AB.
+   - △CBD ∼ △ABC (shared ∠B) gives BC/AB = DB/BC → BC² = DB·AB.
+   - Add: AC² + BC² = AB(AD + DB) = AB².
 18. Since OP′ = k·OP and OQ′ = k·OQ, OP′/OP = OQ′/OQ = k and ∠O is shared, so △OP′Q′ ∼ △OPQ (SAS∼). Hence P′Q′/PQ = k and ∠OP′Q′ ≅ ∠OPQ, which are corresponding angles for lines P′Q′ and PQ cut by transversal OP, so P′Q′ ∥ PQ.
 19. With base distance split x (from left wall) and y: h/12 = y/(x + y) and h/20 = x/(x + y) (similar triangles). Adding gives h/12 + h/20 = 1 → h(5 + 3)/60 = 1 → h = 7.5 ft.
 20. sin B = 10 sin 40°/8 ≈ 0.803 → B ≈ 53.5° or 126.5°; both leave a positive third angle (86.5° or 13.5°), so **two** triangles.

@@ -45,7 +45,10 @@ Line up the decimal points, add zeros to match lengths, and compare digit by dig
 ### Rounding
 Find the place, look at the digit to its right: 5 or more rounds up, less than 5 stays.
 
-**Example 4.4.** Round 3.47 to the nearest tenth. The tenths digit is 4; the next digit is 7 ≥ 5, so round up: **3.5**. On the number line, 3.47 is to the right of the midpoint 3.45, so it is closer to 3.5.
+**Example 4.4.** Round 3.47 to the nearest tenth.
+
+- The tenths digit is 4; the next digit is 7 ≥ 5, so round up: **3.5**
+- On the number line, 3.47 is to the right of the midpoint 3.45, so it is closer to 3.5.
 
 ![Rounding 3.47](assets/ch004-rounding.svg)
 
@@ -155,7 +158,11 @@ Reduce the fraction to simplest form, then factor the denominator.
 - Only 2s and 5s → **terminates**. Reason: multiply top and bottom to make the denominator a power of 10. E.g. 3/8 = 3·125/(8·125) = 375/1000. A denominator with another prime factor p (like 3 or 7) can never divide any 10ⁿ = 2ⁿ5ⁿ, so the decimal does not stop.
 - Otherwise → **repeats**. When dividing by d, the remainder is always one of 0, 1, …, d−1; if 0 never appears, a remainder must repeat, and then the digits cycle. E.g. 1/7 = 0.142857 142857… = 0.1̅4̅2̅8̅5̅7̅ (period 6).
 
-**Example 4.23 (proof that 0.9̅ = 1).** Since 1/3 = 0.3̅, multiplying by 3 gives 3 × (1/3) = 1 = 0.9̅. Algebraically: let x = 0.9̅; then 10x = 9.9̅, and 10x − x = 9 gives 9x = 9, so **x = 1**.
+**Example 4.23 (proof that 0.9̅ = 1).**
+
+- Since 1/3 = 0.3̅, multiplying by 3 gives 3 × (1/3) = 1 = 0.9̅
+- Algebraically: let x = 0.9̅; then 10x = 9.9̅
+- Subtract: 10x − x = 9 gives 9x = 9, so **x = 1**
 
 **Example 4.24 (repeating decimal to fraction).** Let x = 0.6̅. Then 10x = 6.6̅ and 9x = 6, so x = 6/9 = **2/3**.
 
@@ -166,7 +173,12 @@ Metric units are decimal: moving one step on the ladder multiplies or divides by
 
 **Example 4.25.** 4.35 m = 435 cm = 4,350 mm; 2,750 g = 2.75 kg; 350 mL = 0.35 L.
 
-**Example 4.26 (rupees and paise).** ₹1 = 100 paise. 275 paise = ₹2.75. A notebook costs ₹12.50; 6 notebooks cost 6 × 12.50 = **₹75.00**. Pay ₹100 and the change is ₹25.00. Same arithmetic works for dollars and cents: 3 × $4.75 = $14.25.
+**Example 4.26 (rupees and paise).** ₹1 = 100 paise.
+
+- 275 paise = ₹2.75
+- A notebook costs ₹12.50; 6 notebooks cost 6 × 12.50 = **₹75.00**
+- Pay ₹100 and the change is ₹25.00
+- Same arithmetic works for dollars and cents: 3 × $4.75 = $14.25.
 
 **Example 4.27 (unit price).** 2.5 kg of sugar costs ₹110. Price per kg = 110 ÷ 2.5 = 1100 ÷ 25 = **₹44**.
 
@@ -181,9 +193,16 @@ Estimation catches misplaced decimal points. Round each number to one nonzero di
 | 6.02 × 0.48 | 6 × 0.5 = 3 | 2.8896 | ✓ |
 | 41.5 ÷ 0.52 | 40 ÷ 0.5 = 80 | 79.8076… | ✓ |
 
-**Example 4.21.** A student computes 7.2 × 0.5 and gets 36. Estimate: half of 7 is about 3.5, so the answer should be near 3.6. The decimal point was misplaced: **7.2 × 0.5 = 3.6**.
+**Example 4.21.** A student computes 7.2 × 0.5 and gets 36.
 
-**Example 4.22 (multi-step).** A 2.5-kg bag of rice costs $6.75 and you buy 4 bags. Cost = 4 × 6.75 = $27.00. Price per kilogram: 6.75 ÷ 2.5 = 67.5 ÷ 25 = **$2.70 per kg**. Check: 2.5 × 2.70 = 6.75 ✓.
+- Estimate: half of 7 is about 3.5, so the answer should be near 3.6
+- The decimal point was misplaced: **7.2 × 0.5 = 3.6**
+
+**Example 4.22 (multi-step).** A 2.5-kg bag of rice costs $6.75 and you buy 4 bags.
+
+- Cost = 4 × 6.75 = $27.00
+- Price per kilogram: 6.75 ÷ 2.5 = 67.5 ÷ 25 = **$2.70 per kg**
+- Check: 2.5 × 2.70 = 6.75 ✓.
 
 ---
 

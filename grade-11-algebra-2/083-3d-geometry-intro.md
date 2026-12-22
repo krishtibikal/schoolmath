@@ -81,7 +81,10 @@ The point R dividing the segment from P(x₁, y₁, z₁) to Q(x₂, y₂, z₂)
 
 **Example 83.7.** P(1, 1, 0), Q(6, 3, 2.5), ratio 2 : 3: R = ((12 + 3)/5, (6 + 3)/5, (5 + 0)/5) = **(3, 9/5, 1)**.
 
-**Example 83.8.** A(1, 2, 3), B(6, −3, 8). Internal 2 : 3: **(3, 0, 5)**. External 2 : 3: x = (2·6 − 3·1)/(2 − 3) = −9, y = (2(−3) − 3·2)/(−1) = 12, z = (2·8 − 3·3)/(−1) = −7, so **(−9, 12, −7)**.
+**Example 83.8.** A(1, 2, 3), B(6, −3, 8).
+
+- Internal 2 : 3: **(3, 0, 5)**.
+- External 2 : 3: x = (2·6 − 3·1)/(2 − 3) = −9, y = (2(−3) − 3·2)/(−1) = 12, z = (2·8 − 3·3)/(−1) = −7, so **(−9, 12, −7)**.
 
 **Example 83.9 (ratio from a plane).** The plane x = 0 divides the segment from (2, −1, 4) to (−3, 2, 6) in the ratio m : n, where (−3m + 2n)/(m + n) = 0 ⇒ m : n = **2 : 3**. The point is (0, 1/5, 24/5).
 

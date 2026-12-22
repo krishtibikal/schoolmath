@@ -51,7 +51,10 @@ Drawing 3D surfaces by hand is hard. A simpler picture is a **contour map**: sli
 
 ![Level curves of x² + y²](assets/ch110-contours-paraboloid.svg)
 
-**Example 110.3 — Level curves of z = x² − y².** x² − y² = c is a hyperbola: opening left/right for c > 0, up/down for c < 0, and for c = 0 the pair of lines y = ±x. The crossing lines at the origin mark the saddle.
+**Example 110.3 — Level curves of z = x² − y².** x² − y² = c is a hyperbola:
+
+- Opening left/right for c > 0, up/down for c < 0, and for c = 0 the pair of lines y = ±x
+- The crossing lines at the origin mark the saddle.
 
 ![Level curves of x² − y²](assets/ch110-contours-saddle.svg)
 
@@ -83,9 +86,17 @@ Polynomials, rational functions (where denominator ≠ 0), exponentials, trigono
 ### Method 2: the Two-Path Test (to show a limit does *not* exist)
 If f(x, y) → L₁ along one path and → L₂ ≠ L₁ along another path into (a, b), then the limit does not exist.
 
-**Example 110.6.** f(x, y) = (x² − y²)/(x² + y²) at (0, 0). Along the x-axis (y = 0): f = x²/x² = 1. Along the y-axis (x = 0): f = −y²/y² = −1. Different, so **no limit**.
+**Example 110.6.** f(x, y) = (x² − y²)/(x² + y²) at (0, 0).
 
-**Example 110.7.** f(x, y) = xy/(x² + y²) at (0,0). Along the line y = mx: f = mx²/(x² + m²x²) = m/(1 + m²) — it depends on the slope m. (m = 0 → 0; m = 1 → ½; m = −1 → −½; m = 3 → 3/10.) So **no limit**.
+- Along the x-axis (y = 0): f = x²/x² = 1
+- Along the y-axis (x = 0): f = −y²/y² = −1
+- Different, so **no limit**.
+
+**Example 110.7.** f(x, y) = xy/(x² + y²) at (0,0).
+
+- Along the line y = mx: f = mx²/(x² + m²x²) = m/(1 + m²) — it depends on the slope m
+- (m = 0 → 0; m = 1 → ½; m = −1 → −½; m = 3 → 3/10.)
+- Therefore: **no limit**.
 
 ![Paths to the origin give different limits](assets/ch110-paths-limit.svg)
 
@@ -103,7 +114,10 @@ For Example 110.8: x²y/(x² + y²) = r³cos²θ sin θ / r² = r cos²θ sin θ
 ### Continuity
 f is **continuous at (a, b)** if lim (x,y)→(a,b) f(x, y) = f(a, b) (the limit exists, the value exists, and they agree). Continuity on a region means continuity at every point of it.
 
-**Example 110.10.** Define f(x, y) = sin(x² + y²)/(x² + y²) for (x, y) ≠ (0, 0). To make f continuous at the origin set **f(0, 0) = 1** (by Example 110.9). This "removes the discontinuity", exactly as in one variable.
+**Example 110.10.** Define f(x, y) = sin(x² + y²)/(x² + y²) for (x, y) ≠ (0, 0).
+
+- To make f continuous at the origin set **f(0, 0) = 1** (by Example 110.9)
+- This "removes the discontinuity", exactly as in one variable.
 
 *Warning.* A function can be continuous in each variable *separately* and still be discontinuous as a function of two variables (e.g. xy/(x² + y²), with f(0,0) = 0).
 
@@ -127,7 +141,12 @@ Other notations: fₓ = ∂f/∂x = ∂z/∂x = f₁ = Dₓf. (The symbol ∂, "
 fₓ(1, 2) = lim [ (1 + h)² + 3(1 + h)(2) − (1 + 6) ] / h = lim (1 + 2h + h² + 6 + 6h − 7)/h = lim (8h + h²)/h = **8**.
 By the rule: fₓ = 2x + 3y → 2 + 6 = 8 ✓ and f_y = 3x → 3.
 
-**Example 110.12.** f(x, y) = x³y² − 4xy + y⁴. fₓ = 3x²y² − 4y; f_y = 2x³y − 4x + 4y³. At (1, 2): fₓ = 12 − 8 = **4**; f_y = 4 − 4 + 32 = **32**.
+**Example 110.12.** f(x, y) = x³y² − 4xy + y⁴.
+
+- fₓ = 3x²y² − 4y
+- f_y = 2x³y − 4x + 4y³
+- At (1, 2): fₓ = 12 − 8 = **4**
+- f_y = 4 − 4 + 32 = **32**.
 
 **Example 110.13 — Product and chain rules apply.** f(x, y) = eˣʸ sin(x + y):
 fₓ = y eˣʸ sin(x + y) + eˣʸ cos(x + y), f_y = x eˣʸ sin(x + y) + eˣʸ cos(x + y).
@@ -142,7 +161,11 @@ The plane y = b cuts the surface z = f(x, y) in a curve z = f(x, b). The number 
 ### Interpretation as rates of change
 fₓ(a, b) = rate of change of f as x increases while y is held at b. If T(x, y) is temperature, fₓ is the temperature gradient in the x-direction (°C per metre). If f = P(T, V) is gas pressure, ∂P/∂T is the rate pressure changes with temperature at constant volume.
 
-**Example 110.15.** T(x, y) = 100/(1 + x² + 2y²) (in °C). At (1, 1), Tₓ = −200x/(1 + x² + 2y²)² = −200/16 = **−12.5 °C per unit**, and T_y = −400y/(…)² = **−25**. Moving 1 unit in the +x-direction lowers T by about 12.5 °C; in the +y-direction, about 25 °C.
+**Example 110.15.** T(x, y) = 100/(1 + x² + 2y²) (in °C).
+
+- At (1, 1), Tₓ = −200x/(1 + x² + 2y²)² = −200/16 = **−12.5 °C per unit**, and T_y = −400y/(…)² = **−25**
+- Moving 1 unit in the +x-direction lowers T by about 12.5 °C
+- In the +y-direction, about 25 °C.
 
 ### Existence of partials is not enough
 Partials only look along the two coordinate axes. For f(x, y) = xy/(x² + y²), f(0,0) = 0, both partials exist at (0, 0) (f(x, 0) = 0, f(0, y) = 0, so fₓ = f_y = 0 there) — but f is not even continuous there (Example 110.7)! **Theorem (sufficient condition).** If fₓ and f_y exist near (a, b) and are continuous at (a, b), then f is **differentiable** there (see Chapter 111), in particular continuous.
@@ -157,7 +180,15 @@ Partial derivatives of partial derivatives: with z = f(x, y),
 
 (The subscript order is "left to right" — fₓ_y means first x then y; the ∂ notation reads right to left.) A function of two variables has 2 first partials, 4 second partials, 8 third partials...
 
-**Example 110.16.** f = x e^y + y³ sin x. fₓ = e^y + y³ cos x; f_y = x e^y + 3y² sin x; fₓₓ = −y³ sin x; f_yy = x e^y + 6y sin x; fₓ_y = e^y + 3y² cos x; f_yₓ = e^y + 3y² cos x. The two mixed partials are **equal**.
+**Example 110.16.** f = x e^y + y³ sin x.
+
+- fₓ = e^y + y³ cos x
+- f_y = x e^y + 3y² sin x
+- fₓₓ = −y³ sin x
+- f_yy = x e^y + 6y sin x
+- fₓ_y = e^y + 3y² cos x
+- f_yₓ = e^y + 3y² cos x
+- The two mixed partials are **equal**.
 
 **Theorem 110.1 (Clairaut–Schwarz).** If f is defined on a disk containing (a, b) and fₓ_y and f_yₓ are both continuous on the disk, then fₓ_y(a, b) = f_yₓ(a, b).
 
@@ -165,12 +196,22 @@ Partial derivatives of partial derivatives: with z = f(x, y),
 
 **Practical gain.** You may differentiate in whichever order is easier. Also the equality can *fail* if the continuity hypothesis fails (Problem 32).
 
-**Example 110.17 — Both orders.** For f(x, y) = x⁴y − 2x²y³: fₓ = 4x³y − 4xy³; fₓ_y = 4x³ − 12xy²; f_y = x⁴ − 6x²y²; f_yₓ = 4x³ − 12xy² ✓.
+**Example 110.17 — Both orders.** For f(x, y) = x⁴y − 2x²y³:
+
+- fₓ = 4x³y − 4xy³
+- fₓ_y = 4x³ − 12xy²
+- f_y = x⁴ − 6x²y²
+- f_yₓ = 4x³ − 12xy² ✓.
 
 ### Famous PDEs
 A function is **harmonic** if it satisfies **Laplace's equation** uₓₓ + u_yy = 0.
 
-**Example 110.18.** u = ½ ln(x² + y²) = ln √(x² + y²) (for (x, y) ≠ 0). uₓ = x/(x² + y²), uₓₓ = (y² − x²)/(x² + y²)²; u_y = y/(x² + y²), u_yy = (x² − y²)/(x² + y²)². Sum = **0** ✓. (This is the electrostatic potential of a line charge.)
+**Example 110.18.** u = ½ ln(x² + y²) = ln √(x² + y²) (for (x, y) ≠ 0).
+
+- uₓ = x/(x² + y²), uₓₓ = (y² − x²)/(x² + y²)²
+- u_y = y/(x² + y²), u_yy = (x² − y²)/(x² + y²)²
+- Sum = **0** ✓
+- (This is the electrostatic potential of a line charge.)
 
 **Heat equation** u_t = k uₓₓ. **Example 110.19.** u = e^(−4kt) cos 2x: u_t = −4k u; uₓₓ = −4u, so u_t = k uₓₓ ✓.
 
@@ -186,7 +227,14 @@ A function is **harmonic** if it satisfies **Laplace's equation** uₓₓ + u_yy
 
 *Why?* A small change dt moves x by x′dt and y by y′dt; the change in z is (approximately) the sum of the two effects: fₓ·dx + f_y·dy. (A rigorous proof uses differentiability, Chapter 111.)
 
-**Example 110.21.** z = x²y + xy², x = sin 2t, y = cos t, at t = 0. At t = 0: x = 0, y = 1; ∂z/∂x = 2xy + y² = 1; ∂z/∂y = x² + 2xy = 0; dx/dt = 2cos 2t = 2; dy/dt = −sin t = 0. So dz/dt = 1·2 + 0·0 = **2**.
+**Example 110.21.** z = x²y + xy², x = sin 2t, y = cos t, at t = 0.
+
+- At t = 0: x = 0, y = 1
+- ∂z/∂x = 2xy + y² = 1
+- ∂z/∂y = x² + 2xy = 0
+- dx/dt = 2cos 2t = 2
+- dy/dt = −sin t = 0
+- Therefore: dz/dt = 1·2 + 0·0 = **2**.
 
 **Case 2 (two parameters).** If z = f(x, y), x = x(s, t), y = y(s, t) then
 
@@ -200,9 +248,16 @@ The **tree diagram**: draw a branch from z to each variable it depends on and fr
 ∂z/∂s = eˣ sin y · t² + eˣ cos y · 2st = e^(st²) [ t² sin(s²t) + 2st cos(s²t) ],
 ∂z/∂t = eˣ sin y · 2st + eˣ cos y · s² = e^(st²) [ 2st sin(s²t) + s² cos(s²t) ].
 
-**Example 110.23 — Polar coordinates.** If f(x, y) is differentiable and x = r cos θ, y = r sin θ then f_r = fₓ cos θ + f_y sin θ and f_θ = −r sin θ fₓ + r cos θ f_y. Squaring and adding: f_r² + f_θ²/r² = fₓ² + f_y². For f = x² + y² = r², f_r = 2r, f_θ = 0 and 4r² = (2x)² + (2y)² ✓.
+**Example 110.23 — Polar coordinates.** If f(x, y) is differentiable and x = r cos θ, y = r sin θ then f_r = fₓ cos θ + f_y sin θ and f_θ = −r sin θ fₓ + r cos θ f_y.
 
-**Example 110.24 — Three variables.** w = xy + yz + zx with x = t, y = t², z = t³: dw/dt = (y + z)·1 + (x + z)·2t + (y + x)·3t² = (t² + t³) + (t + t³)2t + (t² + t)3t². At t = 1: 2 + 4 + 6 = **12**. (Check: w(t) = t³ + t⁵ + t⁴ ⇒ w′ = 3t² + 5t⁴ + 4t³ = 12 ✓.)
+- Squaring and adding: f_r² + f_θ²/r² = fₓ² + f_y²
+- For f = x² + y² = r², f_r = 2r, f_θ = 0 and 4r² = (2x)² + (2y)² ✓.
+
+**Example 110.24 — Three variables.** w = xy + yz + zx with x = t, y = t², z = t³:
+
+- dw/dt = (y + z)·1 + (x + z)·2t + (y + x)·3t² = (t² + t³) + (t + t³)2t + (t² + t)3t²
+- At t = 1: 2 + 4 + 6 = **12**
+- (Check: w(t) = t³ + t⁵ + t⁴ ⇒ w′ = 3t² + 5t⁴ + 4t³ = 12 ✓.)
 
 **Example 110.25 — Related rates with several variables.** A cone has radius r = 10 cm and height h = 15 cm; r increases at 2 cm/s and h decreases at 3 cm/s. V = πr²h/3, so dV/dt = (2πrh/3)(dr/dt) + (πr²/3)(dh/dt) = (2π·150/3)(2) + (π·100/3)(−3) = 200π − 100π = **100π ≈ 314 cm³/s** (the volume is increasing).
 
@@ -220,11 +275,23 @@ If F(x, y, z) = 0 defines z = z(x, y) then
 
   **∂z/∂x = −Fₓ/F_z,  ∂z/∂y = −F_y/F_z**  (F_z ≠ 0).
 
-**Example 110.27 — Folium of Descartes.** x³ + y³ = 6xy. F = x³ + y³ − 6xy, Fₓ = 3x² − 6y, F_y = 3y² − 6x; dy/dx = −(3x² − 6y)/(3y² − 6x) = (2y − x²)/(y² − 2x). At (3, 3): (6 − 9)/(9 − 6) = **−1**.
+**Example 110.27 — Folium of Descartes.** x³ + y³ = 6xy.
 
-**Example 110.28 — A surface.** x² + y² + z² = 3xyz at (1, 1, 1). F = x² + y² + z² − 3xyz: Fₓ = 2x − 3yz = −1, F_y = −1, F_z = −1. So ∂z/∂x = −(−1)/(−1) = **−1**, ∂z/∂y = **−1**.
+- F = x³ + y³ − 6xy, Fₓ = 3x² − 6y, F_y = 3y² − 6x
+- dy/dx = −(3x² − 6y)/(3y² − 6x) = (2y − x²)/(y² − 2x)
+- At (3, 3): (6 − 9)/(9 − 6) = **−1**.
 
-**Example 110.29 — Cyclic relation.** For the ideal gas pV = nRT: ∂p/∂V = −nRT/V², ∂V/∂T = nR/p, ∂T/∂p = V/(nR). The product is −nRT/(pV) = **−1**. A common mistake is to think (∂p/∂V)(∂V/∂p) = 1 means the three-fold product is +1; for three variables tied by one equation the **cyclic product** is −1.
+**Example 110.28 — A surface.** x² + y² + z² = 3xyz at (1, 1, 1).
+
+- F = x² + y² + z² − 3xyz: Fₓ = 2x − 3yz = −1, F_y = −1, F_z = −1
+- Therefore: ∂z/∂x = −(−1)/(−1) = **−1**, ∂z/∂y = **−1**.
+
+**Example 110.29 — Cyclic relation.** For the ideal gas pV = nRT:
+
+- ∂p/∂V = −nRT/V², ∂V/∂T = nR/p, ∂T/∂p = V/(nR)
+- The product is −nRT/(pV) = **−1**
+- A common mistake is to think (∂p/∂V)(∂V/∂p) = 1 means the three-fold product is +1
+- For three variables tied by one equation the **cyclic product** is −1.
 
 ---
 
@@ -236,7 +303,10 @@ f is **homogeneous of degree n** if f(tx, ty) = tⁿ f(x, y) for all t > 0 (e.g.
 
 *Proof.* Differentiate f(tx, ty) = tⁿ f(x, y) with respect to t using the chain rule: x fₓ(tx, ty) + y f_y(tx, ty) = n tⁿ⁻¹ f(x, y). Put t = 1. ∎
 
-**Example 110.30.** f = x³ + 3x²y: fₓ = 3x² + 6xy, f_y = 3x². x fₓ + y f_y = (3x³ + 6x²y) + 3x²y = 3x³ + 9x²y = 3(x³ + 3x²y) = 3f ✓.
+**Example 110.30.** f = x³ + 3x²y:
+
+- fₓ = 3x² + 6xy, f_y = 3x²
+- x fₓ + y f_y = (3x³ + 6x²y) + 3x²y = 3x³ + 9x²y = 3(x³ + 3x²y) = 3f ✓.
 
 ---
 
@@ -325,11 +395,15 @@ f is **homogeneous of degree n** if f(tx, ty) = tⁿ f(x, y) for all t > 0 (e.g.
 13. Isotherms: 1 + x² + 2y² = 100/c, ellipses x² + 2y² = const centred at the origin (longer in the x-direction by a factor √2). Tₓ(1, 1) = **−12.5**, T_y(1, 1) = **−25**: it drops faster in the +y-direction (steeper because 2y² has the larger coefficient).
 14. u_t = −4k u; uₓ = −2e^(−4kt) sin 2x; uₓₓ = −4e^(−4kt) cos 2x = −4u; k uₓₓ = −4ku = u_t ✓.
 15. uₓₓ = 6x, u_yy = −6x; sum = 0 ✓.
-16. f_r = fₓ cos θ + f_y sin θ; f_θ = −r sin θ fₓ + r cos θ f_y. f_r² + f_θ²/r² = (fₓ cos θ + f_y sin θ)² + (−fₓ sin θ + f_y cos θ)² = fₓ² + f_y² (cross terms cancel; cos² + sin² = 1).
+16. f_r = fₓ cos θ + f_y sin θ
+   - f_θ = −r sin θ fₓ + r cos θ f_y
+   - f_r² + f_θ²/r² = (fₓ cos θ + f_y sin θ)² + (−fₓ sin θ + f_y cos θ)² = fₓ² + f_y² (cross terms cancel; cos² + sin² = 1).
 17. dw/dt = 3t² + 5t⁴ + 4t³ → **12** at t = 1.
 18. F = xyz − eᶻ: Fₓ = yz, F_z = xy − eᶻ. ∂z/∂x = −yz/(xy − eᶻ) = **yz/(eᶻ − xy)**.
 19. Along y = 0: 0; along y = x²: x⁴/(2x⁴) = ½. Different ⇒ DNE.
-20. |xy|/√(x² + y²) ≤ (r²/2)/r = r/2 → 0: continuous. fₓ(0,0) = lim f(h,0)/h = 0 = f_y(0,0). If f were differentiable, f(h, h) would equal 0 + o(√(2)|h|), but f(h, h) = |h|/√2, so f(h, h)/(√2|h|) = ½ ↛ 0: **not differentiable** at 0.
+20. |xy|/√(x² + y²) ≤ (r²/2)/r = r/2 → 0: continuous
+   - fₓ(0,0) = lim f(h,0)/h = 0 = f_y(0,0)
+   - If f were differentiable, f(h, h) would equal 0 + o(√(2)|h|), but f(h, h) = |h|/√2, so f(h, h)/(√2|h|) = ½ ↛ 0: **not differentiable** at 0.
 21. 8.31 (0.001 − 0.006) = **−0.0416 kPa/s**.
 22. dV/dt = yz ẋ + xz ẏ + xy ż = 20 + 30 − 12 = **38 per second**; d = √50, ḋ = (xẋ + yẏ + zż)/d = (3 + 8 − 5)/√50 = 6/√50 ≈ **0.849 per second**.
 23. fₓ = 3x√(x² + y²), f_y = 3y√(x² + y²); x fₓ + y f_y = 3(x² + y²)^(3/2) = 3f ✓ (degree 3).
@@ -337,10 +411,22 @@ f is **homogeneous of degree n** if f(tx, ty) = tⁿ f(x, y) for all t > 0 (e.g.
 
 **Level C**
 25. See the second-difference argument in Theorem 110.1: Δ = f(a + h, b + k) − f(a + h, b) − f(a, b + k) + f(a, b) = hk fₓ_y(ξ, η) = hk f_yₓ(ξ′, η′); divide by hk, let (h,k) → 0 using continuity.
-26. For (x, y) ≠ 0 compute fₓ = y(x⁴ + 4x²y² − y⁴)/(x² + y²)², so fₓ(0, y) = −y; f_y(x, 0) = x. Then fₓ_y(0, 0) = d/dy[fₓ(0, y)] at 0 = **−1**; f_yₓ(0, 0) = d/dx [f_y(x, 0)] at 0 = **+1**. (Mixed partials are not continuous at 0, so Clairaut does not apply.)
-27. f(x, 0) = 0 = f(0, y) so fₓ(0, 0) = f_y(0, 0) = 0. But along y = x, f = ½ for x ≠ 0 while f(0, 0) = 0; the limit along y = x is ½ ≠ f(0,0) so f is not continuous.
+26. For (x, y) ≠ 0 compute fₓ = y(x⁴ + 4x²y² − y⁴)/(x² + y²)², so fₓ(0, y) = −y
+   - f_y(x, 0) = x
+   - Next: fₓ_y(0, 0) = d/dy[fₓ(0, y)] at 0 = **−1**
+   - f_yₓ(0, 0) = d/dx [f_y(x, 0)] at 0 = **+1**
+   - (Mixed partials are not continuous at 0, so Clairaut does not apply.)
+27. f(x, 0) = 0 = f(0, y) so fₓ(0, 0) = f_y(0, 0) = 0
+   - However: along y = x, f = ½ for x ≠ 0 while f(0, 0) = 0
+   - The limit along y = x is ½ ≠ f(0,0) so f is not continuous.
 28. See "An ε–δ proof" in Section 110.3 (δ = ε).
-29. Let ξ = x − ct, η = x + ct. u_tt = c² f″(ξ) + c² g″(η) (since ∂ξ/∂t = −c gives (−c)² f″ and ∂η/∂t = c gives c² g″); uₓₓ = f″(ξ) + g″(η). So u_tt = c² uₓₓ.
-30. Euler: shown in Theorem 110.2. For the second statement, differentiate x fₓ + y f_y = n f with respect to x and y: fₓ + x fₓₓ + y f_yₓ = n fₓ and f_y + x fₓ_y + y f_yy = n f_y. Multiply the first by x, the second by y and add: x fₓ + x² fₓₓ + xy f_yₓ + y f_y + xy fₓ_y + y² f_yy = n(x fₓ + y f_y) = n² f. Using Clairaut and x fₓ + y f_y = n f: x² fₓₓ + 2xy fₓ_y + y² f_yy = n² f − n f = **n(n − 1) f**.
+29. Let ξ = x − ct, η = x + ct
+   - u_tt = c² f″(ξ) + c² g″(η) (since ∂ξ/∂t = −c gives (−c)² f″ and ∂η/∂t = c gives c² g″)
+   - uₓₓ = f″(ξ) + g″(η)
+   - Therefore: u_tt = c² uₓₓ.
+30. Euler: shown in Theorem 110.2
+   - For the second statement, differentiate x fₓ + y f_y = n f with respect to x and y: fₓ + x fₓₓ + y f_yₓ = n fₓ and f_y + x fₓ_y + y f_yy = n f_y
+   - Multiply the first by x, the second by y and add: x fₓ + x² fₓₓ + xy f_yₓ + y f_y + xy fₓ_y + y² f_yy = n(x fₓ + y f_y) = n² f
+   - Using Clairaut and x fₓ + y f_y = n f: x² fₓₓ + 2xy fₓ_y + y² f_yy = n² f − n f = **n(n − 1) f**.
 31. zₓ = 2x f′, z_y = −2y f′; y zₓ + x z_y = 2xy f′ − 2xy f′ = 0 ✓.
 32. |x³y²| ≤ r⁵ (since |x| ≤ r, |y| ≤ r) and x⁴ + y⁴ ≥ r⁴/2 (because x⁴ + y⁴ ≥ (x² + y²)²/2). So |f| ≤ 2r → 0. Limit **0**.

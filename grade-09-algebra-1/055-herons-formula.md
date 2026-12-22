@@ -124,7 +124,10 @@ A = √( (2a + b)/2 · (b/2)² · (2a − b)/2 ) = (b/4) √(4a² − b²).
 The same follows from the altitude: h = √(a² − b²/4), A = ½ b h.
 
 **Example 55.10.** a = 13, b = 10: A = (10/4)√(676 − 100) = 2.5 × 24 = **60 cm²**.
-**Example 55.11.** An isosceles triangle has perimeter 30 cm and base 12 cm. Equal sides = (30 − 12)/2 = 9. A = (12/4)√(324 − 144) = 3√180 = 3 · 6√5 = **18√5 ≈ 40.25 cm²**.
+**Example 55.11.** An isosceles triangle has perimeter 30 cm and base 12 cm.
+
+- Equal sides = (30 − 12)/2 = 9
+- A = (12/4)√(324 − 144) = 3√180 = 3 · 6√5 = **18√5 ≈ 40.25 cm²**
 
 ---
 
@@ -139,16 +142,29 @@ Any quadrilateral can be cut along a diagonal into two triangles. If you know al
 - Triangle ACD has sides 13, 14, 15: area 84 (Example 55.1).
 - Total: **30 + 84 = 114 square units**.
 
-**Example 55.13.** AB = 7, BC = 24, ∠B = 90°, CD = 15, DA = 20. AC = 25. Triangle ABC: ½ · 7 · 24 = 84. Triangle ACD: sides 25, 15, 20 → s = 30; A = √(30 · 5 · 15 · 10) = √22,500 = 150. Total **234**.
+**Example 55.13.** AB = 7, BC = 24, ∠B = 90°, CD = 15, DA = 20.
+
+- AC = 25
+- Triangle ABC: ½ · 7 · 24 = 84
+- Triangle ACD: sides 25, 15, 20 → s = 30
+- A = √(30 · 5 · 15 · 10) = √22,500 = 150
+- Total **234**
 
 ### Rhombus and parallelogram
 A diagonal of a parallelogram splits it into two **congruent** triangles, so the area is **2 × (area of one triangle)**.
 
 ![Rhombus](assets/ch055-rhombus.svg)
 
-**Example 55.14 (rhombus).** Side 5 and one diagonal 8: the triangle has sides 5, 5, 8 so A = (8/4)√(100 − 64) = 2 · 6 = 12; rhombus = **24**. (Check with ½·d₁·d₂: the other diagonal is 6, ½·8·6 = 24 ✓.)
+**Example 55.14 (rhombus).** Side 5 and one diagonal 8.
 
-**Example 55.15 (parallelogram).** Sides 26 and 28, one diagonal 30. Triangle (26, 28, 30): s = 42, A = √(42 · 16 · 14 · 12) = √112,896 = 336; parallelogram = 2 · 336 = **672**.
+- The triangle has sides 5, 5, 8 so A = (8/4)√(100 − 64) = 2 · 6 = 12
+- Rhombus = **24**
+- (Check with ½·d₁·d₂: the other diagonal is 6, ½·8·6 = 24 ✓.)
+
+**Example 55.15 (parallelogram).** Sides 26 and 28, one diagonal 30.
+
+- Triangle (26, 28, 30): s = 42, A = √(42 · 16 · 14 · 12) = √112,896 = 336
+- Parallelogram = 2 · 336 = **672**
 
 **Example 55.16 (field with many sides).** Any polygon can be cut into triangles by drawing diagonals from one vertex; add the triangle areas. A surveyor measures the three diagonals and edges and applies Heron's formula to each triangle.
 
@@ -229,7 +245,10 @@ Check: a 3 × 4 rectangle (it is cyclic) has s = 7 and A = √(4 · 3 · 4 · 3)
 ---
 
 ## Answer Key
-1. (a) 9 + 10 = 19 > 17, so a triangle exists: s = 18, A = √(18 · 9 · 8 · 1) = √1296 = **36**. (b) 84 (c) 84 (d) s = 36, A = √(36 · 18 · 12 · 6) = √46,656 = 216
+1. (a) 9 + 10 = 19 > 17, so a triangle exists: s = 18, A = √(18 · 9 · 8 · 1) = √1296 = **36**.
+   - (b) 84
+   - (c) 84
+   - (d) s = 36, A = √(36 · 18 · 12 · 6) = √46,656 = 216
 2. s = 34; A = √(34 · 17 · 9 · 8) = √41,616 = **204 cm²**
 3. (√3/4)(144) = **36√3 cm²**
 4. a² = 64 → a = 8; perimeter 24 cm
